@@ -4,7 +4,7 @@ slug: '/drittsysteme'
 description: 'smart-me est un système de gestion de l''énergie ouvert.'
 sidebar_label: 'Systèmes tiers'
 ---
-smart-me est un système de gestion de l'énergie ouvert. Avec smart-me, les valeurs de mesure d'électricité, d'eau, de gaz et de chaleur peuvent être transférées dans le cloud. Pour le décompte et l'optimisation, nous proposons quelques outils dans notre portail. Vous pouvez toutefois aussi transférer les données énergétiques dans des systèmes tiers et utiliser leurs outils.
+smart-me est un système de gestion de l'énergie ouvert. Avec smart-me, les valeurs de mesure d'électricité, d'eau, de gaz et de chaleur peuvent être transférées dans le cloud. Pour le décompte et l'optimisation, nous proposons plusieurs outils dans notre portail. Vous pouvez toutefois aussi transférer les données énergétiques dans des systèmes tiers et utiliser leurs outils.
 
 ### Logiciels de pilotage
 
@@ -31,6 +31,8 @@ smart-me est un système de gestion de l'énergie ouvert. Avec smart-me, les val
 <Kachel bild="/img/drittsysteme-elmoove/logo.png" bildtext="elmoove" titel="Elmoove" href="/drittsysteme/elmoove" bildhoehe="4rem" mittig />
 
 <Kachel bild="/img/drittsysteme-eniris/logo.png" bildtext="Eniris" titel="Eniris" href="/drittsysteme/eniris" bildhoehe="4rem" mittig />
+
+<Kachel bild="/img/drittsysteme-reduxi/logo.png" bildtext="Reduxi" titel="Reduxi" href="/drittsysteme/reduxi" bildhoehe="4rem" mittig />
 
 </Kacheln>
 
@@ -104,7 +106,7 @@ smart-me est un système de gestion de l'énergie ouvert. Avec smart-me, les val
 
 </Kacheln>
 
-### Webinaire "Planification RCP"
+### Webinaire "Planification d'un RCP"
 
 Découvrez si vous avez besoin d'un partenaire, expliqué simplement.
 

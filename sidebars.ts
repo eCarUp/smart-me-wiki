@@ -334,6 +334,7 @@ const sidebars: SidebarsConfig = {
         'drittsysteme/limmobi',
         'drittsysteme/loxone',
         'drittsysteme/microsoft-excel',
+        'drittsysteme/reduxi',
         'drittsysteme/smartfox',
         'drittsysteme/smartred',
         'drittsysteme/solarmanager',

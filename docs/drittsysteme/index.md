@@ -32,6 +32,8 @@ smart-me ist ein offenes Energiemanagement-System. Mit smart-me können Strom-, 
 
 <Kachel bild="/img/drittsysteme-eniris/logo.png" bildtext="Eniris" titel="Eniris" href="/drittsysteme/eniris" bildhoehe="4rem" mittig />
 
+<Kachel bild="/img/drittsysteme-reduxi/logo.png" bildtext="Reduxi" titel="Reduxi" href="/drittsysteme/reduxi" bildhoehe="4rem" mittig />
+
 </Kacheln>
 
 ### Heiz- und Nebenkostenabrechnungs Software

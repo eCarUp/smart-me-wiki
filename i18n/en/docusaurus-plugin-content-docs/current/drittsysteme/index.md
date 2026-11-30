@@ -4,7 +4,7 @@ slug: '/drittsysteme'
 description: 'smart-me is an open energy management system.'
 sidebar_label: 'Third Party Systems'
 ---
-smart-me is an open energy management system. With smart-me, electricity, water, gas and heat readings can be brought into the cloud. For billing and optimization, we offer a number of tools in our portal. However, you can also transfer the energy data to third-party systems and use their tools.
+smart-me is an open energy management system. With smart-me, electricity, water, gas and heat measurements can be brought into the cloud. We offer a number of tools in our portal for billing and optimization. However, you can also transfer the energy data to third-party systems and use their tools.
 
 ### Control software
 
@@ -32,9 +32,11 @@ smart-me is an open energy management system. With smart-me, electricity, water,
 
 <Kachel bild="/img/drittsysteme-eniris/logo.png" bildtext="Eniris" titel="Eniris" href="/drittsysteme/eniris" bildhoehe="4rem" mittig />
 
+<Kachel bild="/img/drittsysteme-reduxi/logo.png" bildtext="Reduxi" titel="Reduxi" href="/drittsysteme/reduxi" bildhoehe="4rem" mittig />
+
 </Kacheln>
 
-### Heating and ancillary costs billing software
+### Heating and ancillary cost billing software
 
 <Kacheln min="11rem">
 

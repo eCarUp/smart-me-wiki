@@ -1,16 +1,16 @@
 ---
-title: 'Configurazione'
+title: 'Configurazione / Esercizio'
 slug: '/konfiguration'
-description: 'Dal contatore messo in servizio al conteggio completo: la configurazione di un progetto smart-me passo dopo passo.'
-sidebar_label: 'Configurazione'
+description: 'Dal contatore messo in servizio al conteggio completato: la configurazione di un progetto smart-me passo dopo passo.'
+sidebar_label: 'Configurazione / Esercizio'
 ---
-Dal contatore messo in servizio al conteggio completo. Le fasi sono consecutive: può seguirle nell'ordine indicato oppure passare direttamente da qui al punto in cui si trova.
+Dal contatore messo in servizio al conteggio completato. I passaggi si basano l'uno sull'altro: puoi seguirli in ordine oppure passare direttamente da qui al punto in cui ti trovi.
 
 ## Procedura
 
 <Ablauf>
 
-<Schritt seite="konfiguration/inbetriebnahme/index">Mettere in servizio hardware di diversa provenienza</Schritt>
+<Schritt seite="konfiguration/inbetriebnahme/index">Mettere in servizio l'hardware da diverse fonti</Schritt>
 
 <Schritt seite="konfiguration/ordnerkonfiguration/index">Creare la struttura del progetto</Schritt>
 

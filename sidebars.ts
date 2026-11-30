@@ -125,7 +125,7 @@ const sidebars: SidebarsConfig = {
     },
     {
       type: 'category',
-      label: 'Konfiguration',
+      label: 'Konfiguration / Betrieb',
       link: {type: 'doc', id: 'konfiguration/index'},
       items: [
         {
@@ -334,7 +334,6 @@ const sidebars: SidebarsConfig = {
         'drittsysteme/limmobi',
         'drittsysteme/loxone',
         'drittsysteme/microsoft-excel',
-        'drittsysteme/reduxi',
         'drittsysteme/smartfox',
         'drittsysteme/smartred',
         'drittsysteme/solarmanager',

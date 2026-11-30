@@ -19,9 +19,9 @@
     "message": "Mobilità elettrica",
     "description": "The label for category 'Elektromobilität' in sidebar 'wikiSidebar'"
   },
-  "sidebar.wikiSidebar.category.Konfiguration": {
-    "message": "Configurazione",
-    "description": "The label for category 'Konfiguration' in sidebar 'wikiSidebar'"
+  "sidebar.wikiSidebar.category.Konfiguration / Betrieb": {
+    "message": "Configurazione / Esercizio",
+    "description": "The label for category 'Konfiguration / Betrieb' in sidebar 'wikiSidebar'"
   },
   "sidebar.wikiSidebar.category.Inbetriebnahme": {
     "message": "Messa in servizio",

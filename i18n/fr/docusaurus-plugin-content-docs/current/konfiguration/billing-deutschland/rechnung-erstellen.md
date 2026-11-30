@@ -26,7 +26,7 @@ Vous trouverez sur cette page une description des messages d'erreur les plus fr�
 </div>
 <div className="col col--7 bild--mitte">
 
-![Boîte de dialogue « Établir une facture » (Rechnung erstellen) avec la période de décompte, le numéro de facture et les boutons Aperçu de la facture, Établir une facture et Exporter](/img/konfiguration-billing/14.png)
+![Boîte de dialogue « Établir une facture » (Rechnung erstellen) avec la période de décompte, le numéro de facture et les boutons Aperçu de la facture, Établir une facture et Exporter](/img/konfiguration-billing/14_FR.png)
 
 </div>
 </div>

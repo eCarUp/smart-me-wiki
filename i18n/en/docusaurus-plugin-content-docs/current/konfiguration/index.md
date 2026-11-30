@@ -1,10 +1,10 @@
 ---
-title: 'Configuration'
+title: 'Configuration / Operation'
 slug: '/konfiguration'
-description: 'From the commissioned meter to the finished billing: configuring a smart-me project step by step.'
-sidebar_label: 'Configuration'
+description: 'From the commissioned meter to the finished bill: configuring a smart-me project step by step.'
+sidebar_label: 'Configuration / Operation'
 ---
-From the commissioned meter to the finished billing. The steps build on one another — you can work through them in order or jump straight to where you are right now.
+From the commissioned meter to the finished bill. The steps build on each other — you can work through them in order or jump straight to where you are right now.
 
 ## Process
 

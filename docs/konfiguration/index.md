@@ -1,8 +1,8 @@
 ---
-title: 'Konfiguration'
+title: 'Konfiguration / Betrieb'
 slug: '/konfiguration'
 description: 'Vom in Betrieb genommenen Zähler zur fertigen Abrechnung: die Konfiguration eines smart-me Projektes Schritt für Schritt.'
-sidebar_label: 'Konfiguration'
+sidebar_label: 'Konfiguration / Betrieb'
 ---
 Vom in Betrieb genommenen Zähler zur fertigen Abrechnung. Die Schritte bauen aufeinander auf — du kannst sie der Reihe nach durchgehen oder hier direkt dorthin springen, wo du gerade stehst.
 

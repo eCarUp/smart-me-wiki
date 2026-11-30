@@ -19,9 +19,9 @@
     "message": "E-Mobility",
     "description": "The label for category 'Elektromobilität' in sidebar 'wikiSidebar'"
   },
-  "sidebar.wikiSidebar.category.Konfiguration": {
-    "message": "Configuration",
-    "description": "The label for category 'Konfiguration' in sidebar 'wikiSidebar'"
+  "sidebar.wikiSidebar.category.Konfiguration / Betrieb": {
+    "message": "Configuration / Operation",
+    "description": "The label for category 'Konfiguration / Betrieb' in sidebar 'wikiSidebar'"
   },
   "sidebar.wikiSidebar.category.Inbetriebnahme": {
     "message": "Commissioning",

@@ -24,7 +24,7 @@ In questa pagina trovi una descrizione dei messaggi di errore più frequenti e l
 </div>
 <div className="col col--7 bild--mitte">
 
-![Finestra «Emettere una fattura» con periodo di conteggio, numero di fattura e i pulsanti Anteprima fattura, Emettere una fattura ed Esporta](/img/konfiguration-billing/14.png)
+![Finestra «Emettere una fattura» con periodo di conteggio, numero di fattura e i pulsanti Anteprima fattura, Emettere una fattura ed Esporta](/img/konfiguration-billing/14_IT.png)
 
 </div>
 </div>

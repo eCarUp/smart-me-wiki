@@ -163,6 +163,17 @@ const config: Config = {
           type: 'localeDropdown',
           position: 'right',
         },
+        // Der Weg ins Portal. Anders als die Einträge davor führt er aus dem
+        // Wiki hinaus, deshalb öffnet er einen eigenen Tab und sieht als
+        // einziger wie ein Knopf aus (`.navbar-login` in custom.css).
+        {
+          href: 'https://portalweb.smart-me.com/Login',
+          label: 'Login',
+          position: 'right',
+          className: 'navbar-login',
+          target: '_blank',
+          rel: 'noopener noreferrer',
+        },
         // Kein Link auf das Repository: Die Seite richtet sich an Besucher,
         // nicht an Mitschreibende.
       ],

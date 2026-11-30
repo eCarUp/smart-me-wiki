@@ -400,6 +400,56 @@ h6 {
   font-weight: var(--sm-fw-medium);
 }
 
+/*
+ * Der Login-Knopf in der Kopfzeile.
+ *
+ * Die übrigen Einträge navigieren im Wiki; dieser führt ins Portal hinaus.
+ * Deshalb steht er als gefüllter Knopf da und nicht als Textlink — so ist
+ * schon vor dem Klick zu sehen, dass es woanders hingeht.
+ *
+ * Die Schriftfarbe steht hier als fester Wert und nicht als `--sm-white`:
+ * dieses Token kippt im Dunkelmodus auf Anthrazit, und auf blauem Grund
+ * braucht es Weiss. Der Dunkelmodus ist zwar abgeschaltet, aber der Knopf
+ * soll auch dann noch lesbar sein, wenn das einmal nicht mehr gilt.
+ */
+.navbar-login {
+  display: inline-flex;
+  align-items: center;
+  margin-left: 0.5rem;
+  padding: 0.35rem 0.9rem;
+  border-radius: var(--sm-r-md);
+  background-color: var(--wiki-blue);
+  color: #ffffff;
+  font-weight: var(--sm-fw-medium);
+  line-height: 1.45;
+  transition: background-color 150ms ease;
+}
+
+.navbar-login:hover,
+.navbar-login:focus-visible {
+  background-color: var(--wiki-blue-hover);
+  color: #ffffff;
+  text-decoration: none;
+}
+
+/*
+ * Im aufgeklappten Menü auf dem Telefon stehen die Einträge untereinander und
+ * linksbündig. Ein gefüllter Knopf wäre dort ein Fremdkörper, deshalb bleibt
+ * es in dieser Ansicht ein gewöhnlicher Link.
+ */
+.navbar-sidebar .navbar-login {
+  margin-left: 0;
+  padding: var(--ifm-menu-link-padding-vertical) var(--ifm-menu-link-padding-horizontal);
+  border-radius: var(--sm-r-sm);
+  background-color: transparent;
+  color: var(--ifm-navbar-link-color);
+}
+
+.navbar-sidebar .navbar-login:hover {
+  background-color: transparent;
+  color: var(--ifm-navbar-link-hover-color);
+}
+
 /**
  * Aus dem Wiki migrierte Bilder.
  *

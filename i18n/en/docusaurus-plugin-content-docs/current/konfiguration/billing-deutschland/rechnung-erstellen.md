@@ -1,7 +1,7 @@
 ---
 title: 'Create invoice'
 slug: '/konfiguration/billing-deutschland/rechnung-erstellen'
-description: 'Create test invoices and real invoices for tenant electricity – the final step of the configuration.'
+description: 'Create a test invoice and real invoices for tenant electricity – the last step of the configuration.'
 sidebar_label: 'Create invoice'
 naechste_schritte: [konfiguration/benutzerkonfiguration]
 vorheriger_schritt: konfiguration/billing-deutschland/sonstige-kosten
@@ -11,22 +11,54 @@ vorheriger_schritt: konfiguration/billing-deutschland/sonstige-kosten
 <div className="row">
 <div className="col col--5">
 
-Once the blue box for the virtual tariffs shows today's date, you can create a test invoice.
+Once the blue box for the virtual tariffs has reached today's date, you can create a test invoice.
 
 - Enter the date
 
 - Create invoice preview (Rechnungsvorschau erstellen)
 
-If you are satisfied with the preview, go back and create the real invoices.
+If you are happy with the preview, you can go back and create the real invoices.
 
-Congratulations, you made it! When you now generate invoices in the smart-me Billing Tool, you receive an invoice document with all the required information and the visual charts.
+Congratulations, you made it! When you now generate invoices in the smart-me Billing Tool, you will get an invoice document with all the required information and the visual charts.
 
 This page describes the most common error messages and possible solutions: [Billing error messages](/stoerungsbehebung/billing-fehlermeldungen)
 
 </div>
 <div className="col col--7 bild--mitte">
 
-![“Create invoice” (Rechnung erstellen) dialog with billing period, invoice number and the buttons Invoice preview (Rechnungsvorschau), Create invoice (Rechnung erstellen) and Export (Exportieren)](/img/konfiguration-billing/14_EN.png)
+![“Create invoice” dialog with billing period, invoice number and the buttons Invoice preview, Create invoice and Export](/img/konfiguration-billing/14.png)
 
 </div>
 </div>
+
+## Reading the invoice overview
+
+At the top, the invoice preview shows three key figures: the number of recipient invoices, the electricity consumption across all recipients and the estimated total amount, split into net amount and VAT.
+
+Below that, the revenue is listed separately by source:
+
+- **Grid electricity (including additional services) (Netzstrom (einschliesslich Zusatzleistung))** — quantity, average price and revenue per tariff, for example peak tariff and off-peak tariff
+
+- **Peak load tariffs (Spitzenlasttarife)** — for each billing month, the measured grid peak, the price per kW and the resulting costs for the property
+
+- **Local electricity (Lokaler Strom)** — the quantity from your own production, for example via the solar tariff
+
+- **Additional costs (Weitere Kosten)** — whatever is stored under [Other costs](/konfiguration/billing-deutschland/sonstige-kosten), for example a basic fee or a grid connection fee
+
+<div className="bild--voll">
+
+![Electricity invoice overview: at the top the key figures for recipient invoices, electricity consumption and estimated total amount, below the sections Grid electricity, Peak load tariffs, Local electricity and Additional costs with their subtotals](/img/konfiguration-billing/15.png)
+
+</div>
+
+Together, the four subtotals make up the net amount of the estimated total.
+
+## Checking against the energy supplier's invoice
+
+To make the check quick, add up these three items:
+
+**Grid electricity + Peak load tariffs + Additional costs**
+
+The total must cover the energy supplier's invoices for the same period. If it does not, something is missing in the configuration — usually a tariff that is set too low, or a fee that has not yet been entered under Other costs.
+
+Local electricity is deliberately left out of this calculation. This energy comes from your own production and does not appear on any of the energy supplier's invoices.

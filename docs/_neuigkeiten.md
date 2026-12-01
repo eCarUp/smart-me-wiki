@@ -1,4 +1,56 @@
-<details id="smart-me-im-energiemanagement-von-eniris" open>
+<NurFuer land="ch">
+
+<details id="rechnungsvorschau-schweiz" open>
+<summary>NEU: Rechnungsvorschau</summary>
+
+Die Rechnungsvorschau zeigt dir einen Rechnungslauf, bevor die effektiven Rechnungen und Rechnungsnummern entstehen.
+
+- Keine fehlerhaften Rechnungen mehr
+
+- Kein Löschen falscher Rechnungen
+
+- Erhalt der Rechnungsnummernserie
+
+- Einfacher Abgleich durch die relevanten Summenzahlen
+
+- Promilleübersicht der Verbräuche im VEWA
+
+- Daten direkt aus der Tabelle übernehmen: markieren und mit **Strg + C** nach Excel kopieren oder mit **Strg + P** als PDF drucken
+
+[→ Mehr Details](/konfiguration/billing/rechnung-erstellen)
+
+![Rechnungsübersicht Elektrizität: oben die Kennzahlen zu Empfängerrechnungen, Stromverbrauch und voraussichtlicher Gesamtsumme, darunter die Abschnitte Netzstrom, Spitzenlasttarife, Lokaler Strom und Weitere Kosten mit ihren Zwischensummen](/img/konfiguration-billing/15.png)
+
+</details>
+
+</NurFuer>
+
+<NurFuer land="de">
+
+<details id="rechnungsvorschau-deutschland" open>
+<summary>NEU: Rechnungsvorschau</summary>
+
+Die Rechnungsvorschau zeigt dir einen Rechnungslauf, bevor die effektiven Rechnungen und Rechnungsnummern entstehen.
+
+- Keine fehlerhaften Rechnungen mehr
+
+- Kein Löschen falscher Rechnungen
+
+- Erhalt der Rechnungsnummernserie
+
+- Einfacher Abgleich durch die relevanten Summenzahlen
+
+- Daten direkt aus der Tabelle übernehmen: markieren und mit **Strg + C** nach Excel kopieren oder mit **Strg + P** als PDF drucken
+
+[→ Mehr Details](/konfiguration/billing-deutschland/rechnung-erstellen)
+
+![Rechnungsübersicht Elektrizität: oben die Kennzahlen zu Empfängerrechnungen, Stromverbrauch und voraussichtlicher Gesamtsumme, darunter die Abschnitte Netzstrom, Spitzenlasttarife, Lokaler Strom und Weitere Kosten mit ihren Zwischensummen](/img/konfiguration-billing/15.png)
+
+</details>
+
+</NurFuer>
+
+<details id="smart-me-im-energiemanagement-von-eniris">
 <summary>NEU: smart-me im Energiemanagement von Eniris</summary>
 
 <div className="row">
@@ -22,7 +74,7 @@ Integriert sind der Telstar 80A, der Telstar CT und die Pico Ladestation mit Pha
 
 <NurFuer land="ch">
 
-<details id="zev-mit-notstromsystemen" open>
+<details id="zev-mit-notstromsystemen">
 <summary>NEU: ZEV mit Notstromsystemen</summary>
 
 Neu kannst du Notstromsysteme alternativ tarifieren.  
@@ -44,7 +96,7 @@ Hinweis: Wenn die Installation eines Solarstromzählers möglich ist, zögere bi
 
 </NurFuer>
 
-<details id="kleines-update-zum-solarmanager-ab-august-2026" open>
+<details id="kleines-update-zum-solarmanager-ab-august-2026">
 <summary>Kleines Update zum SolarManager ab August 2026</summary>
 
 Mit dem neuen Update vom SolarManager werden Picos nicht mehr über die Seriennummer gesteuert, sondern über die ID der Lastmanagement Level 1 Gruppe.

@@ -1,4 +1,56 @@
-<details id="smart-me-im-energiemanagement-von-eniris" open>
+<NurFuer land="ch">
+
+<details id="rechnungsvorschau-schweiz" open>
+<summary>NOUVEAU : aperçu des factures</summary>
+
+L'aperçu des factures vous montre une série de facturation avant que les factures effectives et les numéros de facture ne soient générés.
+
+- Plus de factures erronées
+
+- Plus besoin de supprimer des factures incorrectes
+
+- Préservation de la série de numéros de facture
+
+- Vérification simplifiée grâce aux totaux pertinents
+
+- Aperçu en pour mille des consommations dans le DIFEE (décompte individuel des frais d'énergie et d'eau)
+
+- Reprendre les données directement depuis le tableau : sélectionnez-les et copiez-les dans Excel avec **Ctrl + C** ou imprimez-les en PDF avec **Ctrl + P**
+
+[→ Plus de détails](/konfiguration/billing/rechnung-erstellen)
+
+![Aperçu de la facture d'électricité : en haut, les chiffres clés sur les factures des destinataires, la consommation d'électricité et le montant total prévisionnel ; en dessous, les sections Électricité du réseau, Tarifs de pointe, Électricité locale et Autres coûts avec leurs sous-totaux](/img/konfiguration-billing/15.png)
+
+</details>
+
+</NurFuer>
+
+<NurFuer land="de">
+
+<details id="rechnungsvorschau-deutschland" open>
+<summary>NOUVEAU : aperçu des factures</summary>
+
+L'aperçu des factures vous montre une série de facturation avant que les factures effectives et les numéros de facture ne soient générés.
+
+- Plus de factures erronées
+
+- Plus besoin de supprimer des factures incorrectes
+
+- Préservation de la série de numéros de facture
+
+- Vérification simplifiée grâce aux totaux pertinents
+
+- Reprendre les données directement depuis le tableau : sélectionnez-les et copiez-les dans Excel avec **Ctrl + C** ou imprimez-les en PDF avec **Ctrl + P**
+
+[→ Plus de détails](/konfiguration/billing-deutschland/rechnung-erstellen)
+
+![Aperçu de la facture d'électricité : en haut, les chiffres clés sur les factures des destinataires, la consommation d'électricité et le montant total prévisionnel ; en dessous, les sections Électricité du réseau, Tarifs de pointe, Électricité locale et Autres coûts avec leurs sous-totaux](/img/konfiguration-billing/15.png)
+
+</details>
+
+</NurFuer>
+
+<details id="smart-me-im-energiemanagement-von-eniris">
 <summary>NOUVEAU : smart-me dans la gestion de l'énergie d'Eniris</summary>
 
 <div className="row">
@@ -6,7 +58,7 @@
 
 Le système de gestion de l'énergie SmartgridOne d'Eniris lit désormais les appareils smart-me directement via Modbus TCP, sans passer par le cloud.
 
-Le Telstar 80A, le Telstar CT et la borne de recharge Pico avec commutation de phases sont intégrés. Dans SmartgridOne, ils sont disponibles sous **Devices** en tant qu'intégration standard. En Suisse, la distribution est assurée par Solarmarkt.
+Sont intégrés le Telstar 80A, le Telstar CT et la borne de recharge Pico avec commutation de phases. Dans SmartgridOne, ils sont disponibles sous **Devices** en tant qu'intégration standard. En Suisse, la distribution est assurée par Solarmarkt.
 
 [→ Plus de détails](/drittsysteme/eniris)
 
@@ -22,19 +74,19 @@ Le Telstar 80A, le Telstar CT et la borne de recharge Pico avec commutation de p
 
 <NurFuer land="ch">
 
-<details id="zev-mit-notstromsystemen" open>
+<details id="zev-mit-notstromsystemen">
 <summary>NOUVEAU : RCP avec systèmes d'alimentation de secours</summary>
 
 Vous pouvez désormais tarifer les systèmes d'alimentation de secours de manière alternative.  
 
-Comme la place pour le compteur solaire fait souvent défaut, vous pouvez maintenant tarifer simplement au moyen du raccordement d'immeuble et de la consommation totale, sans devoir ajouter laborieusement le compteur solaire.
+Comme la place pour le compteur solaire fait souvent défaut, vous pouvez maintenant tarifer simplement à l'aide du raccordement de l'immeuble et de la consommation totale, sans devoir ajouter laborieusement le compteur solaire.
 
-Pour ce faire, sélectionnez le tarif solaire incl. vRCP (Solartarif inkl. vZEV) :
+Sélectionnez pour cela le tarif solaire incl. vRCP (Solartarif inkl. vZEV) :
 \- Compteur de référence : consommation et bilan (Referenzzähler: Verbrauch und Bilanz)
 
-Les tarifs sont alors calculés correctement sans compteur solaire, ce qui vous épargne des installations et transformations fastidieuses.
+Les tarifs sont alors calculés correctement sans compteur solaire, ce qui vous épargne des montages et transformations fastidieux.
 
-Remarque : si l'installation d'un compteur de production solaire est possible, n'hésitez pas à le faire. La couverture complète du schéma de mesure permet de compenser les données erronées dues à des compteurs défectueux ; une omission systématique prive de cette possibilité.
+Remarque : si l'installation d'un compteur de production solaire est possible, n'hésitez pas à le faire. Une couverture complète du schéma de mesure permet de compenser des données erronées dues à des défauts de compteur ; une omission systématique prive de cette possibilité.
 
 [Plus de détails](/planung/messkonzept-notstromloesung)
 
@@ -44,27 +96,27 @@ Remarque : si l'installation d'un compteur de production solaire est possible, n
 
 </NurFuer>
 
-<details id="kleines-update-zum-solarmanager-ab-august-2026" open>
+<details id="kleines-update-zum-solarmanager-ab-august-2026">
 <summary>Petite mise à jour concernant SolarManager à partir d'août 2026</summary>
 
-Avec la nouvelle mise à jour de SolarManager, les Picos ne sont plus pilotés via le numéro de série, mais via l'ID du groupe de gestion de la charge de niveau 1.
+Avec la nouvelle mise à jour de SolarManager, les Pico ne sont plus pilotées via le numéro de série, mais via l'ID du groupe de gestion de la charge de niveau 1.
 
-Dans cette courte vidéo, je vous montre étape par étape comment cela fonctionne, afin que vous puissiez effectuer correctement les réglages du côté smart-me.
+Dans cette courte vidéo, je vous montre pas à pas comment cela fonctionne, afin que vous puissiez effectuer correctement les réglages du côté smart-me.
 
-Bon à savoir : grâce à cette mise à jour, la recharge monophasée à 6 A (env. 1,4 kW) est désormais possible, ce qui est idéal pour de faibles excédents photovoltaïques. Vous trouverez la manière de configurer cela dans la documentation de SolarManager.
+Bon à savoir : grâce à cette mise à jour, la recharge monophasée à 6 A (env. 1,4 kW) est désormais possible, ce qui est idéal pour de faibles excédents photovoltaïques. La manière de le configurer est décrite dans la documentation de SolarManager.
 
-<Embed src="https://drive.google.com/file/d/1Oc3uuTCMusCJMHL7hjlJzFbkoFONHpm4/preview" aspect="1.350" title="Drive, vidéo solarmanager_update_2026.mp4" />
+<Embed src="https://drive.google.com/file/d/1Oc3uuTCMusCJMHL7hjlJzFbkoFONHpm4/preview" aspect="1.350" title="Drive, vidéo de la mise à jour SolarManager 2026" />
 
 solarmanager\_update\_2026.mp4
 
 </details>
 
 <details id="rechnungsvorschau-v1">
-<summary>NOUVEAU : Aperçu de facture V1</summary>
+<summary>NOUVEAU : aperçu des factures V1</summary>
 
-Générez désormais un aperçu de facture avant d'établir les factures définitives.
+Générez désormais un aperçu des factures avant d'établir les factures définitives.
 
-- Vérifiez rapidement et simplement vos configurations.
+- Vérifiez rapidement et facilement vos configurations.
 
 - Validez plus facilement vos décomptes
 
@@ -72,7 +124,7 @@ Générez désormais un aperçu de facture avant d'établir les factures défini
 
 Où ?
 
-Facturation (Rechnungsstellung) --> Factures (Rechnungen)
+Facturation --> Factures (Rechnungsstellung --> Rechnungen)
 
 ![Données techniques & manuels – Figure 2](/img/home/02.png)
 
@@ -81,28 +133,28 @@ Facturation (Rechnungsstellung) --> Factures (Rechnungen)
 </details>
 
 <details id="aktualisierung-unserer-agb-datenschutzrichtlinien">
-<summary>Mise à jour de nos CG & de nos directives sur la protection des données</summary>
+<summary>Mise à jour de nos CG et de nos directives sur la protection des données</summary>
 
-Nous avons adapté nos Conditions générales (CG) et nos déclarations de protection des données. Afin de régler de manière juridiquement optimale le traitement des données au sein de notre groupe, les documents ont été complétés par un « Joint Controller Agreement » (JCA). Les versions mises à jour peuvent être consultées en ligne dès maintenant.
+Nous avons adapté nos conditions générales (CG) et nos déclarations de protection des données. Afin de régler de manière juridiquement optimale le traitement des données au sein de notre groupe, les documents ont été complétés par un « Joint Controller Agreement » (JCA). Les versions mises à jour peuvent dès à présent être consultées en ligne.
 
-[→ Vers les CG & dispositions sur la protection des données](https://web.smart-me.com/agb-smart-me-ag/)
+[→ Vers les CG et les dispositions sur la protection des données](https://web.smart-me.com/agb-smart-me-ag/)
 
 </details><NurFuer land="ch">
 
 <details id="unser-neuer-online-shop-ab-1-juli-2026">
-<summary>Important : notre nouvelle boutique en ligne dès le 1er juillet 2026</summary>
+<summary>Important : notre nouvelle boutique en ligne à partir du 1er juillet 2026</summary>
 
 Préparez-vous à une transition sans accroc vers notre nouvelle plateforme moderne. Obtenez un aperçu rapide de :  
 
-- Délai de commande dans l'ancienne boutique : passez vos commandes urgentes jusqu'au 26 juin 2026 à 11h00. L'ancien système sera ensuite désactivé. 
+- Délai de commande dans l'ancienne boutique : passez vos commandes urgentes jusqu'au 26 juin 2026 à 11 h 00. L'ancien système sera ensuite désactivé. 
 
-- Transition par e-mail & téléphone : pendant la phase de migration (29 juin – 1er juillet), commandez simplement directement chez nous. 
+- Transition par e-mail et téléphone : pendant la phase de transition (29 juin – 1er juillet), commandez directement chez nous en toute simplicité. 
 
-- Activation des comptes existants : utilisez le lien d'activation que vous recevrez par e-mail le 30 juin de notre nouveau prestataire Odoo.  
+- Activation des comptes existants : utilisez le lien d'activation que vous recevrez le 30 juin par e-mail de notre nouveau prestataire Odoo.  
 
-- Rabais & prix habituels : continuez à profiter de vos conditions individuelles, déjà enregistrées dans le nouveau système. 
+- Rabais et prix habituels : continuez à bénéficier de vos conditions individuelles, déjà enregistrées dans le nouveau système. 
 
-- Lancement de la nouvelle plateforme : dès le 1er juillet 2026, achetez simplement et rapidement dans la nouvelle boutique.
+- Lancement de la nouvelle plateforme : à partir du 1er juillet 2026, achetez simplement et rapidement dans la nouvelle boutique.
 
 </details>
 
@@ -124,11 +176,11 @@ Préparez-vous à une transition sans accroc vers notre nouvelle plateforme mode
 </details>
 
 <details id="dynamische-netztarife-abrechnen">
-<summary>Nouveau : décompter les tarifs de réseau dynamiques</summary>
+<summary>Nouveau : décompte des tarifs de réseau dynamiques</summary>
 
 Décomptez désormais aussi les tarifs de réseau dynamiques à vos locataires. 
 
-Nous importons le tarif dynamique de votre fournisseur et l'appliquons toutes les 15 minutes au soutirage effectif du réseau de chaque consommateur.
+Nous importons le tarif dynamique depuis votre fournisseur et l'appliquons toutes les 15 minutes au soutirage effectif du réseau de chaque consommateur.
 
 [→ Plus d'informations sur les tarifs](/konfiguration/billing/stromtarife-definieren)
 
@@ -141,15 +193,15 @@ Nous importons le tarif dynamique de votre fournisseur et l'appliquons toutes le
 <details id="my-dashboards">
 <summary>Nouveau : My Dashboards</summary>
 
-Vous permet de créer des tableaux de bord personnalisés, comme les flux d'énergie et des vues d'ensemble de votre bâtiment.
+Vous permet de créer des tableaux de bord personnalisés, comme des flux d'énergie et des vues d'ensemble de votre bâtiment.
 
 ![Données techniques & manuels – Figure 7](/img/home/07.png)
 
 [→ En savoir plus](/konfiguration/my-dashboards)
 
-- Carte énergétique (Energiekarte)
+- Carte énergétique
 
-- Flux d'énergie (Energieflüsse)
+- Flux d'énergie
 
 ![Données techniques & manuels – Figure 8](/img/home/08.png)
 
@@ -158,13 +210,13 @@ Vous permet de créer des tableaux de bord personnalisés, comme les flux d'éne
 <details id="technische-tools">
 <summary>Nouveau : outils techniques</summary>
 
-Dans la nouvelle rubrique Aides techniques (Technische Hilfsmittel), vous trouverez des outils pour l'installation et la maintenance de l'installation.
+Dans la nouvelle section Outils techniques, vous trouverez des aides pour l'installation et la maintenance de l'installation.
 
 ![Données techniques & manuels – Figure 9](/img/home/09.png)
 
 [→ En savoir plus](/konfiguration/technische-tools)
 
-- Contrôle de l'installation (Installationsprüfung)
+- Contrôle de l'installation
 
 ![Données techniques & manuels – Figure 10](/img/home/10.png)
 
@@ -173,21 +225,21 @@ Dans la nouvelle rubrique Aides techniques (Technische Hilfsmittel), vous trouve
 <details id="applab">
 <summary>Nouveau : AppLAB</summary>
 
-La nouvelle rubrique AppLAB est un espace d'expérimentation qui met à disposition différentes fonctionnalités afin d'en tester l'efficacité.
+La nouvelle section AppLAB est un espace d'expérimentation qui met à disposition différentes fonctionnalités afin d'en tester l'efficacité.
 
 ![Données techniques & manuels – Figure 11](/img/home/11.png)
 
 [→ En savoir plus](/konfiguration/applab)
 
-- Explorateur des pointes de charge (Spitzenlast-Explorer)
+- Explorateur des pointes de charge
 
-- Rapport sur la puissance réactive (Blindleistungsbericht)
+- Rapport sur la puissance réactive
 
-- Émulateur de batterie (Batterie-Emulator)
+- Émulateur de batterie
 
-- Rapport ESG (ESG-Bericht)
+- Rapport ESG
 
-- Assistant de configuration Autobill (Autobill Einrichtungsassistent)
+- Assistant de configuration Autobill
 
 </details>
 
@@ -203,9 +255,9 @@ L'ensemble de l'interface smart-me a bénéficié d'un nouveau design.
 </details><NurFuer land="ch">
 
 <details id="zev-performance-uebersicht">
-<summary>Nouveau : aperçu de la performance du RCP</summary>
+<summary>Nouveau : aperçu de la performance RCP</summary>
 
-Vérifiez la production et les rendements de votre RCP (regroupement dans le cadre de la consommation propre) dans la nouvelle visualisation « Performance RCP » (ZEV Performance). Obtenez un aperçu rapide de :
+Vérifiez la production et les rendements de votre RCP (regroupement dans le cadre de la consommation propre) dans la nouvelle visualisation « Performance RCP » (« ZEV Performance »). Obtenez un aperçu rapide de :
 
 - Flux d'énergie avec la nouvelle visualisation des flux d'énergie
 
@@ -213,7 +265,7 @@ Vérifiez la production et les rendements de votre RCP (regroupement dans le cad
 
 - Pointes de soutirage et d'injection depuis et vers le réseau
 
-- Identifiez les jours à forte production grâce à la visualisation en carte de chaleur
+- Identifiez les jours de forte production grâce à la visualisation en carte thermique
 
 - Analysez l'efficacité de votre batterie dans le RCP
 
@@ -234,7 +286,7 @@ Les visualisations existantes reçoivent un nouveau design. Elles sont mises à 
 
 Nouvelle visualisation Pico :
 
-Découvrez la nouvelle visualisation Pico, qui affiche d'un coup d'œil tous les points de recharge Pico et leurs groupes de recharge – avec le courant absorbé, l'occupation, la puissance absorbée maximale et bien plus encore.
+Découvrez la nouvelle visualisation Pico, qui affiche d'un coup d'œil tous les points de recharge Pico et leurs groupes de recharge – avec le courant absorbé, l'occupation, la puissance maximale absorbée et bien plus encore.
 
 [→ Plus d'informations sur les nouvelles visualisations](/konfiguration/visualisierung)
 
@@ -262,14 +314,14 @@ Notre famille de produits continue de s'agrandir : avec le Sirius, nous lançons
 </details><NurFuer land="ch">
 
 <details id="mwst-richtig-verrechnen">
-<summary>NOUVEAU : TVA - Facturer correctement</summary>
+<summary>NOUVEAU : TVA – facturer correctement</summary>
 
 <div className="row">
 <div className="col col--6">
 
-L'application de la TVA est un point important du décompte. Pour éviter toute erreur, vous trouverez ici un guide pour indiquer correctement la TVA dans votre cas.
+L'application de la TVA est un point important du décompte. Pour éviter toute erreur, vous trouverez ici des instructions pour indiquer correctement la TVA selon votre cas.
 
-La législation sur la TVA relative au RCP évolue aussi rapidement que la technique.
+La législation sur la TVA relative au RCP (regroupement dans le cadre de la consommation propre) évolue presque aussi vite que la technique.
 
 [→ Plus d'informations pour nos partenaires](/konfiguration/billing/mwst-zev-nebenkosten)
 

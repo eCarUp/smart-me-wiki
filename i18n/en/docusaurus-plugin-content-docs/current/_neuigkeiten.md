@@ -1,12 +1,64 @@
-<details id="smart-me-im-energiemanagement-von-eniris" open>
-<summary>NEW: smart-me in Eniris energy management</summary>
+<NurFuer land="ch">
+
+<details id="rechnungsvorschau-schweiz" open>
+<summary>NEW: Invoice preview</summary>
+
+The invoice preview shows you a billing run before the actual invoices and invoice numbers are created.
+
+- No more incorrect invoices
+
+- No deleting of wrong invoices
+
+- The invoice number series is preserved
+
+- Easy reconciliation using the relevant totals
+
+- Per mille overview of consumption in VEWA (consumption-based energy and water cost billing)
+
+- Take data directly from the table: select it and copy it to Excel with **Ctrl + C** or print it as a PDF with **Ctrl + P**
+
+[→ More details](/konfiguration/billing/rechnung-erstellen)
+
+![Electricity invoice overview: at the top the key figures for recipient invoices, electricity consumption and expected grand total, below them the sections grid electricity, peak load tariffs, local electricity and other costs with their subtotals](/img/konfiguration-billing/15.png)
+
+</details>
+
+</NurFuer>
+
+<NurFuer land="de">
+
+<details id="rechnungsvorschau-deutschland" open>
+<summary>NEW: Invoice preview</summary>
+
+The invoice preview shows you a billing run before the actual invoices and invoice numbers are created.
+
+- No more incorrect invoices
+
+- No deleting of wrong invoices
+
+- The invoice number series is preserved
+
+- Easy reconciliation using the relevant totals
+
+- Take data directly from the table: select it and copy it to Excel with **Ctrl + C** or print it as a PDF with **Ctrl + P**
+
+[→ More details](/konfiguration/billing-deutschland/rechnung-erstellen)
+
+![Electricity invoice overview: at the top the key figures for recipient invoices, electricity consumption and expected grand total, below them the sections grid electricity, peak load tariffs, local electricity and other costs with their subtotals](/img/konfiguration-billing/15.png)
+
+</details>
+
+</NurFuer>
+
+<details id="smart-me-im-energiemanagement-von-eniris">
+<summary>NEW: smart-me in the energy management system from Eniris</summary>
 
 <div className="row">
 <div className="col col--7">
 
-The SmartgridOne energy management system from Eniris now reads smart-me devices directly via Modbus TCP, without going through the cloud.
+The SmartgridOne energy management system from Eniris now reads smart-me devices directly via Modbus TCP, without a detour through the cloud.
 
-The integration covers the Telstar 80A, the Telstar CT and the Pico charging station with phase switching. In SmartgridOne, they are available under **Devices** as a standard integration. In Switzerland, distribution is handled by Solarmarkt.
+The Telstar 80A, the Telstar CT and the Pico charging station with phase switching are integrated. In SmartgridOne, they are available under **Devices** as a standard integration. In Switzerland, distribution is handled by Solarmarkt.
 
 [→ More details](/drittsysteme/eniris)
 
@@ -22,19 +74,19 @@ The integration covers the Telstar 80A, the Telstar CT and the Pico charging sta
 
 <NurFuer land="ch">
 
-<details id="zev-mit-notstromsystemen" open>
+<details id="zev-mit-notstromsystemen">
 <summary>NEW: ZEV with emergency power systems</summary>
 
-You can now apply an alternative tariff structure to emergency power systems.  
+You can now apply alternative tariffs to emergency power systems.  
 
-Since there is often no space for the solar meter, you can now simply set tariffs using the building connection and total consumption, without having to go to the trouble of adding the solar meter.
+Since there is often no room for the solar meter, you can now simply apply tariffs using the building connection and total consumption, without having to add the solar meter in a cumbersome way.
 
-To do this, select the solar tariff incl. vZEV:
+To do this, select the solar tariff incl. vZEV (Solartarif inkl. vZEV):
 \- Reference meter (Referenzzähler): Consumption and balance (Verbrauch und Bilanz)
 
 The tariffs are now calculated correctly without a solar meter, saving you cumbersome installation and conversion work.
 
-Note: If it is possible to install a solar power meter, please do not hesitate to do so. Full coverage of the metering concept can compensate for incorrect data caused by meter defects; systematically omitting meters removes this possibility.
+Note: If it is possible to install a solar power meter, please do not hesitate to do so. Full coverage of the metering concept can compensate for incorrect data caused by meter defects; systematically leaving meters out removes this possibility.
 
 [More details](/planung/messkonzept-notstromloesung)
 
@@ -44,14 +96,14 @@ Note: If it is possible to install a solar power meter, please do not hesitate t
 
 </NurFuer>
 
-<details id="kleines-update-zum-solarmanager-ab-august-2026" open>
-<summary>Small update on SolarManager from August 2026</summary>
+<details id="kleines-update-zum-solarmanager-ab-august-2026">
+<summary>Small update to SolarManager from August 2026</summary>
 
-With the new SolarManager update, Picos are no longer controlled via their serial number, but via the ID of the load management level 1 group.
+With the new SolarManager update, Picos are no longer controlled via the serial number, but via the ID of the load management level 1 group.
 
-In this short video, I show you step by step how this works so that you can configure the settings on the smart-me side correctly.
+In the short video, I show you step by step how this works so that you can configure the settings on the smart-me side correctly.
 
-Good to know: the update makes single-phase charging at 6 A (approx. 1.4 kW) possible, which is ideal for smaller PV surpluses. You can find out how to configure this in the SolarManager documentation.
+This is great to know: the update makes single-phase charging at 6 A (approx. 1.4 kW) possible, which is ideal for smaller PV surpluses. You can find out how to configure this in the SolarManager documentation.
 
 <Embed src="https://drive.google.com/file/d/1Oc3uuTCMusCJMHL7hjlJzFbkoFONHpm4/preview" aspect="1.350" title="Drive, solarmanager_update_2026.mp4" />
 
@@ -62,13 +114,13 @@ solarmanager\_update\_2026.mp4
 <details id="rechnungsvorschau-v1">
 <summary>NEW: Invoice preview V1</summary>
 
-You can now generate an invoice preview before creating final invoices.
+You can now generate an invoice preview before you create final invoices.
 
 - Check your configurations quickly and easily.
 
 - Validate your billing more easily
 
-- No more incorrect invoices created without prior validation.
+- Stop generating incorrect invoices without prior validation.
 
 Where?
 
@@ -83,7 +135,7 @@ Billing (Rechnungsstellung) --> Invoices (Rechnungen)
 <details id="aktualisierung-unserer-agb-datenschutzrichtlinien">
 <summary>Update to our GTC & privacy policies</summary>
 
-We have updated our General Terms and Conditions (GTC) and privacy policies. To regulate data processing within our group of companies in the best possible legal way, the documents have been supplemented with a so-called "Joint Controller Agreement" (JCA). The updated versions are now available online for review.
+We have updated our General Terms and Conditions (GTC) and privacy policies. To regulate data processing within our group of companies in the best possible legal way, a so-called "Joint Controller Agreement" (JCA) has been added to the documents. The updated versions are now available online for review.
 
 [→ To the GTC & privacy policies](https://web.smart-me.com/agb-smart-me-ag/)
 
@@ -92,13 +144,13 @@ We have updated our General Terms and Conditions (GTC) and privacy policies. To 
 <details id="unser-neuer-online-shop-ab-1-juli-2026">
 <summary>Important: Our new online shop from 1 July 2026</summary>
 
-Prepare for a smooth transition to our new, modern platform. Get a quick overview of:  
+Prepare for a smooth switch to our new, modern platform. Get a quick overview of:  
 
 - Order deadline in the old shop: Place urgent orders by 26\. June 2026 at 11:00. After that, the old system will be shut down. 
 
-- Bridging via email & phone: During the transition phase (29 June – 1 July), simply order directly from us. 
+- Bridging by email & phone: During the transition phase (29 June – 1 July), simply order directly from us. 
 
-- Activation for existing accounts: Use the activation link you will receive by email on 30\. June from our new service provider Odoo.  
+- Activation for existing accounts: Use the activation link that you will receive by email on 30\. June from our new service provider Odoo.  
 
 - Familiar discounts & prices: Continue to benefit from your individual conditions, which are already stored in the new system. 
 
@@ -130,7 +182,7 @@ You can now also bill dynamic grid tariffs to your tenants.
 
 We import the dynamic tariff from your provider and apply it every 15 minutes to the actual grid consumption of the respective consumer.
 
-[→ More information on tariffs](/konfiguration/billing/stromtarife-definieren)
+[→ More information on the tariffs](/konfiguration/billing/stromtarife-definieren)
 
 ![Technical data & manuals – Figure 5](/img/home/05.png)
 
@@ -141,15 +193,15 @@ We import the dynamic tariff from your provider and apply it every 15 minutes to
 <details id="my-dashboards">
 <summary>New: My Dashboards</summary>
 
-Allows you to create personalized dashboards such as energy flows and overview displays of your building.
+Lets you create personalized dashboards such as energy flows and overview displays of your building.
 
 ![Technical data & manuals – Figure 7](/img/home/07.png)
 
 [→ Learn more](/konfiguration/my-dashboards)
 
-- Energy map (Energiekarte)
+- Energy map
 
-- Energy flows (Energieflüsse)
+- Energy flows
 
 ![Technical data & manuals – Figure 8](/img/home/08.png)
 
@@ -158,13 +210,13 @@ Allows you to create personalized dashboards such as energy flows and overview d
 <details id="technische-tools">
 <summary>New: Technical Tools</summary>
 
-In the new Technical Tools (Technische Hilfsmittel) section, you will find tools for installation and maintenance of the installation.
+In the new Technical Tools (Technische Tools) section, you will find aids for installing and maintaining the installation.
 
 ![Technical data & manuals – Figure 9](/img/home/09.png)
 
 [→ Learn more](/konfiguration/technische-tools)
 
-- Installation check (Installationsprüfung)
+- Installation check
 
 ![Technical data & manuals – Figure 10](/img/home/10.png)
 
@@ -173,7 +225,7 @@ In the new Technical Tools (Technische Hilfsmittel) section, you will find tools
 <details id="applab">
 <summary>New: AppLAB</summary>
 
-The new AppLAB section is an experimental area and provides various features to test their effectiveness.
+The new AppLAB section is an experimental area that provides various features in order to test their effectiveness.
 
 ![Technical data & manuals – Figure 11](/img/home/11.png)
 
@@ -196,7 +248,7 @@ The new AppLAB section is an experimental area and provides various features to 
 
 The entire smart-me UI has received a design refresh.
 
-- Nothing has changed in terms of usage.
+- Nothing has changed in how it is used.
 
 ![Technical data & manuals – Figure 12](/img/home/12.png)
 
@@ -205,7 +257,7 @@ The entire smart-me UI has received a design refresh.
 <details id="zev-performance-uebersicht">
 <summary>New: ZEV performance overview</summary>
 
-Check the production and yields of your ZEV in the new "ZEV Performance" visualization. Get a quick overview of:
+Check the production and yields of your ZEV (association for own consumption) in the new "ZEV Performance" visualization. Get a quick overview of:
 
 - Energy flows with the new energy flow visualization
 
@@ -245,15 +297,15 @@ Take a look at the new Pico visualization, which shows all Pico charge points an
 </details>
 
 <details id="das-neue-m-bus-gateway-sirius-ist-da">
-<summary>The new M-Bus gateway Sirius is here!</summary>
+<summary>The new M-Bus Gateway Sirius is here!</summary>
 
-Our product family continues to grow: with the Sirius, we are launching our most powerful gateway yet for large building infrastructures.
+Our product family keeps growing: with the Sirius, we are launching our most powerful gateway to date for large building infrastructures.
 
-- Massive capacity – Up to 250 M-Bus standard loads in a single device. 
+- Massive capacity – Up to 250 M-Bus standard loads in one device. 
 
 - Multi-energy – Water, heat, cooling and gas centrally under control. 
 
-- Maximum security – Huge data storage in the event of connection failures.
+- Maximum security – Huge data memory in case of connection failures.
 
 [→ More information on the Sirius](/produkte/m-bus-gateway/sirius)
 
@@ -262,14 +314,14 @@ Our product family continues to grow: with the Sirius, we are launching our most
 </details><NurFuer land="ch">
 
 <details id="mwst-richtig-verrechnen">
-<summary>NEW: VAT – charging it correctly</summary>
+<summary>NEW: VAT - Charging it correctly</summary>
 
 <div className="row">
 <div className="col col--6">
 
 Applying VAT is an important part of billing. To avoid mistakes, you will find instructions here on how to correctly show VAT for your case.
 
-VAT law for the ZEV is changing almost as quickly as the technology.
+VAT law for the ZEV (association for own consumption) is changing almost as quickly as the technology.
 
 [→ More information for our partners](/konfiguration/billing/mwst-zev-nebenkosten)
 

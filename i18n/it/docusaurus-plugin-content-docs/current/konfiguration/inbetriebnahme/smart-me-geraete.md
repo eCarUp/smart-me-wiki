@@ -159,7 +159,7 @@ Collegare lo smartphone alla stessa WLAN a 2,4 GHz nella quale dovranno poi trov
 
 <div className="text--center">
 
-![Modulo di registrazione dell'app con e-mail, password e conferma](/img/konfiguration-inbetriebnahme/04.jpg)
+![Modulo di registrazione dell'app con e-mail, password e conferma](/img/konfiguration-inbetriebnahme/04_EN.jpg)
 
 </div>
 
@@ -175,7 +175,7 @@ Collegare lo smartphone alla stessa WLAN a 2,4 GHz nella quale dovranno poi trov
 
 <div className="text--center">
 
-![Modulo di accesso dell'app con e-mail e password](/img/konfiguration-inbetriebnahme/05.jpg)
+![Modulo di accesso dell'app con e-mail e password](/img/konfiguration-inbetriebnahme/05_EN.jpg)
 
 </div>
 
@@ -203,7 +203,7 @@ Se compare l'avviso relativo alla rete a 5 GHz, deve essere disponibile anche un
 
 <div className="text--center">
 
-![Elenco dei dispositivi vuoto nell'app con il pulsante più in basso a destra](/img/konfiguration-inbetriebnahme/07.jpg)
+![Elenco dei dispositivi vuoto nell'app con il pulsante più in basso a destra](/img/konfiguration-inbetriebnahme/07_EN.jpg)
 
 </div>
 
@@ -217,7 +217,7 @@ Se compare l'avviso relativo alla rete a 5 GHz, deve essere disponibile anche un
 
 <div className="text--center">
 
-![Elenco dei dispositivi con «Modifica» evidenziato in verde accanto alla WLAN di installazione](/img/konfiguration-inbetriebnahme/08.jpg)
+![Elenco dei dispositivi con «Modifica» evidenziato in verde accanto alla WLAN di installazione](/img/konfiguration-inbetriebnahme/08_EN.jpg)
 
 </div>
 
@@ -230,7 +230,7 @@ Se compare l'avviso relativo alla rete a 5 GHz, deve essere disponibile anche un
 
 <div className="text--center">
 
-![Campo di inserimento per la password della WLAN di installazione](/img/konfiguration-inbetriebnahme/09.jpg)
+![Campo di inserimento per la password della WLAN di installazione](/img/konfiguration-inbetriebnahme/09_EN.jpg)
 
 </div>
 
@@ -295,7 +295,7 @@ Se compare l'avviso relativo alla rete a 5 GHz, deve essere disponibile anche un
 
 <div className="text--center">
 
-![Istruzioni con disegno per tenere premuto il tasto T1 sul dispositivo](/img/konfiguration-inbetriebnahme/14.jpg)
+![Istruzioni con disegno per tenere premuto il tasto T1 sul dispositivo](/img/konfiguration-inbetriebnahme/14_EN.jpg)
 
 </div>
 
@@ -333,7 +333,7 @@ Se compare l'avviso relativo alla rete a 5 GHz, deve essere disponibile anche un
 </div>
 <div className="col col--4 bild--mitte">
 
-![Dettagli del dispositivo nell'app con il fattore di trasformazione 200:5 e l'interruttore «Blocca fattore di trasformazione»](/img/konfiguration-inbetriebnahme/16.jpg)
+![Dettagli del dispositivo nell'app con il fattore di trasformazione 200:5 e l'interruttore «Blocca fattore di trasformazione»](/img/konfiguration-inbetriebnahme/16_EN.jpg)
 
 </div>
 </div>
@@ -536,12 +536,12 @@ In questo passaggio è possibile mettere in servizio più contatori contemporane
 </div>
 <div className="col col--4 bild--mitte">
 
-![Menu laterale dell'app con la voce Profilo utente evidenziata](/img/konfiguration-inbetriebnahme/26.jpg)
+![Menu laterale dell'app con la voce Profilo utente evidenziata](/img/konfiguration-inbetriebnahme/26_EN.jpg)
 
 </div>
 <div className="col col--4 bild--mitte">
 
-![Pagina del profilo dell'app con il pulsante Esci in basso](/img/konfiguration-inbetriebnahme/27.jpg)
+![Pagina del profilo dell'app con il pulsante Esci in basso](/img/konfiguration-inbetriebnahme/27_EN.jpg)
 
 </div>
 </div>

@@ -4,6 +4,38 @@ slug: '/konfiguration/inbetriebnahme/smart-me-geraete'
 description: 'Voraussetzungen, Installer App und Schritt-für-Schritt-Anleitung für die Inbetriebnahme von smart-me Zählern und Ladestationen.'
 sidebar_label: 'smart-me Geräte'
 ---
+<NurSprache sprache="de">
+
+## Installationsvideos
+
+Drei Videos zeigen die Inbetriebnahme Schritt für Schritt. Sie sind auf Deutsch gesprochen und stehen deshalb nur in der deutschen Fassung dieser Seite.
+
+<div className="row">
+<div className="col col--4">
+
+**M-Bus Gateway und Sirius**
+
+<Video src="p_IjROYj34c" title="YouTube Video, M-Bus Gateway und Sirius online bringen – in 8 Schritten erklärt" />
+
+</div>
+<div className="col col--4">
+
+**Pico Ladestation**
+
+<Video src="OQXx0WGF1G4" title="YouTube Video, Pico Ladestation in Betrieb nehmen – in 8 Schritten online" />
+
+</div>
+<div className="col col--4">
+
+**Telstar 80A und CT**
+
+<Video src="3WTB4MQY-gY" title="YouTube Video, Telstar 80A / CT installieren und online bringen" />
+
+</div>
+</div>
+
+</NurSprache>
+
 ## Vorbereitung
 
 Folgende Punkte müssen vor der Inbetriebnahme vorhanden sein

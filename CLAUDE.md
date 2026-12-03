@@ -222,6 +222,23 @@ neuen Schlüssel von Hand übersetzen. `write-translations` liest die Vorgabetex
 statisch aus dem Quelltext — deshalb steht in `landName()` eine ausgeschriebene
 Fallunterscheidung und keine Schleife über `LAENDER`.
 
+## Sprachzuordnung
+
+Die Länderwahl und die Sprachfassung sind zwei verschiedene Dinge. Was sich
+nicht übersetzen lässt — ein auf Deutsch gesprochenes Video etwa — steht in
+`src/components/NurSprache/`:
+
+    <NurSprache sprache="de">
+
+Die Komponente liest `i18n.currentLocale` aus dem Docusaurus-Kontext und
+zeichnet ihre Kinder nur bei Treffer. Der Abschnitt bleibt dabei in allen
+Sprachfassungen im Markdown stehen, damit `scripts/translate.ts` ihn wie jeden
+anderen Text behandelt und `translate:check` keine Strukturabweichung meldet.
+
+Überschriften darin stünden sonst im Inhaltsverzeichnis, ohne dass es etwas
+anzuspringen gäbe. `src/theme/TOC/` behält nach dem Zeichnen nur, was wirklich
+auf der Seite steht, und fängt das mit ab.
+
 ## Build
 
 `npm run build` baut alle vier Sprachen und bricht bei defekten internen Links

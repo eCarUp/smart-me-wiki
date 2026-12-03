@@ -147,11 +147,11 @@ In queste pagine trovi tutte le informazioni rilevanti per una messa in servizio
 
 - [Messa in servizio](/konfiguration/inbetriebnahme)
 
-- [Numerazione per i contatori combinati](/konfiguration/inbetriebnahme/smart-me-geraete#numerazione-dei-contatori-combinati)
+- [Numerazione per i contatori combinati](/konfiguration/inbetriebnahme/smart-me-geraete)
 
-- [Ricerca di dispositivi gateway M-Bus](/konfiguration/inbetriebnahme/smart-me-geraete#cercare-dispositivi-con-lm-bus-gateway)
+- [Ricerca di dispositivi gateway M-Bus](/konfiguration/inbetriebnahme/smart-me-geraete)
 
-- [Disattivare il riconoscimento automatico dei dispositivi](/konfiguration/inbetriebnahme/smart-me-geraete#impedire-il-riconoscimento-di-nuovi-dispositivi-da-parte-dellm-bus-gateway)
+- [Disattivare il riconoscimento automatico dei dispositivi](/konfiguration/inbetriebnahme/smart-me-geraete)
 
 
 ## Prescrizioni di installazione M-Bus

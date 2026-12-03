@@ -694,6 +694,36 @@ YouTube und gehört nicht ins Wiki. Alles ab dem Fragezeichen fällt weg.
 `title` ist der Name des Videos. Er wird Screenreadern vorgelesen; nimm den
 echten Titel vom YouTube-Kanal und nicht „Video".
 
+### Etwas nur in einer Sprache zeigen
+
+Ein gesprochenes Video gibt es oft nur auf Deutsch. Übersetzt würde die Seite
+es trotzdem überall einbetten — und englische Leser bekämen einen deutschen
+Ton. Solche Abschnitte kommen in `<NurSprache>`:
+
+```markdown
+<NurSprache sprache="de">
+
+## Installationsvideos
+
+<Video src="p_IjROYj34c" title="M-Bus Gateway online bringen" />
+
+</NurSprache>
+```
+
+Der Abschnitt bleibt in der deutschen Quelle und wandert bei einem
+Übersetzungslauf wie jeder andere Text in die anderen Sprachfassungen — dort
+wird er einfach nicht gezeichnet. Überschriften darin verschwinden auch aus dem
+Inhaltsverzeichnis rechts.
+
+Mehrere Sprachen trennst du mit Komma: `sprache="de,en"`.
+
+**Sparsam einsetzen.** Für normale Inhalte ist die Übersetzung gewollt. Diese
+Klammer ist für das gedacht, was sich nicht übersetzen lässt: gesprochene
+Videos, Dokumente, die es nur in einer Sprache gibt, und Ähnliches.
+
+Verwechsle sie nicht mit `<NurFuer land="ch">`: Das filtert nach **Land**, also
+nach der Wahl in der Kopfzeile, nicht nach der Sprache der Seite.
+
 ---
 
 ## Google Tabellen einbetten

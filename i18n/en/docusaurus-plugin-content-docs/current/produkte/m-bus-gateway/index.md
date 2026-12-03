@@ -149,9 +149,9 @@ These pages contain all the information you need to commission the M-Bus Gateway
 
 - [Numbering for combined meters](/konfiguration/inbetriebnahme/smart-me-geraete#numbering-for-combined-meters)
 
-- [Searching for M-Bus Gateway devices](/konfiguration/inbetriebnahme/smart-me-geraete#searching-for-devices-with-the-m-bus-gateway)
+- [Searching for M-Bus Gateway devices](/konfiguration/inbetriebnahme/smart-me-geraete)
 
-- [Disabling automatic device detection](/konfiguration/inbetriebnahme/smart-me-geraete#preventing-the-m-bus-gateway-from-detecting-new-devices)
+- [Disabling automatic device detection](/konfiguration/inbetriebnahme/smart-me-geraete)
 
 
 ## M-Bus installation regulations

@@ -28,7 +28,7 @@ Die XML Dateien (Ebix) für den standardisierten Datenaustausch für den Stromma
 
 - ValidatedMeteredData\_1p6.xsd
 
-Dateien im Format von Swisseldex werden ebenfalls unterstützt.
+Der Import funktioniert gleich, wenn der Energieversorger die Dateien über Swisseldex liefert, siehe [VZEV-Swisseldex (SDAT) Import](/schnittstellen/swisseldex-sdat-import).
 
 ### Unterstützte Inhalte
 

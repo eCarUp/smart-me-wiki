@@ -24,6 +24,29 @@ Die XML Dateien (Ebix) für den standardisierten Datenaustausch für den Stromma
 
 - ValidatedMeteredData\_1p4.xsd
 
+- ValidatedMeteredData\_1p5.xsd
+
+- ValidatedMeteredData\_1p6.xsd
+
+Der Import funktioniert gleich, wenn der Energieversorger die Dateien über Swisseldex liefert, siehe [VZEV-Swisseldex (SDAT) Import](/schnittstellen/swisseldex-sdat-import).
+
+### Unterstützte Inhalte
+
+Importiert werden ausschliesslich Messwerte (Nachrichtentyp `ValidatedMeteredData`). Andere Ebix Nachrichten, zum Beispiel Stammdaten, Aggregate oder Anfragen, werden nicht verarbeitet.
+
+| Merkmal | Unterstützt |
+| --- | --- |
+| Messpunkt-Typ | Verbrauch, Produktion, Austausch (Bezug/Einspeisung) |
+| Wirkenergie (EAN 8716867000030) | Bezug (OBIS 1-1:1.29.0) bzw. Einspeisung (OBIS 1-1:2.29.0) |
+| Blindenergie (EAN 8716867000047, 8716867000139, 8716867000146) | Induktiv (OBIS 1-1:3.29.0) bzw. kapazitiv (OBIS 1-1:4.29.0), je nach Richtung |
+| Einheiten | kWh, MWh, GWh, kvarh |
+| Zeitliche Auflösung | Sekunden, Minuten, Tage (üblich: 15 Minuten) |
+
+Messwerte mit anderen Energieprodukten werden nicht importiert.
+
+### Dateiformat
+
+Die Dateien können als XML, als ZIP-Archiv (`.xml.zip`) oder als gezippte GZIP-Datei (`.xml.gz.zip`) hochgeladen werden.
 
 ### Daten Upload
 

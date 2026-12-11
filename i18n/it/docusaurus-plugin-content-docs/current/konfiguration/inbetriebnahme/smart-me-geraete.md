@@ -15,14 +15,14 @@ Tre video mostrano la messa in servizio passo per passo. Sono parlati in tedesco
 
 **M-Bus Gateway e Sirius**
 
-<Video src="p_IjROYj34c" title="Video YouTube, mettere online M-Bus Gateway e Sirius – spiegato in 8 passaggi" />
+<Video src="p_IjROYj34c" title="Video YouTube, mettere online M-Bus Gateway e Sirius – spiegato in 8 passi" />
 
 </div>
 <div className="col col--4">
 
 **Stazione di ricarica Pico**
 
-<Video src="OQXx0WGF1G4" title="Video YouTube, messa in servizio della stazione di ricarica Pico – online in 8 passaggi" />
+<Video src="OQXx0WGF1G4" title="Video YouTube, mettere in servizio la stazione di ricarica Pico – online in 8 passi" />
 
 </div>
 <div className="col col--4">
@@ -38,27 +38,46 @@ Tre video mostrano la messa in servizio passo per passo. Sono parlati in tedesco
 
 ## Preparazione
 
-Prima della messa in servizio devono essere soddisfatti i seguenti punti
+I seguenti punti devono essere soddisfatti prima della messa in servizio
 
 ## Requisiti WiFi
 
-- WiFi 802.11 b/g/n 2.4GHz (nessuna rete a 5GHz o rete combinata con lo stesso SSID)
+- WiFi 802.11 b/g/n 2.4GHz (niente 5GHz o rete combinata con lo stesso SSID)
 
 - Le porte 80 UDP e 53 UDP/TCP devono essere aperte verso l'esterno.
 
-- La rete necessita di una connessione a Internet.
+- La rete necessita di una connessione Internet.
 
 - L'SSID non deve essere nascosto.
 
-- L'SSID supporta solo caratteri ASCII, escluso $ (Ä, Ö, Ü non funzionano)
+- L'SSID supporta solo simboli ASCII, escluso $ (Ä,Ö,Ü non funzionano)
 
 - I filtri degli indirizzi MAC devono essere disattivati durante l'installazione. (Gli indirizzi MAC dei dispositivi possono essere letti solo tramite ARP)
 
 - La rete necessita di un server DHCP
 
+- La rete non deve utilizzare l'intervallo IP 192.168.4.0/24 (router/gateway 192.168.4.1). Il dispositivo utilizza questo intervallo internamente per il proprio access point.
+
 - SSID max. 28 caratteri
 
 - Password max. 63 caratteri
+
+<details id="hinweis-ip-bereich-192-168-4">
+<summary>Nota sull'intervallo IP 192.168.4.0/24</summary>
+
+A ogni riavvio il dispositivo avvia un access point interno con l'indirizzo 192.168.4.1. Se la WLAN del cliente si trova nello stesso intervallo, il dispositivo considera il router come sé stesso. La connessione alla WLAN e l'assegnazione dell'IP tramite DHCP funzionano, ma le richieste DNS e i dati verso il cloud non arrivano a destinazione.
+
+Quadro tipico dell'errore:
+
+- Il dispositivo si connette alla WLAN, trasmette solo pochi KB e rimane offline.
+
+- Tramite un hotspot dello smartphone va online e in seguito continua a funzionare anche nella WLAN del cliente.
+
+- Dopo un riavvio o un'interruzione di corrente è di nuovo offline.
+
+Soluzione: assegnare alla WLAN un altro intervallo IP, ad esempio 192.168.20.0/24. Il modo più semplice è una rete o VLAN dedicata solo ai dispositivi smart-me. La deviazione tramite l'hotspot aiuta solo fino al riavvio successivo.
+
+</details>
 
 ## Account smart-me
 
@@ -66,7 +85,7 @@ Consigliamo di creare un account in anticipo e separatamente per ogni installazi
 
 ## Installer App
 
-L'Installer App gratuita deve essere installata sul proprio smartphone e devono esserle concesse le autorizzazioni necessarie.
+La Installer App gratuita deve essere installata sul Suo smartphone e devono esserle concesse le autorizzazioni necessarie.
 
 IOS: posizione, rete locale, fotocamera
 
@@ -94,31 +113,31 @@ Android: posizione, fotocamera
 
 3.  Concedere le autorizzazioni all'app
 
-4.  Collegare lo smartphone o il tablet al WiFi nel quale si desidera installare il dispositivo smart-me.
+4.  Colleghi il Suo smartphone o tablet al WiFi nel quale desidera installare il dispositivo smart-me.
 
-5.  Avviare l'app, effettuare il login con l'account corrispondente oppure creare un account.
+5.  Avvii l'app, effettui l'accesso con l'account corrispondente oppure crei un account.
 
-6.  Nel menu, verificare con «Diagnosi» („Diagnose") se i server sono raggiungibili.
+6.  Nel menu, verificare con Diagnosi (Diagnose) se i server sono raggiungibili.
 
-7.  Cliccare in basso a destra su «Installa dispositivo» („Gerät installieren") (+)
+7.  Clicchi in basso a destra su «Installa dispositivo» („Gerät installieren“) (+)
 
 8.  In caso di installazione con WLAN, questa può essere aggiunta in alto.
 
-9.  Cliccare in basso a destra su «Aggiungi dispositivo» („Gerät hinzufügen") (+)
+9.  Clicchi in basso a destra su «Aggiungi dispositivo» („Gerät hinzufügen“) (+)
 
-10.  Scansionare il codice QR
+10.  Scansioni il codice QR
 
-11.  Per la Pico, scegliere se si desidera utilizzare WLAN o rete mobile (4G).
+11.  Per la Pico, scelga se desidera utilizzare WLAN o rete mobile (4G).
 
-12.  Selezionare «Connetti al WLAN del dispositivo» („Verbinde mit WLAN des Gerätes")
+12.  Selezionare «Connetti alla WLAN del dispositivo» ("Verbinde mit WLAN des Gerätes")
 
 13.  Premere T1 o avvicinare la tessera RFID. Nota: la Pico deve essere installata entro 15 minuti dall'accensione della corrente.
 
 14.  Selezionare "WLAN quick connect"
 
-15.  Attendere che compaia la richiesta di connettersi a smart-me\_xxxxxx.
+15.  Attenda finché compare la richiesta di connettersi a smart-me\_xxxxxx.
 
-16.  Attendere che l'installazione sia stata completata con successo.
+16.  Attendere finché l'installazione è stata completata con successo.
 
 17.  Assegnare un nome.
 
@@ -126,9 +145,9 @@ Android: posizione, fotocamera
 
      - Telstar CT: impostare il rapporto di trasformazione (selezionare CT / modificare / inserire il rapporto di trasformazione)
 
-     - M-Bus: la ricerca deve essere avviata tramite il portale web (rotella dentata / «Avvia ricerca» („Suchlauf starten"))
+     - M-Bus: la ricerca deve essere avviata tramite il portale web (ingranaggio / avviare la ricerca)
 
-     - Kamstrup:  chiave del contatore (tre rotelle dentate / «Chiave del contatore» („Zählerschlüssel") / salvare)
+     - Kamstrup:  chiave del contatore (tre ingranaggi / chiave del contatore / salvare)
 
 Se l'installazione non dovesse riuscire, seguire le istruzioni dettagliate con la descrizione degli errori.
 
@@ -139,7 +158,7 @@ Se l'installazione non dovesse riuscire, seguire le istruzioni dettagliate con l
 
 **1. Connessione WIFI**
 
-Collegare lo smartphone alla stessa WLAN a 2,4 GHz nella quale dovranno poi trovarsi i dispositivi.
+Colleghi lo smartphone alla stessa WLAN a 2,4 GHz nella quale dovranno trovarsi in seguito i dispositivi.
 
 </div>
 <div className="col col--4">
@@ -148,7 +167,7 @@ Collegare lo smartphone alla stessa WLAN a 2,4 GHz nella quale dovranno poi trov
 
 <div className="text--center">
 
-![Schermata di benvenuto dell'Installer App con i pulsanti LOG IN e Registrati](/img/konfiguration-inbetriebnahme/02.jpg)
+![Schermata di benvenuto della Installer App con i pulsanti LOG IN e Registrati](/img/konfiguration-inbetriebnahme/02.jpg)
 
 </div>
 
@@ -159,7 +178,7 @@ Collegare lo smartphone alla stessa WLAN a 2,4 GHz nella quale dovranno poi trov
 
 <div className="text--center">
 
-![Modulo di registrazione dell'app con e-mail, password e conferma](/img/konfiguration-inbetriebnahme/04_EN.jpg)
+![Modulo di registrazione dell'app con e-mail, password e conferma](/img/konfiguration-inbetriebnahme/04.jpg)
 
 </div>
 
@@ -175,11 +194,11 @@ Collegare lo smartphone alla stessa WLAN a 2,4 GHz nella quale dovranno poi trov
 
 <div className="text--center">
 
-![Modulo di accesso dell'app con e-mail e password](/img/konfiguration-inbetriebnahme/05_EN.jpg)
+![Modulo di accesso dell'app con e-mail e password](/img/konfiguration-inbetriebnahme/05.jpg)
 
 </div>
 
-**Possibili problemi:** se il login non è possibile, verificare che la WLAN disponga di una connessione a Internet e che nome utente e password siano corretti.
+**Possibili problemi:** se l'accesso non è possibile, verifichi che la WLAN disponga di una connessione Internet e che nome utente e password siano corretti.
 
 </div>
 <div className="col col--4">
@@ -192,18 +211,18 @@ Collegare lo smartphone alla stessa WLAN a 2,4 GHz nella quale dovranno poi trov
 
 </div>
 
-Questo passaggio è facoltativo. È importante che «Server raggiungibile» („Server erreichbar") sia su *Yes*.
+Questo passo è facoltativo. È importante che «Server raggiungibile» („Server erreichbar") sia su *Yes*.
 
-Se compare l'avviso relativo alla rete a 5 GHz, deve essere disponibile anche una rete a 2,4 GHz. Non è possibile forzare lo smartphone a utilizzarla — per questo si tratta solo di un avviso.
+Se compare l'avviso relativo alla rete a 5 GHz, deve essere disponibile anche una rete a 2,4 GHz. Non è possibile obbligare lo smartphone a utilizzarla — per questo si tratta solo di un avviso.
 
 </div>
 <div className="col col--4">
 
-**6. Cliccare su «Aggiungi dispositivo» („Gerät hinzufügen") (+)**
+**6. Clicchi su «Aggiungi dispositivo» („Gerät hinzufügen") (+)**
 
 <div className="text--center">
 
-![Elenco dei dispositivi vuoto nell'app con il pulsante più in basso a destra](/img/konfiguration-inbetriebnahme/07_EN.jpg)
+![Elenco dei dispositivi vuoto dell'app con il pulsante più in basso a destra](/img/konfiguration-inbetriebnahme/07.jpg)
 
 </div>
 
@@ -213,24 +232,24 @@ Se compare l'avviso relativo alla rete a 5 GHz, deve essere disponibile anche un
 <div className="row">
 <div className="col col--4">
 
-**7. Cliccare su «Modifica» („Editieren")**
+**7. Clicchi su «Modifica» („Editieren")**
 
 <div className="text--center">
 
-![Elenco dei dispositivi con «Modifica» evidenziato in verde accanto alla WLAN di installazione](/img/konfiguration-inbetriebnahme/08_EN.jpg)
+![Elenco dei dispositivi con Modifica evidenziato in verde accanto alla WLAN di installazione](/img/konfiguration-inbetriebnahme/08.jpg)
 
 </div>
 
-**Nota:** questo passaggio non è necessario se le Pico vengono messe in servizio tramite 4G.
+**Nota:** questo passo non è necessario se le Pico vengono messe in servizio tramite 4G.
 
 </div>
 <div className="col col--4">
 
-**8. Inserire la password della WLAN**
+**8. Inserisca la password della WLAN**
 
 <div className="text--center">
 
-![Campo di inserimento per la password della WLAN di installazione](/img/konfiguration-inbetriebnahme/09_EN.jpg)
+![Campo di inserimento per la password della WLAN di installazione](/img/konfiguration-inbetriebnahme/09.jpg)
 
 </div>
 
@@ -239,7 +258,7 @@ Se compare l'avviso relativo alla rete a 5 GHz, deve essere disponibile anche un
 </div>
 <div className="col col--4">
 
-**9. Cliccare su «Aggiungi dispositivo» („Gerät hinzufügen") (+)**
+**9. Clicchi su «Aggiungi dispositivo» („Gerät hinzufügen") (+)**
 
 <div className="text--center">
 
@@ -253,7 +272,7 @@ Se compare l'avviso relativo alla rete a 5 GHz, deve essere disponibile anche un
 <div className="row">
 <div className="col col--4">
 
-**10. Scansionare il codice QR**
+**10. Scansioni il codice QR**
 
 <div className="text--center">
 
@@ -266,7 +285,7 @@ Se compare l'avviso relativo alla rete a 5 GHz, deve essere disponibile anche un
 </div>
 <div className="col col--4">
 
-**11. Connettersi alla WLAN del contatore**
+**11. Si connetta alla WLAN del contatore**
 
 <div className="text--center">
 
@@ -291,20 +310,20 @@ Se compare l'avviso relativo alla rete a 5 GHz, deve essere disponibile anche un
 <div className="row">
 <div className="col col--4">
 
-**13. Premere il tasto T1 o scansionare la RFID**
+**13. Premere il tasto T1 o scansionare la tessera RFID**
 
 <div className="text--center">
 
-![Istruzioni con disegno per tenere premuto il tasto T1 sul dispositivo](/img/konfiguration-inbetriebnahme/14_EN.jpg)
+![Istruzioni con disegno che mostra come tenere premuto il tasto T1 sul dispositivo](/img/konfiguration-inbetriebnahme/14.jpg)
 
 </div>
 
-**Nota per la Pico:** per ogni Pico si hanno 15 minuti per completare l'installazione. Trascorso questo tempo, la Pico deve essere riavviata e la procedura ricominciata da capo.
+**Nota per la Pico:** per ogni Pico sono disponibili 15 minuti per completare l'installazione. Trascorso questo tempo, la Pico deve essere riavviata e la procedura deve essere ripresa dall'inizio.
 
 </div>
 <div className="col col--4">
 
-**14. Attendere che la connessione sia stabilita**
+**14. Attendere finché la connessione è stabilita**
 
 <div className="text--center">
 
@@ -328,38 +347,38 @@ Se compare l'avviso relativo alla rete a 5 GHz, deve essere disponibile anche un
 
 - Inserire il rapporto di trasformazione 
 
-- Il rapporto di trasformazione può essere bloccato. Questo serve a proteggerlo da modifiche indesiderate da parte di persone non autorizzate. Per poter sbloccare il rapporto di trasformazione, il dispositivo deve essere installato nuovamente con l'app smart-me.
+- Il rapporto di trasformazione può essere bloccato. Questo serve come protezione da modifiche indesiderate da parte di persone non autorizzate. Per poter sbloccare il rapporto di trasformazione,  il dispositivo deve essere installato nuovamente con l'app smart-me.
 
 </div>
 <div className="col col--4 bild--mitte">
 
-![Dettagli del dispositivo nell'app con il fattore di trasformazione 200:5 e l'interruttore «Blocca fattore di trasformazione»](/img/konfiguration-inbetriebnahme/16_EN.jpg)
+![Dettagli del dispositivo nell'app con il fattore di trasformazione 200:5 e l'interruttore «Blocca fattore di trasformazione»](/img/konfiguration-inbetriebnahme/16.jpg)
 
 </div>
 </div>
 
 ### Nota:
 
-Il rapporto di trasformazione non modifica i dati storici. Per questo motivo, questo passaggio dovrebbe essere eseguito subito dopo la messa in servizio.
+Il rapporto di trasformazione non modifica i dati storici. Per questo motivo questo passo dovrebbe essere eseguito subito dopo la messa in servizio.
 
 ## M-Bus Gateway / Sirius
 
 ### Istruzioni per entrambi gli M-Bus Gateway
 
-Passaggi di installazione dell'hardware:
+Passi di installazione dell'hardware:
 
 1.  Installare il dispositivo (cablare l'M-Bus, applicare la tensione)
 
 2.  Completare l'installazione con l'aiuto dell'app secondo le istruzioni.
     (Collegare l'hardware alla WLAN e all'account di destinazione. WLAN 2.4GHz)
 
-3.  In «Configurazione» („Konfiguration") nell'app o sul desktop avviare la «ricerca automatica» („automatischer Suchlauf") per trovare i dispositivi.
+3.  In Configurazione nell'app o sul desktop avviare la «ricerca automatica» ("automatischen Suchlauf") per trovare i dispositivi.
 
-La messa in servizio dei contatori di calore e dei contatori dell'acqua continua invece a essere eseguita dal fornitore (p. es. Neovac, Ista, GWF, Techem ecc.). Di solito queste aziende collegano nel locale tecnico un proprio M-Bus Master, per poter verificare che i contatori arrivino effettivamente sull'M-Bus.
+La messa in servizio dei contatori di calore e dei contatori dell'acqua viene invece eseguita come finora dal fornitore (ad es. Neovac, Ista, GWF, Techem ecc.). Nella maggior parte dei casi queste aziende collegano a tale scopo nel locale tecnico un proprio M-Bus Master, per poter verificare se i contatori arrivano effettivamente sull'M-Bus.
 
-Successivamente viene redatto un verbale di messa in servizio e solo dopo il nostro M-Bus Gateway viene ricollegato.
+Successivamente viene redatto un protocollo di messa in servizio e solo in seguito il nostro M-Bus Gateway viene ricollegato.
 
-Con la relativa documentazione è poi possibile assegnare i rispettivi contatori agli appartamenti corretti nella smart-me Cloud e completare la configurazione.
+Con la relativa documentazione è poi possibile assegnare i singoli contatori agli appartamenti corretti nello smart-me Cloud e completare la configurazione.
 
 Di seguito le informazioni necessarie
 
@@ -375,104 +394,104 @@ Importante: l'indirizzo secondario deve essere univoco per ogni account smart-me
 
 Risultato della ricerca automatica
 
-![Risultato della ricerca nel portale: stato, ultima connessione e un elenco di 19 contatori trovati con il relativo indirizzo secondario](/img/konfiguration-inbetriebnahme/17.png)
+![Risultato della ricerca nel portale: stato, ultima connessione e un elenco di 19 contatori trovati con il loro indirizzo secondario](/img/konfiguration-inbetriebnahme/17.png)
 
 Creazione automatica dei contatori dopo la ricerca
 (richiede alcuni minuti)
 
-![Albero dei contatori di un appartamento con le voci freddo, elettricità, calore e acqua calda sanitaria](/img/konfiguration-inbetriebnahme/18.png)
+![Albero dei contatori di un appartamento con le voci Freddo, Elettricità, Calore e Acqua calda sanitaria](/img/konfiguration-inbetriebnahme/18.png)
 
 ### Numerazione per i contatori combinati
 
-L'M-Bus Gateway riconosce ogni volta un solo contatore in base all'indirizzo secondario, che di norma è riportato anche sul verbale di collaudo.
+L'M-Bus Gateway riconosce un solo contatore alla volta in base all'indirizzo secondario, che di norma è riportato anche nel protocollo di collaudo.
 
 I contatori combinati vengono poi visualizzati separatamente nel portale. Per questa applicazione smart-me utilizza una propria logica di numerazione.
 
-Tutti i contatori non rilevanti per il conteggio possono essere [disattivati](/konfiguration/inbetriebnahme/zaehler-loeschen) per risparmiare sui costi di licenza. L'eliminazione non è utile, poiché il contatore ricompare sempre.
+Tutti i contatori non rilevanti per il conteggio possono essere [disattivati](/konfiguration/inbetriebnahme/zaehler-loeschen) per risparmiare costi di licenza. L'eliminazione non è utile, perché il contatore ricompare ogni volta.
 
 Se un contatore contiene più di 1 contatore, questi vengono numerati come segue:
 
-- Contatore principale = indirizzo secondario dall'elenco dell'M-Bus Gateway (p. es. 71440145)
+- Contatore principale = indirizzo secondario dall'elenco dell'M-Bus Gateway (ad es. 71440145)
 
-- Altri contatori = indirizzo secondario del contatore principale, le prime 1 o 2 cifre vengono eliminate (p. es. 7) e alla fine viene aggiunto un numero progressivo (p. es. 14401451,14401452).
+- Altri contatori = indirizzo secondario del contatore principale, le prime 1 o 2 cifre vengono eliminate (ad es. 7) e alla fine viene aggiunto un numero progressivo (ad es. 14401451,14401452).
 
-- Sottocontatori = contengono le ultime quattro cifre del contatore principale (p. es. 0145) e un numero progressivo a quattro cifre alla fine (p. es. 01450001)
+- Sottocontatori = contengono le ultime quattro cifre del contatore principale (ad es. 0145) e un numero progressivo a quattro cifre alla fine (ad es. 01450001)
 
-Nota sugli 0 iniziali: se un contatore ha p. es. il numero 1000017, dopo il troncamento gli 0 iniziali non vengono considerati, quindi p. es. 000017, e vengono aggiunti alla fine, p. es. 1700001
+Nota sugli 0 iniziali: se un contatore ha ad es. il numero 1000017, dopo il taglio gli 0 iniziali non vengono considerati, quindi ad es. 000017, e vengono aggiunti alla fine, ad es. 1700001
 
-![Singolo contatore trovato «Heat 71440145» con il relativo indirizzamento](/img/konfiguration-inbetriebnahme/19.png)
+![Singolo contatore trovato «Heat 71440145» con il suo indirizzamento](/img/konfiguration-inbetriebnahme/19.png)
 
 ![Quattro contatori di un contatore combinato: due volte Cold, una volta Heat e una volta Water](/img/konfiguration-inbetriebnahme/20.png)
 
-### M-Bus Gateway: cercare i dispositivi
+### Cercare dispositivi con l'M-Bus Gateway
 
-Le ulteriori configurazioni devono essere eseguite nel portale web
+Le altre configurazioni devono essere effettuate nel portale web
 
-Modificare
+Modifica
 
 - Modificare l'intervallo. L'M-Bus necessita di 10 secondi per dispositivo per la lettura.
 
 Avviare la ricerca dei dispositivi sull'M-Bus Gateway
 
-1.  In alto a destra sul simbolo della rotella dentata (impostazioni) 
+1.  In alto a destra sul simbolo dell'ingranaggio (Impostazioni) 
 
-2.  «Cerca dispositivi» („Geräte suchen")
+2.  Cerca dispositivi (Geräte suchen)
 
-3.  Confermare la ricerca con «Sì» („Ja")
+3.  Confermare la ricerca con «Sì» ("Ja")
 
 Nota: la ricerca può durare diversi minuti.
 
 Il gateway non trova tutti i contatori
 
-- Avviare nuovamente la ricerca  (1-2 volte). Può succedere che il contatore non venga sempre trovato alla prima ricerca.
+- Avvii nuovamente la ricerca  (1-2 volte). Può succedere che il contatore non venga sempre trovato alla prima ricerca.
 
-- Ulteriori cause sono descritte nella pagina [Guasti dell'M-Bus Gateway](/stoerungsbehebung/m-bus-gateway-stoerungen) 
+- Altre cause sono descritte nella pagina [Guasti dell'M-Bus Gateway](/stoerungsbehebung/m-bus-gateway-stoerungen) 
 
 Il gateway trova più contatori di quelli installati
 
 - Per lo più durante la messa in servizio: a seconda del contatore M-Bus, questo può creare più sottocontatori. Si riconoscono dal fatto che il numero di serie è spostato di una posizione verso sinistra, seguito da un numero crescente, a partire da 1. Es.: contatore principale 00200001, sottocontatore 02000011
 
-- Ulteriori cause sono descritte nella pagina [Guasti dell'M-Bus Gateway](/stoerungsbehebung/m-bus-gateway-stoerungen) 
+- Altre cause sono descritte nella pagina [Guasti dell'M-Bus Gateway](/stoerungsbehebung/m-bus-gateway-stoerungen) 
 
 ![Menu dell'M-Bus Gateway nel portale con il pulsante «Cerca dispositivi» evidenziato in verde](/img/konfiguration-inbetriebnahme/21.png)
 
-### M-Bus Gateway: impedire il riconoscimento di nuovi dispositivi
+### Impedire il riconoscimento di nuovi dispositivi sull'M-Bus Gateway
 
 Come si attiva l'opzione?
 
 - Selezionare l'M-Bus Gateway.
 
-- Selezionare la rotella dentata dell'M-Bus Gateway (in alto a destra). Nota: non selezionare la rotella dentata superiore, che serve per la configurazione dei contatori, ma quella inferiore.
+- Selezioni l'ingranaggio dell'M-Bus Gateway (in alto a destra). Nota: non selezioni l'ingranaggio superiore, utilizzato per la configurazione dei contatori, bensì quello inferiore.
 
-- Modificare
+- Modifica
 
-- Spuntare la casella "Don't allow to add additional meters".
+- Spuntare "Don't allow to add additional meters".
 
-- Salvare
+- Salva
 
 Che effetto ha questa opzione?
 
 - Attivando l'opzione "Don't allow to add additional meters" si impedisce che vengano salvati dispositivi non ancora presenti nel cloud. 
 
-A cosa bisogna prestare attenzione?
+Cosa occorre considerare?
 
 - Se vengono aggiunti nuovi dispositivi, questa opzione deve essere nuovamente disattivata prima della ricerca.
 
-Quando si consiglia questa opzione?
+Quando è consigliata questa opzione?
 
-- Quando nel portale compaiono ripetutamente dispositivi M-Bus che in realtà non esistono.
+- Se nel portale compaiono ripetutamente dispositivi M-Bus che in realtà non esistono.
 
 - Per motivi preventivi :-)
 
 In quali casi può succedere?
 
-- In caso di errori nella trasmissione dei dati. Ciò accade più frequentemente quando il cavo M-Bus è troppo lungo e la qualità della trasmissione dei dati diminuisce di conseguenza, oppure quando il cavo è schermato in modo insufficiente o è esposto a disturbi esterni.
+- In caso di errori nella trasmissione dei dati. Questo accade più spesso se il cavo M-Bus è troppo lungo e di conseguenza la qualità della trasmissione dei dati diminuisce, oppure se il cavo è schermato in modo insufficiente o esposto a disturbi esterni.
 
 Spiegazione tecnica
 
-- Il protocollo M-Bus standardizzato dispone di un solo byte per la somma di controllo. La somma di controllo serve a riconoscere determinati errori nella trasmissione dei dati. Purtroppo 1 byte è poco e può ripetutamente portare a considerare corretto e valido un pacchetto di dati errato. In alcune installazioni in cui vengono impiegati M-Bus Gateway, ciò fa sì che pacchetti corrotti vengano classificati come corretti e validi e vengano quindi riconosciuti e aggiunti come nuovo dispositivo M-Bus nel nostro cloud. L'account passa quindi da Professional a Basic, poiché la copertura delle licenze non è più garantita.
+- Il protocollo M-Bus standardizzato dispone di un solo byte per la somma di controllo. La somma di controllo serve a riconoscere determinati errori nella trasmissione dei dati. Purtroppo 1 byte è poco e può portare ripetutamente a considerare corretto e valido un pacchetto di dati errato. In alcune installazioni in cui vengono impiegati M-Bus Gateway, ciò fa sì che pacchetti corrotti vengano classificati come corretti e validi e quindi riconosciuti e aggiunti nel nostro cloud come nuovo dispositivo M-Bus. L'account passa allora da Professional a Basic, poiché la copertura delle licenze non è più garantita.
 
-![Impostazioni dell'M-Bus Gateway con la casella «Don't allow to add additional meters» spuntata e il pulsante Salva](/img/konfiguration-inbetriebnahme/22.png)
+![Impostazioni dell'M-Bus Gateway con la spunta «Don't allow to add additional meters» evidenziata e il pulsante Salva](/img/konfiguration-inbetriebnahme/22.png)
 
 ## Stazione di ricarica Pico
 
@@ -480,9 +499,9 @@ Spiegazione tecnica
 
 Dopo l'installazione della Pico, nell'angolo in alto a destra compare un simbolo che indica il tipo di connessione.
 
-Se la Pico deve essere collegata alla WLAN, è consigliabile verificare brevemente che l'icona corrisponda a un simbolo WLAN e non al 4G. 
+Se la Pico deve essere connessa alla WLAN, è consigliabile verificare brevemente che l'icona corrisponda a un simbolo WLAN e non a 4G. 
 
-Se compare il 4G nonostante la Pico debba essere collegata alla WLAN, occorre reinstallare la Pico. Ciò può accadere se un passaggio dell'installazione non è stato eseguito correttamente, p. es. la password della WLAN.
+Se compare il 4G nonostante la Pico debba essere connessa alla WLAN, occorre reinstallare la Pico. Questo può accadere se un passo dell'installazione non è stato eseguito correttamente, ad es. la password della WLAN.
 
 ![Indicatore di stato di una stazione di ricarica Pico nel portale con il simbolo WLAN evidenziato in rosso](/img/konfiguration-inbetriebnahme/23.png)
 
@@ -492,12 +511,12 @@ Se compare il 4G nonostante la Pico debba essere collegata alla WLAN, occorre re
 
 <Kachel titel="Pico Konfiguration" href="/konfiguration/inbetriebnahme/pico-konfiguration">
 
-Configurare il design individuale e il comportamento della Pico, nonché la sua appartenenza al gruppo di carico.
+Configuri il design e il comportamento individuali della Pico e la sua appartenenza al gruppo di carico.
 
 </Kachel>
 <Kachel titel="Multilevel Lastmanagement" href="/konfiguration/multilevel-lastmanagement">
 
-Configurare la Pico in una gestione del carico di livello superiore per l'intero edificio o l'intera area.
+Configuri la Pico in una gestione del carico sovraordinata per l'intero edificio o area.
 
 </Kachel>
 </Kacheln>
@@ -512,7 +531,7 @@ Configurare la Pico in una gestione del carico di livello superiore per l'intero
 <div className="row">
 <div className="col col--8">
 
-In questo passaggio è possibile mettere in servizio più contatori contemporaneamente, per accelerare la messa in servizio in presenza di molti contatori.
+In questo passo ha la possibilità di mettere in servizio più contatori contemporaneamente, per accelerare la messa in servizio in presenza di molti contatori.
 
 </div>
 <div className="col col--4 bild--mitte">
@@ -522,33 +541,33 @@ In questo passaggio è possibile mettere in servizio più contatori contemporane
 </div>
 </div>
 
-### Logout
+### Disconnettersi
 
 <div className="row">
 <div className="col col--4">
 
-1.  In alto a sinistra sulle tre linee e selezionare «Profilo» („Profil")
+1.  In alto a sinistra sulle tre linee e selezionare Profilo (Profil)
 
-2.  In basso selezionare «Logout» („Ausloggen")
+2.  In basso selezionare Disconnetti (Ausloggen)
 
 3.  Disconnesso
 
 </div>
 <div className="col col--4 bild--mitte">
 
-![Menu laterale dell'app con la voce Profilo utente evidenziata](/img/konfiguration-inbetriebnahme/26_EN.jpg)
+![Menu laterale dell'app con la voce Profilo utente evidenziata](/img/konfiguration-inbetriebnahme/26.jpg)
 
 </div>
 <div className="col col--4 bild--mitte">
 
-![Pagina del profilo dell'app con il pulsante Esci in basso](/img/konfiguration-inbetriebnahme/27_EN.jpg)
+![Pagina del profilo dell'app con il pulsante Disconnetti in basso](/img/konfiguration-inbetriebnahme/27.jpg)
 
 </div>
 </div>
 
 ### Installazione non riuscita
 
-Se l'installazione non dovesse riuscire e si desidera riprovare, chiudere completamente l'app e riaprirla. In questo modo si garantisce che non vengano utilizzate informazioni memorizzate temporaneamente (cache).
+Se l'installazione non dovesse riuscire e desidera riprovare, chiuda completamente l'app e la riapra. In questo modo si garantisce che non vengano utilizzate informazioni memorizzate temporaneamente (cache).
 
 
 ## FAQ
@@ -556,13 +575,13 @@ Se l'installazione non dovesse riuscire e si desidera riprovare, chiudere comple
 <details id="der-internetanbieter-wird-gewechselt-was-muss-ich-machen">
 <summary>Il provider Internet viene cambiato, cosa devo fare?</summary>
 
-Se i contatori sono collegati a una WLAN tecnica e/o a un access point dedicato, di norma SSID e password non cambiano. In tal caso, un cambio di provider Internet di solito non costituisce un problema.
+Se i contatori sono connessi a una WLAN tecnica e/o a un access point dedicato, di norma l'SSID e la password non cambiano. In tal caso il cambio di provider Internet di norma non è un problema.
 
-Se vengono utilizzati SSID e password di una WLAN privata, ci sono due possibilità:
+Se vengono utilizzati l'SSID e la password di una WLAN privata, ci sono due possibilità:
 
-- Soluzione 1: sul nuovo router creare una WLAN ospiti con lo stesso SSID e la stessa password della precedente. I contatori si collegheranno quindi automaticamente a questa WLAN, identica alla precedente.
+- Soluzione 1: creare sul nuovo router una WLAN ospiti con lo stesso SSID e la stessa password della vecchia. I contatori si connettono poi automaticamente a questa WLAN, identica a quella vecchia.
 
-- Soluzione 2: registrare nuovamente ogni contatore singolarmente, in modo che i nuovi dati vengano salvati localmente su ciascun contatore. L'installazione avviene esattamente come una nuova installazione. Il  contatore non deve in nessun caso essere eliminato, altrimenti tutti i dati storici andranno persi. In caso di nuova installazione, il nostro ambiente cloud riconosce che il numero di serie è già presente nell'account e aggiunge semplicemente i nuovi valori.
+- Soluzione 2: registrare nuovamente ogni singolo contatore, affinché i nuovi dati vengano salvati localmente su ciascun contatore. L'installazione avviene esattamente come una nuova installazione. Il  contatore non deve in nessun caso essere eliminato, altrimenti tutti i dati storici vanno persi. In caso di nuova installazione, il nostro ambiente cloud rileva che il numero di serie è già presente nell'account e aggiunge semplicemente i nuovi valori.
 
 </details>
 
@@ -571,20 +590,20 @@ Se vengono utilizzati SSID e password di una WLAN privata, ci sono due possibili
 
 Tutti i dispositivi possono essere riavviati con un'interruzione di corrente.
 
-Contatori trifase: premere contemporaneamente T1 e T2 per 10 secondi.
+Contatore trifase: premere contemporaneamente T1 e T2 per 10 secondi.
 
-Pico: nel portale, in alto a destra, selezionare la rotella dentata, «Azioni avanzate» („erweiterte Aktionen"), «Riavvio» („Neustart"). Funziona solo se la Pico è online.
+Pico: nel portale, in alto a destra, selezionare l'ingranaggio, azioni avanzate (erweiterte Aktionen), riavvio (Neustart). Funziona solo se la Pico è online.
 
 Moduli Kamstrup: rimuovere il modulo dal contatore, attendere 10 secondi e reinserirlo.
 
-M-Bus Gateway e contatori monofase: questi dispositivi possono essere riavviati solo con un'interruzione di corrente.
+M-Bus Gateway e contatore monofase: questi dispositivi possono essere riavviati solo con un'interruzione di corrente.
 
 </details>
 
 <details id="kann-ich-mein-gerät-mit-mehreren-wifi-netzwerken-nutzen">
 <summary>Posso utilizzare il mio dispositivo con più reti WiFi?</summary>
 
-Sì, il dispositivo smart-me (eccetto la [stazione di ricarica Pico](/produkte/pico-ladestation)) memorizza fino a 3 diverse reti WiFi. È sufficiente installarlo una volta per ciascuna rete e in seguito il dispositivo seleziona automaticamente sempre la rete con il collegamento radio migliore.
+Sì, il dispositivo smart-me (eccetto la [stazione di ricarica Pico](/produkte/pico-ladestation)) memorizza fino a 3 reti WiFi diverse. È sufficiente installarlo una volta per ogni rete; in seguito il dispositivo sceglie automaticamente sempre la rete con il miglior collegamento radio.
 
 </details>
 
@@ -596,16 +615,16 @@ No, poiché i nostri contatori vengono utilizzati per i conteggi, non è possibi
 </details>
 
 <details id="wo-wird-das-wifi-passwort-gespeichert">
-<summary>Dove viene salvata la password del WiFi?</summary>
+<summary>Dove viene salvata la password WiFi?</summary>
 
-La password del WiFi viene salvata esclusivamente sul dispositivo smart-me e non viene mai trasmessa a un server. 
+La password WiFi viene salvata esclusivamente sul dispositivo smart-me e non viene mai trasmessa a un server. 
 
 </details>
 
 <details id="werden-die-einstellungen-und-zählerstände-gespeichert-falls-der-strom-ausfällt">
 <summary>Le impostazioni e le letture del contatore vengono salvate in caso di interruzione di corrente?</summary>
 
-Sì, in caso di interruzione di corrente il dispositivo salva tutte le impostazioni e tutti i valori. Non appena l'alimentazione viene ripristinata, il dispositivo si collega automaticamente al WiFi e torna allo stato precedente all'interruzione. 
+Sì, in caso di interruzione di corrente il dispositivo salva tutte le impostazioni e i valori. Non appena l'alimentazione viene ripristinata, il dispositivo si connette automaticamente al WiFi e torna allo stato precedente all'interruzione. 
 
 </details>
 
@@ -623,7 +642,7 @@ Le informazioni WiFi vengono salvate solo sul dispositivo. L'eliminazione dei da
 
 - Premere per 10 s il pulsante del dispositivo smart-me. Per la Pico, la tessera RFID deve essere avvicinata al più tardi 15 minuti dopo il riavvio (senza corrente).
 
-- Con uno smartphone stabilire una connessione con il WiFi smart-me (il nome della rete WiFi è smart-me\_XXXXXX, dove la X sta per il numero di serie del dispositivo smart-me)
+- Con uno smartphone stabilire una connessione con il WiFi smart-me (il nome della rete WiFi è smart-me\_XXXXXX, dove X sta per il numero di serie del dispositivo smart-me)
 
 - Con un browser stabilire una connessione con l'IP 192.168.1.1.
 
@@ -632,9 +651,9 @@ Le informazioni WiFi vengono salvate solo sul dispositivo. L'eliminazione dei da
 </details>
 
 <details id="wie-finde-ich-die-mac-adresse-meines-smart-me-geräts-raus">
-<summary>Come posso trovare l'indirizzo MAC del mio dispositivo smart-me?</summary>
+<summary>Come trovo l'indirizzo MAC del mio dispositivo smart-me?</summary>
 
-Non esiste un modo diretto per scoprire l'indirizzo MAC\-. Se si dispone di una licenza Professional, nelle impostazioni avanzate del dispositivo smart-me è possibile attivare il DNS e selezionare l'opzione «IP interno» („Interne IP"). Con un ping sul nome DNS è possibile determinare l'IP, che può poi essere confrontato sul router con la tabella IP / MAC.
+Non esiste un modo diretto per scoprire l'indirizzo MAC. Se dispone di una licenza Professional, nelle impostazioni avanzate del dispositivo smart-me può attivare il DNS e selezionare l'opzione IP interno (Interne IP). Con un ping sul nome DNS è possibile determinare l'IP, che può poi essere confrontato sul router con la tabella IP / MAC.
 
 </details>
 
@@ -664,7 +683,7 @@ I contatori trifase Telstar e Telstar CT creano una rete mesh. Questa non può e
 <details id="was-passiert-wenn-ich-ein-zähler-deaktiviere">
 <summary>Cosa succede se disattivo un contatore?</summary>
 
-Tutti i dati già salvati nel cloud vengono mantenuti. Dopo la disattivazione non vengono più salvati ulteriori dati. Per i contatori disattivati non vengono addebitati costi di licenza.
+Tutti i dati già salvati nel cloud vengono mantenuti. Dopo la disattivazione non vengono più salvati altri dati. Per i contatori disattivati non vengono addebitati costi di licenza.
 
 </details>
 

@@ -56,9 +56,28 @@ Folgende Punkte müssen vor der Inbetriebnahme vorhanden sein
 
 - Das Netzwerk benötigt einen DHCP-Server
 
+- Das Netzwerk darf nicht den IP-Bereich 192.168.4.0/24 verwenden (Router/Gateway 192.168.4.1). Diesen Bereich nutzt das Gerät intern für seinen eigenen Access Point.
+
 - SSID max. 28 Zeichen
 
 - Passwort max. 63 Zeichen
+
+<details id="hinweis-ip-bereich-192-168-4">
+<summary>Hinweis zum IP-Bereich 192.168.4.0/24</summary>
+
+Das Gerät startet bei jedem Neustart einen internen Access Point mit der Adresse 192.168.4.1. Liegt das Kunden-WLAN im selben Bereich, hält das Gerät den Router für sich selbst. Die Verbindung zum WLAN und die IP-Vergabe per DHCP funktionieren zwar, aber DNS-Anfragen und Daten zur Cloud kommen nicht an.
+
+Typisches Fehlerbild:
+
+- Das Gerät verbindet sich mit dem WLAN, überträgt nur wenige KB und bleibt offline.
+
+- Über einen Handy-Hotspot kommt es online und läuft danach auch im Kunden-WLAN weiter.
+
+- Nach einem Neustart oder Stromunterbruch ist es wieder offline.
+
+Lösung: Dem WLAN einen anderen IP-Bereich zuweisen, zum Beispiel 192.168.20.0/24. Am einfachsten geht das mit einem eigenen Netz bzw. VLAN nur für die smart-me Geräte. Der Umweg über den Hotspot hilft nur bis zum nächsten Neustart.
+
+</details>
 
 ## smart-me Account
 

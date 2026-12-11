@@ -1,14 +1,46 @@
 ---
 title: 'Firmware Release Notes'
 slug: '/news/firmware-release-notes'
-description: 'Pico v0.0.57-r57 Date: 11.9.2026'
+description: 'Pico v0.0.59-r59 Date: 12.11.2026'
 sidebar_label: 'Firmware Release Notes'
 ---
 ## Firmware Release Notes
 
 ### Pico
 
-<details id="pico-v0-0-57-r57" open>
+<details id="pico-v0-0-59-r59" open>
+<summary>Pico v0.0.59-r59 · 12.11.2026</summary>
+
+Bugs:
+
+- Fix stations going offline after the update to 0.0.58 (mostly Dunfell stations). The serial link to the WiFi module stopped sending, so no data reached the cloud.
+
+</details>
+
+<details id="pico-v0-0-58-r58">
+<summary>Pico v0.0.58-r58 · 01.11.2026</summary>
+
+Feature
+
+- New display design for all charging screens. The end screen now shows energy and duration.
+
+Bugs:
+
+- Load management: a station removed from a group gets its full current back and its load shedding ends. Phase reduction in groups works again.
+
+- Mesh: stations without load management no longer join another station's mesh group.
+
+- Contactor: no more false "Relais contact welding error" when the phases change.
+
+- Car ID: no more memory leak on each plug-in. A car ID is no longer lost when the station restarts while offline.
+
+- Fix SLAC hang (seen with a Skoda Enyaq).
+
+- Lower CPU load.
+
+</details>
+
+<details id="pico-v0-0-57-r57">
 <summary>Pico v0.0.57-r57 · 11.9.2026</summary>
 
 Bugs:
@@ -404,4 +436,4 @@ Bug fixes:
 
 </details>
 
-smart-me reserves the right to implement features and bug fixes that have not been communicated, particularly where internal matters are concerned.
+smart-me reserves the right to implement features and bug fixes that are not communicated, particularly where internal matters are concerned.

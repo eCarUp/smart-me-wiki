@@ -1,21 +1,53 @@
 ---
 title: 'Note di rilascio del firmware'
 slug: '/news/firmware-release-notes'
-description: 'Pico v0.0.57-r57 Data: 11.9.2026'
+description: 'Pico v0.0.59-r59 Data: 12.11.2026'
 sidebar_label: 'Note di rilascio del firmware'
 ---
 ## Note di rilascio del firmware
 
 ### Pico
 
-<details id="pico-v0-0-57-r57" open>
+<details id="pico-v0-0-59-r59" open>
+<summary>Pico v0.0.59-r59 · 12.11.2026</summary>
+
+Bug:
+
+- Corretto il problema delle stazioni che andavano offline dopo l'aggiornamento alla versione 0.0.58 (soprattutto stazioni Dunfell). Il collegamento seriale verso il modulo WiFi smetteva di inviare dati, per cui nessun dato raggiungeva il cloud.
+
+</details>
+
+<details id="pico-v0-0-58-r58">
+<summary>Pico v0.0.58-r58 · 01.11.2026</summary>
+
+Funzionalità
+
+- Nuovo design del display per tutte le schermate di ricarica. La schermata finale mostra ora l'energia e la durata.
+
+Bug:
+
+- Gestione del carico: una stazione rimossa da un gruppo riottiene la sua corrente completa e il suo distacco del carico termina. La riduzione delle fasi nei gruppi funziona di nuovo.
+
+- Mesh: le stazioni senza gestione del carico non entrano più nel gruppo mesh di un'altra stazione.
+
+- Contattore: nessun falso "Relais contact welding error" al cambio delle fasi.
+
+- Car ID: nessuna perdita di memoria a ogni collegamento del veicolo. Un car ID non va più perso quando la stazione si riavvia mentre è offline.
+
+- Corretto il blocco SLAC (osservato con una Skoda Enyaq).
+
+- Carico della CPU ridotto.
+
+</details>
+
+<details id="pico-v0-0-57-r57">
 <summary>Pico v0.0.57-r57 · 11.9.2026</summary>
 
 Bug:
 
-- Correzione: dopo una pausa, la stazione Pico resta inattiva e la transazione rimane aperta
+- Corretto il problema della stazione Pico inattiva dopo una pausa, con la transazione che restava aperta
 
-- Correzione dell'intervento errato per sovraccarico della protezione da sovracorrente al 130%
+- Corretto il falso intervento per sovraccarico della protezione da sovracorrente al 130%
 
 </details>
 
@@ -24,7 +56,7 @@ Bug:
 
 Bug
 
-- EM-406: miglioramento di UART e watchdog
+- EM-406: Miglioramento di UART e watchdog
 
 - Correzione rapida della modalità WiFi AP
 
@@ -35,7 +67,7 @@ Bug
 
 Bug:
 
-- Sono stati apportati diversi miglioramenti per una migliore connettività WLAN, mesh e mobile.
+- Sono stati apportati diversi miglioramenti per garantire una migliore connettività WLAN, mesh e mobile.
 
 </details>
 
@@ -44,7 +76,7 @@ Bug:
 
 Funzionalità
 
-- Visualizzazione della schermata "waiting for current" quando la gestione del carico non può assegnare corrente a una stazione
+- Visualizzazione della schermata "in attesa di corrente" quando la gestione del carico non può assegnare corrente a una stazione
 
 - Visualizzazione di un avviso sullo schermo e nel cloud quando il CP è a 0V
 
@@ -52,51 +84,51 @@ Funzionalità
 
 - Corrente minima predefinita portata a 8A e car ID disattivato per impostazione predefinita
 
-- EM-348: implementazione della procedura di installazione delle carte RFID
+- EM-348: Implementazione della procedura di installazione delle carte RFID
 
-- EM-319: l'avviso di surriscaldamento non viene più mostrato sul display, ma solo nel cloud
+- EM-319: L'avviso di temperatura elevata non viene più mostrato sul display, ma solo nel cloud
 
 - Ricarica monofase
 
 Bug:
 
-- EM-380: i nodi mesh Pico non entrano nel gruppo di gestione del carico
+- EM-380: i nodi mesh Pico non entravano nel gruppo di gestione del carico
 
-- EM-396: comportamento offline errato della gestione del carico
+- EM-396: Comportamento errato della gestione del carico in caso di offline
 
-- EM-379: il bilanciamento della corrente non funziona in un gruppo con una stazione monofase
+- EM-379: Il bilanciamento della corrente non funzionava in un gruppo con una stazione monofase
 
-- Errore di comunicazione SPI del Meter-SOM (dovrebbe correggere la comunicazione Meter-SOM dopo un riavvio)
+- Errore di comunicazione SPI Meter-SOM (dovrebbe correggere la comunicazione Meter-SOM dopo un riavvio)
 
-- Correzione di un bug nella risoluzione DNS (WiFi)
+- Corretto un bug nella risoluzione DNS (WiFi)
 
-- Correzione del tempo di attesa PLC (car ID)
+- Corretto il tempo di attesa PLC (car ID)
 
-- Correzione delle tempistiche della macchina a stati di ricarica
+- Corretta la temporizzazione della macchina a stati di ricarica
 
 - Impostazione della corrente a 0A prima di sbloccare il cavo o di eseguire un riavvio
 
-- Attesa che il modulo WiFi sia completamente operativo prima di eseguire qualsiasi azione (ad es. attivare il relè). Questo dovrebbe evitare problemi durante l'aggiornamento dell'ESP32.
+- Attesa che il modulo WiFi sia avviato e operativo prima di eseguire qualsiasi operazione (ad es. attivare il relè). Ciò dovrebbe evitare problemi durante l'aggiornamento dell'ESP32.
 
-- La modalità Access Point (installazione) a volte non si avvia
+- La modalità Access Point (installazione) a volte non si avviava
 
-- Riavvio del modulo WiFi dopo 5 min di inattività del controller
+- Riavvio del modulo WiFi dopo 5min di inattività del controller
 
-- Correzione del troncamento dei pacchetti UDP a 1 byte negli aggiornamenti Arm paralleli inoltrati tramite mesh
+- Corretto il troncamento di pacchetti UDP di 1 byte negli aggiornamenti Arm paralleli inoltrati tramite mesh
 
 - Verifica all'avvio della presenza dei file firmware necessari
 
 - Miglioramenti dell'aggiornamento del firmware
 
-- EM-368: Lexus interrompe la ricarica dopo 30 min
+- EM-368: Lexus interrompe la ricarica dopo 30min
 
-- EM-367: attivazione con RFID – il veicolo passa prima in stato di errore
+- EM-367: Attivazione con RFID - il veicolo passa prima in stato di errore
 
-- EM-366: la stazione interrompe la ricarica quando il modulo WiFi si riavvia a causa del timeout offline
+- EM-366: La stazione interrompe la ricarica quando il modulo WiFi si riavvia per timeout offline
 
-- Correzione di un panic da overflow di interi nel calcolo del tempo in display\_module.rs
+- Corretto un panic da overflow di interi nel calcolo del tempo in display\_module.rs
 
-- EM-362: impossibile connettersi all'AP di installazione
+- EM-362: Impossibile connettersi all'AP di installazione
 
 - WiFi: disaccoppiamento del contesto di esecuzione dei timer
 
@@ -107,7 +139,7 @@ Bug:
 
 - Possibilità di commutare tra 1 e 3 fasi tramite Modbus o API. (MLM non è ancora supportato)
 
-- Miglioramenti interni
+- miglioramenti interni
 
 </details>
 
@@ -123,7 +155,7 @@ Correzioni di bug
 
 Correzioni di bug
 
-- EM-336: correzione di un problema di installazione WLAN
+- EM-336: Corretto un problema di installazione WLAN
 
 </details>
 
@@ -132,13 +164,13 @@ Correzioni di bug
 
 Funzionalità
 
-- EM-281: gestione del carico: liberazione della corrente riservata (6A) per le stazioni in pausa
+- EM-281: Gestione del carico: liberazione della corrente riservata (6A) per le stazioni in pausa
 
-- EM-172: gestione del carico: la corrente alla quale si passa dalla ricarica trifase a quella monofase è ora regolabile nel cloud
+- EM-172: Gestione del carico: la corrente alla quale si passa dalla ricarica trifase a quella monofase è ora regolabile nel cloud
 
-- EM-172: gestione del carico: corrente massima (per stazione) per la ricarica monofase
+- EM-172: Gestione del carico: corrente massima (per stazione) per la ricarica monofase
 
-- EM-329: gestione del carico: è ora possibile passare dalla ricarica monofase a quella trifase. L'impostazione per attivarla / disattivarla si trova nel cloud
+- EM-329: Gestione del carico: è ora possibile il passaggio dalla ricarica monofase a quella trifase. L'impostazione per attivarlo / disattivarlo si trova nel cloud
 
 - Installazione: la WLAN in modalità di installazione ha ora una password ("smart-me"), per i Pico >= 7005567 e (7003152 - 7005229)
 
@@ -151,7 +183,7 @@ Bug
 <details id="pico-v0-0-30-r30">
 <summary>Pico v0.0.30-r30 · 03.10.2024</summary>
 
-- EM-320 Correzione di una possibile perdita di transazioni di ricarica nella comunicazione (soprattutto mobile)
+- EM-320 Corretta la possibile perdita di transazioni di ricarica nella comunicazione (soprattutto mobile)
 
 </details>
 
@@ -160,13 +192,13 @@ Bug
 
 Funzionalità
 
-- EM-245: gestione del carico: ritorno da monofase a trifase anche se nel gruppo ci sono veicoli in ricarica.
+- EM-245: Gestione del carico: ritorno dalla ricarica monofase a quella trifase, anche se nel gruppo ci sono veicoli in ricarica.
 
 Bug
 
-- EM-311: adeguamento dei limiti di temperatura
+- EM-311: Adeguamento dei limiti di temperatura
 
-- EM-307: comportamento offline migliorato
+- EM-307: Migliorato il comportamento offline
 
 </details>
 
@@ -177,11 +209,11 @@ Funzionalità:
 
 - Nuovo flusso e nuova animazione delle immagini di autorizzazione (RFID, CardId) (EM-264)
 
-- Timeout PLC rimosso (portato da 25s a 3s)
+- Timeout PLC rimosso (modificato da 25s a 3s)
 
 Bug
 
-- Rilevamento offline migliorato
+- Migliorato il rilevamento dello stato offline
 
 - Miglioramenti WiFi
 
@@ -196,17 +228,17 @@ Funzionalità:
 
 Bug
 
-- Connessione mobile migliorata
+- Migliorata la connessione mobile
 
-- Visualizzazione della schermata "Failed" quando l'autorizzazione con carta RFID non è riuscita
+- Visualizzazione della schermata "Non riuscito" quando l'autorizzazione con carta RFID non è andata a buon fine
 
-- Gestione del carico: l'indice di squilibrio di corrente calcolato restituisce un valore errato
+- Gestione del carico: l'indice di squilibrio di corrente calcolato restituiva un valore errato
 
-- Gestione del carico: in determinate condizioni il gestore del carico non aumenta la corrente della stazione
+- Gestione del carico: in una determinata condizione il gestore del carico non aumentava la corrente della stazione
 
 Aspetti tecnici:
 
-- Aggiornamento dell'algoritmo software AES
+- aggiornamento dell'algoritmo software AES
 
 </details>
 
@@ -215,7 +247,7 @@ Aspetti tecnici:
 
 Funzionalità:
 
-- Corrente dinamica in caso di perdita di connessione per il gruppo di gestione del carico
+- Corrente dinamica in caso di perdita della connessione per il gruppo di gestione del carico
 
 Bug
 
@@ -228,7 +260,7 @@ Bug
 
 Bug
 
-- Correzione di un problema del dispositivo di blocco a temperature molto basse (sotto i -20 gradi C)
+- Corretto un problema del blocco con temperature molto basse (sotto -20 gradi C)
 
 </details>
 
@@ -239,7 +271,7 @@ Funzionalità
 
 - Interruzione della ricarica alla disattivazione della modalità di calibrazione (per la validazione delle transazioni in produzione)
 
-- Ampliamento della tabella di routing del modulo WiFi (supporto fino a 200 stazioni per gruppo di gestione del carico invece di 20)
+- Ampliamento della tabella di routing per il modulo WiFi (supporto fino a 200 stazioni per gruppo di gestione del carico invece di 20)
 
 </details>
 
@@ -252,23 +284,23 @@ Funzionalità
 
 -  Esecuzione del test RCD ogni 24h nello stato A
 
--  Utilizzo di un baudrate inferiore se l'aggiornamento WiFi non riesce
+-  Utilizzo di un baudrate più basso se l'aggiornamento WiFi non riesce
 
 </details>
 
 <details id="pico-v0-0-19-r19">
 <summary>Pico v0.0.19-r19 · 08.05.2023</summary>
 
--  Correzione di un bug nella macchina a stati di ricarica (attesa nello stato B1 finché è presente un PWM prima di attivare il relè)
+-  Corretto un bug nella macchina a stati di ricarica (attesa nello stato B1 finché è presente un PWM prima di attivare il relè)
 
 </details>
 
 <details id="pico-v0-0-18-r18">
 <summary>Pico v0.0.18-r18 · 03.04.2023</summary>
 
--  Bufferizzazione delle immagini (meno letture dalla memoria flash)
+-  Buffer delle immagini (riduzione delle letture dalla memoria flash)
 
--  RSSI (qualità del segnale) per il supporto WiFi e mobile
+-  RSSI (qualità del segnale) per WiFi e supporto mobile
 
 -  Scrittura su disco (flash) dopo il salvataggio del file delle impostazioni o delle immagini / degli aggiornamenti del firmware
 
@@ -277,8 +309,8 @@ Funzionalità
 <details id="pico-v0-0-17-r17">
 <summary>Pico v0.0.17-r17 · 17.02.2023</summary>
 
-- Modifiche delle tempistiche di attivazione della potenza quando il veicolo è pronto
-    (supporto migliorato dei tipi di veicolo)
+- Modifiche alla temporizzazione dell'erogazione di potenza quando il veicolo è pronto
+    (supporto ampliato dei tipi di veicolo)
 
 - Ottimizzazioni interne
 
@@ -294,7 +326,7 @@ Funzionalità
 <details id="pico-version-0-0-15-r15">
 <summary>Versione 0.0.15-r15 · 12.12.2022</summary>
 
-- Miglioramento del distacco del carico Pico per le stazioni singole
+- Miglioramento del distacco del carico del Pico per le stazioni singole
 
 - Ottimizzazioni interne
 
@@ -333,17 +365,17 @@ Funzionalità
 <details id="pico-version-0-0-10-r10">
 <summary>Versione 0.0.10-r10 · 23.09.2022</summary>
 
-- Correzione di bug: rilevamento del CarID
+- Correzione di bug: rilevamento CarID
 
 </details>
 ### Telstar 80A / Telstar CT
 
 <details id="telstar-version-9-v18-and-v19" open>
-<summary>Versione 9 (V18 e V19) · 19.09.2023 (beta test fino al 08.2024)</summary>
+<summary>Versione 9 (V18 e V19) · 19.09.2023 (test beta fino al 08.2024)</summary>
 
 Correzioni di bug:
 
- - Correzione di Modbus TCP (problema del limite di 255 connessioni)
+ - Corretto Modbus TCP (problema del limite di sole 255 connessioni)
 
 </details>
 
@@ -352,7 +384,7 @@ Correzioni di bug:
 
 Correzioni di bug:
 
- - Correzione: in casi particolari, dopo la disconnessione dall'AP lo "start wifi" si interrompeva
+ - Corretto in casi particolari l'arresto di "start wifi" dopo la disconnessione dall'AP
 
 </details>
 
@@ -361,13 +393,13 @@ Correzioni di bug:
 
 Correzioni di bug:
 
- - Timeout Modbus TCP (i client inattivi vengono disconnessi dopo 5 min)
+ - Timeout Modbus TCP (i client inattivi vengono disconnessi dopo 5min)
 
  - Modbus TCP: numero massimo di client limitato a 4
 
  - Connessione mesh disattivata quando Modbus TCP è attivo
 
- - Connessione alla rete mesh quando la connessione al normale AP WiFi fallisce 16 volte
+ - Connessione alla rete mesh quando la connessione al normale AP WiFi fallisce per 16 volte
 
 Aspetti tecnici:
 
@@ -391,7 +423,7 @@ Correzioni di bug:
 
 Correzioni di bug:
 
- - L'azione basata su eventi sulla potenza era errata di un fattore 10
+ - L'azione basata su eventi relativa alla potenza era errata di un fattore 10
 
 </details>
 
@@ -400,7 +432,7 @@ Correzioni di bug:
 
 Correzioni di bug:
 
- - Correzione di un bug di Modbus TCP
+ - Corretto un bug di Modbus TCP
 
 </details>
 

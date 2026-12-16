@@ -420,6 +420,43 @@ Aus demselben Grund steht nie etwas nur im Akkordeon, was man zum Arbeiten
 wirklich braucht: Voraussetzungen, Warnungen und die eigentliche Anleitung
 gehören in den sichtbaren Text.
 
+## Firmware Release Notes eintragen
+
+Die Seite [Firmware Release Notes](docs/news/firmware-release-notes.md) wird
+nicht nur gelesen: Das smart-me Cloud Portal zeigt die Notes auf der Seite für
+Firmware-Updates direkt neben der angebotenen Version an. Beim Bauen entsteht
+dafür je Sprache eine Datei `firmware-notes.json`. Damit das klappt, sieht jeder
+Eintrag gleich aus:
+
+```jsx
+### Pico
+
+<details id="pico-v0-0-60-r60" open>
+<summary>Pico v0.0.60-r60 · 15.01.2027</summary>
+
+Feature:
+
+- …
+
+Bugs:
+
+- …
+
+</details>
+```
+
+- **Neue Version zuoberst** unter ihrem Produkt (`### Pico`). Nur der neueste
+  Eintrag trägt `open`, beim vorherigen wird es entfernt.
+- **Die `id`** ist Produkt und Version in Kleinbuchstaben, Punkte als
+  Bindestrich: `pico-v0-0-60-r60`. Über sie verlinkt das Portal den Eintrag –
+  sie wird nie geändert, auch wenn der Text darunter korrigiert wird.
+- **Die Zusammenfassung** nennt Produkt, Version und Datum, getrennt mit `·`:
+  `Pico v0.0.60-r60 · 15.01.2027`. Das Portal liest Version und Datum daraus.
+- **Zwischentitel** (`Feature:`, `Bugs:`, `Technical:`) stehen allein auf
+  einer Zeile, die Punkte darunter als Liste.
+
+Ein Eintrag ohne `id` bricht den Build ab.
+
 ---
 
 ## Eine Seite einem Land zuordnen

@@ -1,0 +1,3 @@
+label: Version 8 (V16 und V17)
+fixed:
+  - In Sonderfällen stoppte "start wifi" nach einer Trennung vom AP

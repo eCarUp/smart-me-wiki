@@ -1,0 +1,4 @@
+changes:
+  - Mise en mémoire tampon des images (moins de lectures en flash)
+  - RSSI (qualité du signal) pour le WiFi et le mobile
+  - Écriture sur disque (flash) après l'écriture du fichier de paramètres ou des images / mises à jour du firmware

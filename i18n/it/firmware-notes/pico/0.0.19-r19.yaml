@@ -1,0 +1,2 @@
+changes:
+  - Corretto un bug nella macchina a stati di ricarica (attesa nello stato B1 finché è presente un PWM prima di attivare il relè)

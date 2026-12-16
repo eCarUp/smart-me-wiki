@@ -1,0 +1,3 @@
+new:
+  - Ladevorgang wird beim Deaktivieren des Kalibriermodus gestoppt (für die Validierung von Transaktionen in der Produktion)
+  - Routing-Tabelle für das WiFi-Modul vergrössert (bis zu 200 statt 20 Ladestationen pro Lastmanagement-Gruppe)

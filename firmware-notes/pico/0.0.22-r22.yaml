@@ -1,0 +1,10 @@
+id: pico-v0-0-22-r22
+product: pico
+component: controller
+versions:
+  - 0.0.22-r22
+codes:
+  - 22
+date: "2023-09-04"
+fixed:
+  - Fix problem with locker with very cold temperatures (below -20 degree C)

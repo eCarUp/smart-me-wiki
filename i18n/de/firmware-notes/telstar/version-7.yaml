@@ -1,0 +1,8 @@
+label: Version 7 (V14 und V15)
+fixed:
+  - Modbus TCP Timeout (inaktive Clients werden nach 5min getrennt)
+  - "Modbus TCP: maximale Anzahl Clients auf 4 begrenzt"
+  - Mesh-Verbindung deaktiviert, wenn Modbus TCP aktiviert ist
+  - Verbindung mit dem Mesh-Netzwerk, wenn die Verbindung zum normalen WiFi Access Point 16 Mal fehlschlägt
+technical:
+  - Interne Updates für ESP

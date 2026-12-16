@@ -1,0 +1,3 @@
+fixed:
+  - "EM-406: UART und Watchdog verbessert"
+  - Schnelle Korrektur für den WiFi-AP-Modus

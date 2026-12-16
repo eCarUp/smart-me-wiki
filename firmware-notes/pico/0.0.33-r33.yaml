@@ -1,0 +1,16 @@
+id: pico-v0-0-33-r33
+product: pico
+component: controller
+versions:
+  - 0.0.33-r33
+codes:
+  - 33
+date: "2025-01-06"
+new:
+  - "EM-281: Loadmanagement: Free the reserved current (6A) for paused stations"
+  - "EM-172: Loadmanagement: The current when to change from 3-phase to 1-phase charging is now adjustable in the cloud"
+  - "EM-172: Loadmanagement: Max. current (per station) for 1-phase charging"
+  - "EM-329: Loadmangement: Increase from 1-phase to 3-phase charging is now possible. The setting to enable / disable it is in the cloud"
+  - "Installation: WLAN in installation mode has now a Password (\"smart-me\"), for Picos >= 7005567 and (7003152 - 7005229)"
+fixed:
+  - Mobile connection stability increased

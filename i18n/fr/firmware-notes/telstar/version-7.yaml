@@ -1,0 +1,8 @@
+label: Version 7 (V14 et V15)
+fixed:
+  - Timeout Modbus TCP (les clients inactifs sont déconnectés après 5min)
+  - "Modbus TCP : nombre maximal de clients limité à 4"
+  - Désactivation de la connexion mesh lorsque Modbus TCP est activé
+  - Connexion au réseau mesh lorsque la connexion au point d'accès WiFi normal échoue 16 fois
+technical:
+  - Mises à jour internes pour l'ESP

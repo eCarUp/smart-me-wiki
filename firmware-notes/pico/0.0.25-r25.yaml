@@ -1,0 +1,17 @@
+id: pico-version-0-0-25-r25
+product: pico
+component: controller
+versions:
+  - 0.0.25-r25
+codes:
+  - 25
+date: "2024-01-10"
+new:
+  - SIM7070 Support
+fixed:
+  - Improved Mobile Connection
+  - Show "Failed" Screen when Authorize with RFID card was not successful
+  - "Loadmanagement: Calculated current unbalance index returning wrong value"
+  - "Loadmanagement: Load manager doesn't increase station current for specific condition"
+technical:
+  - upgrade aes soft algorithm

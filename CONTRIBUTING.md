@@ -420,42 +420,71 @@ Aus demselben Grund steht nie etwas nur im Akkordeon, was man zum Arbeiten
 wirklich braucht: Voraussetzungen, Warnungen und die eigentliche Anleitung
 gehören in den sichtbaren Text.
 
-## Firmware Release Notes eintragen
+## Firmware Release Notes
 
 Die Seite [Firmware Release Notes](docs/news/firmware-release-notes.md) wird
-nicht nur gelesen: Das smart-me Cloud Portal zeigt die Notes auf der Seite für
-Firmware-Updates direkt neben der angebotenen Version an. Beim Bauen entsteht
-dafür je Sprache eine Datei `firmware-notes.json`. Damit das klappt, sieht jeder
-Eintrag gleich aus:
+nicht im Markdown gepflegt. Jede Version ist eine eigene Datei unter
+`firmware-notes/`, **auf Englisch**:
 
-```jsx
-### Pico
-
-<details id="pico-v0-0-60-r60" open>
-<summary>Pico v0.0.60-r60 · 15.01.2027</summary>
-
-Feature:
-
-- …
-
-Bugs:
-
-- …
-
-</details>
+```yaml
+# firmware-notes/pico/0.0.60-r60.yaml
+id: pico-v0-0-60-r60
+product: pico
+component: controller
+versions:
+  - 0.0.60-r60
+codes:
+  - 60
+date: "2026-12-11"
+new:
+  - Firmware updates are much faster.
+fixed:
+  - Load management: only one station in a group got power.
+technical:
+  - Rust 1.95, Yocto Kirkstone 4.0.35.
 ```
 
-- **Neue Version zuoberst** unter ihrem Produkt (`### Pico`). Nur der neueste
-  Eintrag trägt `open`, beim vorherigen wird es entfernt.
-- **Die `id`** ist Produkt und Version in Kleinbuchstaben, Punkte als
-  Bindestrich: `pico-v0-0-60-r60`. Über sie verlinkt das Portal den Eintrag –
-  sie wird nie geändert, auch wenn der Text darunter korrigiert wird.
-- **Die Zusammenfassung** nennt Produkt, Version und Datum, getrennt mit `·`:
-  `Pico v0.0.60-r60 · 15.01.2027`. Das Portal liest Version und Datum daraus.
-- **Zwischentitel** (`Feature:`, `Bugs:`, `Technical:`) stehen allein auf
-  einer Zeile, die Punkte darunter als Liste.
+Daraus entstehen die Seite in allen vier Sprachen und je Sprache die Datei
+`firmware-notes.json`, die das smart-me Cloud Portal auf der Seite für
+Firmware-Updates anzeigt.
 
-Ein Eintrag ohne `id` bricht den Build ab.
+### Woher die Notes kommen
+
+Die Entwicklung schreibt die Notes beim Release ins Release-Manifest
+(eCarUp/firmware-releases, Schritt 5c). Die Release-Pipeline öffnet damit hier
+einen Pull Request mit der neuen Datei. Produkt und Support werden über
+`.github/CODEOWNERS` als Reviewer angefragt: Sie passen den Text im Pull
+Request an und führen ihn zusammen. Erst dann ist er online.
+
+### Eine Note korrigieren
+
+Immer in der englischen Datei unter `firmware-notes/` – auch wenn der Fehler
+in der deutschen, französischen oder italienischen Fassung auffällt. Nach dem
+Zusammenführen übersetzt der Übersetzungs-Workflow die geänderte Version neu.
+Die Dateien unter `i18n/<sprache>/firmware-notes/` sind generiert, wie alle
+Übersetzungen.
+
+Das Manifest im Firmware-Repository wird **nicht** nachgeführt: Es ist der
+Entwurf, die Datei hier ist die veröffentlichte Fassung.
+
+### Regeln
+
+- **`id`** ist Produkt und Version in Kleinbuchstaben, Punkte als Bindestrich:
+  `pico-v0-0-60-r60`. Sie ist der Anker auf der Seite und der Schlüssel für
+  das Portal – einmal veröffentlicht, wird sie nie geändert.
+- **`codes`** sind die Firmware-Codes, wie die Cloud sie kennt (Pico:
+  `x*100000 + y*1000 + z`, also `60` für 0.0.60). Darüber findet das Portal
+  die Notes zu einem angebotenen Update.
+- **`new`, `fixed`, `technical`**: kurze Sätze für Installateure und
+  Kunden, ohne Ticket- oder PR-Nummern. `changes` ist für Punkte ohne
+  Zwischentitel.
+- **`label`** und **`remark`** nur, wenn „Pico v0.0.60-r60" nicht passt
+  (Telstar zählt anders).
+- Die Reihenfolge auf der Seite ergibt sich aus der Version, `open` aus der
+  Reihenfolge – beides wird nicht eingetragen.
+
+Das vollständige Format steht in `firmware-notes/schema.json`. Eine ungültige
+Datei bricht den Build ab.
 
 ---
 

@@ -1,0 +1,3 @@
+label: Versione 8 (V16 e V17)
+fixed:
+  - Corretto in casi particolari l'arresto di "start wifi" dopo la disconnessione dall'AP

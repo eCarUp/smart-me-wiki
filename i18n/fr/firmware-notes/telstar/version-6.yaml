@@ -1,0 +1,4 @@
+label: Version 6 (V12 et V13)
+fixed:
+  - Dépassement de tas Modbus TCP (au démarrage de Modbus)
+  - Interblocage dans la résolution DNS avec un WiFi sans connexion Internet

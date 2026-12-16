@@ -1,0 +1,2 @@
+fixed:
+  - Corretto il problema delle stazioni che andavano offline dopo l'aggiornamento alla versione 0.0.58 (soprattutto stazioni Dunfell). Il collegamento seriale verso il modulo WiFi smetteva di inviare dati, per cui nessun dato raggiungeva il cloud.

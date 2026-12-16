@@ -1,0 +1,3 @@
+fixed:
+  - "Correction : la transaction d'une borne Pico au repos restait ouverte après une pause"
+  - Correction d'un faux déclenchement de la protection contre les surintensités à 130 %

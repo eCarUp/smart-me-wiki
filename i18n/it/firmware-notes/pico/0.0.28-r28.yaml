@@ -1,0 +1,6 @@
+new:
+  - Nuovo flusso e nuova animazione delle immagini di autorizzazione (RFID, CardId) (EM-264)
+  - Timeout PLC rimosso (modificato da 25s a 3s)
+fixed:
+  - Migliorato il rilevamento dello stato offline
+  - Miglioramenti WiFi

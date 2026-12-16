@@ -1,0 +1,4 @@
+changes:
+  - Buffer delle immagini (riduzione delle letture dalla memoria flash)
+  - RSSI (qualità del segnale) per WiFi e supporto mobile
+  - Scrittura su disco (flash) dopo il salvataggio del file delle impostazioni o delle immagini / degli aggiornamenti del firmware

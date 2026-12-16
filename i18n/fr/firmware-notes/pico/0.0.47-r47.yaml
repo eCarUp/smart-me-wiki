@@ -1,0 +1,3 @@
+changes:
+  - Possibilité de basculer entre 1 et 3 phases via Modbus ou API. (MLM n'est pas encore pris en charge)
+  - Améliorations internes

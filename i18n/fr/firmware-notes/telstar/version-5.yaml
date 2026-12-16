@@ -1,0 +1,3 @@
+label: Version 5 (V10 et V11)
+fixed:
+  - L'action déclenchée par un événement de puissance était erronée d'un facteur 10

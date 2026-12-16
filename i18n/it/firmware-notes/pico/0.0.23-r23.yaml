@@ -1,0 +1,4 @@
+new:
+  - Corrente dinamica in caso di perdita della connessione per il gruppo di gestione del carico
+fixed:
+  - Correzioni dell'EVSE Tool (tentativo di riavvio dopo un crash)

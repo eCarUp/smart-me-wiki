@@ -1,0 +1,5 @@
+changes:
+  - Visualizzazione di data/ora (ora di inizio della ricarica e durata) nella schermata di ricarica
+  - Visualizzazione della corrente utilizzata e consentita nella schermata della potenza
+  - Esecuzione del test RCD ogni 24h nello stato A
+  - Utilizzo di un baudrate più basso se l'aggiornamento WiFi non riesce

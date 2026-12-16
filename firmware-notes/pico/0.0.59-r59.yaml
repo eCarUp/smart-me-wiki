@@ -1,0 +1,10 @@
+id: pico-v0-0-59-r59
+product: pico
+component: controller
+versions:
+  - 0.0.59-r59
+codes:
+  - 59
+date: "2026-11-12"
+fixed:
+  - Fix stations going offline after the update to 0.0.58 (mostly Dunfell stations). The serial link to the WiFi module stopped sending, so no data reached the cloud.

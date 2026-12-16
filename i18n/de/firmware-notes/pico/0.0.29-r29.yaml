@@ -1,0 +1,5 @@
+new:
+  - "EM-245: Lastmanagement: Rücksetzung von 1-phasig auf 3-phasig, auch wenn Fahrzeuge in der Gruppe geladen werden."
+fixed:
+  - "EM-311: Temperaturgrenzwerte angepasst"
+  - "EM-307: Verbessertes Offline-Verhalten"

@@ -1,0 +1,2 @@
+fixed:
+  - "Behoben: Ladestationen gingen nach dem Update auf 0.0.58 offline (vor allem Dunfell-Stationen). Die serielle Verbindung zum WiFi-Modul sendete nicht mehr, daher kamen keine Daten in der Cloud an."

@@ -1,0 +1,9 @@
+new:
+  - Nuovo design del display per tutte le schermate di ricarica. La schermata finale mostra ora l'energia e la durata.
+fixed:
+  - "Gestione del carico: una stazione rimossa da un gruppo riottiene la sua corrente completa e il suo distacco del carico termina. La riduzione delle fasi nei gruppi funziona di nuovo."
+  - "Mesh: le stazioni senza gestione del carico non entrano più nel gruppo mesh di un'altra stazione."
+  - "Contattore: nessun falso \"Relais contact welding error\" al cambio delle fasi."
+  - "Car ID: nessuna perdita di memoria a ogni collegamento del veicolo. Un car ID non va più perso quando la stazione si riavvia mentre è offline."
+  - Corretto il blocco SLAC (osservato con una Skoda Enyaq).
+  - Carico della CPU ridotto.

@@ -1,0 +1,3 @@
+new:
+  - Arrêt de la recharge lors de la désactivation du mode de calibration (pour la validation des transactions en production)
+  - Agrandissement de la table de routage du module WiFi (prise en charge de jusqu'à 200 bornes par groupe de gestion de la charge au lieu de 20)

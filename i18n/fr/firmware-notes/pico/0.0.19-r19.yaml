@@ -1,0 +1,2 @@
+changes:
+  - Correction d'un bug dans la machine d'état de recharge (attente en état B1 jusqu'à la présence d'un signal PWM avant d'enclencher le relais)

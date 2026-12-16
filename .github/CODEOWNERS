@@ -7,7 +7,9 @@
 
 # Firmware Release Notes: Produkt und Support verantworten den Text, den
 # Kundinnen und Kunden lesen. Die Rohfassung kommt aus dem Release-Manifest der
-# Entwicklung.
+# Entwicklung. firmware-notes/ sind die Daten (ab dem Umbau auf eine Datei je
+# Version), die Seite selbst bleibt bis dahin die Quelle.
+/firmware-notes/ @PM-SmartMe @guybaehler-outremont
 /docs/news/firmware-release-notes.md @PM-SmartMe @guybaehler-outremont
 
 # Die JSON-Datei, die das smart-me Cloud Portal liest. Eine Änderung hier ist

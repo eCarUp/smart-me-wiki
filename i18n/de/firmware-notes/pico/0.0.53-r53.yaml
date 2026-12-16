@@ -1,0 +1,29 @@
+new:
+  - Bildschirm „Warten auf Strom“ anzeigen, wenn das Lastmanagement einer Ladestation keinen Strom zuweisen kann
+  - Warnung auf dem Bildschirm und in der Cloud anzeigen, wenn CP 0V beträgt
+  - Fehler auf dem Bildschirm anzeigen, wenn die Kommunikation zwischen Meter und SOM fehlgeschlagen ist
+  - Standardwert für den Mindeststrom auf 8A geändert und Car ID standardmässig deaktiviert
+  - "EM-348: Ablauf zur Einrichtung von RFID-Karten umgesetzt"
+  - "EM-319: Die Hitzewarnung nicht auf dem Display anzeigen, nur in der Cloud"
+  - 1-phasiges Laden
+fixed:
+  - "EM-380: Pico Mesh-Knoten treten der Lastmanagement-Gruppe nicht bei"
+  - "EM-396: Falsches Offline-Verhalten des Lastmanagements"
+  - "EM-379: Stromausgleich funktioniert nicht in einer Gruppe mit einphasiger Ladestation"
+  - SPI-Kommunikationsfehler zwischen Meter und SOM (sollte die Kommunikation zwischen Meter und SOM nach einem Neustart beheben)
+  - Fehler bei der DNS-Auflösung behoben (WiFi)
+  - Wartezeit bei PLC (Car ID) korrigiert
+  - Timing der Lade-Zustandsmaschine korrigiert
+  - Strom vor dem Entriegeln des Kabels oder einem Neustart auf 0A setzen
+  - Warten, bis das WiFi-Modul betriebsbereit ist, bevor etwas ausgeführt wird (z. B. das Relais einschalten). Dies soll Probleme während des ESP32-Updates vermeiden.
+  - Access-Point-Modus (Installation) startet manchmal nicht
+  - WiFi-Modul nach 5min Inaktivität des Controllers neu starten
+  - Abschneiden von 1-Byte-UDP-Paketen bei parallelen, über das Mesh weitergeleiteten Arm-Updates behoben
+  - Beim Start prüfen, ob die benötigten Firmware-Dateien vorhanden sind
+  - Verbesserungen beim Firmware-Update
+  - "EM-368: Lexus beendet das Laden nach 30min"
+  - "EM-367: Aktivierung mit RFID – Fahrzeug geht zuerst in den Fehlerzustand"
+  - "EM-366: Ladestation beendet das Laden, wenn das WiFi-Modul wegen Offline-Timeout neu startet"
+  - Panic durch Integer-Überlauf bei der Zeitberechnung in display\_module.rs behoben
+  - "EM-362: Verbindung zum Installations-AP nicht möglich"
+  - "WiFi: Ausführungskontext der Timer entkoppelt"

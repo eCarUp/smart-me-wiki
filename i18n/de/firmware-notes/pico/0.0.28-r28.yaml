@@ -1,0 +1,6 @@
+new:
+  - Neuer Ablauf mit Bildern und Animation bei der Autorisierung (RFID, CardId) (EM-264)
+  - PLC-Timeout reduziert (von 25 s auf 3 s geändert)
+fixed:
+  - Verbesserte Offline-Erkennung
+  - WiFi-Verbesserungen

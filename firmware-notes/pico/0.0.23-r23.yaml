@@ -1,0 +1,12 @@
+id: pico-v0-0-23-r23
+product: pico
+component: controller
+versions:
+  - 0.0.23-r23
+codes:
+  - 23
+date: "2023-12-07"
+new:
+  - Dynamic Current on Lost connection for Loadmanagement Group
+fixed:
+  - EVSE Tool fixes (try to restart it after a crash)

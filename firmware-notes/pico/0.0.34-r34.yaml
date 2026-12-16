@@ -1,0 +1,10 @@
+id: pico-v0-0-34-r34
+product: pico
+component: controller
+versions:
+  - 0.0.34-r34
+codes:
+  - 34
+date: "2025-01-16"
+fixed:
+  - "EM-336: Fix WLAN Installation Problem"

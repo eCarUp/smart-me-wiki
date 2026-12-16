@@ -1,0 +1,10 @@
+id: pico-v0-0-54-r54
+product: pico
+component: controller
+versions:
+  - 0.0.54-r54
+codes:
+  - 54
+date: "2026-04-13"
+fixed:
+  - Multiple improvements have been made to ensure better WLAN, mesh, and mobile connectivity.

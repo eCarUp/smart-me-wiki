@@ -1,0 +1,10 @@
+# Gruppen der Firmware Release Notes, in der Reihenfolge auf der Seite.
+# key: Ordner unter firmware-notes/ und Wert von <FirmwareNotes gruppe="…" />
+# name: Beschriftung („Pico v0.0.60-r60")
+# products: Produkt-IDs aus eCarUp/firmware-releases (products/*.yaml), die hierher gehören
+- key: pico
+  name: Pico
+  products: [pico]
+- key: telstar
+  name: Telstar 80A / Telstar CT
+  products: [telstar-80a, telstar-ct]

@@ -1,0 +1,4 @@
+new:
+  - Dynamischer Strom bei Verbindungsverlust für die Lastmanagement-Gruppe
+fixed:
+  - Fehlerbehebungen im EVSE Tool (Neustartversuch nach einem Absturz)

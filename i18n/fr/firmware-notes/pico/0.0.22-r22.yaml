@@ -1,0 +1,2 @@
+fixed:
+  - Correction d'un problème de verrouillage par très basses températures (en dessous de -20 degrés C)

@@ -1,0 +1,8 @@
+new:
+  - "EM-281 : gestion de la charge : libération du courant réservé (6A) pour les bornes en pause"
+  - "EM-172 : gestion de la charge : le courant à partir duquel la recharge passe de triphasée à monophasée est désormais réglable dans le cloud"
+  - "EM-172 : gestion de la charge : courant max. (par borne) pour la recharge monophasée"
+  - "EM-329 : gestion de la charge : le passage de la recharge monophasée à triphasée est désormais possible. Le paramètre pour l'activer / le désactiver se trouve dans le cloud"
+  - "Installation : le WLAN en mode installation dispose désormais d'un mot de passe (« smart-me »), pour les Pico >= 7005567 et (7003152 - 7005229)"
+fixed:
+  - Stabilité de la connexion mobile améliorée

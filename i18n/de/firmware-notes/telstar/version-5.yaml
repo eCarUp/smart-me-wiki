@@ -1,0 +1,3 @@
+label: Version 5 (V10 und V11)
+fixed:
+  - Der Wert der Ereignisaktion für die Leistung war um den Faktor 10 falsch

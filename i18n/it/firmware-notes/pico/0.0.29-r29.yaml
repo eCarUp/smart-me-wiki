@@ -1,0 +1,5 @@
+new:
+  - "EM-245: Gestione del carico: ritorno dalla ricarica monofase a quella trifase, anche se nel gruppo ci sono veicoli in ricarica."
+fixed:
+  - "EM-311: Adeguamento dei limiti di temperatura"
+  - "EM-307: Migliorato il comportamento offline"

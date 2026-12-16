@@ -9,6 +9,9 @@
  *   npm run translate -- --ui      # nur Navigation/Kategorien/Fusszeile
  *   npm run translate -- --concurrency 6
  *
+ * Dazu die Firmware Release Notes unter firmware-notes/: deren Quelle ist
+ * Englisch, übersetzt wird nach de/fr/it (`--locale de` betrifft nur sie).
+ *
  * Übersetzt wird **nicht** über einen API-Key, sondern über die Claude-Code-CLI
  * im Headless-Modus (`claude -p`). Lokal genügt damit die normale Anmeldung:
  *
@@ -28,6 +31,17 @@ import {dirname, join, sep} from 'node:path';
 import {pathToFileURL} from 'node:url';
 import {fixAnchors} from './fixAnchors';
 import {localizeImages} from './localizeImages';
+import {
+  GRUPPEN_DATEI,
+  NOTES_DIR,
+  type Texte,
+  leseQuelle,
+  leseTexte,
+  passtZu,
+  schreibeTexte,
+  texteVon as notesTexteVon,
+  uebersetzungsPfad,
+} from '../plugins/firmware-notes/daten';
 
 export const DOCS_ROOT = 'docs';
 export const STATE_FILE = '.translation-state.json';
@@ -100,9 +114,15 @@ export type LocaleState = {
   origin: Origin;
 };
 
+/** Sprachen der Firmware Release Notes: Quelle ist Englisch, siehe plugins/firmware-notes. */
+export const NOTES_LOCALES = ['de', 'fr', 'it'] as const;
+export type NotesLocale = (typeof NOTES_LOCALES)[number];
+
 export type TranslationState = {
   /** Pfad der deutschen Datei (POSIX) -> Stand je Sprache. */
   docs: Record<string, Partial<Record<Locale, LocaleState>>>;
+  /** Pfad der englischen Notes-Datei (POSIX) -> Stand je Sprache. */
+  notes?: Record<string, Partial<Record<NotesLocale, LocaleState>>>;
 };
 
 export function hashOf(content: string): string {
@@ -127,6 +147,7 @@ export async function loadState(): Promise<TranslationState> {
   try {
     const parsed = JSON.parse(await readFile(STATE_FILE, 'utf8')) as {
       docs?: Record<string, Partial<Record<Locale, string | LocaleState>>>;
+      notes?: TranslationState['notes'];
     };
     const docs: TranslationState['docs'] = {};
     for (const [file, locales] of Object.entries(parsed.docs ?? {})) {
@@ -137,7 +158,7 @@ export async function loadState(): Promise<TranslationState> {
           typeof value === 'string' ? {hash: value, origin: 'translated'} : value;
       }
     }
-    return {docs};
+    return {docs, notes: parsed.notes ?? {}};
   } catch {
     console.warn(`${STATE_FILE} ist unlesbar – es wird alles neu übersetzt.`);
     return {docs: {}};
@@ -145,8 +166,9 @@ export async function loadState(): Promise<TranslationState> {
 }
 
 export async function saveState(state: TranslationState): Promise<void> {
-  const sorted: TranslationState = {docs: {}};
+  const sorted: TranslationState = {docs: {}, notes: {}};
   for (const key of Object.keys(state.docs).sort()) sorted.docs[key] = state.docs[key];
+  for (const key of Object.keys(state.notes ?? {}).sort()) sorted.notes![key] = state.notes![key];
   await writeFile(STATE_FILE, `${JSON.stringify(sorted, null, 2)}\n`, 'utf8');
 }
 
@@ -563,11 +585,98 @@ export async function adoptExisting(
 }
 
 // ---------------------------------------------------------------------------
+// Firmware Release Notes (firmware-notes/, Quelle Englisch)
+// ---------------------------------------------------------------------------
+
+const NOTES_LANGUAGE_NAMES: Record<NotesLocale, string> = {
+  de: 'Deutsche (Schweiz, ss statt ß)',
+  fr: LANGUAGE_NAMES.fr,
+  it: LANGUAGE_NAMES.it,
+};
+
+export type NotesJob = {
+  /** firmware-notes/... (POSIX) */
+  source: string;
+  locale: NotesLocale;
+  target: string;
+  sourceHash: string;
+  reason: Job['reason'];
+};
+
+export async function planNotesJobs(opts: {
+  locales: readonly NotesLocale[];
+  all: boolean;
+  state: TranslationState;
+}): Promise<NotesJob[]> {
+  const sources = (await walk(NOTES_DIR, '.yaml'))
+    .map(toPosix)
+    .filter((f) => f !== GRUPPEN_DATEI)
+    .sort();
+  const jobs: NotesJob[] = [];
+  for (const source of sources) {
+    const sourceHash = hashOf(await readFile(source, 'utf8'));
+    for (const locale of opts.locales) {
+      const target = uebersetzungsPfad(locale, source);
+      const known = opts.state.notes?.[source]?.[locale]?.hash;
+      if (opts.all) jobs.push({source, locale, target, sourceHash, reason: 'erzwungen'});
+      else if (!existsSync(target)) jobs.push({source, locale, target, sourceHash, reason: 'neu'});
+      else if (known !== sourceHash) {
+        jobs.push({source, locale, target, sourceHash, reason: known ? 'geändert' : 'neu'});
+      }
+    }
+  }
+  return jobs;
+}
+
+export function buildNotesPrompt(locale: NotesLocale, glossary: string, texte: Texte): string {
+  return [
+    `Du übersetzt die Release Notes einer smart-me Firmware aus dem Englischen ins ${NOTES_LANGUAGE_NAMES[locale]}.`,
+    'Leser sind Elektroinstallateure, Liegenschaftsverwaltungen und technisch versierte Endkunden.',
+    '',
+    '## Regeln',
+    '',
+    '1. Gib **ausschliesslich** das übersetzte JSON aus, ohne Einleitung und ohne Code-Block.',
+    '2. Gleiche Schlüssel, gleiche Listen, in jeder Liste gleich viele Einträge in gleicher',
+    '   Reihenfolge. Ein Eintrag wird nie geteilt, zusammengelegt oder weggelassen.',
+    '3. Unverändert bleiben: Versionsnummern, Zahlen, Einheiten, Produktnamen,',
+    '   Abkürzungen und Protokolle (LTE, WiFi, OCPP, RFID, Modbus, SLAC, ESP32 …).',
+    '4. Kurze, sachliche Sätze. Nichts hinzufügen, nichts „verbessern".',
+    '',
+    '## Glossar (verbindlich)',
+    '',
+    glossary,
+    '',
+    '## Zu übersetzen',
+    '',
+    JSON.stringify(texte, null, 2),
+  ].join('\n');
+}
+
+export async function translateNote(job: NotesJob, glossary: string): Promise<void> {
+  const quelle = leseQuelle(job.source, job.source.split('/')[1], await readFile(job.source, 'utf8'));
+  const texte = notesTexteVon(quelle);
+  const antwort = unwrapFence(await runClaude(buildNotesPrompt(job.locale, glossary, texte)));
+  let uebersetzt: Texte;
+  try {
+    uebersetzt = leseTexte(job.target, antwort);
+  } catch (err) {
+    throw new Error(`Antwort ist kein gültiges JSON/YAML: ${(err as Error).message}`);
+  }
+  if (!passtZu(texte, uebersetzt)) {
+    throw new Error('Die Übersetzung hat andere Felder oder eine andere Anzahl Punkte – verworfen.');
+  }
+  await mkdir(dirname(job.target), {recursive: true});
+  await writeFile(job.target, schreibeTexte(uebersetzt), 'utf8');
+}
+
+// ---------------------------------------------------------------------------
 // Kommandozeile
 // ---------------------------------------------------------------------------
 
 type Options = {
   locales: Locale[];
+  /** Sprachen der Firmware Release Notes; `--locale de` betrifft nur diese. */
+  notesLocales: NotesLocale[];
   all: boolean;
   list: boolean;
   adopt: boolean;
@@ -579,6 +688,7 @@ type Options = {
 export function parseArgs(argv: string[]): Options {
   const options: Options = {
     locales: [...TARGET_LOCALES],
+    notesLocales: [...NOTES_LOCALES],
     all: false,
     list: false,
     adopt: false,
@@ -594,12 +704,14 @@ export function parseArgs(argv: string[]): Options {
     else if (arg === '--ui') options.ui = true;
     else if (arg === '--locale') {
       const value = argv[++i];
-      const locales = value
-        .split(',')
-        .map((l) => l.trim())
-        .filter((l): l is Locale => (TARGET_LOCALES as readonly string[]).includes(l));
-      if (locales.length === 0) throw new Error(`Unbekannte Sprache: ${value}`);
-      options.locales = locales;
+      const genannt = value.split(',').map((l) => l.trim());
+      options.locales = genannt.filter((l): l is Locale => (TARGET_LOCALES as readonly string[]).includes(l));
+      options.notesLocales = genannt.filter((l): l is NotesLocale =>
+        (NOTES_LOCALES as readonly string[]).includes(l),
+      );
+      if (options.locales.length + options.notesLocales.length === 0) {
+        throw new Error(`Unbekannte Sprache: ${value}`);
+      }
     } else if (arg === '--limit') options.limit = Number(argv[++i]);
     else if (arg === '--concurrency') {
       const value = Number(argv[++i]);
@@ -640,6 +752,9 @@ ${(err as Error).message}`);
     0,
     options.limit,
   );
+  const notesJobs = (
+    await planNotesJobs({locales: options.notesLocales, all: options.all, state})
+  ).slice(0, options.limit);
 
   // Sprachvarianten von Bildern einsetzen, bevor ueber die Jobliste entschieden
   // wird. Ein neu abgelegtes 03_EN.png aendert keine Seite unter docs/ und
@@ -650,7 +765,7 @@ ${(err as Error).message}`);
     console.log(`${images.replacements.length} sprachspezifische Bilder eingesetzt.`);
   }
 
-  if (jobs.length === 0) {
+  if (jobs.length === 0 && notesJobs.length === 0) {
     console.log('Alle Übersetzungen sind aktuell.');
     return 0;
   }
@@ -660,8 +775,10 @@ ${(err as Error).message}`);
     .join(', ');
   console.log(`${jobs.length} Seiten zu übersetzen (${byLocale}).`);
 
+  if (notesJobs.length > 0) console.log(`${notesJobs.length} Firmware Release Notes zu übersetzen.`);
+
   if (options.list) {
-    for (const job of jobs) console.log(`  [${job.locale}] ${job.source} (${job.reason})`);
+    for (const job of [...jobs, ...notesJobs]) console.log(`  [${job.locale}] ${job.source} (${job.reason})`);
     return 0;
   }
 
@@ -703,6 +820,35 @@ ${(err as Error).message}`);
 
   await Promise.all(
     Array.from({length: Math.min(options.concurrency, jobs.length)}, worker),
+  );
+
+  // Danach die Firmware Release Notes, mit demselben Ablauf.
+  let notesCursor = 0;
+  const notesWorker = async () => {
+    while (notesCursor < notesJobs.length && !aborted) {
+      const job = notesJobs[notesCursor++];
+      const position = `${notesCursor}/${notesJobs.length}`;
+      try {
+        await translateNote(job, glossary);
+        state.notes ??= {};
+        state.notes[job.source] ??= {};
+        state.notes[job.source][job.locale] = {hash: job.sourceHash, origin: 'translated'};
+        await saveState(state);
+        done += 1;
+        console.log(`  ${position} [${job.locale}] ${job.source} … ok`);
+      } catch (err) {
+        if (err instanceof ClaudeUnavailableError) {
+          aborted = true;
+          console.error(`\n${err.message}`);
+          return;
+        }
+        failed += 1;
+        console.log(`  ${position} [${job.locale}] ${job.source} … FEHLER: ${(err as Error).message.split('\n')[0]}`);
+      }
+    }
+  };
+  await Promise.all(
+    Array.from({length: Math.min(options.concurrency, notesJobs.length)}, notesWorker),
   );
 
   if (aborted) return 2;

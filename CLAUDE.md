@@ -7,6 +7,9 @@ Dieses Repository ist das Support-Wiki der smart-me AG (Docusaurus, viersprachig
 **Deutsch ist die Master-Sprache. Inhalte werden ausschliesslich unter `docs/`
 gepflegt.**
 
+Einzige Ausnahme sind die Firmware Release Notes: Sie liegen auf Englisch
+unter `firmware-notes/` (siehe [Firmware Release Notes](#firmware-release-notes)).
+
 Die Ordner unter `i18n/` sind generiert. Sie werden **nie** von Hand bearbeitet —
 weder von Menschen noch von dir. Jede manuelle Änderung dort geht beim nächsten
 Übersetzungslauf verloren.
@@ -172,17 +175,30 @@ andere Seite auf sie verlinkt.
 
 ## Firmware Release Notes
 
-`docs/news/firmware-release-notes.md` ist zugleich eine Datenquelle:
-`plugins/firmware-notes/` schreibt beim Bauen je Sprache
-`firmware-notes.json` (`/firmware-notes.json`, `/en/firmware-notes.json`, …),
-und das smart-me Cloud Portal liest diese Datei für die Seite Firmware-Updates.
+Die Seite `docs/news/firmware-release-notes.md` enthält nur Überschriften und
+`<FirmwareNotes gruppe="…" />`. Die Einträge sind Daten:
 
-- Ein Eintrag ist ein `<details id="…">` unter der `###`-Überschrift seines
-  Produkts; die `<summary>` nennt Version und Datum (`Pico v0.0.60-r60 · 15.01.2027`).
-  Das Format steht in `CONTRIBUTING.md` unter „Firmware Release Notes eintragen".
-- Die `id` ist der Schlüssel des Portals. Bestehende IDs nie ändern.
-- Ein Eintrag ohne `id` oder eine Seite ohne Einträge bricht den Build ab.
-- Felder der JSON-Datei nicht umbenennen, ohne das Portal mitzuziehen.
+| Pfad | Inhalt |
+| --- | --- |
+| `firmware-notes/products.yaml` | Gruppen (Pico, Telstar) und welche Produkt-IDs dazugehören |
+| `firmware-notes/<gruppe>/<version>.yaml` | eine Version, **Englisch** (Quelle) |
+| `firmware-notes/schema.json` | Format einer Version |
+| `i18n/<de\|fr\|it>/firmware-notes/…` | nur die Texte, generiert von `npm run translate` |
+| `plugins/firmware-notes/` | liest, prüft, setzt zusammen; schreibt `firmware-notes.json` |
+| `src/components/FirmwareNotes/` | zeichnet eine Gruppe als aufklappbare Blöcke |
+
+- **Hier ist Englisch die Quelle, nicht Deutsch.** Die Notes entstehen in der
+  Entwicklung (Release-Manifest in eCarUp/firmware-releases) und kommen per
+  Pull Request. `scripts/translate.ts` übersetzt sie nach de/fr/it und führt
+  sie in `.translation-state.json` unter `notes`. `--locale de` betrifft nur sie.
+- Korrekturen nur in der englischen Datei, nie unter `i18n/`.
+- Passt eine Übersetzung nicht mehr zur Quelle (andere Anzahl Punkte), zeigt
+  die Seite bis zum nächsten Übersetzungslauf den englischen Text.
+- Die `id` ist Anker und Schlüssel des smart-me Cloud Portals, das
+  `firmware-notes.json` liest. Bestehende IDs nie ändern, Felder der JSON-Datei
+  nicht umbenennen, ohne das Portal mitzuziehen.
+- `scripts/migration/firmwareNotes.ts` hat die alte Markdown-Seite einmalig
+  überführt und wird nicht mehr gebraucht.
 
 ## Länderzuordnung
 

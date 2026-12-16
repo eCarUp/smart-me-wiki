@@ -1,0 +1,3 @@
+label: Version 4 (V8 et V9)
+fixed:
+  - Correction d'un bug Modbus TCP

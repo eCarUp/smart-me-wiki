@@ -1,0 +1,11 @@
+id: pico-version-0-0-15-r15
+product: pico
+component: controller
+versions:
+  - 0.0.15-r15
+codes:
+  - 15
+date: "2022-12-12"
+changes:
+  - Enhance Pico load shedding for single stations
+  - Internal optimizations

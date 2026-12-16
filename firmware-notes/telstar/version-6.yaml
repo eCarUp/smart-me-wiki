@@ -1,0 +1,8 @@
+id: telstar-version-6-v12-and-v13
+versions:
+  - "6"
+date: "2022-02-19"
+label: Version 6 (V12 and V13)
+fixed:
+  - Modbus TCP heap overflow (on start modbus)
+  - Deadlock in DNS resolution with wifi without internet connection

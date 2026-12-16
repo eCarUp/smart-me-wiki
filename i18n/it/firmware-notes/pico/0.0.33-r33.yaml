@@ -1,0 +1,8 @@
+new:
+  - "EM-281: Gestione del carico: liberazione della corrente riservata (6A) per le stazioni in pausa"
+  - "EM-172: Gestione del carico: la corrente alla quale si passa dalla ricarica trifase a quella monofase è ora regolabile nel cloud"
+  - "EM-172: Gestione del carico: corrente massima (per stazione) per la ricarica monofase"
+  - "EM-329: Gestione del carico: è ora possibile il passaggio dalla ricarica monofase a quella trifase. L'impostazione per attivarlo / disattivarlo si trova nel cloud"
+  - "Installazione: la WLAN in modalità di installazione ha ora una password (\"smart-me\"), per i Pico >= 7005567 e (7003152 - 7005229)"
+fixed:
+  - Maggiore stabilità della connessione mobile

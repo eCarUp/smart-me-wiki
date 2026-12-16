@@ -1,0 +1,2 @@
+fixed:
+  - Corretto un problema del blocco con temperature molto basse (sotto -20 gradi C)

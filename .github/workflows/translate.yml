@@ -1,6 +1,7 @@
 name: Übersetzungen aktualisieren
 
-# Übersetzt geänderte deutsche Seiten nach en/fr/it und öffnet einen Pull
+# Übersetzt geänderte deutsche Seiten nach en/fr/it und die englischen
+# Firmware Release Notes (firmware-notes/) nach de/fr/it, und öffnet einen Pull
 # Request. Es wird nie direkt auf main gepusht – die Übersetzungen sollen vor
 # dem Veröffentlichen gesehen werden.
 #
@@ -17,6 +18,7 @@ on:
     branches: [main]
     paths:
       - 'docs/**'
+      - 'firmware-notes/**'
       - 'glossary.md'
       - 'static/img/**'
   workflow_dispatch:

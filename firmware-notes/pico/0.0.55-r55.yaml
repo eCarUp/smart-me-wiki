@@ -1,0 +1,11 @@
+id: pico-v0-0-55-r55
+product: pico
+component: controller
+versions:
+  - 0.0.55-r55
+codes:
+  - 55
+date: "2026-05-01"
+fixed:
+  - "EM-406: Improve uart and watchdog"
+  - Quick Fix WiFi AP mode

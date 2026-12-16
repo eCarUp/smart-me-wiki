@@ -1,0 +1,37 @@
+id: pico-v0-0-53-r53
+product: pico
+component: controller
+versions:
+  - 0.0.53-r53
+codes:
+  - 53
+date: "2026-03-12"
+new:
+  - Show "waiting for current" screen when the loadmanagement can not assign current to a station
+  - Show Warning on Screen and cloud when CP is 0V
+  - Show Error on screen when the Meter-SOM communication has failed
+  - Change default min. current to 8A and disable car id per default
+  - "EM-348: RFID Card Installation Process Implementation"
+  - "EM-319: Don't show the heat warning on the display. Only show it on the cloud"
+  - 1 Phase Charging
+fixed:
+  - "EM-380: pico mesh nodes not joining the lm group"
+  - "EM-396: Wrong Loadmanagement offline behavior"
+  - "EM-379: Current balance not working on a group with single phase station"
+  - Meter-SOM SPI communication error (Should fix Meter-SOM communication after reboot)
+  - Fix Bug in DNS resolution (WiFi)
+  - Fix PLC (car id) waiting time
+  - Fix charging statemachine timing
+  - Set current to 0A before doing an unlock cable or reboot
+  - Wait until the wifi Module is up and running before doing something (e.g. turn on the relais). This should avoid problems during the ESP32 Update.
+  - Access Point Mode (installation) sometimes does not start
+  - Reboot the wifi module after 5min of controller inactivity
+  - Fix 1-byte UDP packet truncation in mesh-forwarded parallel Arm updates
+  - Validate if required firmware files exist at startup
+  - firmware update improvements
+  - "EM-368: Lexus stops charging after 30min"
+  - "EM-367: Activate with RFID - Car goes into error state first"
+  - "EM-366: Station stops charging when the wifi module restart due offline timeout"
+  - Fix integer overflow panic in display\_module.rs time calculation
+  - "EM-362: Unable to connect to Installation AP"
+  - "WiFi: decoupling Timer execution context"

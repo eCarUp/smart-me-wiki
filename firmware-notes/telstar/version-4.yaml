@@ -1,0 +1,7 @@
+id: telstar-version-4-v8-and-v9
+versions:
+  - "4"
+date: "2021-02-11"
+label: Version 4 (V8 and V9)
+fixed:
+  - Fix Modbus TCP Bug

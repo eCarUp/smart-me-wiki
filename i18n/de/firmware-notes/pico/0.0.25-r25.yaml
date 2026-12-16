@@ -1,0 +1,9 @@
+new:
+  - Unterstützung für SIM7070
+fixed:
+  - Mobilfunkverbindung verbessert
+  - Anzeige „Failed“, wenn die Autorisierung mit RFID-Karte nicht erfolgreich war
+  - "Lastmanagement: Der berechnete Index der Stromschieflast lieferte einen falschen Wert"
+  - "Lastmanagement: Der Lastmanager erhöhte den Strom der Ladestation unter einer bestimmten Bedingung nicht"
+technical:
+  - AES-Software-Algorithmus aktualisiert

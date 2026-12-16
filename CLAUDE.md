@@ -170,6 +170,20 @@ andere Seite auf sie verlinkt.
   `src/clientModules/openAnchorDetails.ts` klappt eine verlinkte Antwort beim
   Aufruf auf; `scripts/fixAnchors.ts` kennt diese IDs und lässt sie in Ruhe.
 
+## Firmware Release Notes
+
+`docs/news/firmware-release-notes.md` ist zugleich eine Datenquelle:
+`plugins/firmware-notes/` schreibt beim Bauen je Sprache
+`firmware-notes.json` (`/firmware-notes.json`, `/en/firmware-notes.json`, …),
+und das smart-me Cloud Portal liest diese Datei für die Seite Firmware-Updates.
+
+- Ein Eintrag ist ein `<details id="…">` unter der `###`-Überschrift seines
+  Produkts; die `<summary>` nennt Version und Datum (`Pico v0.0.60-r60 · 15.01.2027`).
+  Das Format steht in `CONTRIBUTING.md` unter „Firmware Release Notes eintragen".
+- Die `id` ist der Schlüssel des Portals. Bestehende IDs nie ändern.
+- Ein Eintrag ohne `id` oder eine Seite ohne Einträge bricht den Build ab.
+- Felder der JSON-Datei nicht umbenennen, ohne das Portal mitzuziehen.
+
 ## Länderzuordnung
 
 Inhalte, die nur in einem Land gelten, werden am Eintrag in `sidebars.ts`

@@ -27,6 +27,7 @@ import {existsSync} from 'node:fs';
 import {join, sep} from 'node:path';
 import {pathToFileURL} from 'node:url';
 import matter from 'gray-matter';
+import {idsDerGruppe} from '../plugins/firmware-notes/daten';
 import GithubSlugger from 'github-slugger';
 import {DOCS_ROOT, TARGET_LOCALES, docsRootFor, loadState, type Locale} from './translate';
 
@@ -63,7 +64,13 @@ export function headingSlugs(content: string): string[] {
  * Lauf ihn für eine verwaiste Marke und schnitte ihn vom Link ab.
  */
 export function explicitIds(content: string): string[] {
-  return [...matter(content).content.matchAll(/\sid="([^"]+)"/g)].map((m) => m[1]);
+  const rumpf = matter(content).content;
+  return [
+    ...[...rumpf.matchAll(/\sid="([^"]+)"/g)].map((m) => m[1]),
+    // Die Einträge der Firmware Release Notes stehen nicht im Markdown, ihre IDs
+    // kommen aus firmware-notes/ (plugins/firmware-notes).
+    ...[...rumpf.matchAll(/<FirmwareNotes\s+gruppe="([^"]+)"/g)].flatMap((m) => idsDerGruppe(process.cwd(), m[1])),
+  ];
 }
 
 async function walk(dir: string): Promise<string[]> {

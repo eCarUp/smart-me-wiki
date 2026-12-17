@@ -23,19 +23,18 @@
  * welchem Quellstand die jeweilige Sprachfassung entstanden ist. Weicht der
  * heutige Hash ab, wird neu übersetzt.
  */
-import {createHash} from 'node:crypto';
 import {spawn} from 'node:child_process';
-import {mkdir, readFile, readdir, writeFile} from 'node:fs/promises';
+import {mkdir, readFile, readdir, rm, writeFile} from 'node:fs/promises';
 import {existsSync} from 'node:fs';
 import {dirname, join, sep} from 'node:path';
 import {pathToFileURL} from 'node:url';
 import {fixAnchors} from './fixAnchors';
 import {localizeImages} from './localizeImages';
 import {
-  GRUPPEN_DATEI,
-  NOTES_DIR,
+  type Quelle,
   type Texte,
-  leseQuelle,
+  hashOf,
+  leseQuellen,
   leseTexte,
   passtZu,
   schreibeTexte,
@@ -125,9 +124,8 @@ export type TranslationState = {
   notes?: Record<string, Partial<Record<NotesLocale, LocaleState>>>;
 };
 
-export function hashOf(content: string): string {
-  return createHash('sha256').update(content, 'utf8').digest('hex').slice(0, 16);
-}
+/** Eine Umsetzung für Seiten und Notes, sonst wichen die Hashes im Stand auseinander. */
+export {hashOf};
 
 async function walk(dir: string, suffix: string): Promise<string[]> {
   if (!existsSync(dir)) return [];
@@ -599,36 +597,53 @@ export type NotesJob = {
   source: string;
   locale: NotesLocale;
   target: string;
-  sourceHash: string;
+  quelle: Quelle;
   reason: Job['reason'];
 };
 
-export async function planNotesJobs(opts: {
+/**
+ * Ermittelt die fälligen Notes. Liest dabei alle Quelldateien und prüft sie –
+ * eine ungültige Datei bricht ab, bevor etwas übersetzt wird.
+ */
+export function planNotesJobs(opts: {
   locales: readonly NotesLocale[];
   all: boolean;
   state: TranslationState;
-}): Promise<NotesJob[]> {
-  const sources = (await walk(NOTES_DIR, '.yaml'))
-    .map(toPosix)
-    .filter((f) => f !== GRUPPEN_DATEI)
-    .sort();
+}): NotesJob[] {
   const jobs: NotesJob[] = [];
-  for (const source of sources) {
-    const sourceHash = hashOf(await readFile(source, 'utf8'));
+  for (const quelle of leseQuellen(process.cwd()).quellen) {
     for (const locale of opts.locales) {
-      const target = uebersetzungsPfad(locale, source);
-      const known = opts.state.notes?.[source]?.[locale]?.hash;
-      if (opts.all) jobs.push({source, locale, target, sourceHash, reason: 'erzwungen'});
-      else if (!existsSync(target)) jobs.push({source, locale, target, sourceHash, reason: 'neu'});
-      else if (known !== sourceHash) {
-        jobs.push({source, locale, target, sourceHash, reason: known ? 'geändert' : 'neu'});
-      }
+      const target = uebersetzungsPfad(locale, quelle.datei);
+      const known = opts.state.notes?.[quelle.datei]?.[locale]?.hash;
+      const reason: Job['reason'] | null = opts.all
+        ? 'erzwungen'
+        : !existsSync(target)
+          ? 'neu'
+          : known !== quelle.hash
+            ? known
+              ? 'geändert'
+              : 'neu'
+            : null;
+      if (reason) jobs.push({source: quelle.datei, locale, target, quelle, reason});
     }
   }
   return jobs;
 }
 
-export function buildNotesPrompt(locale: NotesLocale, glossary: string, texte: Texte): string {
+/** Entfernt Übersetzungen und Stand von Notes, deren Quelle es nicht mehr gibt. */
+export async function pruneNotes(state: TranslationState): Promise<number> {
+  const vorhanden = new Set(leseQuellen(process.cwd()).quellen.map((q) => q.datei));
+  let entfernt = 0;
+  for (const datei of Object.keys(state.notes ?? {})) {
+    if (vorhanden.has(datei)) continue;
+    delete state.notes![datei];
+    for (const locale of NOTES_LOCALES) await rm(uebersetzungsPfad(locale, datei), {force: true});
+    entfernt += 1;
+  }
+  return entfernt;
+}
+
+export function buildNotesPrompt(locale: NotesLocale, glossary: string, texte: Texte, vorherigerFehler?: string): string {
   return [
     `Du übersetzt die Release Notes einer smart-me Firmware aus dem Englischen ins ${NOTES_LANGUAGE_NAMES[locale]}.`,
     'Leser sind Elektroinstallateure, Liegenschaftsverwaltungen und technisch versierte Endkunden.',
@@ -641,32 +656,63 @@ export function buildNotesPrompt(locale: NotesLocale, glossary: string, texte: T
     '3. Unverändert bleiben: Versionsnummern, Zahlen, Einheiten, Produktnamen,',
     '   Abkürzungen und Protokolle (LTE, WiFi, OCPP, RFID, Modbus, SLAC, ESP32 …).',
     '4. Kurze, sachliche Sätze. Nichts hinzufügen, nichts „verbessern".',
+    '5. Reiner Text, kein Markdown. Kein vorangestelltes „Behoben:", „Neu:" o.ä. –',
+    '   die Seite setzt die Zwischentitel (new, fixed, technical) selbst darüber.',
     '',
     '## Glossar (verbindlich)',
     '',
     glossary,
     '',
+    ...(vorherigerFehler
+      ? ['## Der letzte Versuch wurde verworfen', '', vorherigerFehler, 'Halte dich diesmal genau an Regel 2.', '']
+      : []),
     '## Zu übersetzen',
     '',
     JSON.stringify(texte, null, 2),
   ].join('\n');
 }
 
+/**
+ * Übersetzt eine Version. Passt die Antwort nicht (andere Felder oder Anzahl
+ * Punkte), gibt es einen zweiten Versuch mit dem Fehler im Prompt – sonst
+ * bliebe dieselbe Note bei jedem Lauf hängen.
+ */
 export async function translateNote(job: NotesJob, glossary: string): Promise<void> {
-  const quelle = leseQuelle(job.source, job.source.split('/')[1], await readFile(job.source, 'utf8'));
-  const texte = notesTexteVon(quelle);
-  const antwort = unwrapFence(await runClaude(buildNotesPrompt(job.locale, glossary, texte)));
-  let uebersetzt: Texte;
-  try {
-    uebersetzt = leseTexte(job.target, antwort);
-  } catch (err) {
-    throw new Error(`Antwort ist kein gültiges JSON/YAML: ${(err as Error).message}`);
+  const texte = notesTexteVon(job.quelle);
+  let fehler: string | undefined;
+  for (let versuch = 1; versuch <= 2; versuch += 1) {
+    const antwort = unwrapFence(await runClaude(buildNotesPrompt(job.locale, glossary, texte, fehler)));
+    let uebersetzt: Texte | undefined;
+    try {
+      uebersetzt = leseTexte(antwort);
+    } catch {
+      fehler = 'Die Antwort war kein gültiges JSON.';
+      continue;
+    }
+    if (!passtZu(texte, uebersetzt)) {
+      fehler = 'Die Antwort hatte andere Felder oder eine andere Anzahl Punkte als die Vorlage.';
+      continue;
+    }
+    await mkdir(dirname(job.target), {recursive: true});
+    await writeFile(job.target, schreibeTexte(uebersetzt), 'utf8');
+    return;
   }
-  if (!passtZu(texte, uebersetzt)) {
-    throw new Error('Die Übersetzung hat andere Felder oder eine andere Anzahl Punkte – verworfen.');
+  throw new Error(`${fehler} Zwei Versuche verworfen.`);
+}
+
+/** Verbucht vorhandene Notes-Übersetzungen als aktuell (wie `adoptExisting` für Seiten). */
+export function adoptNotes(locales: readonly NotesLocale[], state: TranslationState): number {
+  let count = 0;
+  for (const quelle of leseQuellen(process.cwd()).quellen) {
+    for (const locale of locales) {
+      if (!existsSync(uebersetzungsPfad(locale, quelle.datei)) || state.notes?.[quelle.datei]?.[locale]) continue;
+      state.notes ??= {};
+      state.notes[quelle.datei] ??= {};
+      state.notes[quelle.datei][locale] = {hash: quelle.hash, origin: 'adopted'};
+      count += 1;
+    }
   }
-  await mkdir(dirname(job.target), {recursive: true});
-  await writeFile(job.target, schreibeTexte(uebersetzt), 'utf8');
+  return count;
 }
 
 // ---------------------------------------------------------------------------
@@ -724,12 +770,44 @@ export function parseArgs(argv: string[]): Options {
   return options;
 }
 
+/** Ein Auftrag, egal ob Seite oder Note: übersetzen, danach im Stand verbuchen. */
+type Auftrag = {
+  locale: string;
+  source: string;
+  reason: Job['reason'];
+  ausfuehren: (glossary: string) => Promise<void>;
+  verbuchen: () => void;
+};
+
+function alsAuftrag(state: TranslationState, job: Job | NotesJob): Auftrag {
+  if ('quelle' in job) {
+    return {
+      ...job,
+      ausfuehren: (glossary) => translateNote(job, glossary),
+      verbuchen: () => {
+        state.notes ??= {};
+        state.notes[job.source] ??= {};
+        state.notes[job.source][job.locale] = {hash: job.quelle.hash, origin: 'translated'};
+      },
+    };
+  }
+  return {
+    ...job,
+    ausfuehren: (glossary) => translateFile(job, glossary),
+    verbuchen: () => {
+      state.docs[job.source] ??= {};
+      state.docs[job.source][job.locale] = {hash: job.sourceHash, origin: 'translated'};
+    },
+  };
+}
+
 async function main(): Promise<number> {
   const options = parseArgs(process.argv.slice(2));
   const state = await loadState();
 
   if (options.adopt) {
-    const adopted = await adoptExisting(options.locales, state);
+    const adopted =
+      (await adoptExisting(options.locales, state)) + adoptNotes(options.notesLocales, state);
     await saveState(state);
     console.log(`${adopted} vorhandene Übersetzungen als aktuell verbucht.`);
     return 0;
@@ -748,37 +826,42 @@ ${(err as Error).message}`);
     }
   }
 
-  const jobs = (await planJobs({locales: options.locales, all: options.all, state})).slice(
-    0,
-    options.limit,
-  );
-  const notesJobs = (
-    await planNotesJobs({locales: options.notesLocales, all: options.all, state})
-  ).slice(0, options.limit);
+  // Seiten und Notes in einer Liste: --limit gilt für beide zusammen.
+  const auftraege = [
+    ...(await planJobs({locales: options.locales, all: options.all, state})),
+    ...planNotesJobs({locales: options.notesLocales, all: options.all, state}),
+  ]
+    .map((job) => alsAuftrag(state, job))
+    .slice(0, options.limit);
 
   // Sprachvarianten von Bildern einsetzen, bevor ueber die Jobliste entschieden
   // wird. Ein neu abgelegtes 03_EN.png aendert keine Seite unter docs/ und
   // erzeugt deshalb keinen Uebersetzungsauftrag – der Austausch muss trotzdem
-  // stattfinden.
-  const images = await localizeImages(options.locales);
-  if (images.replacements.length > 0) {
-    console.log(`${images.replacements.length} sprachspezifische Bilder eingesetzt.`);
+  // stattfinden. Nur beim echten Lauf: --list soll nichts verändern.
+  if (!options.list) {
+    const images = await localizeImages(options.locales);
+    if (images.replacements.length > 0) {
+      console.log(`${images.replacements.length} sprachspezifische Bilder eingesetzt.`);
+    }
+    const entfernt = await pruneNotes(state);
+    if (entfernt > 0) {
+      await saveState(state);
+      console.log(`${entfernt} gelöschte Firmware Release Notes auch in den Übersetzungen entfernt.`);
+    }
   }
 
-  if (jobs.length === 0 && notesJobs.length === 0) {
+  if (auftraege.length === 0) {
     console.log('Alle Übersetzungen sind aktuell.');
     return 0;
   }
 
-  const byLocale = options.locales
-    .map((l) => `${l}: ${jobs.filter((j) => j.locale === l).length}`)
+  const zaehlung = [...new Set(auftraege.map((a) => a.locale))]
+    .map((l) => `${l}: ${auftraege.filter((a) => a.locale === l).length}`)
     .join(', ');
-  console.log(`${jobs.length} Seiten zu übersetzen (${byLocale}).`);
-
-  if (notesJobs.length > 0) console.log(`${notesJobs.length} Firmware Release Notes zu übersetzen.`);
+  console.log(`${auftraege.length} Übersetzungen fällig (${zaehlung}).`);
 
   if (options.list) {
-    for (const job of [...jobs, ...notesJobs]) console.log(`  [${job.locale}] ${job.source} (${job.reason})`);
+    for (const a of auftraege) console.log(`  [${a.locale}] ${a.source} (${a.reason})`);
     return 0;
   }
 
@@ -788,21 +871,20 @@ ${(err as Error).message}`);
   let aborted = false;
   let cursor = 0;
 
-  // Ein Aufruf dauert rund eine Minute. Mehrere Seiten parallel zu übersetzen
-  // verkürzt einen vollständigen Lauf von Stunden auf eine überschaubare Zeit.
-  // Der Zustand wird nach jeder fertigen Seite gespeichert, ein Abbruch kostet
-  // also höchstens die gerade laufenden Seiten.
+  // Ein Aufruf dauert rund eine Minute. Mehrere Aufträge parallel verkürzen
+  // einen vollständigen Lauf von Stunden auf eine überschaubare Zeit. Der Stand
+  // wird nach jedem fertigen Auftrag gespeichert, ein Abbruch kostet also
+  // höchstens die gerade laufenden.
   const worker = async () => {
-    while (cursor < jobs.length && !aborted) {
-      const job = jobs[cursor++];
-      const position = `${cursor}/${jobs.length}`;
+    while (cursor < auftraege.length && !aborted) {
+      const auftrag = auftraege[cursor++];
+      const position = `${cursor}/${auftraege.length}`;
       try {
-        await translateFile(job, glossary);
-        state.docs[job.source] ??= {};
-        state.docs[job.source][job.locale] = {hash: job.sourceHash, origin: 'translated'};
+        await auftrag.ausfuehren(glossary);
+        auftrag.verbuchen();
         await saveState(state);
         done += 1;
-        console.log(`  ${position} [${job.locale}] ${job.source} … ok`);
+        console.log(`  ${position} [${auftrag.locale}] ${auftrag.source} … ok`);
       } catch (err) {
         if (err instanceof ClaudeUnavailableError) {
           aborted = true;
@@ -811,7 +893,7 @@ ${(err as Error).message}`);
         }
         failed += 1;
         console.log(
-          `  ${position} [${job.locale}] ${job.source} … FEHLER: ` +
+          `  ${position} [${auftrag.locale}] ${auftrag.source} … FEHLER: ` +
             `${(err as Error).message.split('\n')[0]}`,
         );
       }
@@ -819,36 +901,7 @@ ${(err as Error).message}`);
   };
 
   await Promise.all(
-    Array.from({length: Math.min(options.concurrency, jobs.length)}, worker),
-  );
-
-  // Danach die Firmware Release Notes, mit demselben Ablauf.
-  let notesCursor = 0;
-  const notesWorker = async () => {
-    while (notesCursor < notesJobs.length && !aborted) {
-      const job = notesJobs[notesCursor++];
-      const position = `${notesCursor}/${notesJobs.length}`;
-      try {
-        await translateNote(job, glossary);
-        state.notes ??= {};
-        state.notes[job.source] ??= {};
-        state.notes[job.source][job.locale] = {hash: job.sourceHash, origin: 'translated'};
-        await saveState(state);
-        done += 1;
-        console.log(`  ${position} [${job.locale}] ${job.source} … ok`);
-      } catch (err) {
-        if (err instanceof ClaudeUnavailableError) {
-          aborted = true;
-          console.error(`\n${err.message}`);
-          return;
-        }
-        failed += 1;
-        console.log(`  ${position} [${job.locale}] ${job.source} … FEHLER: ${(err as Error).message.split('\n')[0]}`);
-      }
-    }
-  };
-  await Promise.all(
-    Array.from({length: Math.min(options.concurrency, notesJobs.length)}, notesWorker),
+    Array.from({length: Math.min(options.concurrency, auftraege.length)}, worker),
   );
 
   if (aborted) return 2;

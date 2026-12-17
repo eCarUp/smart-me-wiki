@@ -1,7 +1,6 @@
 import MDXComponents from '@theme-original/MDXComponents';
 import Ablauf, {Schritt} from '@site/src/components/Ablauf';
 import Embed from '@site/src/components/Embed';
-import FirmwareNotes from '@site/src/components/FirmwareNotes';
 import Menueweg from '@site/src/components/Menueweg';
 import Unterseiten from '@site/src/components/Unterseiten';
 import Video from '@site/src/components/Video';
@@ -20,7 +19,6 @@ export default {
   Ablauf,
   Schritt,
   Embed,
-  FirmwareNotes,
   Menueweg,
   Unterseiten,
   Video,

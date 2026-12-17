@@ -477,14 +477,19 @@ Entwurf, die Datei hier ist die veröffentlichte Fassung.
   die Notes zu einem angebotenen Update.
 - **`new`, `fixed`, `technical`**: kurze Sätze für Installateure und
   Kunden, ohne Ticket- oder PR-Nummern. `changes` ist für Punkte ohne
-  Zwischentitel.
+  Zwischentitel. Reiner Text: Markdown wie `\_`, `**` oder `[Link](…)` steht
+  auf der Seite so da, wie es getippt ist.
 - **`label`** und **`remark`** nur, wenn „Pico v0.0.60-r60" nicht passt
   (Telstar zählt anders).
 - Die Reihenfolge auf der Seite ergibt sich aus der Version, `open` aus der
   Reihenfolge – beides wird nicht eingetragen.
 
 Das vollständige Format steht in `firmware-notes/schema.json`. Eine ungültige
-Datei bricht den Build ab.
+Datei bricht den Build ab – im Pull Request zeigt das der Check
+`Pull Request prüfen` (`.github/workflows/check.yml`), bevor etwas online geht.
+Ebenso abgelehnt werden eine Datei ausserhalb der Gruppenordner aus
+`products.yaml`, ein `product`, das nicht zur Gruppe gehört, eine doppelte `id`
+oder ein doppelter Code und ein Datum, das es nicht gibt.
 
 ---
 

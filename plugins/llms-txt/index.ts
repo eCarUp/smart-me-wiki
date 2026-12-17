@@ -17,7 +17,7 @@ import {join, posix, sep} from 'node:path';
 import type {LoadContext, Plugin} from '@docusaurus/types';
 import matter from 'gray-matter';
 import {leseLaender} from '../schrittkette';
-import {alsMarkdown, eintraegeFuer} from '../firmware-notes/daten';
+import {alsMarkdown} from '../firmware-notes/daten';
 
 type Page = {
   /** Pfad der Quelldatei, relativ zum Wurzelordner der Sprache */
@@ -212,12 +212,13 @@ export default function llmsTxtPlugin(context: LoadContext): Plugin<unknown> {
       const pages = await collectPages(dir, masterDir, leseLaender());
 
       // Die Firmware Release Notes stehen nicht im Markdown, sondern als
-      // <FirmwareNotes gruppe="…" /> – hier als Text eingesetzt.
-      const notes = await eintraegeFuer(context.siteDir, currentLocale);
+      // <FirmwareNotes gruppe="…" /> – hier als Text eingesetzt, ohne die Import-Zeile.
       for (const page of pages) {
-        page.body = page.body.replace(/<FirmwareNotes\s+gruppe="([^"]+)"\s*\/>/g, (_, gruppe: string) =>
-          alsMarkdown(notes.eintraege, gruppe),
-        );
+        page.body = page.body
+          .replace(/^import FirmwareNotes from .*\r?\n/m, '')
+          .replace(/<FirmwareNotes\s+gruppe="([^"]+)"\s*\/>/g, (_, gruppe: string) =>
+            alsMarkdown(context.siteDir, currentLocale, gruppe),
+          );
       }
 
       if (pages.length === 0) {

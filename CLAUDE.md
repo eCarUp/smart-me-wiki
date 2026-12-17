@@ -192,13 +192,22 @@ Die Seite `docs/news/firmware-release-notes.md` enthält nur Überschriften und
   Pull Request. `scripts/translate.ts` übersetzt sie nach de/fr/it und führt
   sie in `.translation-state.json` unter `notes`. `--locale de` betrifft nur sie.
 - Korrekturen nur in der englischen Datei, nie unter `i18n/`.
-- Passt eine Übersetzung nicht mehr zur Quelle (andere Anzahl Punkte), zeigt
-  die Seite bis zum nächsten Übersetzungslauf den englischen Text.
+- Eine Übersetzung wird nur gezeigt, wenn ihr Hash in `.translation-state.json`
+  zur heutigen englischen Datei passt. Sonst steht bis zum nächsten
+  Übersetzungslauf der englische Text – nie ein veralteter.
+- Geprüft wird gegen `firmware-notes/schema.json` (ajv) plus das, was ein
+  Schema nicht kann (`leseQuellen` in `plugins/firmware-notes/daten.ts`). Eine
+  ungültige Datei bricht Build und Übersetzungslauf ab; Pull Requests baut
+  `.github/workflows/check.yml`.
+- Die Punkte sind reiner Text, kein Markdown.
+- Die Daten gehen als generierte Datei nur an die Notes-Seite, die die
+  Komponente selbst importiert (nicht über `MDXComponents`). So stecken sie
+  nicht im Bündel jeder Seite.
+- Wird eine Quelldatei gelöscht, entfernt der nächste Übersetzungslauf ihre
+  Übersetzungen und ihren Stand.
 - Die `id` ist Anker und Schlüssel des smart-me Cloud Portals, das
   `firmware-notes.json` liest. Bestehende IDs nie ändern, Felder der JSON-Datei
   nicht umbenennen, ohne das Portal mitzuziehen.
-- `scripts/migration/firmwareNotes.ts` hat die alte Markdown-Seite einmalig
-  überführt und wird nicht mehr gebraucht.
 
 ## Länderzuordnung
 

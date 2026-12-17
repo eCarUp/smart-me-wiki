@@ -1,0 +1,3 @@
+changes:
+  - Modifiche alla temporizzazione dell'erogazione di potenza quando il veicolo è pronto (supporto ampliato dei tipi di veicolo)
+  - Ottimizzazioni interne

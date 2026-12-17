@@ -1,0 +1,9 @@
+new:
+  - Neues Display-Design für alle Ladebildschirme. Der Endbildschirm zeigt jetzt Energie und Dauer an.
+fixed:
+  - "Lastmanagement: Eine Station, die aus einer Gruppe entfernt wird, erhält wieder ihren vollen Strom, und ihr Lastabwurf endet. Die Phasenreduktion in Gruppen funktioniert wieder."
+  - "Mesh: Stationen ohne Lastmanagement treten nicht mehr der Mesh-Gruppe einer anderen Station bei."
+  - "Schütz: Kein falscher \"Relais contact welding error\" mehr beim Wechsel der Phasen."
+  - "Fahrzeug-ID: Kein Speicherleck mehr bei jedem Einstecken. Eine Fahrzeug-ID geht nicht mehr verloren, wenn die Station im Offline-Zustand neu startet."
+  - Hänger bei SLAC behoben (beobachtet bei einem Skoda Enyaq).
+  - Geringere CPU-Last.

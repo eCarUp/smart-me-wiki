@@ -1,0 +1,4 @@
+changes:
+  - Images puffern (weniger Lesezugriffe auf den Flash)
+  - RSSI (Signalqualität) für WiFi und Mobilfunk
+  - Nach dem Schreiben der Einstellungsdatei oder der Images / Firmware-Updates auf den Datenträger (Flash) schreiben

@@ -1,0 +1,10 @@
+id: pico-version-0-0-14-r14
+product: pico
+component: controller
+versions:
+  - 0.0.14-r14
+codes:
+  - 14
+date: "2022-12-06"
+changes:
+  - Show energy consumption at the end of charging

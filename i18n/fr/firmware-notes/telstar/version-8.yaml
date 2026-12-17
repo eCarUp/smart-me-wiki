@@ -1,0 +1,3 @@
+label: Version 8 (V16 et V17)
+fixed:
+  - "Correction : arrêt du « start wifi » après une déconnexion du point d'accès dans certains cas particuliers"

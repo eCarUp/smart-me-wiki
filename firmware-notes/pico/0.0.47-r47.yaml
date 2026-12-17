@@ -1,0 +1,13 @@
+id: pico-v0-0-47-r47-und-0-0-46-r46
+product: pico
+component: controller
+versions:
+  - 0.0.47-r47
+  - 0.0.46-r46
+codes:
+  - 47
+  - 46
+date: "2025-12-01"
+changes:
+  - Option to switch between 1-3 phases via Modbus or API. (MLM is not yet supported)
+  - internal improvements

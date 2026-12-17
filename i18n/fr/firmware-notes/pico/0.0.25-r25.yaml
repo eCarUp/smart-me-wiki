@@ -1,0 +1,9 @@
+new:
+  - Prise en charge du SIM7070
+fixed:
+  - Connexion mobile améliorée
+  - Affichage de l'écran « Failed » lorsque l'autorisation avec une carte RFID a échoué
+  - "Gestion de la charge : l'indice de déséquilibre de courant calculé renvoyait une valeur erronée"
+  - "Gestion de la charge : le gestionnaire de charge n'augmentait pas le courant de la borne dans une condition particulière"
+technical:
+  - Mise à niveau de l'algorithme AES logiciel

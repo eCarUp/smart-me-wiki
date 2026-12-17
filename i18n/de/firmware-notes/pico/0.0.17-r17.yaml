@@ -1,0 +1,3 @@
+changes:
+  - Geändertes Timing beim Einschalten der Leistung, sobald das Fahrzeug bereit ist (erweiterte Unterstützung von Fahrzeugtypen)
+  - Interne Optimierungen

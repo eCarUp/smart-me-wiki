@@ -1,0 +1,17 @@
+id: pico-v0-0-58-r58
+product: pico
+component: controller
+versions:
+  - 0.0.58-r58
+codes:
+  - 58
+date: "2026-11-01"
+new:
+  - New display design for all charging screens. The end screen now shows energy and duration.
+fixed:
+  - "Load management: a station removed from a group gets its full current back and its load shedding ends. Phase reduction in groups works again."
+  - "Mesh: stations without load management no longer join another station's mesh group."
+  - "Contactor: no more false \"Relais contact welding error\" when the phases change."
+  - "Car ID: no more memory leak on each plug-in. A car ID is no longer lost when the station restarts while offline."
+  - Fix SLAC hang (seen with a Skoda Enyaq).
+  - Lower CPU load.

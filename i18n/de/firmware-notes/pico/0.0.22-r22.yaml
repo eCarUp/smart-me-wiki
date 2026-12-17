@@ -1,0 +1,2 @@
+fixed:
+  - Problem mit der Verriegelung bei sehr tiefen Temperaturen (unter -20 °C) behoben

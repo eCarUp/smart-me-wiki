@@ -1,0 +1,8 @@
+new:
+  - "EM-281: Lastmanagement: Der reservierte Strom (6A) pausierter Ladestationen wird freigegeben"
+  - "EM-172: Lastmanagement: Der Strom, bei dem von 3-phasigem auf 1-phasiges Laden gewechselt wird, ist jetzt in der Cloud einstellbar"
+  - "EM-172: Lastmanagement: Max. Strom (pro Ladestation) für 1-phasiges Laden"
+  - "EM-329: Lastmanagement: Der Wechsel von 1-phasigem auf 3-phasiges Laden ist jetzt möglich. Die Einstellung zum Aktivieren / Deaktivieren befindet sich in der Cloud"
+  - "Installation: Das WLAN im Installationsmodus hat jetzt ein Passwort (\"smart-me\"), für Picos >= 7005567 und (7003152 - 7005229)"
+fixed:
+  - Stabilität der Mobilfunkverbindung erhöht

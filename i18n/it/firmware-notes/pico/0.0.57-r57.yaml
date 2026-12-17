@@ -1,0 +1,3 @@
+fixed:
+  - Corretto il problema della stazione Pico inattiva dopo una pausa, con la transazione che restava aperta
+  - Corretto il falso intervento per sovraccarico della protezione da sovracorrente al 130%

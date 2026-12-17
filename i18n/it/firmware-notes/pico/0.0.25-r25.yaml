@@ -1,0 +1,9 @@
+new:
+  - Supporto SIM7070
+fixed:
+  - Migliorata la connessione mobile
+  - Visualizzazione della schermata "Non riuscito" quando l'autorizzazione con carta RFID non è andata a buon fine
+  - "Gestione del carico: l'indice di squilibrio di corrente calcolato restituiva un valore errato"
+  - "Gestione del carico: in una determinata condizione il gestore del carico non aumentava la corrente della stazione"
+technical:
+  - aggiornamento dell'algoritmo software AES

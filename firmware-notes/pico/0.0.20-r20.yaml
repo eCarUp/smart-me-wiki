@@ -1,0 +1,13 @@
+id: pico-v0-0-20-r20
+product: pico
+component: controller
+versions:
+  - 0.0.20-r20
+codes:
+  - 20
+date: "2023-07-03"
+changes:
+  - Show date/time (start time of the charging and the duration) in the charging screen
+  - Show the current used and allowed in the power screen
+  - Do RCD Test every 24h in State A
+  - Use lower baudrate if WiFi Update fails

@@ -1,0 +1,3 @@
+fixed:
+  - Pico Ladestation blieb nach einer Pause im Leerlauf und die Transaktion offen
+  - Fehlauslösung des 130%-Überstromschutzes wegen vermeintlicher Überlast behoben

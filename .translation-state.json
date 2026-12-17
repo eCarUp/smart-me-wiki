@@ -1500,15 +1500,15 @@
     },
     "docs/news/firmware-release-notes.md": {
       "en": {
-        "hash": "32f1f2d9f1c09cd4",
+        "hash": "c553c2f566aaca5b",
         "origin": "translated"
       },
       "fr": {
-        "hash": "32f1f2d9f1c09cd4",
+        "hash": "c553c2f566aaca5b",
         "origin": "translated"
       },
       "it": {
-        "hash": "32f1f2d9f1c09cd4",
+        "hash": "c553c2f566aaca5b",
         "origin": "translated"
       }
     },
@@ -2937,6 +2937,484 @@
       },
       "it": {
         "hash": "95205aba17259a5e",
+        "origin": "translated"
+      }
+    }
+  },
+  "notes": {
+    "firmware-notes/pico/0.0.10-r10.yaml": {
+      "fr": {
+        "hash": "596af4f4152f538a",
+        "origin": "translated"
+      },
+      "it": {
+        "hash": "596af4f4152f538a",
+        "origin": "translated"
+      },
+      "de": {
+        "hash": "596af4f4152f538a",
+        "origin": "translated"
+      }
+    },
+    "firmware-notes/pico/0.0.11-r11.yaml": {
+      "fr": {
+        "hash": "d1f6fb94070c6a49",
+        "origin": "translated"
+      },
+      "it": {
+        "hash": "d1f6fb94070c6a49",
+        "origin": "translated"
+      },
+      "de": {
+        "hash": "d1f6fb94070c6a49",
+        "origin": "translated"
+      }
+    },
+    "firmware-notes/pico/0.0.12-r12.yaml": {
+      "fr": {
+        "hash": "6b60916187996b28",
+        "origin": "translated"
+      },
+      "it": {
+        "hash": "6b60916187996b28",
+        "origin": "translated"
+      },
+      "de": {
+        "hash": "6b60916187996b28",
+        "origin": "translated"
+      }
+    },
+    "firmware-notes/pico/0.0.13-r13.yaml": {
+      "fr": {
+        "hash": "829624ec58a8f898",
+        "origin": "translated"
+      },
+      "it": {
+        "hash": "829624ec58a8f898",
+        "origin": "translated"
+      },
+      "de": {
+        "hash": "829624ec58a8f898",
+        "origin": "translated"
+      }
+    },
+    "firmware-notes/pico/0.0.14-r14.yaml": {
+      "fr": {
+        "hash": "7be2c64aa47f8536",
+        "origin": "translated"
+      },
+      "it": {
+        "hash": "7be2c64aa47f8536",
+        "origin": "translated"
+      },
+      "de": {
+        "hash": "7be2c64aa47f8536",
+        "origin": "translated"
+      }
+    },
+    "firmware-notes/pico/0.0.15-r15.yaml": {
+      "fr": {
+        "hash": "f0b26a534cbd6602",
+        "origin": "translated"
+      },
+      "it": {
+        "hash": "f0b26a534cbd6602",
+        "origin": "translated"
+      },
+      "de": {
+        "hash": "f0b26a534cbd6602",
+        "origin": "translated"
+      }
+    },
+    "firmware-notes/pico/0.0.16-r16.yaml": {
+      "fr": {
+        "hash": "a24bae5ecf5c9f3c",
+        "origin": "translated"
+      },
+      "it": {
+        "hash": "a24bae5ecf5c9f3c",
+        "origin": "translated"
+      },
+      "de": {
+        "hash": "a24bae5ecf5c9f3c",
+        "origin": "translated"
+      }
+    },
+    "firmware-notes/pico/0.0.17-r17.yaml": {
+      "fr": {
+        "hash": "6dc9ee89bc2c755b",
+        "origin": "translated"
+      },
+      "it": {
+        "hash": "6dc9ee89bc2c755b",
+        "origin": "translated"
+      },
+      "de": {
+        "hash": "6dc9ee89bc2c755b",
+        "origin": "translated"
+      }
+    },
+    "firmware-notes/pico/0.0.18-r18.yaml": {
+      "fr": {
+        "hash": "b51c81fda7d0d7d9",
+        "origin": "translated"
+      },
+      "it": {
+        "hash": "b51c81fda7d0d7d9",
+        "origin": "translated"
+      },
+      "de": {
+        "hash": "b51c81fda7d0d7d9",
+        "origin": "translated"
+      }
+    },
+    "firmware-notes/pico/0.0.19-r19.yaml": {
+      "fr": {
+        "hash": "68e152e4d4ba266f",
+        "origin": "translated"
+      },
+      "it": {
+        "hash": "68e152e4d4ba266f",
+        "origin": "translated"
+      },
+      "de": {
+        "hash": "68e152e4d4ba266f",
+        "origin": "translated"
+      }
+    },
+    "firmware-notes/pico/0.0.20-r20.yaml": {
+      "fr": {
+        "hash": "dd30773f95c93980",
+        "origin": "translated"
+      },
+      "it": {
+        "hash": "dd30773f95c93980",
+        "origin": "translated"
+      },
+      "de": {
+        "hash": "dd30773f95c93980",
+        "origin": "translated"
+      }
+    },
+    "firmware-notes/pico/0.0.21-r21.yaml": {
+      "fr": {
+        "hash": "c953f5b9ccd4dbe2",
+        "origin": "translated"
+      },
+      "it": {
+        "hash": "c953f5b9ccd4dbe2",
+        "origin": "translated"
+      },
+      "de": {
+        "hash": "c953f5b9ccd4dbe2",
+        "origin": "translated"
+      }
+    },
+    "firmware-notes/pico/0.0.22-r22.yaml": {
+      "fr": {
+        "hash": "21b1b033a747d29b",
+        "origin": "translated"
+      },
+      "it": {
+        "hash": "21b1b033a747d29b",
+        "origin": "translated"
+      },
+      "de": {
+        "hash": "21b1b033a747d29b",
+        "origin": "translated"
+      }
+    },
+    "firmware-notes/pico/0.0.23-r23.yaml": {
+      "fr": {
+        "hash": "3118ee20e80b7fdf",
+        "origin": "translated"
+      },
+      "it": {
+        "hash": "3118ee20e80b7fdf",
+        "origin": "translated"
+      },
+      "de": {
+        "hash": "3118ee20e80b7fdf",
+        "origin": "translated"
+      }
+    },
+    "firmware-notes/pico/0.0.25-r25.yaml": {
+      "fr": {
+        "hash": "d8f49872ac4b1dc4",
+        "origin": "translated"
+      },
+      "it": {
+        "hash": "d8f49872ac4b1dc4",
+        "origin": "translated"
+      },
+      "de": {
+        "hash": "d8f49872ac4b1dc4",
+        "origin": "translated"
+      }
+    },
+    "firmware-notes/pico/0.0.28-r28.yaml": {
+      "fr": {
+        "hash": "e37a0562607b294a",
+        "origin": "translated"
+      },
+      "it": {
+        "hash": "e37a0562607b294a",
+        "origin": "translated"
+      },
+      "de": {
+        "hash": "e37a0562607b294a",
+        "origin": "translated"
+      }
+    },
+    "firmware-notes/pico/0.0.29-r29.yaml": {
+      "fr": {
+        "hash": "71ac498b4bf8afbe",
+        "origin": "translated"
+      },
+      "it": {
+        "hash": "71ac498b4bf8afbe",
+        "origin": "translated"
+      },
+      "de": {
+        "hash": "71ac498b4bf8afbe",
+        "origin": "translated"
+      }
+    },
+    "firmware-notes/pico/0.0.30-r30.yaml": {
+      "fr": {
+        "hash": "6da5a69d2d42fa76",
+        "origin": "translated"
+      },
+      "it": {
+        "hash": "6da5a69d2d42fa76",
+        "origin": "translated"
+      },
+      "de": {
+        "hash": "6da5a69d2d42fa76",
+        "origin": "translated"
+      }
+    },
+    "firmware-notes/pico/0.0.33-r33.yaml": {
+      "fr": {
+        "hash": "5ed4ebc01751db8d",
+        "origin": "translated"
+      },
+      "it": {
+        "hash": "5ed4ebc01751db8d",
+        "origin": "translated"
+      },
+      "de": {
+        "hash": "5ed4ebc01751db8d",
+        "origin": "translated"
+      }
+    },
+    "firmware-notes/pico/0.0.34-r34.yaml": {
+      "fr": {
+        "hash": "5cda4b17e1263ec8",
+        "origin": "translated"
+      },
+      "it": {
+        "hash": "5cda4b17e1263ec8",
+        "origin": "translated"
+      },
+      "de": {
+        "hash": "5cda4b17e1263ec8",
+        "origin": "translated"
+      }
+    },
+    "firmware-notes/pico/0.0.37-r37.yaml": {
+      "fr": {
+        "hash": "db1c56a669f7504f",
+        "origin": "translated"
+      },
+      "it": {
+        "hash": "db1c56a669f7504f",
+        "origin": "translated"
+      },
+      "de": {
+        "hash": "db1c56a669f7504f",
+        "origin": "translated"
+      }
+    },
+    "firmware-notes/pico/0.0.47-r47.yaml": {
+      "fr": {
+        "hash": "6e1dddd6d7abc032",
+        "origin": "translated"
+      },
+      "it": {
+        "hash": "6e1dddd6d7abc032",
+        "origin": "translated"
+      },
+      "de": {
+        "hash": "6e1dddd6d7abc032",
+        "origin": "translated"
+      }
+    },
+    "firmware-notes/pico/0.0.53-r53.yaml": {
+      "fr": {
+        "hash": "7cd911ab658b2fad",
+        "origin": "translated"
+      },
+      "it": {
+        "hash": "7cd911ab658b2fad",
+        "origin": "translated"
+      },
+      "de": {
+        "hash": "7cd911ab658b2fad",
+        "origin": "translated"
+      }
+    },
+    "firmware-notes/pico/0.0.54-r54.yaml": {
+      "fr": {
+        "hash": "04ddd43933b1f7eb",
+        "origin": "translated"
+      },
+      "it": {
+        "hash": "04ddd43933b1f7eb",
+        "origin": "translated"
+      },
+      "de": {
+        "hash": "04ddd43933b1f7eb",
+        "origin": "translated"
+      }
+    },
+    "firmware-notes/pico/0.0.55-r55.yaml": {
+      "fr": {
+        "hash": "bf1254aed59bdae4",
+        "origin": "translated"
+      },
+      "it": {
+        "hash": "bf1254aed59bdae4",
+        "origin": "translated"
+      },
+      "de": {
+        "hash": "bf1254aed59bdae4",
+        "origin": "translated"
+      }
+    },
+    "firmware-notes/pico/0.0.57-r57.yaml": {
+      "fr": {
+        "hash": "6deb8cb48076f900",
+        "origin": "translated"
+      },
+      "it": {
+        "hash": "6deb8cb48076f900",
+        "origin": "translated"
+      },
+      "de": {
+        "hash": "6deb8cb48076f900",
+        "origin": "translated"
+      }
+    },
+    "firmware-notes/pico/0.0.58-r58.yaml": {
+      "fr": {
+        "hash": "88a63f3c23e70d36",
+        "origin": "translated"
+      },
+      "it": {
+        "hash": "88a63f3c23e70d36",
+        "origin": "translated"
+      },
+      "de": {
+        "hash": "88a63f3c23e70d36",
+        "origin": "translated"
+      }
+    },
+    "firmware-notes/pico/0.0.59-r59.yaml": {
+      "fr": {
+        "hash": "f2c302d0bb2a4561",
+        "origin": "translated"
+      },
+      "it": {
+        "hash": "f2c302d0bb2a4561",
+        "origin": "translated"
+      },
+      "de": {
+        "hash": "f2c302d0bb2a4561",
+        "origin": "translated"
+      }
+    },
+    "firmware-notes/telstar/version-4.yaml": {
+      "fr": {
+        "hash": "8428503eda82f6bf",
+        "origin": "translated"
+      },
+      "it": {
+        "hash": "8428503eda82f6bf",
+        "origin": "translated"
+      },
+      "de": {
+        "hash": "8428503eda82f6bf",
+        "origin": "translated"
+      }
+    },
+    "firmware-notes/telstar/version-5.yaml": {
+      "fr": {
+        "hash": "26022e753eb4101f",
+        "origin": "translated"
+      },
+      "it": {
+        "hash": "26022e753eb4101f",
+        "origin": "translated"
+      },
+      "de": {
+        "hash": "26022e753eb4101f",
+        "origin": "translated"
+      }
+    },
+    "firmware-notes/telstar/version-6.yaml": {
+      "fr": {
+        "hash": "eed9b61b8d757400",
+        "origin": "translated"
+      },
+      "it": {
+        "hash": "eed9b61b8d757400",
+        "origin": "translated"
+      },
+      "de": {
+        "hash": "eed9b61b8d757400",
+        "origin": "translated"
+      }
+    },
+    "firmware-notes/telstar/version-7.yaml": {
+      "fr": {
+        "hash": "67601ce32b9c1974",
+        "origin": "translated"
+      },
+      "it": {
+        "hash": "67601ce32b9c1974",
+        "origin": "translated"
+      },
+      "de": {
+        "hash": "67601ce32b9c1974",
+        "origin": "translated"
+      }
+    },
+    "firmware-notes/telstar/version-8.yaml": {
+      "fr": {
+        "hash": "59a45c5db9c674ee",
+        "origin": "translated"
+      },
+      "it": {
+        "hash": "59a45c5db9c674ee",
+        "origin": "translated"
+      },
+      "de": {
+        "hash": "59a45c5db9c674ee",
+        "origin": "translated"
+      }
+    },
+    "firmware-notes/telstar/version-9.yaml": {
+      "fr": {
+        "hash": "35058041d4c1baad",
+        "origin": "translated"
+      },
+      "it": {
+        "hash": "35058041d4c1baad",
+        "origin": "translated"
+      },
+      "de": {
+        "hash": "35058041d4c1baad",
         "origin": "translated"
       }
     }

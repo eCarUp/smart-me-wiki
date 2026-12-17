@@ -1,0 +1,5 @@
+changes:
+  - Affichage de la date/heure (heure de début de la recharge et durée) sur l'écran de recharge
+  - Affichage du courant utilisé et autorisé sur l'écran de puissance
+  - Test RCD toutes les 24h en état A
+  - Utilisation d'un débit en bauds plus faible si la mise à jour WiFi échoue

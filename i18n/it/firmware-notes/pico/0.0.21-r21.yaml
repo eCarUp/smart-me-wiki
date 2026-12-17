@@ -1,0 +1,3 @@
+new:
+  - Interruzione della ricarica alla disattivazione della modalità di calibrazione (per la validazione delle transazioni in produzione)
+  - Ampliamento della tabella di routing per il modulo WiFi (supporto fino a 200 stazioni per gruppo di gestione del carico invece di 20)

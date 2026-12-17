@@ -1,0 +1,9 @@
+new:
+  - Nouveau design d'affichage pour tous les écrans de recharge. L'écran final indique désormais l'énergie et la durée.
+fixed:
+  - "Gestion de la charge : une borne retirée d'un groupe récupère son courant complet et son délestage prend fin. La réduction de phases dans les groupes fonctionne à nouveau."
+  - "Mesh : les bornes sans gestion de la charge ne rejoignent plus le groupe mesh d'une autre borne."
+  - "Contacteur : plus de fausse erreur « Relais contact welding error » lors du changement de phases."
+  - "Car ID : plus de fuite de mémoire à chaque branchement. Un car ID n'est plus perdu lorsque la borne redémarre hors ligne."
+  - Correction d'un blocage SLAC (constaté avec une Skoda Enyaq).
+  - Charge CPU réduite.

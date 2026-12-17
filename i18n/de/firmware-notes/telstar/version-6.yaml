@@ -1,0 +1,4 @@
+label: Version 6 (V12 und V13)
+fixed:
+  - Heap-Überlauf in Modbus TCP (beim Start von Modbus)
+  - Deadlock bei der DNS-Auflösung mit WiFi ohne Internetverbindung

@@ -1,0 +1,13 @@
+id: pico-v0-0-29-r29
+product: pico
+component: controller
+versions:
+  - 0.0.29-r29
+codes:
+  - 29
+date: "2024-07-01"
+new:
+  - "EM-245: Load management: Reset from 1-phase to 3-phase, even if cars in the group are being charged."
+fixed:
+  - "EM-311: Adjust Temperature Limits"
+  - "EM-307: Improved offline behavior"

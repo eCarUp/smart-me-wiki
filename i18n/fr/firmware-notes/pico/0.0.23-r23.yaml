@@ -1,0 +1,4 @@
+new:
+  - Courant dynamique en cas de perte de connexion pour un groupe de gestion de la charge
+fixed:
+  - Corrections de l'outil EVSE (tentative de redémarrage après un plantage)

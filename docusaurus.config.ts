@@ -3,6 +3,7 @@ import type * as Preset from '@docusaurus/preset-classic';
 import {themes as prismThemes} from 'prism-react-renderer';
 import {redirects} from './redirects';
 import llmsTxtPlugin from './plugins/llms-txt';
+import firmwareNotesPlugin from './plugins/firmware-notes';
 import schrittkettePlugin from './plugins/schrittkette';
 
 // Die Site läuft unter der Custom Domain wiki.smart-me.com (eingetragen unter
@@ -109,6 +110,10 @@ const config: Config = {
   plugins: [
     // Erzeugt llms.txt und llms-full.txt je Sprache im Build-Ordner.
     llmsTxtPlugin,
+
+    // Schreibt die Firmware Release Notes als firmware-notes.json je Sprache
+    // (gelesen vom smart-me Cloud Portal, Seite Firmware-Updates).
+    firmwareNotesPlugin,
 
     // Sammelt die Schrittkette aus dem Frontmatter für den Wegweiser am
     // Seitenfuss (src/theme/DocItem/Paginator).

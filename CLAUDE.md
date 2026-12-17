@@ -7,6 +7,9 @@ Dieses Repository ist das Support-Wiki der smart-me AG (Docusaurus, viersprachig
 **Deutsch ist die Master-Sprache. Inhalte werden ausschliesslich unter `docs/`
 gepflegt.**
 
+Einzige Ausnahme sind die Firmware Release Notes: Sie liegen auf Englisch
+unter `firmware-notes/` (siehe [Firmware Release Notes](#firmware-release-notes)).
+
 Die Ordner unter `i18n/` sind generiert. Sie werden **nie** von Hand bearbeitet —
 weder von Menschen noch von dir. Jede manuelle Änderung dort geht beim nächsten
 Übersetzungslauf verloren.
@@ -169,6 +172,42 @@ andere Seite auf sie verlinkt.
   übersetzt. Sie bleibt stehen, auch wenn die Frage umformuliert wird.
   `src/clientModules/openAnchorDetails.ts` klappt eine verlinkte Antwort beim
   Aufruf auf; `scripts/fixAnchors.ts` kennt diese IDs und lässt sie in Ruhe.
+
+## Firmware Release Notes
+
+Die Seite `docs/news/firmware-release-notes.md` enthält nur Überschriften und
+`<FirmwareNotes gruppe="…" />`. Die Einträge sind Daten:
+
+| Pfad | Inhalt |
+| --- | --- |
+| `firmware-notes/products.yaml` | Gruppen (Pico, Telstar) und welche Produkt-IDs dazugehören |
+| `firmware-notes/<gruppe>/<version>.yaml` | eine Version, **Englisch** (Quelle) |
+| `firmware-notes/schema.json` | Format einer Version |
+| `i18n/<de\|fr\|it>/firmware-notes/…` | nur die Texte, generiert von `npm run translate` |
+| `plugins/firmware-notes/` | liest, prüft, setzt zusammen; schreibt `firmware-notes.json` |
+| `src/components/FirmwareNotes/` | zeichnet eine Gruppe als aufklappbare Blöcke |
+
+- **Hier ist Englisch die Quelle, nicht Deutsch.** Die Notes entstehen in der
+  Entwicklung (Release-Manifest in eCarUp/firmware-releases) und kommen per
+  Pull Request. `scripts/translate.ts` übersetzt sie nach de/fr/it und führt
+  sie in `.translation-state.json` unter `notes`. `--locale de` betrifft nur sie.
+- Korrekturen nur in der englischen Datei, nie unter `i18n/`.
+- Eine Übersetzung wird nur gezeigt, wenn ihr Hash in `.translation-state.json`
+  zur heutigen englischen Datei passt. Sonst steht bis zum nächsten
+  Übersetzungslauf der englische Text – nie ein veralteter.
+- Geprüft wird gegen `firmware-notes/schema.json` (ajv) plus das, was ein
+  Schema nicht kann (`leseQuellen` in `plugins/firmware-notes/daten.ts`). Eine
+  ungültige Datei bricht Build und Übersetzungslauf ab; Pull Requests baut
+  `.github/workflows/check.yml`.
+- Die Punkte sind reiner Text, kein Markdown.
+- Die Daten gehen als generierte Datei nur an die Notes-Seite, die die
+  Komponente selbst importiert (nicht über `MDXComponents`). So stecken sie
+  nicht im Bündel jeder Seite.
+- Wird eine Quelldatei gelöscht, entfernt der nächste Übersetzungslauf ihre
+  Übersetzungen und ihren Stand.
+- Die `id` ist Anker und Schlüssel des smart-me Cloud Portals, das
+  `firmware-notes.json` liest. Bestehende IDs nie ändern, Felder der JSON-Datei
+  nicht umbenennen, ohne das Portal mitzuziehen.
 
 ## Länderzuordnung
 

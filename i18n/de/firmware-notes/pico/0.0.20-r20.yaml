@@ -1,0 +1,5 @@
+changes:
+  - Datum und Uhrzeit (Startzeit des Ladevorgangs und Dauer) in der Ladeanzeige anzeigen
+  - Genutzten und erlaubten Strom in der Leistungsanzeige anzeigen
+  - RCD-Test alle 24h im Zustand A durchführen
+  - Tiefere Baudrate verwenden, wenn das WiFi-Update fehlschlägt

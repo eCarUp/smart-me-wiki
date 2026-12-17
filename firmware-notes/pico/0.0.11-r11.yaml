@@ -1,0 +1,11 @@
+id: pico-version-0-0-11-r11
+product: pico
+component: controller
+versions:
+  - 0.0.11-r11
+codes:
+  - 11
+date: "2022-10-11"
+changes:
+  - Warnings and errors enhancement on cloud
+  - "Bugfix: Loadmanagement dynamic current"

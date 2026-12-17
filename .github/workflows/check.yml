@@ -1,0 +1,49 @@
+name: Pull Request prüfen
+
+# Baut die Site für Pull Requests, bevor sie zusammengeführt werden. Gedacht vor
+# allem für die automatischen Pull Requests: Firmware Release Notes aus
+# eCarUp/firmware-releases und die Übersetzungen. Eine ungültige Datei unter
+# firmware-notes/ oder ein kaputter Link fällt so im Pull Request auf statt erst
+# beim Veröffentlichen – dort bliebe die Site sonst auf dem alten Stand stehen.
+#
+# Direkte Pushes auf main prüft weiterhin deploy.yml.
+
+on:
+  pull_request:
+    branches: [main]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: check-${{ github.event.pull_request.number }}
+  cancel-in-progress: true
+
+jobs:
+  build:
+    # Wie deploy.yml: GitHub-hosted, weil das Repository öffentlich ist.
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          # Docusaurus zeigt das Datum der letzten Änderung je Seite an.
+          fetch-depth: 0
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      - run: npm ci
+
+      - name: Typen prüfen
+        run: npm run typecheck
+
+      - name: Struktur der Übersetzungen prüfen
+        run: npm run translate:check
+
+      - name: Bildvarianten abgleichen
+        run: npm run translate:images
+
+      - name: Build (alle Sprachen)
+        run: npm run build

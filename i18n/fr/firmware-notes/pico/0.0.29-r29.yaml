@@ -1,0 +1,5 @@
+new:
+  - "EM-245 : gestion de la charge : retour de monophasé à triphasé, même si des voitures du groupe sont en cours de recharge."
+fixed:
+  - "EM-311 : ajustement des limites de température"
+  - "EM-307 : comportement hors ligne amélioré"

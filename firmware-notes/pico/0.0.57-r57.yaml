@@ -1,0 +1,11 @@
+id: pico-v0-0-57-r57
+product: pico
+component: controller
+versions:
+  - 0.0.57-r57
+codes:
+  - 57
+date: "2026-09-11"
+fixed:
+  - Fix pico station idle after pause transaction stays open
+  - Fix false overload trip of the 130% overcurrent protection

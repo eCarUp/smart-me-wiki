@@ -1,0 +1,2 @@
+changes:
+  - Fehler in der Lade-Zustandsmaschine behoben (in Zustand B1 wird gewartet, bis ein PWM-Signal anliegt, bevor das Relais eingeschaltet wird)

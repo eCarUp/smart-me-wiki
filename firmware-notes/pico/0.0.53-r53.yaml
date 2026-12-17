@@ -32,6 +32,6 @@ fixed:
   - "EM-368: Lexus stops charging after 30min"
   - "EM-367: Activate with RFID - Car goes into error state first"
   - "EM-366: Station stops charging when the wifi module restart due offline timeout"
-  - Fix integer overflow panic in display\_module.rs time calculation
+  - Fix integer overflow panic in display_module.rs time calculation
   - "EM-362: Unable to connect to Installation AP"
   - "WiFi: decoupling Timer execution context"

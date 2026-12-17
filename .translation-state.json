@@ -1500,15 +1500,15 @@
     },
     "docs/news/firmware-release-notes.md": {
       "en": {
-        "hash": "58a405b59b26dde1",
+        "hash": "c553c2f566aaca5b",
         "origin": "translated"
       },
       "fr": {
-        "hash": "58a405b59b26dde1",
+        "hash": "c553c2f566aaca5b",
         "origin": "translated"
       },
       "it": {
-        "hash": "58a405b59b26dde1",
+        "hash": "c553c2f566aaca5b",
         "origin": "translated"
       }
     },
@@ -3224,15 +3224,15 @@
     },
     "firmware-notes/pico/0.0.37-r37.yaml": {
       "fr": {
-        "hash": "1f68e389cbd33e1f",
+        "hash": "db1c56a669f7504f",
         "origin": "translated"
       },
       "it": {
-        "hash": "1f68e389cbd33e1f",
+        "hash": "db1c56a669f7504f",
         "origin": "translated"
       },
       "de": {
-        "hash": "1f68e389cbd33e1f",
+        "hash": "db1c56a669f7504f",
         "origin": "translated"
       }
     },
@@ -3252,15 +3252,15 @@
     },
     "firmware-notes/pico/0.0.53-r53.yaml": {
       "fr": {
-        "hash": "9b655ecdfe696538",
+        "hash": "7cd911ab658b2fad",
         "origin": "translated"
       },
       "it": {
-        "hash": "9b655ecdfe696538",
+        "hash": "7cd911ab658b2fad",
         "origin": "translated"
       },
       "de": {
-        "hash": "9b655ecdfe696538",
+        "hash": "7cd911ab658b2fad",
         "origin": "translated"
       }
     },

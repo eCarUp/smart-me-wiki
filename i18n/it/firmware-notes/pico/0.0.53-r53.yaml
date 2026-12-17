@@ -1,29 +1,29 @@
 new:
-  - Visualizzazione della schermata "in attesa di corrente" quando la gestione del carico non può assegnare corrente a una stazione
-  - Visualizzazione di un avviso sullo schermo e nel cloud quando il CP è a 0V
-  - Visualizzazione di un errore sullo schermo quando la comunicazione Meter-SOM non è riuscita
-  - Corrente minima predefinita portata a 8A e car ID disattivato per impostazione predefinita
+  - Mostra la schermata "In attesa di corrente" quando la gestione del carico non può assegnare corrente a una stazione di ricarica
+  - Mostra un avviso sul display e nel cloud quando il CP è a 0V
+  - Mostra un errore sul display quando la comunicazione Meter-SOM non è riuscita
+  - Corrente minima predefinita portata a 8A e car id disattivato per impostazione predefinita
   - "EM-348: Implementazione della procedura di installazione delle carte RFID"
-  - "EM-319: L'avviso di temperatura elevata non viene più mostrato sul display, ma solo nel cloud"
+  - "EM-319: L'avviso di surriscaldamento non viene più mostrato sul display, ma solo nel cloud"
   - Ricarica monofase
 fixed:
-  - "EM-380: i nodi mesh Pico non entravano nel gruppo di gestione del carico"
-  - "EM-396: Comportamento errato della gestione del carico in caso di offline"
-  - "EM-379: Il bilanciamento della corrente non funzionava in un gruppo con una stazione monofase"
-  - Errore di comunicazione SPI Meter-SOM (dovrebbe correggere la comunicazione Meter-SOM dopo un riavvio)
-  - Corretto un bug nella risoluzione DNS (WiFi)
-  - Corretto il tempo di attesa PLC (car ID)
-  - Corretta la temporizzazione della macchina a stati di ricarica
-  - Impostazione della corrente a 0A prima di sbloccare il cavo o di eseguire un riavvio
-  - Attesa che il modulo WiFi sia avviato e operativo prima di eseguire qualsiasi operazione (ad es. attivare il relè). Ciò dovrebbe evitare problemi durante l'aggiornamento dell'ESP32.
-  - La modalità Access Point (installazione) a volte non si avviava
+  - "EM-380: I nodi mesh Pico non entrano nel gruppo di gestione del carico"
+  - "EM-396: Comportamento errato della gestione del carico in modalità offline"
+  - "EM-379: Il bilanciamento della corrente non funziona in un gruppo con una stazione di ricarica monofase"
+  - Errore di comunicazione SPI Meter-SOM (dovrebbe ripristinare la comunicazione Meter-SOM dopo un riavvio)
+  - Correzione di un errore nella risoluzione DNS (WiFi)
+  - Correzione del tempo di attesa PLC (car id)
+  - Correzione della temporizzazione della macchina a stati di ricarica
+  - La corrente viene impostata a 0A prima di sbloccare il cavo o di eseguire un riavvio
+  - Attesa che il modulo WiFi sia operativo prima di eseguire qualsiasi azione (ad es. attivare il relè). Questo dovrebbe evitare problemi durante l'aggiornamento ESP32.
+  - La modalità Access Point (installazione) a volte non si avvia
   - Riavvio del modulo WiFi dopo 5min di inattività del controller
-  - Corretto il troncamento di pacchetti UDP di 1 byte negli aggiornamenti Arm paralleli inoltrati tramite mesh
+  - Correzione del troncamento di pacchetti UDP a 1 byte negli aggiornamenti Arm paralleli inoltrati tramite mesh
   - Verifica all'avvio della presenza dei file firmware necessari
   - Miglioramenti dell'aggiornamento del firmware
   - "EM-368: Lexus interrompe la ricarica dopo 30min"
   - "EM-367: Attivazione con RFID - il veicolo passa prima in stato di errore"
-  - "EM-366: La stazione interrompe la ricarica quando il modulo WiFi si riavvia per timeout offline"
-  - Corretto un panic da overflow di interi nel calcolo del tempo in display\_module.rs
+  - "EM-366: La stazione di ricarica interrompe la ricarica quando il modulo WiFi si riavvia per timeout offline"
+  - Correzione di un panic da overflow di interi nel calcolo del tempo in display_module.rs
   - "EM-362: Impossibile connettersi all'AP di installazione"
   - "WiFi: disaccoppiamento del contesto di esecuzione dei timer"

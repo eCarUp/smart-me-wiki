@@ -1,29 +1,29 @@
 new:
-  - Bildschirm „Warten auf Strom“ anzeigen, wenn das Lastmanagement einer Ladestation keinen Strom zuweisen kann
-  - Warnung auf dem Bildschirm und in der Cloud anzeigen, wenn CP 0V beträgt
-  - Fehler auf dem Bildschirm anzeigen, wenn die Kommunikation zwischen Meter und SOM fehlgeschlagen ist
+  - Anzeige «Warten auf Strom», wenn das Lastmanagement einer Ladestation keinen Strom zuweisen kann
+  - Warnung auf dem Display und in der Cloud, wenn CP 0V beträgt
+  - Fehleranzeige auf dem Display, wenn die Kommunikation zwischen Zähler und SOM fehlgeschlagen ist
   - Standardwert für den Mindeststrom auf 8A geändert und Car ID standardmässig deaktiviert
-  - "EM-348: Ablauf zur Einrichtung von RFID-Karten umgesetzt"
-  - "EM-319: Die Hitzewarnung nicht auf dem Display anzeigen, nur in der Cloud"
+  - "EM-348: Ablauf für die Einrichtung von RFID-Karten umgesetzt"
+  - "EM-319: Die Hitzewarnung wird nicht mehr auf dem Display angezeigt, sondern nur in der Cloud"
   - 1-phasiges Laden
 fixed:
   - "EM-380: Pico Mesh-Knoten treten der Lastmanagement-Gruppe nicht bei"
-  - "EM-396: Falsches Offline-Verhalten des Lastmanagements"
-  - "EM-379: Stromausgleich funktioniert nicht in einer Gruppe mit einphasiger Ladestation"
-  - SPI-Kommunikationsfehler zwischen Meter und SOM (sollte die Kommunikation zwischen Meter und SOM nach einem Neustart beheben)
-  - Fehler bei der DNS-Auflösung behoben (WiFi)
-  - Wartezeit bei PLC (Car ID) korrigiert
+  - "EM-396: Falsches Verhalten des Lastmanagements im Offline-Zustand"
+  - "EM-379: Stromausgleich funktioniert nicht in einer Gruppe mit 1-phasiger Ladestation"
+  - SPI-Kommunikationsfehler zwischen Zähler und SOM (sollte die Kommunikation zwischen Zähler und SOM nach einem Neustart beheben)
+  - Fehler in der DNS-Auflösung (WiFi) behoben
+  - Wartezeit für PLC (Car ID) korrigiert
   - Timing der Lade-Zustandsmaschine korrigiert
-  - Strom vor dem Entriegeln des Kabels oder einem Neustart auf 0A setzen
-  - Warten, bis das WiFi-Modul betriebsbereit ist, bevor etwas ausgeführt wird (z. B. das Relais einschalten). Dies soll Probleme während des ESP32-Updates vermeiden.
+  - Strom wird vor dem Entriegeln des Kabels oder einem Neustart auf 0A gesetzt
+  - Vor jeder Aktion (z. B. Einschalten des Relais) wird gewartet, bis das WiFi-Modul betriebsbereit ist. Dies soll Probleme beim ESP32-Update vermeiden.
   - Access-Point-Modus (Installation) startet manchmal nicht
-  - WiFi-Modul nach 5min Inaktivität des Controllers neu starten
-  - Abschneiden von 1-Byte-UDP-Paketen bei parallelen, über das Mesh weitergeleiteten Arm-Updates behoben
-  - Beim Start prüfen, ob die benötigten Firmware-Dateien vorhanden sind
+  - Neustart des WiFi-Moduls nach 5 min Inaktivität des Controllers
+  - Abschneiden von 1-Byte-UDP-Paketen bei parallelen Arm-Updates über das Mesh behoben
+  - Beim Start wird geprüft, ob die benötigten Firmware-Dateien vorhanden sind
   - Verbesserungen beim Firmware-Update
-  - "EM-368: Lexus beendet das Laden nach 30min"
+  - "EM-368: Lexus beendet den Ladevorgang nach 30 min"
   - "EM-367: Aktivierung mit RFID – Fahrzeug geht zuerst in den Fehlerzustand"
-  - "EM-366: Ladestation beendet das Laden, wenn das WiFi-Modul wegen Offline-Timeout neu startet"
-  - Panic durch Integer-Überlauf bei der Zeitberechnung in display\_module.rs behoben
+  - "EM-366: Ladestation beendet den Ladevorgang, wenn das WiFi-Modul wegen Offline-Timeout neu startet"
+  - Integer-Überlauf (Panic) in der Zeitberechnung von display_module.rs behoben
   - "EM-362: Verbindung zum Installations-AP nicht möglich"
   - "WiFi: Ausführungskontext der Timer entkoppelt"

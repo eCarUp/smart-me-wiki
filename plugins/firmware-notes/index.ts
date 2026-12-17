@@ -2,9 +2,10 @@
  * Firmware Release Notes: Seite und `firmware-notes.json` aus den Daten unter
  * `firmware-notes/` (siehe `daten.ts`).
  *
- * - Für die Seite stellt das Plugin die Einträge der aktuellen Sprache als
- *   globale Daten bereit; `src/components/FirmwareNotes` zeichnet sie, im
- *   Markdown steht `<FirmwareNotes gruppe="pico" />`.
+ * - Für die Seite legt das Plugin die Einträge der aktuellen Sprache als
+ *   generierte Datei ab (`@generated/smart-me-firmware-notes/default/eintraege.json`).
+ *   Nur `src/components/FirmwareNotes` importiert sie, und nur die Notes-Seite
+ *   importiert die Komponente – so landen die Daten nicht in jeder Seite.
  * - Nach dem Bauen schreibt es `firmware-notes.json` in den Build-Ordner jeder
  *   Sprache (`/firmware-notes.json`, `/en/firmware-notes.json`, …). Gelesen wird
  *   die Datei vom smart-me Cloud Portal (Seite Firmware-Updates). Felder nicht
@@ -12,55 +13,53 @@
  *
  * Eine ungültige Datei unter `firmware-notes/` bricht den Build ab.
  */
-import {readFile, writeFile} from 'node:fs/promises';
+import {readFileSync} from 'node:fs';
+import {writeFile} from 'node:fs/promises';
 import {join} from 'node:path';
 import type {LoadContext, Plugin} from '@docusaurus/types';
 import matter from 'gray-matter';
 import {docsDirFor} from '../llms-txt';
-import {eintraegeFuer, type Eintrag, type Gruppe} from './daten';
+import {eintraegeFuer} from './daten';
 
 export const SEITE = 'news/firmware-release-notes.md';
 
-export type FirmwareNotesDaten = {gruppen: Gruppe[]; eintraege: Eintrag[]};
+type Inhalt = ReturnType<typeof eintraegeFuer>;
 
-// Plugin<unknown> wie die anderen Plugins: docusaurus.config.ts erwartet diesen Typ.
 export default function firmwareNotesPlugin(context: LoadContext): Plugin<unknown> {
+  const posix = context.siteDir.split('\\').join('/');
   return {
     name: 'smart-me-firmware-notes',
 
     getPathsToWatch() {
-      return [join(context.siteDir, 'firmware-notes/**/*.yaml'), join(context.siteDir, 'i18n/*/firmware-notes/**/*.yaml')];
+      return [`${posix}/firmware-notes/**/*`, `${posix}/i18n/*/firmware-notes/**/*.yaml`];
     },
 
-    async loadContent() {
+    loadContent() {
       return eintraegeFuer(context.siteDir, context.i18n.currentLocale);
     },
 
     async contentLoaded({content, actions}) {
-      actions.setGlobalData(content);
+      await actions.createData('eintraege.json', JSON.stringify(content));
     },
 
-    async postBuild({outDir, siteConfig, content: geladen}) {
-      const content = geladen as FirmwareNotesDaten;
+    async postBuild({outDir, siteConfig, content}) {
+      const {gruppen, eintraege} = content as Inhalt;
       const {currentLocale, defaultLocale} = context.i18n;
-      const seite = await readFile(join(docsDirFor(context.siteDir, currentLocale, defaultLocale), SEITE), 'utf8');
+      const seite = readFileSync(join(docsDirFor(context.siteDir, currentLocale, defaultLocale), SEITE), 'utf8');
       const slug = (matter(seite).data as {slug?: string}).slug ?? '/news/firmware-release-notes';
       const seitenUrl = `${siteConfig.url.replace(/\/$/, '')}${context.baseUrl.replace(/\/$/, '')}${slug}`;
 
       const json = {
         sprache: currentLocale,
         seite: seitenUrl,
-        gruppen: content.gruppen,
-        eintraege: content.eintraege.map(({open: _open, ...eintrag}) => ({
-          ...eintrag,
-          url: `${seitenUrl}#${eintrag.id}`,
-        })),
+        gruppen,
+        eintraege: eintraege.map(({open: _open, ...eintrag}) => ({...eintrag, url: `${seitenUrl}#${eintrag.id}`})),
       };
       await writeFile(join(outDir, 'firmware-notes.json'), `${JSON.stringify(json, null, 2)}\n`, 'utf8');
-      const englisch = content.eintraege.filter((e) => e.quellsprache).length;
+      const englisch = eintraege.filter((e) => e.quellsprache).length;
       console.log(
-        `[firmware-notes] ${content.eintraege.length} Einträge für "${currentLocale}" geschrieben` +
-          (englisch > 0 ? `, ${englisch} davon noch ohne Übersetzung.` : '.'),
+        `[firmware-notes] ${eintraege.length} Einträge für "${currentLocale}" geschrieben` +
+          (englisch > 0 ? `, ${englisch} davon (noch) auf Englisch.` : '.'),
       );
     },
   };

@@ -9,21 +9,31 @@
  * entstehen mit `npm run translate` wie die Seiten und werden nie von Hand
  * bearbeitet.
  *
- * Gebraucht wird das hier vom Plugin (Seite und `firmware-notes.json`), von
- * `scripts/translate.ts` und von `plugins/llms-txt`.
+ * Geprüft wird gegen `firmware-notes/schema.json` – dieselbe Datei, mit der
+ * die Release-Pipeline in eCarUp/firmware-releases eine neue Version prüft.
+ * Was ein Schema nicht ausdrücken kann (Ordner, doppelte IDs, Produkt passt zur
+ * Gruppe, gültiges Datum), steht in `leseQuellen`.
+ *
+ * Gebraucht wird das hier vom Plugin, von `scripts/translate.ts`,
+ * `scripts/fixAnchors.ts` und `plugins/llms-txt`. Alles synchron: es sind ein
+ * paar Dutzend kleine Dateien.
  */
-import {readFile, readdir} from 'node:fs/promises';
-import {existsSync} from 'node:fs';
+import {createHash} from 'node:crypto';
+import {existsSync, readFileSync, readdirSync} from 'node:fs';
 import {join} from 'node:path';
 import yaml from 'js-yaml';
+import Ajv2020 from 'ajv/dist/2020';
 
 export const NOTES_DIR = 'firmware-notes';
 export const GRUPPEN_DATEI = `${NOTES_DIR}/products.yaml`;
+const SCHEMA_DATEI = `${NOTES_DIR}/schema.json`;
+const STATE_DATEI = '.translation-state.json';
 export const QUELLSPRACHE = 'en';
 
 /** Abschnitte eines Eintrags, in der Reihenfolge auf der Seite. `changes` steht ohne Titel. */
 export const ARTEN = ['changes', 'new', 'fixed', 'technical'] as const;
 export type Art = (typeof ARTEN)[number];
+const TEXT_SCHLUESSEL = ['label', 'remark', ...ARTEN] as const;
 
 /** Was übersetzt wird. */
 export type Texte = {label?: string; remark?: string} & Partial<Record<Art, string[]>>;
@@ -33,30 +43,32 @@ export type Gruppe = {key: string; name: string; products: string[]};
 export type Quelle = Texte & {
   /** Pfad relativ zum Repository, POSIX. */
   datei: string;
+  /** Hash des Dateiinhalts – derselbe, den `.translation-state.json` festhält. */
+  hash: string;
   gruppe: string;
   id: string;
   product?: string;
   component?: string;
   versions: string[];
-  codes: number[];
+  codes?: number[];
   date: string;
 };
 
-const QUELL_SCHLUESSEL = new Set([
-  'id', 'product', 'component', 'versions', 'codes', 'date', 'label', 'remark', ...ARTEN,
-]);
-const TEXT_SCHLUESSEL = new Set(['label', 'remark', ...ARTEN]);
-
 /** Beschriftungen je Sprache. Hier statt in code.json, weil auch die JSON-Datei sie braucht. */
-export const BESCHRIFTUNG: Record<string, Record<Exclude<Art, 'changes'> | 'und', string>> = {
-  de: {new: 'Neu', fixed: 'Behoben', technical: 'Technisch', und: 'und'},
-  en: {new: 'New', fixed: 'Fixed', technical: 'Technical', und: 'and'},
-  fr: {new: 'Nouveautés', fixed: 'Corrections', technical: 'Technique', und: 'et'},
-  it: {new: 'Novità', fixed: 'Correzioni', technical: 'Aspetti tecnici', und: 'e'},
+export const BESCHRIFTUNG: Record<string, Record<Exclude<Art, 'changes'> | 'und' | 'doppelpunkt', string>> = {
+  de: {new: 'Neu', fixed: 'Behoben', technical: 'Technisch', und: 'und', doppelpunkt: ':'},
+  en: {new: 'New', fixed: 'Fixed', technical: 'Technical', und: 'and', doppelpunkt: ':'},
+  // Französisch setzt vor den Doppelpunkt ein (geschütztes) Leerzeichen.
+  fr: {new: 'Nouveautés', fixed: 'Corrections', technical: 'Technique', und: 'et', doppelpunkt: ' :'},
+  it: {new: 'Novità', fixed: 'Correzioni', technical: 'Aspetti tecnici', und: 'e', doppelpunkt: ':'},
 };
 
+export function hashOf(content: string): string {
+  return createHash('sha256').update(content, 'utf8').digest('hex').slice(0, 16);
+}
+
+/** YAML mit JSON-Schema: `2026-11-12` bleibt Text statt Datum. */
 function lade(text: string): unknown {
-  // JSON-Schema: `2026-11-12` bleibt Text statt Datum, `0.0.59-r59` sowieso.
   return yaml.load(text, {schema: yaml.JSON_SCHEMA});
 }
 
@@ -64,123 +76,88 @@ function fehler(datei: string, text: string): Error {
   return new Error(`[firmware-notes] ${datei}: ${text}`);
 }
 
-function liste(datei: string, wert: unknown, name: string): string[] {
-  if (wert === undefined || wert === null) return [];
-  if (!Array.isArray(wert) || wert.some((x) => typeof x !== 'string' || x.trim() === '')) {
-    throw fehler(datei, `"${name}" muss eine Liste von Texten sein.`);
-  }
-  return wert.map((x: string) => x.trim());
-}
-
-function text(datei: string, wert: unknown, name: string): string | undefined {
-  if (wert === undefined || wert === null) return undefined;
-  if (typeof wert !== 'string' || wert.trim() === '') throw fehler(datei, `"${name}" muss ein Text sein.`);
-  return wert.trim();
-}
-
-function texteAus(datei: string, roh: Record<string, unknown>): Texte {
-  const texte: Texte = {label: text(datei, roh.label, 'label'), remark: text(datei, roh.remark, 'remark')};
-  for (const art of ARTEN) {
-    const punkte = liste(datei, roh[art], art);
-    if (punkte.length > 0) texte[art] = punkte;
-  }
-  return texte;
-}
-
-export function leseGruppen(inhalt: string): Gruppe[] {
-  const roh = lade(inhalt);
-  if (!Array.isArray(roh)) throw fehler(GRUPPEN_DATEI, 'erwartet eine Liste von Gruppen.');
-  return roh.map((g: Record<string, unknown>) => {
-    if (typeof g?.key !== 'string' || typeof g?.name !== 'string') {
-      throw fehler(GRUPPEN_DATEI, 'jede Gruppe braucht "key" und "name".');
-    }
-    return {key: g.key, name: g.name, products: liste(GRUPPEN_DATEI, g.products, 'products')};
-  });
-}
-
-/** Prüft eine Quelldatei. Ein Fehler bricht den Build ab. */
-export function leseQuelle(datei: string, gruppe: string, inhalt: string): Quelle {
-  const roh = lade(inhalt) as Record<string, unknown>;
-  if (!roh || typeof roh !== 'object' || Array.isArray(roh)) throw fehler(datei, 'leer oder kein Objekt.');
-  const unbekannt = Object.keys(roh).filter((k) => !QUELL_SCHLUESSEL.has(k));
-  if (unbekannt.length > 0) throw fehler(datei, `unbekannte Felder: ${unbekannt.join(', ')}.`);
-
-  const id = roh.id;
-  if (typeof id !== 'string' || !/^[a-z0-9]+(-[a-z0-9]+)*$/.test(id)) {
-    throw fehler(datei, '"id" fehlt oder enthält mehr als Kleinbuchstaben, Ziffern und Bindestriche.');
-  }
-  const versions = Array.isArray(roh.versions) ? roh.versions.map(String) : [];
-  if (versions.length === 0) throw fehler(datei, '"versions" braucht mindestens eine Version.');
-  const codes = roh.codes ?? [];
-  if (!Array.isArray(codes) || codes.some((c) => !Number.isInteger(c) || c < 0)) {
-    throw fehler(datei, '"codes" muss eine Liste ganzer Zahlen sein.');
-  }
-  const date = roh.date;
-  if (typeof date !== 'string' || !/^\d{4}-\d{2}-\d{2}$/.test(date) || Number.isNaN(Date.parse(date))) {
-    throw fehler(datei, '"date" muss ein Datum JJJJ-MM-TT sein.');
-  }
-  const quelle: Quelle = {
-    datei,
-    gruppe,
-    id,
-    product: text(datei, roh.product, 'product'),
-    component: text(datei, roh.component, 'component'),
-    versions,
-    codes: codes as number[],
-    date,
-    ...texteAus(datei, roh),
-  };
-  // Ein leerer Eintrag kommt aus dem alten Wiki (0.0.37/0.0.36). Neue kommen über das
-  // Manifest und haben Punkte; hier genügt ein Hinweis.
-  if (!ARTEN.some((art) => quelle[art]?.length)) console.warn(`[firmware-notes] ${datei}: enthält keinen Punkt.`);
-  return quelle;
-}
-
-export function texteVon(quelle: Quelle): Texte {
-  const texte: Texte = {};
-  for (const key of TEXT_SCHLUESSEL) {
-    const wert = quelle[key as keyof Texte];
-    if (wert !== undefined) (texte as Record<string, unknown>)[key] = wert;
-  }
-  return texte;
-}
-
-/** Passt eine Übersetzung Punkt für Punkt zur Quelle? */
-export function passtZu(quelle: Texte, uebersetzung: Texte): boolean {
-  for (const key of TEXT_SCHLUESSEL) {
-    const q = quelle[key as keyof Texte];
-    const u = uebersetzung[key as keyof Texte];
-    if (Array.isArray(q) || Array.isArray(u)) {
-      if (!Array.isArray(q) || !Array.isArray(u) || q.length !== u.length) return false;
-    } else if ((q === undefined) !== (u === undefined)) {
-      return false;
-    }
-  }
-  return Object.keys(uebersetzung).every((k) => TEXT_SCHLUESSEL.has(k));
-}
-
 export function uebersetzungsPfad(locale: string, datei: string): string {
   return `i18n/${locale}/${datei}`;
 }
 
-export function leseTexte(datei: string, inhalt: string): Texte {
-  const roh = lade(inhalt) as Record<string, unknown>;
-  if (!roh || typeof roh !== 'object') throw fehler(datei, 'leer oder kein Objekt.');
-  return texteAus(datei, roh);
+export function leseGruppen(siteDir: string): Gruppe[] {
+  const roh = lade(readFileSync(join(siteDir, GRUPPEN_DATEI), 'utf8'));
+  const ok =
+    Array.isArray(roh) &&
+    roh.every((g) => typeof g?.key === 'string' && typeof g?.name === 'string' && Array.isArray(g?.products));
+  if (!ok) throw fehler(GRUPPEN_DATEI, 'erwartet eine Liste mit key, name und products je Gruppe.');
+  return roh as Gruppe[];
 }
 
-export function schreibeTexte(texte: Texte): string {
-  return yaml.dump(texte, {lineWidth: -1, quotingType: '"'});
+let pruefer: ReturnType<Ajv2020['compile']> | undefined;
+function schema(siteDir: string) {
+  pruefer ??= new Ajv2020({allErrors: true}).compile(JSON.parse(readFileSync(join(siteDir, SCHEMA_DATEI), 'utf8')));
+  return pruefer;
 }
 
-/** Neueste zuerst: Versionen als Zahlenfolge verglichen (0.0.59-r59 → 0,0,59,59). */
-function zahlen(version: string): number[] {
-  return (version.match(/\d+/g) ?? []).map(Number);
+/**
+ * Liest und prüft alle Quelldateien, neueste Version je Gruppe zuerst. Jeder
+ * Fehler bricht ab: Ein Pull Request mit einer ungültigen Datei soll im Check
+ * scheitern, nicht erst beim Veröffentlichen.
+ */
+export function leseQuellen(siteDir: string): {gruppen: Gruppe[]; quellen: Quelle[]} {
+  const gruppen = leseGruppen(siteDir);
+  const erlaubt = new Set(['products.yaml', 'schema.json', ...gruppen.map((g) => g.key)]);
+  for (const eintrag of readdirSync(join(siteDir, NOTES_DIR))) {
+    if (!erlaubt.has(eintrag)) {
+      throw fehler(`${NOTES_DIR}/${eintrag}`, `gehört zu keiner Gruppe in ${GRUPPEN_DATEI}.`);
+    }
+  }
+
+  const pruefe = schema(siteDir);
+  const quellen: Quelle[] = [];
+  const ids = new Map<string, string>();
+  const codes = new Map<string, string>();
+
+  for (const gruppe of gruppen) {
+    const ordner = join(siteDir, NOTES_DIR, gruppe.key);
+    if (!existsSync(ordner)) continue;
+    const eigene: Quelle[] = [];
+    for (const name of readdirSync(ordner, {withFileTypes: true})) {
+      const datei = `${NOTES_DIR}/${gruppe.key}/${name.name}`;
+      if (!name.isFile() || !name.name.endsWith('.yaml')) throw fehler(datei, 'erwartet nur .yaml-Dateien.');
+
+      const inhalt = readFileSync(join(siteDir, datei), 'utf8');
+      const daten = lade(inhalt);
+      if (!pruefe(daten)) {
+        const gruende = pruefe.errors!.map((e) => `${e.instancePath || '/'} ${e.message}`).join('; ');
+        throw fehler(datei, `passt nicht zu ${SCHEMA_DATEI}: ${gruende}`);
+      }
+      const quelle = {...(daten as Omit<Quelle, 'datei' | 'hash' | 'gruppe'>), datei, hash: hashOf(inhalt), gruppe: gruppe.key};
+
+      // `2026-02-30` passt zum Muster des Schemas, ist aber kein Tag.
+      if (new Date(`${quelle.date}T00:00:00Z`).toISOString().slice(0, 10) !== quelle.date) {
+        throw fehler(datei, `"${quelle.date}" ist kein gültiges Datum.`);
+      }
+      if (quelle.product && !gruppe.products.includes(quelle.product)) {
+        throw fehler(datei, `Produkt "${quelle.product}" gehört nicht zur Gruppe "${gruppe.key}" (${GRUPPEN_DATEI}).`);
+      }
+      const doppelt = ids.get(quelle.id);
+      if (doppelt) throw fehler(datei, `id "${quelle.id}" steht schon in ${doppelt}.`);
+      ids.set(quelle.id, datei);
+      // Das Portal findet die Notes über den Code; zwei Dateien mit demselben Code wären mehrdeutig.
+      for (const code of quelle.codes ?? []) {
+        const schluessel = `${quelle.product ?? gruppe.key}:${code}`;
+        const vorher = codes.get(schluessel);
+        if (vorher) throw fehler(datei, `Code ${code} steht schon in ${vorher}.`);
+        codes.set(schluessel, datei);
+      }
+      eigene.push(quelle);
+    }
+    quellen.push(...eigene.sort(neuesteZuerst));
+  }
+  return {gruppen, quellen};
 }
 
-function vergleicheAbsteigend(a: Quelle, b: Quelle): number {
-  const x = zahlen(a.versions[0]);
-  const y = zahlen(b.versions[0]);
+/** Versionen als Zahlenfolge verglichen (0.0.59-r59 → 0,0,59,59), bei Gleichstand das Datum. */
+function neuesteZuerst(a: Quelle, b: Quelle): number {
+  const x = (a.versions[0].match(/\d+/g) ?? []).map(Number);
+  const y = (b.versions[0].match(/\d+/g) ?? []).map(Number);
   for (let i = 0; i < Math.max(x.length, y.length); i += 1) {
     const d = (y[i] ?? -1) - (x[i] ?? -1);
     if (d !== 0) return d;
@@ -188,27 +165,57 @@ function vergleicheAbsteigend(a: Quelle, b: Quelle): number {
   return b.date.localeCompare(a.date);
 }
 
-export async function leseAlles(siteDir: string): Promise<{gruppen: Gruppe[]; quellen: Quelle[]}> {
-  const gruppen = leseGruppen(await readFile(join(siteDir, GRUPPEN_DATEI), 'utf8'));
-  const quellen: Quelle[] = [];
-  const ids = new Map<string, string>();
-
-  for (const gruppe of gruppen) {
-    const ordner = join(siteDir, NOTES_DIR, gruppe.key);
-    if (!existsSync(ordner)) continue;
-    const dateien = (await readdir(ordner)).filter((f) => f.endsWith('.yaml')).sort();
-    const eigene: Quelle[] = [];
-    for (const name of dateien) {
-      const datei = `${NOTES_DIR}/${gruppe.key}/${name}`;
-      const quelle = leseQuelle(datei, gruppe.key, await readFile(join(siteDir, datei), 'utf8'));
-      const doppelt = ids.get(quelle.id);
-      if (doppelt) throw fehler(datei, `id "${quelle.id}" steht schon in ${doppelt}.`);
-      ids.set(quelle.id, datei);
-      eigene.push(quelle);
-    }
-    quellen.push(...eigene.sort(vergleicheAbsteigend));
+export function texteVon(quelle: Texte): Texte {
+  const texte: Texte = {};
+  for (const key of TEXT_SCHLUESSEL) {
+    if (quelle[key] !== undefined) (texte as Record<string, unknown>)[key] = quelle[key];
   }
-  return {gruppen, quellen};
+  return texte;
+}
+
+/** Hat die Übersetzung dieselben Felder und gleich viele Punkte wie die Quelle? */
+export function passtZu(quelle: Texte, uebersetzung: Texte): boolean {
+  const felder = (t: Texte) => Object.keys(t).sort().join();
+  return (
+    felder(texteVon(quelle)) === felder(uebersetzung) &&
+    TEXT_SCHLUESSEL.every((key) => {
+      const q = quelle[key];
+      const u = uebersetzung[key];
+      return Array.isArray(q)
+        ? Array.isArray(u) && u.length === q.length && u.every((p) => typeof p === 'string' && p.trim() !== '')
+        : q === undefined || (typeof u === 'string' && u.trim() !== '');
+    })
+  );
+}
+
+export function leseTexte(inhalt: string): Texte {
+  const roh = lade(inhalt);
+  if (!roh || typeof roh !== 'object' || Array.isArray(roh)) throw new Error('kein Objekt');
+  return roh as Texte;
+}
+
+export function schreibeTexte(texte: Texte): string {
+  return yaml.dump(texte, {lineWidth: -1, quotingType: '"'});
+}
+
+type NotesState = Record<string, Partial<Record<string, {hash: string}>>>;
+
+function leseState(siteDir: string): NotesState {
+  const pfad = join(siteDir, STATE_DATEI);
+  return existsSync(pfad) ? ((JSON.parse(readFileSync(pfad, 'utf8')) as {notes?: NotesState}).notes ?? {}) : {};
+}
+
+/**
+ * Die Übersetzung einer Version – nur wenn sie aus genau dieser Quelle
+ * entstanden ist. Wurde der englische Text seither geändert, steht bis zum
+ * nächsten Übersetzungslauf der englische Text, nicht ein veralteter.
+ */
+function uebersetzung(siteDir: string, state: NotesState, quelle: Quelle, locale: string): Texte | null {
+  if (state[quelle.datei]?.[locale]?.hash !== quelle.hash) return null;
+  const pfad = join(siteDir, uebersetzungsPfad(locale, quelle.datei));
+  if (!existsSync(pfad)) return null;
+  const texte = leseTexte(readFileSync(pfad, 'utf8'));
+  return passtZu(quelle, texte) ? texte : null;
 }
 
 export type Abschnitt = {art: Art; titel: string | null; punkte: string[]};
@@ -224,82 +231,67 @@ export type Eintrag = {
   codes: number[];
   open: boolean;
   abschnitte: Abschnitt[];
-  /** Übersetzung fehlt oder passt nicht: es steht der englische Text. */
+  /** Keine aktuelle Übersetzung: es steht der englische Text. */
   quellsprache: boolean;
 };
 
-function datumAnzeige(iso: string): string {
-  const [j, m, t] = iso.split('-');
-  return `${t}.${m}.${j}`;
-}
-
-/**
- * Setzt Quelle und Übersetzung einer Sprache zusammen. Fehlt die Übersetzung
- * oder passt sie nicht mehr zur Quelle, steht der englische Text – die Seite
- * bleibt vollständig, bis der nächste Übersetzungslauf nachzieht.
- */
-export async function eintraegeFuer(
+export function eintraegeFuer(
   siteDir: string,
   locale: string,
-): Promise<{gruppen: Gruppe[]; eintraege: Eintrag[]}> {
-  const {gruppen, quellen} = await leseAlles(siteDir);
+): {gruppen: Gruppe[]; eintraege: Eintrag[]; doppelpunkt: string} {
+  const {gruppen, quellen} = leseQuellen(siteDir);
+  const state = leseState(siteDir);
   const beschriftung = BESCHRIFTUNG[locale] ?? BESCHRIFTUNG.en;
-  const ersteJeGruppe = new Set<string>();
-  const eintraege: Eintrag[] = [];
+  const gesehen = new Set<string>();
 
-  for (const quelle of quellen) {
-    let texte = texteVon(quelle);
-    let quellsprache = true;
-    if (locale !== QUELLSPRACHE) {
-      const pfad = join(siteDir, uebersetzungsPfad(locale, quelle.datei));
-      if (existsSync(pfad)) {
-        const uebersetzt = leseTexte(uebersetzungsPfad(locale, quelle.datei), await readFile(pfad, 'utf8'));
-        if (passtZu(texte, uebersetzt)) {
-          texte = uebersetzt;
-          quellsprache = false;
-        } else {
-          console.warn(`[firmware-notes] ${locale}: ${quelle.datei} passt nicht zur Quelle – Englisch wird gezeigt.`);
-        }
-      }
-    } else {
-      quellsprache = false;
-    }
-
-    const gruppe = gruppen.find((g) => g.key === quelle.gruppe)!;
-    const label = texte.label ?? `${gruppe.name} v${quelle.versions.join(` ${beschriftung.und} `)}`;
-    const titel = `${label} · ${datumAnzeige(quelle.date)}${texte.remark ? ` (${texte.remark})` : ''}`;
-
-    eintraege.push({
+  const eintraege = quellen.map((quelle): Eintrag => {
+    const uebersetzt = locale === QUELLSPRACHE ? null : uebersetzung(siteDir, state, quelle, locale);
+    const texte = uebersetzt ?? texteVon(quelle);
+    const name = gruppen.find((g) => g.key === quelle.gruppe)!.name;
+    const label = texte.label ?? `${name} v${quelle.versions.join(` ${beschriftung.und} `)}`;
+    const [j, m, t] = quelle.date.split('-');
+    const open = !gesehen.has(quelle.gruppe);
+    gesehen.add(quelle.gruppe);
+    return {
       id: quelle.id,
       gruppe: quelle.gruppe,
       product: quelle.product,
       component: quelle.component,
-      titel,
+      titel: `${label} · ${t}.${m}.${j}${texte.remark ? ` (${texte.remark})` : ''}`,
       datum: quelle.date,
       versionen: quelle.versions,
-      codes: quelle.codes,
-      open: !ersteJeGruppe.has(quelle.gruppe),
+      codes: quelle.codes ?? [],
+      open,
       abschnitte: ARTEN.filter((art) => texte[art]?.length).map((art) => ({
         art,
         titel: art === 'changes' ? null : beschriftung[art],
         punkte: texte[art]!,
       })),
-      quellsprache,
-    });
-    ersteJeGruppe.add(quelle.gruppe);
-  }
-  return {gruppen, eintraege};
+      quellsprache: locale !== QUELLSPRACHE && uebersetzt === null,
+    };
+  });
+  return {gruppen, eintraege, doppelpunkt: beschriftung.doppelpunkt};
+}
+
+/** IDs einer Gruppe, für `scripts/fixAnchors.ts`: Links auf einen Eintrag sollen ihren Anker behalten. */
+export function idsDerGruppe(siteDir: string, gruppe: string): string[] {
+  return leseQuellen(siteDir).quellen.filter((q) => q.gruppe === gruppe).map((q) => q.id);
 }
 
 /** Eine Gruppe als Markdown, für llms-full.txt. */
-export function alsMarkdown(eintraege: Eintrag[], gruppe: string): string {
+export function alsMarkdown(siteDir: string, locale: string, gruppe: string): string {
+  const {eintraege, doppelpunkt} = eintraegeFuer(siteDir, locale);
   return eintraege
     .filter((e) => e.gruppe === gruppe)
     .map((e) =>
       [
         `#### ${e.titel}`,
         '',
-        ...e.abschnitte.flatMap((a) => [...(a.titel ? [`${a.titel}:`, ''] : []), ...a.punkte.map((p) => `- ${p}`), '']),
+        ...e.abschnitte.flatMap((a) => [
+          ...(a.titel ? [`${a.titel}${doppelpunkt}`, ''] : []),
+          ...a.punkte.map((p) => `- ${p}`),
+          '',
+        ]),
       ].join('\n'),
     )
     .join('\n')

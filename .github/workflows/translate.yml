@@ -28,7 +28,7 @@ on:
         type: boolean
         default: false
       locales:
-        description: 'Sprachen, kommagetrennt (leer = en,fr,it)'
+        description: 'Sprachen, kommagetrennt (leer = alle; de betrifft nur die Firmware Release Notes)'
         type: string
         default: ''
 
@@ -67,7 +67,11 @@ jobs:
       - name: Anstehende Übersetzungen anzeigen
         run: npm run translate -- --list ${{ inputs.all && '--all' || '' }}
 
+      # Schlägt eine einzelne Seite oder Note fehl, sollen die übrigen trotzdem
+      # in den Pull Request. Rot wird der Lauf erst am Ende (letzter Schritt).
       - name: Übersetzen
+        id: translate
+        continue-on-error: true
         env:
           CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
         run: |
@@ -101,17 +105,26 @@ jobs:
             Übersetzungen aktualisiert
 
             Erzeugt von .github/workflows/translate.yml aus den deutschen
-            Masterinhalten unter docs/.
+            Masterinhalten unter docs/ und den englischen Firmware Release
+            Notes unter firmware-notes/.
           title: 'Übersetzungen aktualisieren'
           body: |
-            Automatisch erzeugte Übersetzungen der geänderten deutschen Seiten.
+            Automatisch erzeugte Übersetzungen der geänderten deutschen Seiten
+            und der englischen Firmware Release Notes.
 
             Bearbeite die Dateien unter `i18n/` **nicht** von Hand – Korrekturen
-            gehören in die deutsche Masterseite unter `docs/` oder ins
-            `glossary.md`. Siehe [CONTRIBUTING.md](../blob/main/CONTRIBUTING.md).
+            gehören in die deutsche Masterseite unter `docs/`, in die englische
+            Datei unter `firmware-notes/` oder ins `glossary.md`.
+            Siehe [CONTRIBUTING.md](../blob/main/CONTRIBUTING.md).
 
             🤖 Generated with [Claude Code](https://claude.com/claude-code)
           add-paths: |
             i18n
             .translation-state.json
           delete-branch: false
+
+      - name: Fehlgeschlagene Übersetzungen melden
+        if: steps.translate.outcome == 'failure'
+        run: |
+          echo "::error::Einzelne Übersetzungen sind fehlgeschlagen, siehe Schritt 'Übersetzen'. Der Pull Request enthält die übrigen."
+          exit 1

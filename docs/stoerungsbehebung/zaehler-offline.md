@@ -142,7 +142,7 @@ Folgende Punkte können bei der Ankunft überprüft werden. Wenn bereits etwas a
 - Lösung 4: Wenn nach Lösung 1 und 2 das Display immer noch dauerhaft schwarz ist, ist der Zähler defekt. In diesem Fall kann ein [RMA-Antragsformular](/rma-antragsformular-schweiz) ausgefüllt werden (Fehlerbeschreibung: Display Dunkel Code:dd).
 
 
-Anzeige immer wieder dunkel wird:
+#### 5\. Anzeige immer wieder dunkel wird:
 
 - Beschreibung des Problems: Der Zähler zeigt etwas an. Nach einem Moment zeigt es für einige Sekunden nichts mehr an. Dann kommt er wieder, etc...
 
@@ -151,7 +151,7 @@ Anzeige immer wieder dunkel wird:
 - Lösung 2: Support anrufen 
 
 
-Zähler erzeugt ein lokales WLAN für mehr als 5 Minuten:
+#### 6\. Zähler erzeugt ein lokales WLAN für mehr als 5 Minuten:
 
 - Wie erkenne ich diesen Zustand: Empfangssignal oben rechts auf dem Display wechselt zwischen Empfang hell und dunkel ab.
 
@@ -162,7 +162,7 @@ Zähler erzeugt ein lokales WLAN für mehr als 5 Minuten:
 - Lösung 2: ein [RMA-Antragsformular](/rma-antragsformular-schweiz) ausfüllen (Fehlerbeschreibung: Taste T1 klemmt Code:tk).
 
 
-Zähler zeigt oben rechts dauerhaft ein X an:
+#### 7\. Zähler zeigt oben rechts dauerhaft ein X an:
 
 - Lösung 1: Prüfen, ob die Anzeige immer wieder dunkel wird. Wenn dies der Fall ist, bitte im oberen Abschnitt "Anzeige immer wieder dunkel" die Lösung nachlesen.
 
@@ -173,7 +173,7 @@ Zähler zeigt oben rechts dauerhaft ein X an:
 - Lösung 4: Wenn nach Lösung 1 und 2 immer noch dauerhaft ein X angezeigt wird, ist der Zähler defekt. In diesem Fall kann ein [RMA-Antragsformular](/rma-antragsformular-schweiz) ausgefüllt werden (Fehlerbeschreibung: X wird immer angezeigt Code:xx).
 
 
-Zähler kann sich nicht mit dem WLAN verbinden:
+#### 8\. Zähler kann sich nicht mit dem WLAN verbinden:
 
 - Empfangssignal oben rechts auf dem Display wechselt zwischen Empfang und X ab.
 

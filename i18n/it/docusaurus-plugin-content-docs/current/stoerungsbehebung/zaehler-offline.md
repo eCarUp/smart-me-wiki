@@ -1,10 +1,10 @@
 ---
 title: 'Contatore offline'
 slug: '/stoerungsbehebung/zaehler-offline'
-description: 'Questa pagina illustra i passaggi noti per riportare online un contatore elettrico smart-me che si trova offline.'
+description: 'Questa pagina illustra i passaggi noti per riportare online un contatore di energia elettrica smart-me che si trova offline.'
 sidebar_label: 'Contatore offline'
 ---
-Questa pagina illustra i passaggi noti per riportare online un contatore elettrico smart-me che si trova offline. 
+Questa pagina illustra i passaggi noti per riportare online un contatore di energia elettrica smart-me che si trova offline. 
 
 ## Buono a sapersi
 
@@ -13,7 +13,7 @@ Questa pagina illustra i passaggi noti per riportare online un contatore elettri
 <div className="row">
 <div className="col col--8">
 
-Un contatore smart-me è offline se non si è più collegato al cloud da oltre 15 minuti. È possibile verificarlo controllando sul contatore l'ultima connessione.
+Un contatore smart-me è offline se non si è più collegato al cloud da più di 15 minuti. Lo si può verificare controllando sul contatore l'ultima connessione.
 
 </div>
 <div className="col col--4 bild--mitte">
@@ -31,42 +31,42 @@ Inoltre, la Salute del sistema (Systemgesundheit) offre una panoramica di tutti 
 
 Fino alle versioni FW 1.16 e 1.17 incluse sono state apportate diverse modifiche al Telstar CT e al Telstar 80A per migliorare la stabilità della connessione WiFi. Per questo motivo consigliamo di verificare sempre brevemente se sul contatore è installata la versione più recente e, se necessario, di aggiornarla. [Aggiornamento del firmware](/konfiguration/firmware-update) 
 
-Se un contatore con la versione del firmware più recente è offline nonostante i contatori vicini siano online, La preghiamo di segnalarcelo.
+Se un contatore con la versione del firmware più recente è offline, nonostante i contatori vicini siano online, ti preghiamo di segnalarcelo.
 
 ### Come salvo una nuova rete sul dispositivo smart-me?
 
-Vedere più avanti Reinstallare il contatore
+Vedi sotto Reinstallare il contatore
 
 ### Reinstallare il contatore
 
-Con una reinstallazione è possibile salvare una nuova rete WiFi sul contatore. L'installazione deve essere eseguita dall'account in cui il contatore risulta offline. Lo smart-me Cloud riconosce i dispositivi già noti e aggiunge i nuovi dati senza modificare quelli esistenti.
+Con una reinstallazione è possibile salvare una nuova rete WiFi sul contatore. L'installazione deve essere eseguita dall'account in cui il contatore risulta offline. Il cloud smart-me riconosce i dispositivi noti e aggiunge i nuovi dati senza modificare quelli esistenti.
 
-La reinstallazione avviene con la stessa procedura descritta nella [messa in servizio](/konfiguration/inbetriebnahme). Nell'app selezioni il + in alto a destra e reinstalli il dispositivo. In questo modo il nuovo SSID e la nuova password vengono salvati automaticamente sul dispositivo. È importante assicurarsi di aver effettuato l'accesso con l'account corretto.
+La reinstallazione avviene con la stessa procedura descritta nella [Messa in servizio](/konfiguration/inbetriebnahme). Nell'app, in alto a destra, selezionare il + e reinstallare il dispositivo. In questo modo il nuovo SSID e la nuova password vengono salvati automaticamente sul dispositivo. È importante assicurarsi di aver effettuato l'accesso con l'account corretto.
 
-### Delimitazione del problema
+### Circoscrivere il problema
 
-È importante innanzitutto capire a grandi linee da cosa dipende il problema di connessione. Se più contatori perdono la connessione quasi contemporaneamente (sono offline), ciò indica probabilmente problemi con l'access point, il router o la connessione Internet.
+È importante innanzitutto individuare a grandi linee la causa del problema di connessione. Se più contatori perdono la connessione quasi contemporaneamente (sono offline), ciò indica probabilmente problemi con l'access point, il router o la connessione Internet.
 
-Possibili problemi:
+Possibili problemi potrebbero essere:
 
-- L'access point o il router ha un problema. In questi casi può essere utile riavviare il router o l'access point. Dopo il riavvio, i nostri dispositivi dovrebbero di norma ristabilire la connessione con lo smart-me Cloud entro pochi minuti.
+- L'access point o il router ha un problema. In questi casi può essere utile riavviare il router o l'access point. Dopo il riavvio, i nostri dispositivi dovrebbero normalmente ristabilire la connessione con il cloud smart-me entro pochi minuti.
 
-- È stato attivato un nuovo provider Internet oppure è stato definito un nuovo SSID (nome della rete WLAN). In questo caso deve salvare la nuova rete su ogni dispositivo smart-me, affinché possano riconnettersi.
+- È stato attivato un nuovo provider Internet oppure è stato definito un nuovo SSID (nome della rete WLAN). In questo caso devi salvare la nuova rete su ogni dispositivo smart-me, affinché possano riconnettersi.
 
-- Con le connessioni Internet mobili può accadere che l'abbonamento non sia stato pagato. Si assicuri che i pagamenti per l'Internet mobile siano in regola.
+- In caso di connessioni Internet mobili può darsi che l'abbonamento non sia stato pagato. Assicurati che i pagamenti per l'Internet mobile siano in regola.
 
 
 Se solo un singolo contatore o un piccolo gruppo di contatori ha perso la connessione, il problema risiede di norma piuttosto nel contatore smart-me interessato.
 
 ## Riportare online il contatore
 
-Le seguenti istruzioni propongono una procedura uniforme per riportare online un contatore. 
+Le seguenti istruzioni propongono una procedura unitaria per riportare online un contatore. 
 
-Tenga presente i seguenti prerequisiti:
+Tieni presente i seguenti presupposti:
 
 - Questa procedura presuppone che Internet sia configurato correttamente e soddisfi tutti i requisiti necessari.
 
-- Si assicuri che un altro contatore nello stesso account, che secondo la pianificazione dovrebbe essere collegato allo stesso router o access point, sia online. In questo modo si garantisce che né l'hardware Internet né i relativi requisiti siano la causa del problema.
+- Assicurati che un altro contatore nello stesso account, che secondo la pianificazione dovrebbe essere collegato allo stesso router o access point, sia online. In questo modo si garantisce che né l'hardware Internet né i relativi requisiti causino il problema.
 
 
 ### Telstar 80A e Telstar CT
@@ -77,7 +77,7 @@ Tenga presente i seguenti prerequisiti:
 
 #### 1\. Riavviare il contatore
 
-Questa è solo un'informazione su come procedere; più avanti potrebbe essere richiesto di riavviare il contatore per riportarlo online. 
+Questa è solo un'informazione su come si procede; più sotto può essere richiesto di riavviare il contatore per riportarlo online. 
 
 Forzare il riavvio: 
 
@@ -95,13 +95,13 @@ Comportamento quando il contatore torna online:
 
 - Verificare brevemente se il contatore è online nel cloud.
 
-- Verificare se è disponibile un [aggiornamento del firmware](/konfiguration/firmware-update). In caso affermativo, aggiornare tutti i contatori.
+- Verificare se è disponibile un [Aggiornamento del firmware](/konfiguration/firmware-update). In caso affermativo, aggiornare tutti i contatori.
 
 Comportamento quando il contatore non torna online:
 
-- In alto a destra sullo schermo, dopo il riavvio, il segnale di ricezione alterna tra X e ricezione per più di 2 minuti senza tornare online.
+- In alto a destra sullo schermo, dopo il riavvio, il segnale di ricezione alterna tra X e ricezione per più di 2 minuti, senza tornare online.
 
-- Se ciò non aiuta, chiamare il supporto.
+- Se questo non aiuta, chiamare il supporto.
 
 ![Contatore offline – Figura 3](/img/stoerungsbehebung-zaehler-offline/03.gif)
 
@@ -122,80 +122,80 @@ All'arrivo è possibile verificare i seguenti punti. Se è già stato modificato
 
 #### 3\. Il contatore alterna tra X e simbolo di ricezione:
 
-- Verificare se, premendo il tasto T1 per 10 secondi, il simbolo di ricezione sul display alterna tra chiaro e scuro. In caso contrario, chiami il supporto.
+- Verificare se, premendo il tasto T1 per 10 secondi, il simbolo di ricezione sul display alterna tra chiaro e scuro. In caso contrario, chiama il supporto.
 
-- Soluzione 1: prema contemporaneamente T1 e T2: il contatore dovrebbe oscurarsi brevemente. Attenda 1 minuto e verifichi se il contatore è di nuovo online.
+- Soluzione 1: Premi T1 e T2 contemporaneamente: il contatore dovrebbe oscurarsi brevemente. Attendi 1 minuto e verifica se il contatore è di nuovo online.
 
-- Soluzione 2: reinstalli il contatore. Selezioni l'account di destinazione e non elimini in nessun caso il contatore nell'account.
+- Soluzione 2: Reinstalla il contatore. Seleziona l'account di destinazione e non eliminare in nessun caso il contatore nell'account.
 
-- Soluzione 3: chiamare il supporto 
+- Soluzione 3: Chiamare il supporto 
 
 
 #### 4\. Il display è scuro:
 
-- Soluzione 1: verificare che sia collegata almeno la fase 1
+- Soluzione 1: Verificare che sia collegata almeno la fase 1
 
-- Soluzione 2: verificare che il conduttore neutro sia collegato correttamente. 
+- Soluzione 2: Verificare che il conduttore neutro sia collegato correttamente. 
 
-- Soluzione 3: se possibile senza grande sforzo, rimuovere il fusibile e reinserirlo. 
+- Soluzione 3: Se è possibile senza grande sforzo, rimuovere il fusibile e reinserirlo. 
 
-- Soluzione 4: se dopo le soluzioni 1 e 2 il display è ancora permanentemente nero, il contatore è difettoso. In questo caso è possibile compilare un [modulo di richiesta RMA](/rma-antragsformular-schweiz) (descrizione dell'errore: Display Dunkel Code:dd).
-
-
-Il display si oscura ripetutamente:
-
-- Descrizione del problema: il contatore visualizza qualcosa. Dopo un momento, per alcuni secondi non visualizza più nulla. Poi riappare, ecc...
-
-- Soluzione 1: verificare se il conduttore neutro è collegato e cablato correttamente. 
-
-- Soluzione 2: chiamare il supporto 
+- Soluzione 4: Se dopo le soluzioni 1 e 2 il display è ancora permanentemente nero, il contatore è difettoso. In questo caso è possibile compilare un [Modulo di richiesta RMA](/rma-antragsformular-schweiz) (descrizione dell'errore: Display Dunkel Code:dd).
 
 
-Il contatore genera una WLAN locale per più di 5 minuti:
+#### 5\. Il display si oscura ripetutamente:
+
+- Descrizione del problema: Il contatore visualizza qualcosa. Dopo un momento non visualizza più nulla per alcuni secondi. Poi ricompare, ecc...
+
+- Soluzione 1: Verificare che il conduttore neutro sia collegato e cablato correttamente. 
+
+- Soluzione 2: Chiamare il supporto 
+
+
+#### 6\. Il contatore genera una WLAN locale per più di 5 minuti:
 
 - Come riconosco questo stato: il segnale di ricezione in alto a destra sul display alterna tra ricezione chiara e scura.
 
 - In questo caso ciò indica un tasto T1 bloccato.
 
-- Soluzione 1: provare a sbloccare il tasto T1. 
+- Soluzione 1: Provare a sbloccare il tasto T1. 
 
-- Soluzione 2: compilare un [modulo di richiesta RMA](/rma-antragsformular-schweiz) (descrizione dell'errore: Taste T1 klemmt Code:tk).
-
-
-Il contatore visualizza permanentemente una X in alto a destra:
-
-- Soluzione 1: verificare se il display si oscura ripetutamente. In tal caso, consultare la soluzione nella sezione precedente "Il display si oscura ripetutamente".
-
-- Soluzione 2: riavviare il contatore (vedere la descrizione sopra)
-
-- Soluzione 3: se possibile senza grande sforzo, rimuovere il fusibile e reinserirlo. 
-
-- Soluzione 4: se dopo le soluzioni 1 e 2 viene ancora visualizzata permanentemente una X, il contatore è difettoso. In questo caso è possibile compilare un [modulo di richiesta RMA](/rma-antragsformular-schweiz) (descrizione dell'errore: X wird immer angezeigt Code:xx).
+- Soluzione 2: compilare un [Modulo di richiesta RMA](/rma-antragsformular-schweiz) (descrizione dell'errore: Taste T1 klemmt Code:tk).
 
 
-Il contatore non riesce a connettersi alla WLAN:
+#### 7\. Il contatore visualizza permanentemente una X in alto a destra:
+
+- Soluzione 1: Verificare se il display si oscura ripetutamente. In tal caso, consultare la soluzione nella sezione precedente "Il display si oscura ripetutamente".
+
+- Soluzione 2: Riavviare il contatore (vedi descrizione sopra)
+
+- Soluzione 3: Se è possibile senza grande sforzo, rimuovere il fusibile e reinserirlo. 
+
+- Soluzione 4: Se dopo le soluzioni 1 e 2 viene ancora visualizzata permanentemente una X, il contatore è difettoso. In questo caso è possibile compilare un [Modulo di richiesta RMA](/rma-antragsformular-schweiz) (descrizione dell'errore: X wird immer angezeigt Code:xx).
+
+
+#### 8\. Il contatore non riesce a connettersi alla WLAN:
 
 - Il segnale di ricezione in alto a destra sul display alterna tra ricezione e X.
 
 
-- Soluzione 1: riavviare il contatore (vedere la descrizione sopra)
+- Soluzione 1: Riavviare il contatore (vedi descrizione sopra)
 
-- Soluzione 2: va applicata solo se nelle vicinanze non c'è nessun altro contatore online. Con lo smartphone creare un hotspot con lo stesso SSID e la stessa password della rete WiFi esistente. Quindi riavviare nuovamente il contatore e verificare se si connette tramite l'hotspot dello smartphone. Se il contatore si connette tramite l'hotspot, ciò indica un problema con il router WLAN o l'access point. Occorre tenere presente che la maggior parte degli smartphone consente al massimo a cinque dispositivi di connettersi tramite l'hotspot.
+- Soluzione 2: Va applicata solo se nelle vicinanze non c'è nessun altro contatore online. Con lo smartphone creare un hotspot con lo stesso SSID e la stessa password della rete WiFi esistente. Poi riavviare nuovamente il contatore e verificare se si connette tramite l'hotspot dello smartphone. Se il contatore si connette tramite l'hotspot, ciò indica un problema con il router WLAN o l'access point. Occorre tenere presente che la maggior parte degli smartphone consente al massimo a cinque dispositivi di connettersi tramite l'hotspot.
 
-- Soluzione 3: se possibile senza grande sforzo, rimuovere il fusibile e reinserirlo. 
+- Soluzione 3: Se è possibile senza grande sforzo, rimuovere il fusibile e reinserirlo. 
 
-- Soluzione 4: chiamare il supporto 
+- Soluzione 4: Chiamare il supporto 
 
 
 ### Trifase 80A (versione precedente)
 
-- Il numero di serie inizia con 60\*: trifase 80A
+- Il numero di serie inizia con 60\*: Trifase 80A
 
 
 #### 1. Riavviare il contatore
 
 
-Questa è solo un'informazione su come procedere. Più avanti potrebbe essere richiesto di riavviare il contatore per riportarlo online. 
+Questa è solo un'informazione su come si procede. Più sotto può essere richiesto di riavviare il contatore per riportarlo online. 
 
 Forzare il riavvio: 
 
@@ -211,18 +211,18 @@ Comportamento quando il contatore torna online:
 
 - In alto a sinistra sullo schermo, subito dopo il riavvio, il segnale WiFi alterna tra WiFi con e senza punto esclamativo.
 
-- Il contatore è online quando, dopo circa 1 minuto, il segnale WiFi in alto a sinistra sul display viene visualizzato permanentemente senza punto esclamativo.
+- Il contatore è online quando, dopo circa 1 minuto, il segnale WiFi in alto a sinistra sul display viene visualizzato in modo permanente senza punto esclamativo.
 
 - Verificare brevemente se il contatore è online nel cloud.
 
-- Verificare se è disponibile un [aggiornamento del firmware](/konfiguration/firmware-update). In caso affermativo, aggiornare tutti i contatori.
+- Verificare se è disponibile un [Aggiornamento del firmware](/konfiguration/firmware-update). In caso affermativo, aggiornare tutti i contatori.
 
 
 Comportamento quando il contatore non torna online:
 
-- In alto a sinistra sullo schermo, dopo il riavvio, il segnale WiFi alterna tra WiFi con e senza punto esclamativo per più di 2 minuti senza tornare online.
+- In alto a sinistra sullo schermo, dopo il riavvio, il segnale WiFi alterna tra WiFi con e senza punto esclamativo per più di 2 minuti, senza tornare online.
 
-- Se ciò non aiuta, chiamare il supporto.
+- Se questo non aiuta, chiamare il supporto.
 
 
 #### Verifica all'arrivo
@@ -242,20 +242,20 @@ All'arrivo è possibile verificare i seguenti punti. Se è già stato modificato
 
 Il contatore è scuro:
 
-- Soluzione 1: verificare che almeno la fase 1 e il conduttore neutro siano collegati correttamente. 
+- Soluzione 1: Verificare che almeno la fase 1 e il conduttore neutro siano collegati correttamente. 
 
-- Soluzione 2: se possibile senza grande sforzo, rimuovere il fusibile e reinserirlo. 
+- Soluzione 2: Se è possibile senza grande sforzo, rimuovere il fusibile e reinserirlo. 
 
-- Soluzione 3: se dopo le soluzioni 1 e 2 il display è ancora permanentemente nero, il contatore è difettoso.
+- Soluzione 3: Se dopo le soluzioni 1 e 2 il display è ancora permanentemente nero, il contatore è difettoso.
 
 
 Sul display viene visualizzato 888888:
 
-- Soluzione 1: riavviare il contatore
+- Soluzione 1: Riavviare il contatore
 
-- Soluzione 2: se possibile senza grande sforzo, rimuovere il fusibile e reinserirlo. 
+- Soluzione 2: Se è possibile senza grande sforzo, rimuovere il fusibile e reinserirlo. 
 
-- Soluzione 3: se dopo le soluzioni 1 e 2 viene ancora visualizzato 888888, il contatore è difettoso.
+- Soluzione 3: Se dopo le soluzioni 1 e 2 viene ancora visualizzato 888888, il contatore è difettoso.
 
 
 Il contatore genera una WLAN locale per più di 5 minuti:
@@ -264,9 +264,9 @@ Il contatore genera una WLAN locale per più di 5 minuti:
 
 - In questo caso ciò indica un tasto T1 bloccato.
 
-- Soluzione 1: provare a sbloccare il tasto T1
+- Soluzione 1: Provare a sbloccare il tasto T1
 
-- Soluzione 2: se dopo la soluzione 1 viene ancora generata una WLAN locale, il contatore è difettoso.
+- Soluzione 2: Se dopo la soluzione 1 viene ancora generata una WLAN locale, il contatore è difettoso.
 
 
 Il contatore non riesce a connettersi alla WLAN:
@@ -274,18 +274,18 @@ Il contatore non riesce a connettersi alla WLAN:
 - Come riconosco questo stato: il segnale WiFi in alto a sinistra sul display viene visualizzato con il punto esclamativo.
 
 
-- Soluzione 1: riavviare il contatore (vedere la descrizione sopra)
+- Soluzione 1: Riavviare il contatore (vedi descrizione sopra)
 
-- Soluzione 2: con lo smartphone creare un hotspot con lo stesso SSID e la stessa password della rete WiFi esistente. Quindi riavviare nuovamente il contatore e verificare se si connette tramite l'hotspot dello smartphone. Se il contatore si connette tramite l'hotspot, ciò indica un problema con il router WLAN o l'access point. Occorre tenere presente che la maggior parte degli smartphone consente al massimo a cinque dispositivi di connettersi tramite l'hotspot.
+- Soluzione 2: Con lo smartphone creare un hotspot con lo stesso SSID e la stessa password della rete WiFi esistente. Poi riavviare nuovamente il contatore e verificare se si connette tramite l'hotspot dello smartphone. Se il contatore si connette tramite l'hotspot, ciò indica un problema con il router WLAN o l'access point. Occorre tenere presente che la maggior parte degli smartphone consente al massimo a cinque dispositivi di connettersi tramite l'hotspot.
 
-- Soluzione 3: se possibile senza grande sforzo, rimuovere il fusibile e reinserirlo. 
+- Soluzione 3: Se è possibile senza grande sforzo, rimuovere il fusibile e reinserirlo. 
 
-- Soluzione 4: chiamare il supporto
+- Soluzione 4: Chiamare il supporto
 
 
 ### Stazione Bauer
 
-- Il simbolo nel portale smart-me è un simbolo di distributore di carburante e non un fulmine
+- Il simbolo nel portale smart-me è un simbolo di distributore di benzina e non un fulmine
 
 - Il numero di serie inizia con 60\*: contatore trifase 80A (vecchio)
 
@@ -294,7 +294,7 @@ Il contatore non riesce a connettersi alla WLAN:
 
 #### Verifica all'arrivo
 
-- -   Chiamare il supporto. Istruzioni in preparazione.
+- -   Chiamare il supporto. Istruzioni in fase di elaborazione.
 
 
 ## Qualità della connessione
@@ -320,22 +320,22 @@ Questa informazione può essere richiamata da tutti gli account tramite l'[API](
 </div>
 </div>
 
-### I Gold Partner possono verificare online il tipo e la qualità della connessione di Telstar e Pico.
+### I Goldpartner possono verificare online il tipo e la qualità di connessione di Telstar e Pico.
 
 <div className="row">
 <div className="col col--7">
 
-- Accedere all'account Gold Partner
+- Accedere all'account Goldpartner
 
 - Configurazione (Konfiguration)
 
 - Partner (Partner)
 
-- Gestione dei dispositivi (Geräteverwaltung) (con molti dispositivi può richiedere un po' di tempo)
+- Gestione dispositivi (Geräteverwaltung) (con molti dispositivi può richiedere un po' di tempo)
 
 - Viene visualizzata una nuova colonna con il tipo di connessione
 
-- La qualità è indicata tra parentesi.
+- La qualità viene visualizzata tra parentesi.
 
     - Telstar: WiFi &lt;= 40 può causare connessioni instabili (0 scarso / 100 buono)
 

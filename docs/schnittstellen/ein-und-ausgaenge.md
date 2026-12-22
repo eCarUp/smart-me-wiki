@@ -100,6 +100,8 @@ Bei Gleichstromschaltungen:
 
 Die smart-me Meter verfügen über einen digitalen Eingang, der als Tarifeingang oder normaler digitaler Eingang genutzt werden kann. Ab Werk ist dieser Eingang als Tarifeingang definiert. Wird der Eingang als Digitaler Eingang konfiguriert, kann dieser als Ereignis genutzt werden, um andere Geräte zu steuern oder Alarme auszulösen.  Ist der Eingang als Tarifeingang definiert, wird die Zählung beim Anlegen einer Spannung von Tarif 1 auf Tarif 2 umgeschaltet.
 
+Ausnahme: Der [Nimbus 100A](/produkte/nimbus-100a) hat keinen digitalen Eingang.
+
 ### Konfiguration als digitaler Eingang
 
 Um einen Eingang als digitalen Eingang zu konfigurieren, gehe wie folgt vor:

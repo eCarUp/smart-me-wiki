@@ -26,6 +26,8 @@ sidebar_label: '3-Phasen Zähler Nimbus 100A'
 
 - Steuerung mit [Wenn/Dann\-Aktionen](/konfiguration/wenndann-aktionen) oder [Ereignis Aktionen](/konfiguration/wenndann-aktionen/ereignisaktionen)
 
+- Referenzzähler für die Strommessung im [Multilevel Lastmanagement](/konfiguration/multilevel-lastmanagement) (Lastabwurf nur mit Telstar 80A oder Telstar CT)
+
 - [Visualisierungen](/konfiguration/visualisierung)
 
 - [Schnittstellen](/) aus dem System via API, CSV, MSCONS und IS-E

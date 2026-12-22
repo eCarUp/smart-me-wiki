@@ -1,22 +1,22 @@
 ---
 title: 'Input and Output Configuration'
 slug: '/schnittstellen/ein-und-ausgaenge'
-description: 'Configure inputs and outputs'
+description: 'Configuring inputs and outputs'
 sidebar_label: 'Inputs and Outputs'
 ---
-<Menueweg>Dashboard → Device → Settings (gear icon)</Menueweg>
+<Menueweg>Dashboard → Device (Gerät) → Settings (Einstellungen) (gear icon)</Menueweg>
 
-## Configure inputs and outputs
+## Configuring inputs and outputs
 
 <div className="row">
 <div className="col col--6">
 
-The smart-me meters have one or more outputs that can be used as a pulse output or as a potential-free contact.  By default, the S0\_0 output is defined as a pulse output and the S1 as a digital relay output with the name "Relais".
+The smart-me meters have one or more outputs that can be used as a pulse output or as a potential-free contact.  By default, the S0\_0 output is defined as a pulse output and S1 as a digital relay output with the name "Relais".
 
 </div>
 <div className="col col--6 bild--mitte">
 
-![Meter inputs and outputs – Figure 1](/img/schnittstellen-ein-und-ausgaenge/01.png)
+![Input and Output Configuration – Figure 1](/img/schnittstellen-ein-und-ausgaenge/01.png)
 
 </div>
 </div>
@@ -25,27 +25,27 @@ The smart-me meters have one or more outputs that can be used as a pulse output 
 
 Controlling E1 with a tariff signal or load shedding
 
-![Meter inputs and outputs – Figure 2](/img/schnittstellen-ein-und-ausgaenge/02_EN.png)
+![Input and Output Configuration – Figure 2](/img/schnittstellen-ein-und-ausgaenge/02.png)
 
-Circuit for switching on and off with Telstar (S1 and S0) is wired identically
+Circuit for switching on and off with Telstar (S1 and S0) must be wired identically
 
-![Meter inputs and outputs – Figure 3](/img/schnittstellen-ein-und-ausgaenge/03_EN.png)
+![Input and Output Configuration – Figure 3](/img/schnittstellen-ein-und-ausgaenge/03.png)
 
 ### Pulse output
 
-You can configure the output as a pulse output. A distinction can be made between reactive energy and active energy.
+It is possible to configure the output as a pulse output. You can choose between reactive and active energy.
 
 Note: It is not possible to distinguish between consumption and feed-in. The absolute value is always output.
 
 ### Configuration as a potential-free contact
 
-If the output is defined as a potential-free contact, any devices can be controlled via the smart-me Cloud. Control can be manual (on/off) or automated via [event actions](/konfiguration/wenndann-aktionen/ereignisaktionen) or [if/then actions](/konfiguration/wenndann-aktionen).
+If the output is defined as a potential-free contact, any device can be controlled via the smart-me Cloud. Control can be manual (on/off) or automated via [event actions](/konfiguration/wenndann-aktionen/ereignisaktionen) or [if/then actions](/konfiguration/wenndann-aktionen).
 
 1.  Log in to the [smart-me website](https://web.smart-me.com/login/) or the smart-me app
 
-2.  Select a meter and click "Edit" ("Editieren").
+2.  Select a meter and click "Edit" (Editieren).
 
-3.  Under "Outputs" ("Ausgänge"), select the desired output and configure it as "Digital output" ("Digitaler Ausgang")
+3.  Under "Outputs" (Ausgänge), select the desired output and configure it as a "Digital output" (Digitaler Ausgang)
 
     - You can give the output any name you like.
 
@@ -53,52 +53,54 @@ If the output is defined as a potential-free contact, any devices can be control
 
 
 NOTE:
-If the S1 is not used as a digital output, it can also be hidden from the view by switching it to pulse output.
-In the tenant view, the outputs cannot be activated or deactivated, even if they are visible there.
+S1 can also be hidden from the view by switching it to pulse output if it is not used as a digital output.
+In the tenant view, these cannot be activated or deactivated, even if they are visible there.
 
-![Meter inputs and outputs – Figure 4](/img/schnittstellen-ein-und-ausgaenge/04_EN.png)
+![Input and Output Configuration – Figure 4](/img/schnittstellen-ein-und-ausgaenge/04.png)
 
 ### Online view when commissioning a Telstar 80A or CT
 
-![Meter inputs and outputs – Figure 5](/img/schnittstellen-ein-und-ausgaenge/05_EN.png)
+![Input and Output Configuration – Figure 5](/img/schnittstellen-ein-und-ausgaenge/05.png)
 
 ### Online view after activating S0\_0 as a digital output
 
-![Meter inputs and outputs – Figure 6](/img/schnittstellen-ein-und-ausgaenge/06_EN.png)
+![Input and Output Configuration – Figure 6](/img/schnittstellen-ein-und-ausgaenge/06.png)
 
 ### Wiring the outputs
 
-Observe the maximum voltage, current and power ratings of the respective outputs. In simplified terms, each of the potential-free outputs can be regarded as an unconnected switch. For it to function, a circuit from high to low potential must be made possible.
+Observe the maximum voltage, current and power values of the respective outputs. In simplified terms, each of the potential-free outputs can be regarded as an unconnected switch. For it to function, a circuit must be made possible from high to low potential.
 
-The outputs do not provide any voltage level themselves, so a voltage source must be connected upstream.
+The outputs themselves do not provide any voltage level, so a voltage source must be connected upstream.
 
-For 230V AC circuits:
+For 230V alternating current circuits:
 
 - 230 VAC to the "+" contact of S1
 
-- Wire the "-" contact of S1 to the "+" input of the external circuit.
+- Wire the "-" contact of S1 to the external switching input "+".
 
 - Finally, connect the "-" of the external circuit to the neutral conductor. (No resistive load needs to be connected)
 
 
-For DC circuits:
+For direct current circuits:
 
 - from + VDC to the "+" contact of S1
 
-- Wire the "-" contact of S1 to the "+" input of the external circuit.
+- Wire the "-" contact of S1 to the external switching input "+".
 
 - Finally, connect the "-" of the external circuit to GND.
 
 
-![Meter inputs and outputs – Figure 7](/img/schnittstellen-ein-und-ausgaenge/07.png)
+![Input and Output Configuration – Figure 7](/img/schnittstellen-ein-und-ausgaenge/07.png)
 
 \*Depending on the device type
 
-![Meter inputs and outputs – Figure 8](/img/schnittstellen-ein-und-ausgaenge/08.png)
+![Input and Output Configuration – Figure 8](/img/schnittstellen-ein-und-ausgaenge/08.png)
 
-## Configure input
+## Configuring the input
 
-The smart-me meters have a digital input that can be used as a tariff input or as a normal digital input. By default, this input is defined as a tariff input. If the input is configured as a digital input, it can be used as an event to control other devices or trigger alarms.  If the input is defined as a tariff input, metering switches from tariff 1 to tariff 2 when a voltage is applied.
+The smart-me meters have a digital input that can be used as a tariff input or a normal digital input. By default, this input is defined as a tariff input. If the input is configured as a digital input, it can be used as an event to control other devices or trigger alarms.  If the input is defined as a tariff input, metering switches from tariff 1 to tariff 2 when a voltage is applied.
+
+Exception: The [Nimbus 100A](/produkte/nimbus-100a) does not have a digital input.
 
 ### Configuration as a digital input
 
@@ -106,27 +108,27 @@ To configure an input as a digital input, proceed as follows:
 
 1.  Log in to the [smart-me website](https://web.smart-me.com/login/) or the smart-me app.
 
-2.  Select a meter and click "Edit" ("Editieren").
+2.  Select a meter and click "Edit" (Editieren).
 
-3.  Under "Inputs and Outputs" ("Eingänge und Ausgänge"), configure the input as "Digital input" ("Digitaler Eingang")
+3.  Under "Inputs and outputs" (Eingänge und Ausgänge), configure the input as a "Digital input" (Digitaler Eingang)
 
     - You can give the input any name you like.
 
-    - You can define a text to be displayed when the input is "On" ("Ein") or "Off" ("Aus").
+    - You can define a text to be displayed when the input is "On" (Ein) or "Off" (Aus).
 
 4.  You will now see the digital input and its status in the smart-me app and on the smart-me web portal.
 
 
 ### Using the digital input for control
 
-You can use the digital input to switch other devices or send alarms. To do this, you can define the if-event "Switching state" ("Schaltzustand") under [if/then actions](/konfiguration/wenndann-aktionen/ereignisaktionen).
+You can use the digital input to switch other devices or send alarms. To do this, the if event "Switch state" (Schaltzustand) can be defined under [if/then actions](/konfiguration/wenndann-aktionen/ereignisaktionen).
 
 ### Wiring the connection
 
 To switch the potential-free contact, an external voltage and potential (e.g. neutral conductor) must be applied. The respective voltage values can be found in the technical data of the individual products. 
 
 Logic:
-1 (High) = voltage according to data sheet
+1 (High) = voltage from the data sheet
 0 (Low) = 0 volts
 
 Note: With DC voltage, the polarity (E1+/E1-) must be observed, whereas it is irrelevant with AC voltage.

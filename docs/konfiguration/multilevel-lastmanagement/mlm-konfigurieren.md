@@ -48,6 +48,8 @@ Nicht gemessene Lasten:
 
 Eine nicht gemessene Last entspricht einem Produzenten oder Verbraucher, welcher nicht einer Pico Ladestationsgruppe entspricht. Um diese Produktion oder Last dynamisch berücksichtigen zu können, muss eine Meterhardware als Referenz zur Verfügung gestellt werden. (Gemessener Ast)
 
+Als Referenzzähler eignen sich [Telstar 80A](/produkte/telstar-80a), [Telstar CT](/produkte/telstar-ct) und [Nimbus 100A](/produkte/nimbus-100a).
+
 Der Ast kann auch statisch begrenzt werden ohne einen Referenzmeter, muss aber auf ein funktionelles Maximum, unter Berücksichtigung der Grundlast, bei der Absicherung beschränkt werden.
 
 Typische Äste mit nicht gemessenen Lasten: 
@@ -180,7 +182,7 @@ Die Funktion ermöglicht, ein oder mehrere digitale Signale von Energieversorger
 
 Die Steuersignale werden auf einen oder zwei in der Nähe befindlichen Zählereingänge (E1) verdrahtet.
 
-Kompatibel dafür sind smart-me Telstar CT und Telstar 80A Hardware.
+Kompatibel dafür sind nur Telstar 80A und Telstar CT. Der Nimbus 100A hat keinen digitalen Eingang und kann im MLM nur als Referenzzähler für die Strommessung verwendet werden.
 
 Hinweis:
 Damit die Eingänge verwendet werden können, müssen diese hardwareseitig auf "Digitaler Eingang" konfiguriert werden. (Zählereinstellungen, E1 --> Digitaler Eingang)

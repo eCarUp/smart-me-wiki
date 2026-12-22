@@ -8,17 +8,17 @@ sidebar_label: 'Configure multilevel load management'
 
 ## Configuring dynamic multilevel load management (MLM)
 
-Multilevel load management is configured in the "Multilevel Load Management" ("Multilevel Lastmanagement") section of the main navigation.
+Multilevel load management is configured in the "Multilevel Load Management" (Multilevel Lastmanagement) section of the main navigation.
 
 The function enables:
 
-- Dynamic control of multiple static Pico charging groups
+- Dynamic control of several static Pico charging groups
 
-- Limiting the charging power to reference points within the installation or the site
+- Limiting of the charging power to reference points within the installation or the site
 
-- Solar optimization
+- Solar optimizations
 
-- Peak load reduction
+- Peak load reductions
 
 - Charging group prioritization
 
@@ -30,31 +30,33 @@ Multilevel load management can be thought of as a tree, with the following terms
 
 - Trunk (main connection point of the installation)
 
-- Branches (limiting points such as junctions, building connections, sub-distribution boards, aggregate feeders)
+- Branches (limiting points such as junctions, building connections, sub-distribution boards, group feeders)
 
 - Leaves (static Pico charging groups)
 
 
-The trunk and the branches can take on several functions:
+The trunk and the branches can perform several functions:
 
-- Current limitation (maximum fuse rating)
+- Current limiting (maximum fuse rating)
 
 - Solar optimization ON or OFF
 
-- Unmetered loads present (active or inactive)
+- Unmeasured loads present (active or inactive)
 
 
-Unmetered loads:
+Unmeasured loads:
 
-An unmetered load is a producer or consumer that is not a Pico charging station group. To take this production or load into account dynamically, a meter hardware must be provided as a reference. (Metered branch)
+An unmeasured load is a producer or consumer that is not a Pico charging station group. To be able to take this production or load into account dynamically, meter hardware must be provided as a reference. (Measured branch)
 
-The branch can also be limited statically without a reference meter, but must then be restricted to a functional maximum of the fuse rating, taking the base load into account.
+Suitable reference meters are [Telstar 80A](/produkte/telstar-80a), [Telstar CT](/produkte/telstar-ct) and [Nimbus 100A](/produkte/nimbus-100a).
 
-Typical branches with unmetered loads: 
+The branch can also be limited statically without a reference meter, but the fuse rating must then be restricted to a functional maximum, taking the base load into account.
 
-- Building connections (apartments, solar systems, battery storage, outdoor lighting)
+Typical branches with unmeasured loads:
 
-- Sub-distribution boards (networking of several building complexes, SDB East, SDB West,...)
+- Building connections (apartments, solar installations, battery storage systems, outdoor lighting)
+
+- Sub-distribution boards (interconnection of several building complexes, sub-distribution east, sub-distribution west, ...)
 
 - E-mobility feeders (Pico standby consumption and garage lighting)
 
@@ -76,13 +78,13 @@ Typical branches with unmetered loads:
 
 Adding:
 
-Select the trunk or a branch and use "Add branch" ("Ast hinzufügen") to create an additional branch or junction.
+Select the trunk or a branch and use "Add branch" (Ast hinzufügen) to create an additional branch or junction.
 
 Deleting:
 
-Selecting the relevant branch and using the "Delete" ("Löschen") function deletes the selected branch as well as all branches attached to it.
+Selecting the relevant branch and using the "Delete" (Löschen) function deletes the selected branch as well as all branches attached to it.
 
-To keep the downstream elements, the branches and groups can first be attached to another branch or the trunk using drag & drop.
+To preserve the downstream elements, the branches and groups can be attached to another branch or trunk beforehand using drag & drop.
 
 
 ![Configure multilevel load management – Figure 4](/img/konfiguration-multilevel-lastmanagement-mlm-konfigurieren/04.png)
@@ -92,14 +94,14 @@ To keep the downstream elements, the branches and groups can first be attached t
 <div className="row">
 <div className="col col--7">
 
-The charging station groups that are not yet assigned and are correctly configured for the MLM are located on the right-hand side.
+The charging station groups that are correctly configured for the MLM but not yet assigned are located on the right-hand side.
 
 They can be attached to the branches using drag & drop and can also be moved within the configuration using drag & drop.
 
 Note:
-A prerequisite for use in the MLM is that the connection loss setting is configured to "Max. current (per group)" ("Max. Strom (pro Gruppe)").
+To be used in the MLM, the connection failure setting must be configured to "Max. current (per group)" (Max. Strom (pro Gruppe)).
 
-This can be adjusted on a Pico charging station under "Configuration" ("Konfiguration").
+This can be adjusted on a Pico charging station under "Configuration" (Konfiguration).
 
 </div>
 <div className="col col--5 bild--mitte">
@@ -118,20 +120,20 @@ This can be adjusted on a Pico charging station under "Configuration" ("Konfigur
 
 Branch configuration:
 
-Solar optimization is possible once on the trunk (site-optimized) or multiple times in parallel on branches with active unmetered loads, e.g. building connections.
+Solar optimization is possible 1x on the trunk (site-optimized) or multiple times in parallel on branches with active unmeasured loads, e.g. building connections.
 
-Depending on the choice, the solar surplus is optimized across all charging station groups or only across some of the charging station groups.
+Depending on the selection, the solar surplus is optimized across all charging station groups or only across some of the charging station groups.
 
 Group configuration:
 
-For solar optimization to have the intended effect, the station groups to be optimized must be temporarily assigned a reduced minimum charging current.
-This minimum charging current is defined on the relevant charging group (group configuration) and corresponds to the maximum possible grid consumption for the charging group during the defined hours.
+For solar optimization to have the desired effect, the station groups to be optimized must be assigned a reduced minimum charging current at certain times.
+This minimum charging current is defined on the respective charging group (group configuration) and corresponds to the maximum possible grid consumption for the charging group during the defined hours.
 
 At the same time, the minimum charging current setting can also be used for peak shaving.
 
 Each group can be configured differently.
 
-Groups with a higher minimum charging current are given priority when available grid current is distributed.
+Groups with a higher minimum charging current are given priority in the distribution of available grid current.
 
 </div>
 <div className="col col--6 bild--mitte">
@@ -147,17 +149,17 @@ Groups with a higher minimum charging current are given priority when available 
 
 Changes to the configuration are only saved if the configuration is also activated.
 
-If activation cannot be carried out because of misconfigurations, this may be due to the following:
+If activation cannot be carried out due to misconfigurations, this may be caused by the following:
 
-- The charging group is not correctly configured for the MLM (internet loss setting is not set to Max. current per group)
+- The charging group is not correctly configured for the MLM (internet failure setting is not set to max. current per group)
 
-- Individual devices relevant to the MLM are not online at the time of saving. (bring them online)
+- Individual devices that are relevant for the MLM are not online at the time of saving. (bring them online)
 
 ![Configure multilevel load management – Figure 9](/img/konfiguration-multilevel-lastmanagement-mlm-konfigurieren/09.png)
 
 ### Deleting the MLM configuration
 
-The entire configuration of an MLM can be deleted at the push of a button in order to enter a new configuration.
+The configuration of an MLM can be deleted in its entirety at the push of a button in order to enter a new configuration.
 
 ![Configure multilevel load management – Figure 10](/img/konfiguration-multilevel-lastmanagement-mlm-konfigurieren/10.png)
 
@@ -168,22 +170,22 @@ The entire configuration of an MLM can be deleted at the push of a button in ord
 
 The MLM has an integrated load shedding control.
 
-This control can be used instead of the hardware inputs on the back of the Pico charging stations. 
+This control can be used instead of the hardware inputs on the rear of the Pico charging stations.
 
-Notes: 
+Notes:
 
-- Signals connected directly to Pico hardware cannot be overridden with this function. 
+- Signals connected directly to the Pico hardware cannot be overridden with this function.
 
-- The function requires an active internet connection to work. If the internet connection is lost, the configured internet loss value of the Pico groups is used.
+- The function requires an active internet connection to work. If the internet connection is lost, the configured internet failure value of the Pico groups is used.
 
 The function makes it possible to interpret one or more digital signals from energy suppliers and to allocate a reduced charging power to all charging station groups of the MLM.
 
 The control signals are wired to one or two nearby meter inputs (E1).
 
-smart-me Telstar CT and Telstar 80A hardware are compatible for this.
+Only Telstar 80A and Telstar CT are compatible for this purpose. The Nimbus 100A has no digital input and can only be used in the MLM as a reference meter for current measurement.
 
 Note:
-For the inputs to be usable, they must be configured on the hardware side as "Digital input" ("Digitaler Eingang"). (Meter settings, E1 --> Digital input)
+For the inputs to be used, they must be configured on the hardware side as "Digital input" (Digitaler Eingang). (Meter settings, E1 --> Digital input (Zählereinstellungen, E1 --> Digitaler Eingang))
 
 Control configurations:
 
@@ -195,25 +197,25 @@ With two signals:
 
 - 4-stage: 0% reduction, variable reduction, variable reduction, 100% reduction
 
-- 3-stage: 0% reduction, variable reduction (both same level), 100% reduction
+- 3-stage: 0% reduction, variable reduction (both the same level), 100% reduction
 
-Applying percentages to EnWG14a in Germany:
+Applying the percentages to EnWG14a in Germany:
 
-- For 22kW installations, a reduction of 82% corresponds to the commitment of 4200W minimum power per device in the installation.
+- For 22kW installations, a reduction of 82% corresponds to the promised minimum power of 4200W per device in the installation.
 
-- For 11kW installations, a reduction of 73% corresponds to the commitment of 4200W minimum power per device in the installation.
+- For 11kW installations, a reduction of 73% corresponds to the promised minimum power of 4200W per device in the installation.
 
 Signal interpretation:
 
 The signal can be interpreted in different ways.
 
-If the energy supplier removes the signal in the event of load shedding (230V --> 0V), "Active low" ("Low-Aktiv") is the correct configuration.
+If the energy supplier removes the signal in the event of load shedding (230V --> 0V), "Low active" (Low-Aktiv) is the correct configuration.
 
-No signal (0) = 1 = available energy is reduced
+No signal (0) = 1 = Available energy is reduced
 
-If the energy supplier applies the signal in the event of load shedding (0V --> 230V), select "Active high" ("High-Aktiv").
+If the energy supplier applies the signal in the event of load shedding (0V --> 230V), "High active" (High-Aktiv) must be selected.
 
-Signal (1) = 1 = available energy is reduced.
+Signal (1) = 1 = Available energy is reduced.
 
 [Wiring and configuration of meter inputs](/schnittstellen/ein-und-ausgaenge)
 
@@ -235,22 +237,22 @@ The MLM configuration can be deactivated and reactivated at any time.
 
 - Stops the calculation process and the active allocation of values from reference points.
 
-- Gives all subordinate load groups the defined internet loss value for free use.
+- Releases the defined internet failure value to all subordinate load groups for their free use.
 
 
 Set the value to active or inactive and then save the configuration to communicate it to the processor.
 
 ![Configure multilevel load management – Figure 14](/img/konfiguration-multilevel-lastmanagement-mlm-konfigurieren/14.png)
 
-## Example configuration: building with e-mobility feeder + garage lighting, solar system and midday peak smoothing
+## Example configuration: Building with e-mobility feeder + garage lighting, solar installation and midday peak load smoothing
 
-- Here the trunk corresponds to the building connection
+- The trunk here corresponds to the building connection
 
 - The fuse rating of the connection is 100A per phase.
 
 - Solar optimization is applied to the building connection here.
 
-- The solar system production and the building's own consumption are measured and taken into account by the meter "Hausanschluss Telstar 80A".
+- The production of the solar installation and the building's own consumption are measured and taken into account by the meter "Building connection Telstar 80A" (Hausanschluss Telstar 80A).
 
 
 <div className="row">
@@ -266,9 +268,9 @@ Set the value to active or inactive and then save the configuration to communica
 </div>
 </div>
 
-The subordinate e-mobility feeder is actively metered here to take the garage lighting into account. This allows the charging groups to respond dynamically to the garage lighting.
+The subordinate e-mobility feeder is actively measured here to account for the garage lighting. This allows the charging groups to respond dynamically to the garage lighting.
 
-- The garage lighting is taken into account with the reference meter "E-Mobilitätsabgang 63A Telstar 80A".
+- The garage lighting is taken into account by the reference meter "E-mobility feeder 63A Telstar 80A" (E-Mobilitätsabgang 63A Telstar 80A).
 
 - The fuse rating of the feeder is 63A per phase.
 
@@ -286,19 +288,19 @@ The subordinate e-mobility feeder is actively metered here to take the garage li
 </div>
 </div>
 
-For solar optimization to take effect, the minimum amount of charging current is reduced during the day.
+For solar optimization to take effect, the minimum charging current is reduced during the day.
 
 - The minimum current corresponds to the maximum possible grid consumption at the defined hour.
 
-- As soon as the solar system covers 100% of the minimum current, the stations additionally receive the additional surplus from the solar system.
+- As soon as the solar installation covers 100% of the minimum current, the stations additionally receive the further surplus from the solar installation.
 
 - Solar optimization for the whole week from 6:00 to 17:00 with a minimum charging current of 15A per phase
 
-- Midday peak smoothing: charging from 12:00 to 13:00 is only possible with solar surplus; grid consumption remains at 0A
+- Peak smoothing at midday: charging from 12:00 to 13:00 is only possible with solar surplus, grid consumption remains at 0A
 
 - Night-time charging from 18:00 to 22:00 is possible at 50% capacity.
 
-- Night-time charging from 22:00 until 7:00 in the morning is possible at 100% capacity.
+- Night-time charging from 22:00 to 7:00 in the morning is possible at 100% capacity.
     (e.g. making use of the off-peak tariff)
 
 
@@ -315,19 +317,19 @@ For solar optimization to take effect, the minimum amount of charging current is
 </div>
 </div>
 
-## Example configuration: site with several buildings, solar systems and e-mobility feeders
+## Example configuration: Site with several buildings, solar installations and e-mobility feeders
 
-- ZEV (association for own consumption) site with 3 buildings
+- ZEV site with 3 buildings
 
-- Each building has an underground car park
+- Each building has an underground garage
 
-- Several charging groups in underground car parks
+- Several charging groups in underground garages
 
 - TG1 has outdoor parking spaces for visitors as well as tenant parking spaces
 
-- Buildings TG1 and TG2 have solar systems
+- Buildings TG1 and TG2 have solar installations
 
-- Solar optimization on the site, so that TG3 can also benefit from solar energy.
+- Solar optimization across the site so that TG3 can also benefit from solar energy.
 
 - Site fuse rating 300A per phase
 
@@ -340,8 +342,8 @@ For solar optimization to take effect, the minimum amount of charging current is
 
 - The ampere value corresponds to the fuse rating of the supply line
 
-- The metering point is fused but itself unmetered.
-    Since all of the downstream branches are metered and these correspond to 100% of the site's consumption, the trunk can be limited virtually.
+- The measuring point is fused but is itself unmeasured.
+    Since the downstream branches all have measurements and these correspond to 100% of the site's consumption, the trunk can be limited virtually.
 
 - Solar power optimization on the trunk (site) active. (Availability of solar power for all three buildings)
 
@@ -359,11 +361,11 @@ For solar optimization to take effect, the minimum amount of charging current is
 </div>
 </div>
 
-HAK TG1: building connection of building 1 on the site
+HAK TG1: Building connection of building 1 on the site
 
 - Fuse rating 180A per phase
 
-- Unmetered loads active: apartments, heating, lighting, common areas, solar
+- Unmeasured loads active: apartments, heating, lighting, common areas, solar
 
 - Dynamic consideration of the apartments and heat pumps
 
@@ -385,7 +387,7 @@ TG1 e-mobility feeder
 
 - Fuse rating 63A per phase
 
-- Unmetered loads active: garage lighting and ventilation in addition
+- Unmeasured loads active: garage lighting and ventilation in addition
     to the EV charging stations
 
 - Dynamic consideration of the garage lighting and ventilation
@@ -404,14 +406,14 @@ TG1 e-mobility feeder
 </div>
 </div>
 
-Visitor parking spaces of the site (public charging stations)
+Visitor parking spaces on the site (public charging stations)
 
 - High energy availability and prioritization at a higher selling price.
     Published via the eCarUp backend. (Backend authentication)
 
 - Permanently 100% of the possible capacity from the grid + solar coverage.
 
-- Midday peak shaving from 12:00 to 13:00 only 23A per phase grid + solar surplus.
+- Peak shaving at midday from 12:00 to 13:00, only 23A per phase from the grid + solar surplus.
 
 - Cable fuse rating 63A per phase
 
@@ -429,7 +431,7 @@ Visitor parking spaces of the site (public charging stations)
 </div>
 </div>
 
-Tenant parking spaces of the site
+Tenant parking spaces on the site
 
 - Medium energy availability and prioritization, focus on solar energy during the day.
 
@@ -437,8 +439,8 @@ Tenant parking spaces of the site
 
 - Cable fuse rating 32A per phase.
 
-- Midday peak shaving 0A from 12:00 to 13:00.
-    Only solar charging possible if the production is not used by the site for other purposes.
+- Peak shaving at midday, 0A from 12:00 to 13:00.
+    Only solar charging possible, if the production is not used by the site for other purposes.
 
 
 <div className="row">
@@ -459,11 +461,11 @@ Tenant parking spaces of the site
 
 Parts of the installation not covered:
 
-- The building connections and e-mobility feeders of buildings 2 and 3 are configured in the same way.
+- The building connections and e-mobility feeders of buildings 2 and 3 are configured in an identical way.
 
-- The 4 charging groups in underground car park 3 (TG3) are configured similarly to the tenant parking spaces in underground car park 1 (TG1)
+- The 4 charging groups in underground garage 3 (TG3) are configured similarly to the tenant parking spaces in underground garage 1 (TG1)
 
-- Each charging group can have its own behaviour and can also receive different emergency supply currents in the event of an internet outage.
+- Each charging group can have its own behavior and can also be given different emergency supply currents in the event of an internet failure.
 
 </div>
 <div className="col col--8 bild--mitte">

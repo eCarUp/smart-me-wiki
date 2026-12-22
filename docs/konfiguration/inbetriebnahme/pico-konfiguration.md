@@ -192,6 +192,8 @@ Als Hardware für die Referenzmessung eignen sich folgende Produkte:
 
 - [Telstar CT](/produkte/telstar-ct)
 
+- [Nimbus 100A](/produkte/nimbus-100a)
+
 
 Die Konfiguration des dynamischen Lastmanagements erfolgt über das Multilevel Lastmanagement von smart-me.
 
@@ -223,7 +225,7 @@ Diese Funktion ist auch ohne Internet gewährleistet!
 
 Cloud-basierter Lastabwurf via MLM
 
-Der Lastabwurf kann auch über das Multilevel Lastmanagement realisiert werden. Der Vorteil ist, dass kein Signal an die Pico Hardware angeschlossen sein muss, sondern ein Signal an einer beliebigen anderen Hardware (Zähler) angelegt und als Trigger verwendet wird.
+Der Lastabwurf kann auch über das Multilevel Lastmanagement realisiert werden. Der Vorteil ist, dass kein Signal an die Pico Hardware angeschlossen sein muss, sondern das Signal am digitalen Eingang (E1) eines Telstar 80A oder Telstar CT angelegt und als Trigger verwendet wird. Der Nimbus 100A hat keinen digitalen Eingang und eignet sich dafür nicht.
 
 Der Nachteil ist jedoch, dass die Funktion nicht ausgeführt wird, wenn keine Internetverbindung besteht.
 

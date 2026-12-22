@@ -202,7 +202,7 @@ COM ist der Neutralleiter, IN1 und IN2 müssen beim ON Signal mit einer Spannung
 Achtung:
 Der Lastabwurf kann entweder auf alle Picos verdrahtet werden oder minimal auf eine aus jeder Lastgruppe. Diese Funktion ist auch ohne Internetverbindung gewährleistet.
 
-Alternativ kann der Lastabwurf auch über das [Multilevel Lastmanagement](/konfiguration/multilevel-lastmanagement/mlm-konfigurieren#konfiguration-des-lastabwurfs) mittels Zählereingangssignalen erfolgen.
+Alternativ kann der Lastabwurf auch mit dem [Multilevel Lastmanagement](/konfiguration/multilevel-lastmanagement/mlm-konfigurieren#konfiguration-des-lastabwurfs) über den digitalen Eingang (E1) eines Telstar 80A oder Telstar CT erfolgen.
 
 </div>
 <div className="col col--5 bild--mitte">

@@ -1,28 +1,28 @@
 ---
 title: 'Pico EV Charger'
 slug: '/produkte/pico-ladestation'
-description: 'Pico is a MID-certified charging station with an integrated mobile and WiFi interface for transmitting real-time data.'
-sidebar_label: 'Pico charging station'
+description: 'Pico is a MID-certified charging station with an integrated mobile network and WiFi interface for transmitting real-time data.'
+sidebar_label: 'Pico Charging Station'
 ---
-Pico is a MID-certified charging station with an integrated mobile and WiFi interface for transmitting real-time data. The  charging station synchronises the measured values automatically and encrypted to the smart-me Cloud. The station can be integrated into the eCarUp backend and features static and dynamic load management. The data can be exported to third-party systems and processed further in the smart-me Portal or via our open interface.
+Pico is a MID-certified charging station with an integrated mobile network and WiFi interface for transmitting real-time data. The charging station synchronises the measured values with the smart-me Cloud automatically and in encrypted form. The station can be integrated into the eCarUp backend and features static and dynamic load management. The data can be exported to third-party systems and processed further in the smart-me portal or via our open interface.
 
 ![Pico EV Charger – Figure 1](/img/produkte-pico-ladestation/01.png)
 
-## Key installation notes at a glance
+## Key installation notes in brief
 
-- Pico features phase switching - Please connect all phases according to the labelling (L1 = L1, L2 = L2, L3 = L3)
+- Pico features phase switching - Please connect all phases as labelled (L1 = L1, L2 = L2, L3 = L3)
 
-- Particularly for outdoor use, follow the assembly instructions so that you do not forget any sealing elements. IP55 is only achieved with the sealing elements.
-    [Installation and assembly instructions  (German)](https://docs.google.com/presentation/d/1d_ejgHn-M8dmJdRPlC1F2z5bBZTvtU89_p2z1f22_aw/export/pdf) 
+- Particularly for outdoor use, follow the mounting instructions so that no sealing materials are forgotten. IP55 is only achieved with the sealing materials.
+    [Installation and mounting instructions (German)](https://docs.google.com/presentation/d/1d_ejgHn-M8dmJdRPlC1F2z5bBZTvtU89_p2z1f22_aw/export/pdf) 
 
-- Tighten the sealing elements adequately and check that the seals are seated correctly.
+- Tighten the sealing materials adequately and check that the seals are seated correctly.
 
 
-<Video src="YiiACL00jko" title="YouTube video, webinar recording release multilevel load management" />
+<Video src="YiiACL00jko" title="YouTube video, webinar recording Release Multilevel Load Management" />
 
 Multilevel load management (50 min)
 
-<Video src="Bx9QOYZPWEk" title="YouTube video, MID certification Pico - webinar" />
+<Video src="Bx9QOYZPWEk" title="YouTube video, MID certification Pico - Webinar" />
 
 What is behind the MID certification (30 min)
 
@@ -30,19 +30,19 @@ What is behind the MID certification (30 min)
 
 Short video Pico receives MID (2 min)
 
-## Feature overview
+## Function overview
 
 - Integrated load management and load balancing with phase balancing
 
 - Integrated SIM card with a data volume for 10 years
 
-- [MID certification](/planung/zertifizierungen-schweiz#certifications-for-charging-stations-in-switzerland) and load profile certification of the internal meter hardware due to the large display
+- [MID certification](/planung/zertifizierungen-schweiz#certifications-for-charging-stations-in-switzerland) and load profile certification of the internal meter hardware thanks to the large display
 
 - Integrated residual current protection devices 30mA AC according to IEC60947-2 and 6mA DC IEC62955
 
-- German [calibration law certification (Eichrecht)](/planung/zertifizierungen-deutschland#eichrecht) (Art. No. 242070, 2402070/1)
+- German [Eichrecht certification](/planung/zertifizierungen-deutschland#eichrecht) (Art. No. 242070, 2402070/1)
 
-- Easy assembly (small and light), suitable for flat ribbon cable
+- Easy mounting (small and light), suitable for flat ribbon cable
 
 - Identification via RFID, app, CarID and prepared for ISO 15118 (Plug & Charge)
 
@@ -56,11 +56,11 @@ Short video Pico receives MID (2 min)
 
 - Solar-optimised control
 
-- Load shedding according to [Section 14a](https://www.bundesnetzagentur.de/DE/Vportal/Energie/SteuerbareVBE/artikel.html?nn=877500) (Germany)
+- Load shedding according to [Paragraph 14a](https://www.bundesnetzagentur.de/DE/Vportal/Energie/SteuerbareVBE/artikel.html?nn=877500) (Germany)
 
 ## Configuring Pico
 
-Information on assembly, MID mode, how to verify charging sessions in compliance with calibration law, status and error messages can be found in the [installation manual (.pdf)](https://docs.google.com/presentation/d/1d_ejgHn-M8dmJdRPlC1F2z5bBZTvtU89_p2z1f22_aw/export/pdf) 
+Information on mounting, MID mode, how to verify charging sessions in accordance with Eichrecht, status and error messages can be found in the [installation manual (.pdf)](https://docs.google.com/presentation/d/1d_ejgHn-M8dmJdRPlC1F2z5bBZTvtU89_p2z1f22_aw/export/pdf) 
 
 The installation is covered in detail here: [Commissioning](/konfiguration/inbetriebnahme) 
 
@@ -71,7 +71,7 @@ The configuration is covered in detail here: [Pico Configuration](/konfiguration
 | Feature | Value |
 | --- | --- |
 | Maximum charging power | 22 kW at 32A three-phase<br />7.36 kW at 32A single-phase |
-| Smart meter | Integrated electricity meter (MID, CH load profile, DE calibration law) incl. security processor |
+| Smart meter | Integrated electricity meter (MID, CH load profile, DE Eichrecht) incl. security processor |
 | Phase balancing | Automatic phase balancing |
 | Load management | Automatic load management across multiple stations |
 | Identification | Automatic detection and identification of the car<br />RFID / NFC reader (JEWEL, MIFARE, FELICA, ISO14443, NFC_DEP, ISO14443_B, ISO15693) |
@@ -81,77 +81,77 @@ The configuration is covered in detail here: [Pico Configuration](/konfiguration
 | Temperature range | -25°C to +40°C |
 | Mains voltage | 3x230/400V (+/- 10%) 50Hz |
 | Charging socket | IEC 62196-2 Type 2 |
-| Protection class | IP55 (indoor and outdoor) |
+| Protection rating | IP55 (indoor and outdoor use) |
 | Impact resistance rating | IK10 |
 | Ambient conditions | M1, E2 |
 | Load shedding | 2 potential-free inputs (4 states):<br />Vlow: ≤ 2V AC/DC<br />Vhigh: ≥ 12V AC/DC<br />Vmax: 48VDC/230VAC |
 | S0 output | 10'000 Imp/kWh |
 | Power connection | top, bottom, rear |
-| Installation type | Busbar, flat ribbon cable, star-shaped |
+| Installation type | Busbar, flat ribbon cable, star topology |
 | Dimensions | L:300 mm W:220 mm H:112 mm |
 | Weight incl. mounting plate | 3.8 kg |
-| Cable cross-section | min. 2.5 mm², max. 10 mm², or 6.5 mm diameter with wire end ferrule |
+| Cable cross-section | min. 2.5 mm², max. 10 mm², or 6.5 mm diameter with ferrule |
 | Cable diameter | 10-20 mm |
 | Server location | Switzerland |
 | Last modified | 03.06.2026 |
 
 [Download data sheet (.pdf)](https://docs.google.com/presentation/d/1tq5HPM2mc4Br8264vKs_yjMv4HauvtQM0A0DY87EMks/export/pdf)
 
-## Feature descriptions
+## Function descriptions
 
 ### ISO 15118 communication standard (Plug&Charge, V2H, V2G)
 
 What kind of standard is this?
 
-The ISO15118 standard is a communication standard between vehicle and charging station. It describes the physical requirements and protocols, as well as the supported functions of this interface.
+The ISO15118 standard is a communication standard between vehicle and charging station. It describes the physical requirements and protocols as well as the supported functions of this interface.
 
 The functions primarily include:
 
-- Charging authorisation for Plug & Charge
+- Charging authorisations for Plug & Charge
 
 - Charging management for charging and discharging vehicles (unidirectional charging, bidirectional charging for V2H and V2G)
 
-What is the goal of the standard?
-The goal of this standard is a homogeneous implementation of the vehicle and its storage into the public grid or into the home system as a storage unit.
-In the long term, the vehicle storage should be usable for stabilising the public grid (V2G = Vehicle to Grid) or as a home storage solution (V2H = Vehicle to Home).
+What is the aim of the standard?
+The aim of this standard is a homogeneous implementation of the vehicle and its battery into the public grid or into the home system as a storage unit.
+In the long term, it should be possible to use the vehicle battery to stabilise the public grid (V2G = Vehicle to Grid) or as a home storage solution (V2H = Vehicle to Home).
 
 Is this already a reality?
 
-The use of this standard is still very limited. Various charging hardware and vehicle manufacturers are currently carrying out tests on this topic in order to align and further develop the communication.
-Plug & Charge solutions are already partly in operation in real life but are not yet particularly widespread.
+The use of this standard is still very limited. Various charging hardware and vehicle manufacturers are currently carrying out tests on this topic in order to coordinate and further develop the communication.
+Some Plug & Charge solutions are already in operation in real life but are not yet particularly widespread.
 
-V2G and V2H applications are already partly supported today by DC charging stations.
-The offering for V2G and V2H on the part of AC charging stations is currently still very limited or non-existent, due to the unavailability of the necessary equipment on the vehicle side.
+V2G and V2H applications are already partially supported by DC charging stations today.
+The range of V2G and V2H solutions for AC charging stations is currently still very limited or non-existent due to the unavailability of the necessary equipment on the vehicle side.
 
-However, the first vehicle manufacturers have already announced vehicles that will have the technical equipment. Currently, however, none of these vehicles can yet be purchased on the market. (As of 16.05.2025)
+However, the first vehicle manufacturers have already announced vehicles that will have the technical equipment. At present, however, none of these vehicles can be purchased on the market. (As of 16.05.2025)
 
 What does this mean for your Pico charging station?
 
-Your Pico charging station is fully prepared for the future. A software update will be sufficient to unlock the functions on your Pico.
+Your Pico charging station is fully prepared for the future. A software update will be sufficient to enable the functions on your Pico.
 We are currently working intensively on implementing the functionalities.
 
-### RCD / DC fault detection and load protection
+### RCD / DC residual current detection and load protection
 
-The integrated safety devices check their functionality fully automatically. 
+The integrated safety devices check themselves fully automatically for correct operation. 
 
 - At least every 24 hours since the last check.
 
 - Whenever the device is restarted.
 
-If an error occurs during the self-checks, no current is released and the information is shown on the display.
-If an error occurs during the charging session, the current is interrupted and the error is shown on the display.
+If a fault is found during the self-tests, no current will be released and the information is shown on the display.
+If a fault occurs during the charging session, the current is interrupted and the fault is shown on the display.
 
-The error can only be reset mechanically by unplugging and replugging the charging cable at the charging station.
+The fault can only be reset mechanically by unplugging the charging cable from the charging station and plugging it in again.
 
 ## Display
 
-The behaviour of the display is described on the page [Pico display](/produkte/pico-ladestation/pico-display)
+The behaviour of the display is described on the page [Pico Display](/produkte/pico-ladestation/pico-display)
 
 ![Pico EV Charger – Figure 2](/img/produkte-pico-ladestation/02.png)
 
 ## Pico connections and dimensions
 
-![Pico EV Charger – Figure 3](/img/produkte-pico-ladestation/03_EN.jpg)
+![Pico EV Charger – Figure 3](/img/produkte-pico-ladestation/03.jpg)
 
 ### Connection diagram
 
@@ -168,21 +168,21 @@ PE: Protective earth conductor
 The protective earth conductor should be attached to the upper connection screw so that the stand is earthed directly together with the station.
 
 Caution:
-The product can only be operated in 3-phase star connection or single-phase!
+The product can only be operated in a 3-phase star connection or single-phase!
 
 Cable routing
 
-The cables can be routed in and out of Pico at 5 points. 
+On the Pico, the cables can be routed in and out at 5 points. 
 
 Two at the top, two at the bottom and one through the back plate.
 
-For installation through the back plate, a hole with a diameter of 25-26mm must be drilled.
+When mounting through the back plate, a hole with a diameter of 25-26mm must be drilled.
 
-Details on the stand assembly can be found in the assembly instructions in the downloads.
+Details on mounting the stand can be found in the mounting instructions in the downloads.
 
 ### Load shedding (external inputs)
 
-[](https://drive.google.com/open?id=1CnvydIjsXnRTXNFNnteObEg5VLJM9RqU5_PA78Gd_kY "Open spreadsheet, Pico load shedding in new window")
+[](https://drive.google.com/open?id=1CnvydIjsXnRTXNFNnteObEg5VLJM9RqU5_PA78Gd_kY "Open Spreadsheet, Pico Lastabwurf in new window")
 
 <Embed src="https://docs.google.com/spreadsheets/d/1CnvydIjsXnRTXNFNnteObEg5VLJM9RqU5_PA78Gd_kY/htmlembed?gid=0" height="245px" title="Spreadsheet, Pico load shedding" />
 
@@ -200,14 +200,14 @@ For the configuration from no charging to maximum charging power, the signal is 
 COM is the neutral conductor; IN1 and IN2 must be supplied with a voltage for the ON signal. IN1 and IN2 do not generate any voltage; this must be provided externally.
 
 Caution:
-Load shedding can either be wired to all Picos or at minimum to one from each load group. This function is also guaranteed without an internet connection.
+Load shedding can either be wired to all Picos or, as a minimum, to one from each load group. This function is also guaranteed without an internet connection.
 
-Alternatively, load shedding can also be carried out via [multilevel load management](/konfiguration/multilevel-lastmanagement/mlm-konfigurieren#configuring-load-shedding) using meter input signals.
+Alternatively, load shedding can also be carried out with [multilevel load management](/konfiguration/multilevel-lastmanagement/mlm-konfigurieren#configuring-load-shedding) via the digital input (E1) of a Telstar 80A or Telstar CT.
 
 </div>
 <div className="col col--5 bild--mitte">
 
-![Pico EV Charger – Figure 5](/img/produkte-pico-ladestation/05_EN.png)
+![Pico EV Charger – Figure 5](/img/produkte-pico-ladestation/05.png)
 
 ![Pico EV Charger – Figure 6](/img/produkte-pico-ladestation/06.png)
 
@@ -230,7 +230,7 @@ Weight with packaging: 4.6 kg
 
 Packaging size: 400x300x200mm
 
-Packages per Euro pallet: 72 pieces
+Packages per Euro pallet: 72 units
 
 ### 232070/1 and 242070/1 smart-me Pico charging station without mounting plate
 
@@ -240,7 +240,7 @@ Weight with packaging: 3.3 kg
 
 Packaging size: 400x300x200mm
 
-Packages per Euro pallet: 72 pieces
+Packages per Euro pallet: 72 units
 
 ## Accessories
 
@@ -254,37 +254,37 @@ The safety instructions must be observed under all circumstances:
 
 - Read the entire manual carefully before installing and operating the product.
 
-- Danger to life due to high electrical voltage. Never make changes to components, software or connection cables without being disconnected from the power supply. For this reason, the corresponding upstream fuses must be removed and stored so that other persons cannot reinsert them unnoticed.
+- Danger to life due to high electrical voltage. Never make changes to components, software or connection cables without the system being de-energised. The corresponding back-up fuses must therefore be removed and stored in such a way that other people cannot reinsert them unnoticed.
 
-- The product may only be installed, repaired or maintained by an authorised electrician. All applicable local, regional and national regulations for electrical installations must be observed. 
+- The product may only be installed, repaired or serviced by a licensed qualified electrician. All applicable local, regional and national regulations for electrical installations must be observed. 
 
-- Serial numbers before 7002702 require a serial RCD Typ-A to meet national installation standards. See [Material recommendation RCD Typ-A](/produkte/pico-ladestation/materialempfehlung-rcd-typ-a).
+- Serial numbers before 7002702 require a serial RCD Typ-A in order to meet the national installation standards. See [Material recommendation RCD Typ-A](/produkte/pico-ladestation/materialempfehlung-rcd-typ-a).
 
-- The installation must not take place near flammable or explosive media, flood areas (underground car park) or areas where there is a risk of running water. 
+- The installation must not be carried out near flammable or explosive media, in areas prone to flooding (underground car park) or in areas where there is a risk of flowing water. 
 
-- The product must be installed at a permanent location. The connections on the Pico and the back plate are designed for a limited number of plug cycles. 
+- The product must be installed at a permanent location. The connections on the Pico and the back plate are designed for a limited number of mating cycles. 
 
 - The product must be installed on a wall or structure with sufficient load-bearing capacity. 
 
-- The connection terminals in the back plate are live when the circuit is closed and must under no circumstances be brought into contact, directly or with other objects, with anything other than the Pico electronics.
+- The connection terminals in the back plate are live when the circuit is closed and must never be brought into contact directly or with any objects other than the Pico electronics.
 
-- Depending on the type of installation, permits may be required before installation, e.g. when increasing the building connection capacity. 
+- Depending on the type of installation, permits may be required before installation, e.g. if the house connection capacity is increased. 
 
 - The charging station must be registered with the grid operator. 
 
-- The screws of the cable connections should be tightened with a torque of 3 Nm. The maximum diameter of the cable with wire end ferrule is 6.5mm.
+- The screws of the cable connections should be tightened to a torque of 3 Nm. The maximum diameter of the cable with ferrule is 6.5mm.
 
-- The product must be operated in combination with a miniature circuit breaker. The short-circuit capacity of the miniature circuit breaker must correspond to the maximum short-circuit capacity of the connection point. For selectivity, one miniature circuit breaker for several charging stations may be sufficient. Observe the country-specific notes on our wiki. The stations can easily handle individual short circuits up to 3kA.
+- The product must be operated in combination with a miniature circuit breaker. The short-circuit capacity of the miniature circuit breaker must correspond to the maximum short-circuit capacity of the connection point. For selectivity, one miniature circuit breaker may be sufficient for several charging stations. Observe the country-specific information on our wiki. The stations can handle individual short circuits of up to 3kA without any problems.
 
 **Intended use:**
 
-- This product is intended exclusively for charging electrically powered vehicles equipped with non-gassing batteries. The product may only be used with a charging cable according to IEC 62196. Uses other than those specified here are not permitted.
+- This product is intended exclusively for charging electrically powered vehicles that are equipped with non-gassing batteries. The product may only be used with a charging cable according to IEC 62196. Uses other than those specified here are not permitted.
 
 - The device is intended for indoor and outdoor use.
 
 **Operation:**
 
-- Never use or touch the product if it is damaged or not working properly. In an emergency (smoke, fire, sparks or other malfunctions), switch off the product immediately via the RCD switch and notify customer support. 
+- Never use or touch the product if it is damaged or not working properly. In an emergency (smoke, fire, sparks or other improper functioning), switch the product off immediately via the residual current circuit breaker and notify customer support. 
 
 - Do not extinguish the product with water or clean it with running water.
 
@@ -292,7 +292,7 @@ The safety instructions must be observed under all circumstances:
 
 - This product is not intended for operation by persons with limited physical, mental or sensory abilities (including children) or persons without knowledge of the product. 
 
-- Make sure that children do not play with the product.
+- It must be ensured that children do not play with the product.
 
 - Never touch the contacts of the Type 2 charging socket and do not insert any foreign objects into the product. 
 
@@ -300,13 +300,13 @@ The safety instructions must be observed under all circumstances:
 
 - Do not use extension cables or non-approved adapters in combination with the product. 
 
-- Never kink the charging cable, drive over it or expose it to high heat. 
+- Never kink the charging cable, drive over it or expose it to intense heat. 
 
 - Only pull the charging cable out of the charging holder by the plug. 
 
-- Do not lay the charging cable in the paths of other road users and always position it so that there is no risk of tripping. 
+- Do not lay the charging cable in the path of other road users and always position it so that there is no risk of tripping. 
 
-- Protect the charging cable from weather influences such as direct sunlight, wind, rain, humidity and wetness, and never connect it with damp or wet hands. 
+- Protect the charging cable from weather influences such as direct sunlight, wind, rain, humidity and moisture and never connect it with damp or wet hands. 
 
 - Do not use the product near strong electromagnetic fields or in the immediate vicinity of mobile phones.
 
@@ -315,16 +315,16 @@ The safety instructions must be observed under all circumstances:
 <details id="warum-reserviert-der-pico-immer-6a-in-der-lastgruppe-obwohl-das-auto-nicht-mehr-geladen-wird">
 <summary>Why does the Pico always reserve 6A in the load group even though the car is no longer being charged?</summary>
 
-The IEC 61851 standard stipulates that every car must always have at least 6 A available. The standard provides for this so that a parking heater can be supplied from the grid. Or, if someone is away for several weeks, so that the battery is not discharged.
+The IEC 61851 standard stipulates that every car must always have at least 6 A available. The standard provides for this so that a parking heater can be supplied via the grid. Or so that the battery is not discharged if someone is away for several weeks.
 
 </details>
 
 <details id="benötigt-pico-einen-seriellen-rcd-typ-a-pro-ladestation">
 <summary>Does Pico require a serial RCD Typ-A per charging station?</summary>
 
-Pico charging stations with serial numbers before 7002701 require a serial Type A RCD 40A 30mA to meet national standards.
-The function is present in these devices but not compliant.
-From serial number 7002702 or BY2024, the Pico no longer requires a serial RCD; it is now integrated and compliant with 60947-2.
+Pico charging stations with serial numbers before 7002701 require a serial Typ-A RCD 40A 30mA to meet national standards.
+The function is present in these devices but is not compliant.
+From serial number 7002702 or BY2024, the Pico no longer requires a serial RCD; this is now integrated and compliant with 60947-2.
 
 Which material is suitable for this is described under [Material recommendation RCD Typ-A](/produkte/pico-ladestation/materialempfehlung-rcd-typ-a).
 
@@ -333,22 +333,22 @@ Which material is suitable for this is described under [Material recommendation 
 <details id="unterstützt-die-pico-ladestation-iso15118-für-plug--charge-und-v2g--v2h">
 <summary>Does the Pico charging station support ISO15118 for Plug & Charge and V2G / V2H?</summary>
 
-The Pico charging stations have all the technical equipment to support the ISO15118 and ISO15118-20 standard in the long term.
-Enabling the Pico to support the functions depends exclusively on software and requires no hardware change or adaptation.
+The Pico charging stations have all the technical equipment needed to support the ISO15118 and ISO15118-20 standard in the long term.
+Enabling the Pico to support the functions depends exclusively on software and does not require any hardware change or adaptation.
 
 Bidirectional charging V2H and V2G with the Pico:
 Enabling the Pico charging station for bidirectional charging under ISO15118-20 depends exclusively on the release and availability of the functions and equipment on the part of the vehicle and vehicle manufacturer. The charging hardware of the Pico charging station does not represent a limitation in this respect.
 
-The first vehicles capable of this that can actually be purchased are expected in the coming years.
+The first vehicles that are capable of this and can actually be purchased are expected in the coming years.
 
-We are continuously working on developing these functions in our Pico charging station in order to be ready for that moment.
+We are continuously working on the development of these functions in our Pico charging station in order to be ready for this moment.
 
 </details>
 
 <details id="kann-ich-den-zählerstand-auf-null-zurücksetzten">
 <summary>Can I reset the meter reading to zero?</summary>
 
-No, since our meters are used for billing, it is not possible to reset them.
+No, as our meters are used for billing, it is not possible to reset them.
 
 </details>
 
@@ -364,9 +364,9 @@ No, since our meters are used for billing, it is not possible to reset them.
 
 [Pico Quickstarter](https://drive.google.com/uc?export=download&id=1OfVvRApacU0ggG5UXHVTqx_S_Ki9nirk) 
 
-[Installation and assembly instructions (English)](https://docs.google.com/presentation/d/1neEyGHF5XE-SPaIoc-QK9U5wIxvFdNY8GwCYq8-VsBU/export/pdf)
+[Installation and mounting instructions (English)](https://docs.google.com/presentation/d/1neEyGHF5XE-SPaIoc-QK9U5wIxvFdNY8GwCYq8-VsBU/export/pdf)
 
-[Installation and assembly instructions  (German)](https://docs.google.com/presentation/d/1d_ejgHn-M8dmJdRPlC1F2z5bBZTvtU89_p2z1f22_aw/export/pdf) 
+[Installation and mounting instructions (German)](https://docs.google.com/presentation/d/1d_ejgHn-M8dmJdRPlC1F2z5bBZTvtU89_p2z1f22_aw/export/pdf) 
 
 [Drilling template](https://drive.google.com/uc?export=download&id=1lQSSDwsKE9JeS2QkbpUDcLRhpeezxYnP)
 

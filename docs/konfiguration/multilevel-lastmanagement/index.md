@@ -16,7 +16,9 @@ Webinar Multilevel Lastmanagement (50 Min)
 
 - Alle Wenn/Dann-Regelungen mit Pico sind gelöscht worden, um keine gegenteiligen Befehle zum MLM zu senden.
 
-- Lastmanagement des MLM geht nur mit Telstar CT / Telstar 80A, alternativ können Picos direkt verdrahtet werden.
+- Als Referenzzähler für die Strommessung eignen sich [Telstar 80A](/produkte/telstar-80a), [Telstar CT](/produkte/telstar-ct) und [Nimbus 100A](/produkte/nimbus-100a).
+
+- Der Lastabwurf über das MLM geht nur mit Telstar 80A oder Telstar CT, weil das Signal des Energieversorgers am digitalen Eingang (E1) des Zählers anliegt. Der Nimbus 100A hat keinen digitalen Eingang. Alternativ kann das Signal direkt an den Picos verdrahtet werden.
 
 
 ## Dynamisches Multilevel Lastmanagement
@@ -160,7 +162,7 @@ RSE Signals des Energieversorgers.
 
 - Rückseitige Pico Hardware Eingänge für Übertragung an eine Pico Gruppe.
 
-- Signal auf Zählereingänge und Übertragung via MLM an alle Lastgruppen.
+- Signal auf den digitalen Eingang (E1) eines Telstar 80A oder Telstar CT und Übertragung via MLM an alle Lastgruppen.
 
 
 Mehr dazu unter 

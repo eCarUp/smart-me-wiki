@@ -7,9 +7,19 @@ sidebar_label: 'Planning'
 
 In this category, you will find details and important input to help you plan your smart-me project.
 
+<NurSprache sprache="de">
+
+### What you need for smart-me
+
+This video gives you a quick overview of what you need to know about connectivity and hardware with smart-me.
+
+<Video src="xDtjM99B4ig" title="What you need for smart-me" />
+
+</NurSprache>
+
 ### The models
 
-The models show you the structure and the metering concepts used for your target system.
+The models show you the setup and the metering concepts used for your target system.
 
 <Unterseiten nur="planung/standard-messkonzept, planung/zev-zusammenschluss-zum-eigenverbrauch, planung/virtuelle-zev-vzev, planung/leg-lokale-elektrizitaetsgemeinschaft/index, planung/elektromobilitaet/index" />
 
@@ -20,14 +30,14 @@ The models show you the structure and the metering concepts used for your target
 <NurFuer land="ch">
 
 ### Planning tools
-Use our tools to firm up your project and create the corresponding bills of materials.
+Use our tools to firm up your project and create the bills of materials for it.
 
 <Unterseiten nur="planung/investitionsrechner, planung/projektkonfigurator" />
 
 </NurFuer>
 
 ### Special metering concepts
-Find special and rare metering concepts here, along with their impact on your operation.
+Here you will find special and rare metering concepts and how they affect your operation.
 
 <Unterseiten nur=" planung/mkd3-messkonzept-nicht-teilnehmer, planung/messkonzept-notstromloesung, planung/messkonzept-produzenten-hinter-haeuser" />
 

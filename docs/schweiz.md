@@ -11,20 +11,15 @@ Diese Einstiegsseite gilt für die Schweiz und Liechtenstein. Themen wie ZEV, vZ
 
 <Rollenwahl />
 
-## Was du für smart-me benötigst
+<NurSprache sprache="de">
 
-<div className="row">
-<div className="col col--8">
+## Was du für smart-me benötigst
 
 Dieses Video zeigt dir auf die Schnelle, was es bei smart-me in Sachen Konnektivität und Hardware zu wissen gibt.
 
-</div>
-<div className="col col--4">
-
 <Video src="xDtjM99B4ig" title="Was du für smart-me benötigst" />
 
-</div>
-</div>
+</NurSprache>
 
 ## Hilfe und Kontakt
 

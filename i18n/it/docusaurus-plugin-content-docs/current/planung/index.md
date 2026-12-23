@@ -1,15 +1,25 @@
 ---
 title: 'Pianificazione'
 slug: '/planung'
-description: 'Esempi di installazione hardware nel raggruppamento ai fini del consumo proprio (RCP) incl.'
+description: 'Esempi di installazione dell''hardware nel raggruppamento ai fini del consumo proprio, incl.'
 sidebar_label: 'Pianificazione'
 ---
 
-In questa categoria trovi dettagli e informazioni importanti che ti aiutano a pianificare il tuo progetto smart-me.
+In questa categoria trovi dettagli e indicazioni importanti come supporto alla pianificazione del tuo progetto smart-me.
+
+<NurSprache sprache="de">
+
+### Cosa ti serve per smart-me
+
+Questo video ti mostra in breve cosa c'è da sapere su connettività e hardware con smart-me.
+
+<Video src="xDtjM99B4ig" title="Cosa ti serve per smart-me" />
+
+</NurSprache>
 
 ### I modelli
 
-I modelli ti mostrano la struttura e gli schemi di misura utilizzati per il tuo sistema.
+I modelli ti mostrano la struttura e gli schemi di misura utilizzati per il tuo sistema di destinazione.
 
 <Unterseiten nur="planung/standard-messkonzept, planung/zev-zusammenschluss-zum-eigenverbrauch, planung/virtuelle-zev-vzev, planung/leg-lokale-elektrizitaetsgemeinschaft/index, planung/elektromobilitaet/index" />
 
@@ -19,7 +29,7 @@ I modelli ti mostrano la struttura e gli schemi di misura utilizzati per il tuo 
 
 <NurFuer land="ch">
 
-### Strumenti di pianificazione
+### Strumenti per la pianificazione
 Usa i nostri strumenti per consolidare il tuo progetto e creare le relative distinte dei materiali.
 
 <Unterseiten nur="planung/investitionsrechner, planung/projektkonfigurator" />
@@ -27,7 +37,7 @@ Usa i nostri strumenti per consolidare il tuo progetto e creare le relative dist
 </NurFuer>
 
 ### Schemi di misura speciali
-Qui trovi schemi di misura speciali o rari e i loro effetti sul tuo impianto.
+Qui trovi schemi di misura speciali o rari e le loro conseguenze sul tuo esercizio.
 
 <Unterseiten nur=" planung/mkd3-messkonzept-nicht-teilnehmer, planung/messkonzept-notstromloesung, planung/messkonzept-produzenten-hinter-haeuser" />
 

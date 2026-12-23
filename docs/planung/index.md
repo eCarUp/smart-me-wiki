@@ -7,6 +7,16 @@ sidebar_label: 'Planung'
 
 Finde in dieser Kategorie Details und wichtige Inputs als Planungshilfe zu deinem smart-me Projekt.
 
+<NurSprache sprache="de">
+
+### Was du für smart-me benötigst
+
+Dieses Video zeigt dir auf die Schnelle, was es bei smart-me in Sachen Konnektivität und Hardware zu wissen gibt.
+
+<Video src="xDtjM99B4ig" title="Was du für smart-me benötigst" />
+
+</NurSprache>
+
 ### Die Modelle
 
 Die Modelle zeigen dir den Aufbau und die verwendeten Messkonzepte für dein Zielsystem.

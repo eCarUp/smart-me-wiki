@@ -1,11 +1,21 @@
 ---
 title: 'Planification'
 slug: '/planung'
-description: 'Exemples d''installation du matériel dans un regroupement dans le cadre de la consommation propre (RCP), y compris'
+description: 'Exemples d''installation du matériel dans un regroupement dans le cadre de la consommation propre (RCP), incl.'
 sidebar_label: 'Planification'
 ---
 
-Dans cette catégorie, vous trouverez des détails et des informations importantes pour vous aider à planifier votre projet smart-me.
+Cette catégorie contient des informations détaillées et des éléments importants pour vous aider à planifier votre projet smart-me.
+
+<NurSprache sprache="de">
+
+### Ce dont vous avez besoin pour smart-me
+
+Cette vidéo vous montre rapidement ce qu'il faut savoir sur la connectivité et le matériel chez smart-me.
+
+<Video src="xDtjM99B4ig" title="Ce dont vous avez besoin pour smart-me" />
+
+</NurSprache>
 
 ### Les modèles
 
@@ -27,12 +37,12 @@ Utilisez nos outils pour consolider votre projet et établir les listes de maté
 </NurFuer>
 
 ### Schémas de mesure spéciaux
-Vous trouverez ici des schémas de mesure spéciaux ou rares ainsi que leurs effets sur votre exploitation.
+Vous trouverez ici des schémas de mesure spéciaux ou rares, ainsi que leurs effets sur votre exploitation.
 
 <Unterseiten nur=" planung/mkd3-messkonzept-nicht-teilnehmer, planung/messkonzept-notstromloesung, planung/messkonzept-produzenten-hinter-haeuser" />
 
 ### Connectivité
-Détails sur la connectivité, le cœur de votre infrastructure smart-me.
+Informations détaillées sur la connectivité, le cœur de votre infrastructure smart-me.
 
 <Unterseiten nur="planung/internetverbindung, planung/internetverbindung-deutschland" />
 

@@ -11,6 +11,21 @@ Cette page d'accueil s'applique à la Suisse et au Liechtenstein. Vous trouverez
 
 <Rollenwahl />
 
+## Ce dont vous avez besoin pour smart-me
+
+<div className="row">
+<div className="col col--8">
+
+Cette vidéo vous montre rapidement ce qu'il faut savoir chez smart-me en matière de connectivité et de matériel.
+
+</div>
+<div className="col col--4">
+
+<Video src="xDtjM99B4ig" title="Ce dont vous avez besoin pour smart-me" />
+
+</div>
+</div>
+
 ## Aide et contact
 
 <Kacheln min="15rem">

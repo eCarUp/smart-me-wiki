@@ -8,7 +8,7 @@ Mobilité électrique avec la borne de recharge smart-me Pico sans RCP (regroupe
 
 ### Schéma de principe d'un ensemble immobilier sans RCP smart-me / électricité pour les locataires
 
-![RCP de fournisseur tiers et Pico – Figure 1](/img/planung-elektromobilitaet-drittanbieter-zev-und-pico/01.png)
+![RCP de fournisseur tiers et Pico – Figure 1](/img/planung-elektromobilitaet-drittanbieter-zev-und-pico/01_FR.png)
 
 ### Description de la solution de gestion de la charge dans le schéma de mesure sans RCP / électricité pour les locataires ou avec un fournisseur tiers
 

@@ -10,7 +10,7 @@ L'électromobilité dans le RCP / l'électricité pour les locataires smart-me a
 
 <div className="bild--voll">
 
-![RCP smart-me et Pico – Figure 1](/img/planung-elektromobilitaet-smart-me-zev-und-pico/01.png)
+![RCP smart-me et Pico – Figure 1](/img/planung-elektromobilitaet-smart-me-zev-und-pico/01_FR.png)
 
 </div>
 

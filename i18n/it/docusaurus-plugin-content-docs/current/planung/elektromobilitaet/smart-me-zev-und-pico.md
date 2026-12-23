@@ -10,7 +10,7 @@ Mobilità elettrica nel RCP / elettricità per gli inquilini smart-me con l'hard
 
 <div className="bild--voll">
 
-![RCP smart-me e Pico – Figura 1](/img/planung-elektromobilitaet-smart-me-zev-und-pico/01.png)
+![RCP smart-me e Pico – Figura 1](/img/planung-elektromobilitaet-smart-me-zev-und-pico/01_IT.png)
 
 </div>
 

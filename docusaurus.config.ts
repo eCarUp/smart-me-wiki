@@ -4,6 +4,7 @@ import {themes as prismThemes} from 'prism-react-renderer';
 import {redirects} from './redirects';
 import llmsTxtPlugin from './plugins/llms-txt';
 import schrittkettePlugin from './plugins/schrittkette';
+import remarkNurSprache from './plugins/nur-sprache';
 
 // Die Site läuft unter der Custom Domain wiki.smart-me.com (eingetragen unter
 // GitHub Settings -> Pages). SITE_URL/BASE_URL setzt der Deploy-Workflow.
@@ -70,6 +71,9 @@ const config: Config = {
           // gepflegt; ein Bearbeiten-Link lädt Aussenstehende dazu ein, es zu
           // versuchen, und weckt den Eindruck, sie könnten hier mitschreiben.
           showLastUpdateTime: true,
+          // <NurSprache> aus den übrigen Sprachfassungen entfernen, bevor das
+          // Inhaltsverzeichnis entsteht (plugins/nur-sprache).
+          beforeDefaultRemarkPlugins: [remarkNurSprache],
         },
         blog: false,
         theme: {

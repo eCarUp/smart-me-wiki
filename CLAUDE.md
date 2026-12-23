@@ -236,8 +236,11 @@ Sprachfassungen im Markdown stehen, damit `scripts/translate.ts` ihn wie jeden
 anderen Text behandelt und `translate:check` keine Strukturabweichung meldet.
 
 Überschriften darin stünden sonst im Inhaltsverzeichnis, ohne dass es etwas
-anzuspringen gäbe. `src/theme/TOC/` behält nach dem Zeichnen nur, was wirklich
-auf der Seite steht, und fängt das mit ab.
+anzuspringen gäbe — und Docusaurus meldete beim Bauen „broken anchors".
+`plugins/nur-sprache/` (ein Remark-Plugin in `beforeDefaultRemarkPlugins`)
+entfernt den Abschnitt deshalb schon beim Bauen aus den übrigen Sprachen,
+bevor das Inhaltsverzeichnis entsteht. Die Sprache liest es aus dem Pfad
+(`i18n/<sprache>/…`, sonst Deutsch).
 
 ## Build
 

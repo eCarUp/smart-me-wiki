@@ -229,7 +229,7 @@ Der Lastabwurf kann auch über das Multilevel Lastmanagement realisiert werden. 
 
 Der Nachteil ist jedoch, dass die Funktion nicht ausgeführt wird, wenn keine Internetverbindung besteht.
 
-Mehr Details zur Einrichtung: [Multilevel Lastmanagement](/konfiguration/multilevel-lastmanagement)
+Mehr Details zur Einrichtung: [Lastabwurf mit dem Multilevel Lastmanagement](/konfiguration/multilevel-lastmanagement/mlm-konfigurieren#konfiguration-des-lastabwurfs)
 
 ![Pico Konfiguration – Abbildung 16](/img/konfiguration-inbetriebnahme-pico-konfiguration/16.png)
 

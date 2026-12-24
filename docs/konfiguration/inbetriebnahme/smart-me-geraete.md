@@ -514,7 +514,7 @@ Erscheint das 4G, obwohl die Pico mit WLAN verbunden sein soll, muss man die Pic
 Konfiguriere das individuelle Design und Verhalten der Pico und deren Lastgruppenzugehörigkeit.
 
 </Kachel>
-<Kachel titel="Multilevel Lastmanagement" href="/konfiguration/multilevel-lastmanagement">
+<Kachel titel="Multilevel Lastmanagement" href="/konfiguration/multilevel-lastmanagement/mlm-konfigurieren">
 
 Konfiguriere die Pico in einem übergeordneten Lastmanagement für das gesamte Gebäude oder Areal.
 

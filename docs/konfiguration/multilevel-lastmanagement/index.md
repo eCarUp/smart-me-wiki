@@ -1,214 +1,164 @@
 ---
-title: 'Multilevel Lastmanagement'
+title: 'Multilevel Lastmanagement: Theorie'
 slug: '/konfiguration/multilevel-lastmanagement'
-description: 'Webinar Multilevel Lastmanagement (50 Min)'
-sidebar_label: 'Multilevel Lastmanagement'
+description: 'So arbeitet das Multilevel Lastmanagement (MLM): Baum, Referenzzähler, Solaroptimierung, Priorität, Internetausfall, Lastabwurf und Grenzwerte.'
+sidebar_label: 'Multilevel Lastmanagement: Theorie'
 ---
-<Menueweg>Automation → Lastmanagement</Menueweg>
+
+Diese Seite erklärt, wie das Multilevel Lastmanagement (MLM) arbeitet. Du willst ein MLM einrichten? Dann geh direkt zur Schritt-für-Schritt-Anleitung: [Konfiguration Multilevel Lastmanagement](/konfiguration/multilevel-lastmanagement/mlm-konfigurieren).
+
+## Was das MLM macht
+
+Das MLM verteilt den verfügbaren Strom auf mehrere Pico Lastgruppen. Es misst laufend, wie viel Strom an einem Anschluss noch frei ist, und gibt diesen freien Strom an die Ladestationen dahinter weiter. So wird keine Absicherung überlastet, auch wenn im Haus gleichzeitig gekocht, geheizt und geladen wird.
+
+Zusätzlich kann das MLM:
+
+- Solarüberschuss auf die Ladestationen verteilen
+- Lastspitzen reduzieren
+- einzelne Lastgruppen bevorzugen
+- bei einem Signal des Energieversorgers die Ladeleistung reduzieren (Lastabwurf)
+
+Eine einzelne Lastgruppe ohne Rücksicht auf andere Verbraucher braucht kein MLM. Dafür genügt das statische [Pico Lastmanagement](/produkte/pico-ladestation/pico-lastmanagement).
+
+## Aufbau als Baum
+
+Das MLM bildet die Elektroinstallation als Baum ab. Der Strom fliesst von oben nach unten.
+
+| Begriff | Was es in der Installation ist | Beispiele |
+| --- | --- | --- |
+| Stamm | oberster Anschlusspunkt | Hausanschluss, Arealanschluss |
+| Ast | Abgang mit eigener Absicherung | Hausanschluss im Areal, Unterverteilung, Garagenabgang |
+| Blatt | Pico Lastgruppe | Ladestationen an einem Flachbandkabel |
+
+![Baum eines MLM mit Arealanschluss, drei Häusern und mehreren Lastgruppen](/img/konfiguration-multilevel-lastmanagement/01.png)
+
+Stamm und Äste haben je ein Stromlimit. Es entspricht der Absicherung der Zuleitung in Ampere pro Phase und ist die absolute Obergrenze. Das MLM hält das Limit an jedem Punkt des Baums ein.
+
+## Nicht gemessene Lasten und Referenzzähler
+
+Das MLM kennt den Verbrauch der Pico Ladestationen. Alles andere muss ein Zähler messen: Wohnungen, Wärmepumpe, Beleuchtung, Solaranlage oder Batteriespeicher. Diese Verbraucher und Produzenten heissen im MLM "Nicht gemessene Lasten".
+
+Daraus ergeben sich zwei Arten von Ästen.
+
+### Ast mit Referenzzähler
+
+Am Ast hängen neben den Lastgruppen weitere Verbraucher oder Produzenten. Ein Referenzzähler misst den gesamten Strom an diesem Punkt.
+
+Typische Fälle:
+
+- Hausanschluss mit Wohnungen, Solaranlage, Batteriespeicher und Aussenbeleuchtung
+- Unterverteilung, die mehrere Gebäude versorgt
+- E-Mobilitätsabgang, an dem auch die Garagenbeleuchtung hängt
+
+Als Referenzzähler eignen sich [Telstar 80A](/produkte/telstar-80a), [Telstar CT](/produkte/telstar-ct) und [Nimbus 100A](/produkte/nimbus-100a).
+
+Ohne Referenzzähler kennt das MLM diese Lasten nicht. Du kannst den Ast dann nur statisch begrenzen: Setze das Stromlimit so tief, dass die Grundlast der übrigen Verbraucher immer Platz hat.
+
+### Virtueller Ast ohne Zähler
+
+Am Ast hängen nur Lastgruppen oder Äste, die selbst gemessen sind. Das MLM summiert diese Werte und kennt so den gesamten Strom. Ein eigener Zähler ist nicht nötig.
+
+Typische Fälle:
+
+- Ein Areal begrenzen, wenn jedes Haus einen Referenzzähler hat. Der Arealzähler entfällt.
+- Mehrere Flachbandkabel schützen, die von einem gemeinsamen abgesicherten Abgang abzweigen.
+
+![Virtueller Ast (violett) über zwei Lastgruppen und einem gemessenen Ast](/img/konfiguration-multilevel-lastmanagement/03.png)
+
+### Beispiel einer Überbauung
+
+In dieser Überbauung haben die vier Häuser und die E-Mobilitätsabgänge je einen Referenzzähler. Die Äste "Nord" und "Süd" sowie der Stamm "Areal" sind virtuell und rechnen mit der Summe der Häuser.
+
+![Überbauung mit virtuellen Ästen (violett) und Ästen mit Referenzzähler](/img/konfiguration-multilevel-lastmanagement/04.png)
+
+## Solaroptimierung
+
+Mit der Solaroptimierung erhalten die Lastgruppen den Solarüberschuss, der an einem Punkt des Baums anfällt. Voraussetzung ist mindestens ein Ast mit Referenzzähler.
+
+Du aktivierst die Solaroptimierung von oben nach unten nur auf einer Ebene. Nebeneinander liegende Äste dürfen sie gleichzeitig haben.
+
+| Aktiv auf | Wirkung |
+| --- | --- |
+| Arealanschluss (Stamm) | Alle Häuser teilen den Überschuss. Die Ladestationen in Haus A laden auch mit Solarstrom aus Haus B. |
+| Hausanschluss (Äste) | Der Überschuss bleibt im jeweiligen Haus. |
+
+![Zwei Häuser mit eigener Solaranlage, eigenem Zähler und eigenen Lastgruppen](/img/konfiguration-multilevel-lastmanagement/05.png)
+
+## Minimaler Ladestrom
+
+Für jede Lastgruppe legst du pro Stunde des Tages einen minimalen Ladestrom fest. Er bestimmt, wie viel Strom die Lastgruppe in dieser Stunde höchstens aus dem Netz bezieht.
+
+Liefert die Solaranlage mehr als diesen Wert, steigt der Ladestrom mit dem Überschuss. Das Stromlimit der Äste gilt in jedem Fall und geht dem minimalen Ladestrom vor.
+
+![Ladestrom über den Tag: Netzanteil dunkelgrün, Solaranteil hellgrün](/img/konfiguration-multilevel-lastmanagement/06.png)
+
+Damit löst du drei Aufgaben:
+
+- **Mehr Solarstrom laden:** tiefer Wert am Tag, hoher Wert in der Nacht
+- **Lastspitzen reduzieren:** tiefer Wert zur Mittagszeit oder während der Produktionszeiten
+- **Lastgruppen bevorzugen:** höherer Wert für die Gruppe, die zuerst laden soll
+
+### Priorität zwischen Lastgruppen
+
+Reicht der Strom nicht für alle, versorgt das MLM zuerst die Lastgruppe mit dem höheren minimalen Ladestrom.
+
+Beispiel: 26 A pro Phase sind verfügbar.
+
+| Lastgruppe | Minimaler Ladestrom | Erhält |
+| --- | ---: | ---: |
+| B | 20 A | 20 A |
+| A | 10 A | 6 A |
+
+## Verhalten bei Internetausfall
+
+Das MLM rechnet in der Cloud. Verliert eine Lastgruppe die Verbindung, fällt sie auf den Wert "Max. Strom (pro Gruppe)" zurück, der auf den Picos eingestellt ist. Die Stationen teilen diesen Strom unter sich auf die aktiven Ladevorgänge auf.
+
+Das MLM nimmt an, dass die Lastgruppe diesen Wert voll bezieht, und zieht ihn vom verfügbaren Strom ab. Alle Lastgruppen mit Verbindung laden mit dem Rest normal weiter.
+
+Darum akzeptiert das MLM nur Lastgruppen mit der Einstellung "Max. Strom (pro Gruppe)". Die Einstellungen "Keine Aktion" und "Minimal Strom" sind nur ohne MLM möglich.
+
+## Lastabwurf
+
+Energieversorger senden ein Signal, wenn Ladestationen ihre Leistung reduzieren müssen (RSE-Signal). Du kannst dieses Signal auf zwei Arten anschliessen.
+
+| | Eingang der Pico | Eingang eines Zählers (über MLM) |
+| --- | --- | --- |
+| Wirkt auf | eine Lastgruppe | alle Lastgruppen im MLM |
+| Verdrahtung | mindestens eine Pico pro Lastgruppe | ein oder zwei Zähler |
+| Höhe der Reduktion | fest vorgegeben | im MLM einstellbar |
+| Bei Internetausfall | funktioniert weiter | Lastgruppen fallen auf "Max. Strom (pro Gruppe)" zurück |
+| Geeignete Geräte | Pico | Telstar 80A, Telstar CT |
+
+Der Nimbus 100A hat keinen digitalen Eingang. Er eignet sich als Referenzzähler, aber nicht für den Lastabwurf.
+
+So richtest du den Lastabwurf ein:
+
+- [Lastabwurf über das MLM](/konfiguration/multilevel-lastmanagement/mlm-konfigurieren#konfiguration-des-lastabwurfs)
+- [Lastabwurf über die Eingänge der Pico](/produkte/pico-ladestation#lastabwurf-externe-eingänge)
+
+## Grenzwerte
+
+| Element | Minimum | Maximum |
+| --- | ---: | ---: |
+| Picos und Referenzzähler zusammen | | 1000 |
+| Referenzpunkte (mit Zähler oder virtuell) | 1 | 50 |
+| Referenzpunkte in Serie | | 6 |
+| Lastgruppen | | 60 |
+| Picos pro Lastgruppe | 1 | 200 |
+
+Beispiele für die Auslegung:
+
+- Kleinste Anlage: 1 Abgang mit 1 bis 200 Ladestationen und 1 Referenzpunkt
+- Grosse Überbauung mit ZEV: 60 Abgänge mit je 16 Ladestationen und 8 Referenzpunkten
+- Öffentlicher Parkplatz: 6 Abgänge mit je 150 Ladestationen und 50 Referenzpunkten
+- Öffentlicher Parkplatz: 4 Abgänge mit je 200 Ladestationen und 50 Referenzpunkten
+
+## Webinar
+
+Das Webinar zeigt das Multilevel Lastmanagement in 50 Minuten.
 
 <Video src="YiiACL00jko" title="YouTube Video, Webinaraufzeichnung Release Multilevel Lastmanagement" />
 
-Webinar Multilevel Lastmanagement (50 Min)
+## Nächster Schritt
 
-### Technische Voraussetzung zur Nutzung des Multilevel Lastmanagements
-
-- Pico Firmware Version 0.0.25 oder höher --> [Firmware upgrade durchführen](/konfiguration/firmware-update)
-
-- Alle Wenn/Dann-Regelungen mit Pico sind gelöscht worden, um keine gegenteiligen Befehle zum MLM zu senden.
-
-- Als Referenzzähler für die Strommessung eignen sich [Telstar 80A](/produkte/telstar-80a), [Telstar CT](/produkte/telstar-ct) und [Nimbus 100A](/produkte/nimbus-100a).
-
-- Der Lastabwurf über das MLM geht nur mit Telstar 80A oder Telstar CT, weil das Signal des Energieversorgers am digitalen Eingang (E1) des Zählers anliegt. Der Nimbus 100A hat keinen digitalen Eingang. Alternativ kann das Signal direkt an den Picos verdrahtet werden.
-
-
-## Dynamisches Multilevel Lastmanagement
-
-Das dynamische Multilevel Lastmanagement koordiniert die begrenzenden und dynamischen Fähigkeiten der einzelnen Lastgruppen auf Hausanschluss- und Arealebene.
-
-Die Aufgabe besteht darin, die noch freien Stromkapazitäten an jedem Referenzpunkt den untergeordneten Lastgruppen zur Verfügung zu stellen und so die Verzweigstellen vor Überlast zu schützen.
-
-Beispiele für wichtige Verzweigpunkte:
-
-- Arealanschluss
-
-- Hausanschluss
-
-- Unterverteilungszuleitung
-
-- Garagenabgang
-
-Im gleichen Zug wird beim Multilevel Lastmanagement die Solaroptimierung ermöglicht und Funktionen zur Lastspitzenglättung offeriert.
-
-Grenzen des dynamischen Multilevel Lastmanagements:
-
-- Max. 1000 Geräte (Ladestationen + Referenzzähler)
-
-- Max. 50 Ast-Verzweigungen (Referenzpunkte)
-
-![Multilevel Lastmanagement – Abbildung 1](/img/konfiguration-multilevel-lastmanagement/01.png)
-
-### Überlastschutz der Verzweigstellen (Arealanschluss, Unterverteilungen, Hausanschluss)
-
-Bei allen erstellten Ästen im Multilevel Lastmanagement können maximale Stromwerte definiert werden. Diese agieren als absolute Obergrenze des Strombezugs und entsprechen dem Absicherungswert der Zuleitungen.
-
-Ein Ast kann nur gemäss folgendem Schema existieren:
-
-- Ast mit "ungemessenen Lasten" :
-    Es befinden sich weitere Verbraucher oder Produzenten, welche nicht ausschliesslich Pico-Gruppen sind, hinter diesem Ast. Ein Referenzzähler wird zur Ermittlung benötigt.
-
-- Ast ohne "ungemessene Lasten", virtuell:
-    Die nachfolgenden Verbraucher bestehen ausschliesslich aus Pico-Lastgruppen oder aus "Ästen mit ungemessenen Lasten" und entsprechendem Referenzzähler.
-    Der Gesamtstrom kann daher aus der Summe dieser verfügbaren Messungen gebildet werden und entspricht 100% des zu kontrollierenden Stromes.
-
-    Einsatzfelder:
-    \- Begrenzung des Gesamtarealstromes mittels gemessenen Unterverteilungen (Einsparen eines Arealzählers)
-    \- Mehrere abzweigende Flachbandkabel von einem abgesicherten Abgang aus beschützen
-
-
-![Multilevel Lastmanagement – Abbildung 2](/img/konfiguration-multilevel-lastmanagement/02.png)
-
-![Multilevel Lastmanagement – Abbildung 3](/img/konfiguration-multilevel-lastmanagement/03.png)
-
-Virtueller Ast (violett) begrenzt auf Basis Ast mit ungemessenen Lasten und Picogruppen.
-
-### Beispielaufbau einer Überbauung mit MLM
-
-![Multilevel Lastmanagement – Abbildung 4](/img/konfiguration-multilevel-lastmanagement/04.png)
-
-### Solaroptimierung
-
-Die Solaroptimierung ermöglicht eine effiziente Zuteilung überschüssigen Stromes an die untergeordneten Pico-Ladegruppen. Voraussetzung dafür ist mindestens ein "Ast mit ungemessenen Lasten" und entsprechendem Referenzzähler.
-
-Die Optimierung kann nur 1x seriell (Baum oben nach unten) erfolgen oder mehrfach in parallelen Verästelungen.
-
-Damit kann eine Solaroptimierung auf das ganze Areal oder bloss gebäudespezifisch umgesetzt werden.
-
-Beispiel:
-
-- Arealoptimierung: Solaroptimierung aktiv auf dem Ast, Referenz auf den Arealzähler oder virtuell erstellter Ast auf Basis der gemessenen Unteräste.
-
-- Gebäudeoptimierung: Solaroptimierung aktiv auf mehreren Ästen mit Referenz auf die jeweiligen Hauszähler.
-
-
-Bei der Solaroptimierung auf den Arealanschluss steht der Ladeinfrastruktur in Haus A auch produzierter Überschuss aus Haus B zur Verfügung.
-
-![Multilevel Lastmanagement – Abbildung 5](/img/konfiguration-multilevel-lastmanagement/05.png)
-
-### Minimaler Ladestrom: Indirekte Priorisierung und Lastspitzenglättung
-
-<div className="row">
-<div className="col col--6">
-
-Jede einzelne Pico-Lastgruppe kann mit einem zeitabhängigen minimalen Ladestrom versehen werden.
-
-Die Einstellung erfolgt flexibel pro Stunde des Tages.
-
-Diese Funktion ermöglicht einen minimalen Ladestrom unabhängig von anderen parallelen Optimierungen zur Verfügung zu stellen.
-
-Einzig eine übertretene Stromlimitierung eines Astes würde darauf gegenteiligen Einfluss haben.
-
-Sofern der minimale Ladestrom gewährleistet werden kann, limitiert dieser den direkten Netzbezug auf das eingestellte Mass. 
-
-Ist eine Solaroptimierung vorhanden, kann der verfügbare Ladestrom aber über das eingestellte Minimum steigen und wird entsprechend erhöht.
-
-Einsatzbeispiel:
-
-Ladestrom während Produktionszeiten verringern, um Lastspitzen zu reduzieren.
-
-Ladestrom während Mittagszeit reduzieren, um Lastspitzen zu reduzieren.
-
-Ladestrom über Tag reduzieren, um eine höhere Solarstrompriorisierung zu erreichen.
-
-Bevorzugen der Aussenparkplatzgruppen vor Tiefgaragenparkplätzen (Gruppenpriorisierungen)
-
-Priorisierung
-
-Die Einstellung des verfügbaren Minimalstromes einer Gruppe setzt eine gewisse Priorität gegenüber den andern Ladestationsgruppen voraus. Die Ladestationsgruppe mit dem höheren verfügbaren Minimalstrom zur gegebenen Zeit wird vom Algorithmus immer bevorzugt behandelt.
-
-Beispiel:
-
-26 A pro Phase stehen aktuell im MLM zur Verteilung zur Verfügung:
-Ladegruppe A : Minimalstrom = 10A
-Ladegruppe B: Minimalstrom = 20A
-
-Ladegruppe B wird zuerst mit 20A versorgt und Ladegruppe A erhält den Rest.
-
-</div>
-<div className="col col--6 bild--mitte">
-
-![Multilevel Lastmanagement – Abbildung 6](/img/konfiguration-multilevel-lastmanagement/06.png)
-
-![Multilevel Lastmanagement – Abbildung 7](/img/konfiguration-multilevel-lastmanagement/07.png)
-
-</div>
-</div>
-
-### Verhalten des Multilevel Lastmanagements bei Internetausfall
-
-Alle Pico Ladestationen müssen mit dem Verbindungsausfallsetting "Max. Strom (pro Gruppe)" eingestellt sein. Die anderen beiden Modi werden nur für den Einzelbetrieb zugelassen.
-
-Funktion:
-Ladegruppen, welche von Internetverlust betroffen sind, werden auf das von der Gruppe definierte Mass zurück geregelt. Die Verteilung des Stromes erfolgt automatisch durch den Lademanager und berücksichtigt dabei die aktiven Ladevorgänge.
-Das Multilevel Lastmanagement geht dabei davon aus, dass die verlorenen Äste den definierten Gruppenstrom beziehen und ziehen diese vom verfügbaren Reststrom ab.
-
-Der funktionstüchtige Teil der Installation mit aktiver Internetverbindung operiert weiter im Normalmodus mit dieser definierten Einschränkung.
-
-![Multilevel Lastmanagement – Abbildung 8](/img/konfiguration-multilevel-lastmanagement/08.png)
-
-### Lastabwurf mit MLM
-
-Der Lastabwurf kann über verschiedene Varianten gelöst werden mit Hilfe des
-RSE Signals des Energieversorgers.
-
-- Rückseitige Pico Hardware Eingänge für Übertragung an eine Pico Gruppe.
-
-- Signal auf den digitalen Eingang (E1) eines Telstar 80A oder Telstar CT und Übertragung via MLM an alle Lastgruppen.
-
-
-Mehr dazu unter 
-
-[Konfiguration Lastabwurf mit MLM](/konfiguration/multilevel-lastmanagement/mlm-konfigurieren#konfiguration-des-lastabwurfs)
-
-[Konfiguration Lastabwurf mittels externen Eingängen](/produkte/pico-ladestation#lastabwurf-externe-eingänge)
-
-![Multilevel Lastmanagement – Abbildung 9](/img/konfiguration-multilevel-lastmanagement/09.png)
-
-Hardwareinputs Pico
-
-![Multilevel Lastmanagement – Abbildung 10](/img/konfiguration-multilevel-lastmanagement/10.png)
-
-Cloud basierter Lastabwurf (MLM)
-
-### Grenzwerte des Multilevel Lastmanagements
-
-Maximale Anzahl Picos und Referenzzählerpunkte : 1000 Stück
-
-Maximale Anzahl virtueller und Hardware Referenzpunkte: 50 Stück, 6 Stück in Serie
-
-Maximale Grösse der einzelnen Ladestationsgruppe: 200 Ladestationen
-
-Minimale Anzahl Picos pro Ladestationsgruppe: 1 Stück
-
-Minimale Anzahl Referenzpunkte im MLM: 1 Stück (Hardware oder Virtuell)
-
-Maximale Ladegruppenanzahl: 60 Gruppen
-
-
-Beispiele Minimalauslegungen:
-
-- 1 Abgang mit 1-200 Ladestationen inkl. 1 Referenzpunkt
-
-
-Beispiele einer typischen Maximalauslegung:
-
-- 60 Abgänge mit je 16 Ladestationen inkl. 8 Referenzpunkten erstellt werden. (Grosse Überbauungen mit ZEV)
-
-
-- 6 Abgänge mit je 150 Stationen inkl. 50 Referenzpunkten (öffentliche Parkplatzkomplexe)
-
-- 4 Abgänge mit je 200 Stationen inkl. 50 Referenzpunkten (öffentliche Parkplatzkomplexe)
-
-
-## Konfigurieren des MLM
-
-[Mehr erfahren](/konfiguration/multilevel-lastmanagement/mlm-konfigurieren)
+[MLM Schritt für Schritt einrichten](/konfiguration/multilevel-lastmanagement/mlm-konfigurieren)

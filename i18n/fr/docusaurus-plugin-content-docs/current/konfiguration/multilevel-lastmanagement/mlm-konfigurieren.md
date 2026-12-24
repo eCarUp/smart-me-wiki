@@ -1,476 +1,260 @@
 ---
-title: 'Configurer la gestion de la charge multiniveau'
+title: 'Configuration de la gestion de la charge multiniveau'
 slug: '/konfiguration/multilevel-lastmanagement/mlm-konfigurieren'
-description: 'Configurer une gestion de la charge multiniveau (MLM) dynamique'
-sidebar_label: 'Configurer la gestion de la charge multiniveau'
+description: 'Configurer la gestion de la charge multiniveau (MLM) en six étapes, l''activer et configurer le délestage.'
+sidebar_label: 'Configuration de la gestion de la charge multiniveau'
 ---
 <Menueweg>Automation → Gestion de charge</Menueweg>
 
-## Configurer une gestion de la charge multiniveau (MLM) dynamique
+Ces instructions vous permettent de configurer une gestion de la charge multiniveau (MLM) en six étapes. Le fonctionnement du MLM est décrit à la page [Gestion de la charge multiniveau : théorie](/konfiguration/multilevel-lastmanagement).
 
-La gestion de la charge multiniveau se configure dans la zone « Gestion de la charge multiniveau » (Multilevel Lastmanagement) de la navigation principale.
+## Conditions préalables
 
-Cette fonction permet :
+Vérifiez ces points avant de commencer. Si l'un d'eux n'est pas rempli, le MLM ne peut pas être activé ou fonctionne de manière incorrecte.
 
-- de piloter dynamiquement plusieurs groupes de recharge Pico statiques ;
+- Chaque Pico dispose du firmware 0.0.25 ou supérieur : [Mise à jour du firmware](/konfiguration/firmware-update)
+- Chaque Pico appartient à un groupe de charge : [Créer un groupe de charge](/konfiguration/inbetriebnahme/pico-konfiguration#gestion-de-la-charge-statique-groupe-de-bornes)
+- Chaque groupe de charge est réglé sur « Courant max. (par groupe) » ("Max. Strom (pro Gruppe)") en cas de perte de connexion. Vous trouverez ce réglage dans la configuration de la Pico sous « Gestion de la charge (niveau 1) » ("Lastmanagement (Level 1)").
+- Toutes les régulations si/alors impliquant des Pico sont supprimées. Sinon, elles envoient des commandes qui contredisent le MLM.
+- Un [Telstar 80A](/produkte/telstar-80a), un [Telstar CT](/produkte/telstar-ct) ou un [Nimbus 100A](/produkte/nimbus-100a) est installé comme compteur de référence.
+- Toutes les Pico et tous les compteurs de référence sont en ligne.
 
-- de limiter les puissances de recharge en fonction de points de référence au sein de l'installation ou du site ;
+![Groupe de charge d'une Pico avec l'action « Courant max. (par groupe) » ("Max. Strom (pro Gruppe)") en cas de perte de connexion](/img/konfiguration-multilevel-lastmanagement-mlm-konfigurieren/06.png)
 
-- d'optimiser la consommation solaire ;
+Préparez également les valeurs de protection en ampères par phase : pour le raccordement de l'immeuble ou du site, pour chaque départ et pour chaque groupe de charge.
 
-- de réduire les pics de charge ;
+## Configurer le MLM
 
-- de prioriser les groupes de recharge.
+### Étape 1 : ouvrir la gestion de la charge
 
-![Configurer la gestion de la charge multiniveau – Figure 1](/img/konfiguration-multilevel-lastmanagement-mlm-konfigurieren/01.png)
+Dans le portail, ouvrez « Automation » ("Automation"), puis « Gestion de charge » ("Lastmanagement").
 
-### Définition des termes
+### Étape 2 : configurer le tronc
 
-La gestion de la charge multiniveau peut être vue comme un arbre, avec les termes et usages suivants :
+Le tronc correspond au raccordement de l'immeuble ou du site.
 
-- Tronc (point de raccordement principal de l'installation)
+1. Sélectionnez le tronc. La configuration de la branche s'ouvre.
+2. Saisissez un nom. Sans nom, le MLM ne peut pas être enregistré.
+3. Sous « Définir la limite de courant de la branche » ("Ast Stromlimit setzen"), saisissez la protection en ampères par phase.
+4. À l'aide du tableau, décidez si vous activez « Charges non mesurées présentes » ("Nicht gemessene Lasten vorhanden").
+5. Si vous avez activé l'option, sélectionnez le compteur de référence qui mesure à cet endroit.
 
-- Branches (points de limitation tels que dérivations, raccordements d'immeubles, sous-distributions, départs groupés)
+| Qu'est-ce qui est raccordé à cet endroit ? | Charges non mesurées |
+| --- | --- |
+| Appartements, pompe à chaleur, éclairage, installation solaire ou batterie sans branche propre | activer et sélectionner le compteur de référence |
+| uniquement des groupes de charge ou des branches avec leur propre compteur de référence | laisser désactivé |
 
-- Feuilles (groupes de recharge Pico statiques)
+![Configuration de la branche avec nom, limite de courant, optimisation du courant solaire et compteur de référence](/img/konfiguration-multilevel-lastmanagement-mlm-konfigurieren/16.png)
 
+### Étape 3 : ajouter des branches
 
-Le tronc et les branches peuvent remplir plusieurs fonctions :
+Créez une branche pour chaque départ disposant de sa propre protection, par exemple pour le départ e-mobilité. Si les groupes de charge sont raccordés directement au raccordement de l'immeuble, sautez cette étape.
 
-- Limitation du courant (protection maximale)
+1. Sélectionnez le tronc ou la branche d'où part la dérivation.
+2. Cliquez sur « Ajouter une branche » ("Ast hinzufügen").
+3. Réglez le nom, la limite de courant et « Charges non mesurées présentes » ("Nicht gemessene Lasten vorhanden") comme à l'étape 2.
 
-- Optimisation solaire ACTIVÉE ou DÉSACTIVÉE
+![Arborescence de la gestion de la charge avec le bouton permettant d'ajouter une branche](/img/konfiguration-multilevel-lastmanagement-mlm-konfigurieren/04.png)
 
-- Présence de charges non mesurées (active ou inactive)
+### Étape 4 : attribuer les groupes de charge
 
+À droite, sous « Groupes non attribués » ("Nicht zugewiesene Gruppen"), vous voyez tous les groupes de charge encore libres. Faites glisser chaque groupe de charge par glisser-déposer sur la branche à laquelle il est raccordé.
 
-Charges non mesurées :
+Si un groupe de charge manque dans la liste, vérifiez son réglage en cas de perte de connexion. Il doit être réglé sur « Courant max. (par groupe) » ("Max. Strom (pro Gruppe)").
 
-Une charge non mesurée correspond à un producteur ou à un consommateur qui n'est pas un groupe de bornes de recharge Pico. Pour pouvoir prendre en compte dynamiquement cette production ou cette charge, un compteur doit être mis à disposition comme référence. (Branche mesurée)
+![Liste des groupes de charge non attribués](/img/konfiguration-multilevel-lastmanagement-mlm-konfigurieren/05.png)
 
-Les compteurs adaptés comme compteurs de référence sont le [Telstar 80A](/produkte/telstar-80a), le [Telstar CT](/produkte/telstar-ct) et le [Nimbus 100A](/produkte/nimbus-100a).
+### Étape 5 : régler le courant de charge et l'optimisation solaire
 
-La branche peut aussi être limitée de manière statique sans compteur de référence, mais elle doit alors être restreinte à un maximum fonctionnel tenant compte de la charge de base au niveau de la protection.
+Sélectionnez un groupe de charge. Dans la configuration du groupe, sous « Courant de charge minimal horaire » ("Zeitlicher Minimaler Ladestrom"), réglez pour chaque heure le courant maximal que le groupe de charge soutire du réseau.
 
-Branches typiques avec charges non mesurées : 
+**Sans optimisation solaire :** réglez toutes les heures sur la valeur de protection du groupe de charge.
 
-- Raccordements d'immeubles (appartements, installations solaires, batteries de stockage, éclairage extérieur)
+**Avec optimisation solaire :**
 
-- Sous-distributions (interconnexion de plusieurs complexes de bâtiments, SD Est, SD Ouest,...)
+1. Activez « Optimisation du courant solaire » ("Solarstrom Optimierung") sur le tronc ou sur les raccordements d'immeuble, mais jamais sur deux niveaux superposés. Sur le tronc, l'ensemble du site partage l'excédent. Sur les raccordements d'immeuble, il reste dans l'immeuble concerné.
+2. Réduisez le courant de charge minimal des groupes de charge pour les heures ensoleillées. Si vous le laissez au maximum, les bornes chargent avec le courant du réseau et l'optimisation solaire reste sans effet.
 
-- Départs e-mobilité (consommation en veille des Pico et éclairage du garage)
+Avec 0 A, les bornes chargent pendant cette heure uniquement avec l'excédent solaire.
 
+![Configuration du groupe avec 15 A le jour et 63 A la nuit](/img/konfiguration-multilevel-lastmanagement-mlm-konfigurieren/08.png)
 
-<div className="row">
-<div className="col col--6 bild--mitte">
+### Étape 6 : activer et enregistrer
 
-![Configurer la gestion de la charge multiniveau – Figure 2](/img/konfiguration-multilevel-lastmanagement-mlm-konfigurieren/02.png)
+1. Cliquez en haut sur la roue dentée.
+2. Réglez le « Mode arborescence » ("Baum-Modus") sur actif.
+3. Enregistrez les modifications.
 
-</div>
-<div className="col col--6 bild--mitte">
+Vos modifications ne sont enregistrées qu'une fois l'activation réussie. Si le mode arborescence n'est pas actif, les groupes de charge ne reçoivent que le courant réglé pour la panne d'Internet.
 
-![Configurer la gestion de la charge multiniveau – Figure 3](/img/konfiguration-multilevel-lastmanagement-mlm-konfigurieren/03.png)
+![Menu de la roue dentée avec le mode arborescence](/img/konfiguration-multilevel-lastmanagement-mlm-konfigurieren/14.png)
 
-</div>
-</div>
+## L'activation échoue
 
-### Ajouter ou supprimer une branche
+Vérifiez ces points dans l'ordre :
 
-Ajouter :
+1. Toutes les Pico et tous les compteurs de référence sont-ils en ligne ?
+2. Chaque groupe de charge est-il réglé sur « Courant max. (par groupe) » ("Max. Strom (pro Gruppe)") en cas de perte de connexion ?
+3. Chaque Pico dispose-t-elle du firmware 0.0.25 ou supérieur ?
+4. Le tronc et toutes les branches ont-ils un nom ?
 
-Sélectionnez le tronc ou une branche et créez une branche ou une dérivation supplémentaire avec « Ajouter une branche » (Ast hinzufügen).
+Les différents messages sont expliqués à la page [Message d'erreur de la gestion de la charge multiniveau](/stoerungsbehebung/multilevel-lastmanagement-fehlermeldung).
 
-Supprimer :
+## Configuration du délestage
 
-En sélectionnant la branche concernée puis la fonction « Supprimer » (Löschen), la branche choisie ainsi que toutes les branches qui en dépendent sont supprimées.
+Vous n'avez besoin de cette partie que si votre fournisseur d'énergie impose un signal de délestage. Le MLM réduit alors la puissance de charge de tous les groupes de charge.
 
-Pour conserver les éléments en aval, les branches et les groupes peuvent être rattachés au préalable à une autre branche ou au tronc par glisser-déposer.
+À noter au préalable :
 
-
-![Configurer la gestion de la charge multiniveau – Figure 4](/img/konfiguration-multilevel-lastmanagement-mlm-konfigurieren/04.png)
-
-### Ajouter des groupes de bornes de recharge à l'arbre
-
-<div className="row">
-<div className="col col--7">
-
-Les groupes de bornes de recharge correctement configurés pour le MLM et pas encore attribués se trouvent sur la droite.
-
-Ils peuvent être rattachés aux branches par glisser-déposer et également déplacés par glisser-déposer au sein de la configuration.
-
-Remarque :
-Pour pouvoir être utilisé dans le MLM, le paramètre de perte de connexion doit être réglé sur « Courant max. (par groupe) » (Max. Strom (pro Gruppe)).
-
-Ce paramètre peut être modifié sur une borne de recharge Pico sous « Configuration » (Konfiguration).
-
-</div>
-<div className="col col--5 bild--mitte">
-
-![Configurer la gestion de la charge multiniveau – Figure 5](/img/konfiguration-multilevel-lastmanagement-mlm-konfigurieren/05.png)
-
-![Configurer la gestion de la charge multiniveau – Figure 6](/img/konfiguration-multilevel-lastmanagement-mlm-konfigurieren/06.png)
-
-</div>
-</div>
-
-### Optimisation solaire et courant minimal par groupe de recharge
-
-<div className="row">
-<div className="col col--6">
-
-Configuration des branches :
-
-L'optimisation solaire est possible une fois sur le tronc (optimisation à l'échelle du site) ou plusieurs fois en parallèle sur des branches avec des charges non mesurées actives, p. ex. des raccordements d'immeubles.
-
-Selon ce choix, l'excédent solaire est optimisé sur tous les groupes de bornes de recharge ou seulement sur une partie d'entre eux.
-
-Configuration des groupes :
-
-Pour que l'optimisation solaire produise l'effet souhaité, un courant de recharge minimal réduit doit être attribué temporairement aux groupes de bornes à optimiser.
-Ce courant de recharge minimal est défini sur le groupe de recharge concerné (configuration du groupe) et correspond au soutirage maximal possible du réseau pour ce groupe de recharge pendant les heures définies.
-
-Le réglage du courant de recharge minimal permet en même temps d'écrêter les pics de charge.
-
-Chaque groupe peut être configuré différemment.
-
-Les groupes ayant un courant de recharge minimal plus élevé sont traités en priorité lors de la répartition du courant réseau disponible.
-
-</div>
-<div className="col col--6 bild--mitte">
-
-![Configurer la gestion de la charge multiniveau – Figure 7](/img/konfiguration-multilevel-lastmanagement-mlm-konfigurieren/07.png)
-
-![Configurer la gestion de la charge multiniveau – Figure 8](/img/konfiguration-multilevel-lastmanagement-mlm-konfigurieren/08.png)
-
-</div>
-</div>
-
-### Enregistrer et activer la configuration
-
-Les modifications de la configuration ne sont enregistrées que si la configuration est également activée.
-
-Si l'activation ne peut pas être effectuée en raison d'erreurs de configuration, les causes peuvent être les suivantes :
-
-- Le groupe de recharge n'est pas correctement configuré pour le MLM (le paramètre de perte d'Internet n'est pas réglé sur Courant max. par groupe)
-
-- Certains appareils pertinents pour le MLM ne sont pas en ligne au moment de l'enregistrement. (les mettre en ligne)
-
-![Configurer la gestion de la charge multiniveau – Figure 9](/img/konfiguration-multilevel-lastmanagement-mlm-konfigurieren/09.png)
-
-### Supprimer la configuration du MLM
-
-La configuration d'un MLM peut être supprimée entièrement d'une simple pression sur un bouton afin de saisir une nouvelle configuration.
-
-![Configurer la gestion de la charge multiniveau – Figure 10](/img/konfiguration-multilevel-lastmanagement-mlm-konfigurieren/10.png)
+- Un Telstar 80A ou un Telstar CT est nécessaire à proximité du signal. Le Nimbus 100A ne possède pas d'entrée numérique.
+- La fonction nécessite une connexion Internet. En cas de panne, la valeur « Courant max. (par groupe) » ("Max. Strom (pro Gruppe)") s'applique.
+- Le MLM n'a pas priorité sur les signaux câblés directement sur une Pico.
 
 ### Configurer le délestage
 
+1. Câblez le signal sur l'entrée E1 du compteur. S'il y a deux signaux, câblez le second sur E1 d'un deuxième compteur.
+2. Dans les réglages du compteur, réglez E1 sur « Entrée numérique » ("Digitaler Eingang") : [Câblage et configuration des entrées du compteur](/schnittstellen/ein-und-ausgaenge)
+3. Dans le MLM, cliquez sur la roue dentée et ouvrez le délestage.
+4. Activez le délestage et sélectionnez un ou deux compteurs.
+5. Réglez l'interprétation du signal.
+6. Réglez la réduction en pour cent selon les indications de votre fournisseur d'énergie.
+7. Confirmez les réglages et enregistrez le MLM.
+
 <div className="row">
-<div className="col col--7">
+<div className="col col--7 bild--mitte">
 
-Le MLM dispose d'une commande de délestage intégrée.
-
-Cette commande peut être utilisée à la place des entrées matérielles situées à l'arrière des bornes de recharge Pico. 
-
-Remarques : 
-
-- Les signaux raccordés directement au matériel Pico ne peuvent pas être forcés par cette fonction. 
-
-- La fonction nécessite une connexion Internet active pour fonctionner. En cas de perte d'Internet, la valeur de perte d'Internet réglée pour les groupes Pico est utilisée.
-
-La fonction permet d'interpréter un ou plusieurs signaux numériques des fournisseurs d'énergie et d'attribuer une puissance de recharge réduite à tous les groupes de bornes de recharge du MLM.
-
-Les signaux de commande sont câblés sur une ou deux entrées de compteur (E1) situées à proximité.
-
-Seuls les Telstar 80A et Telstar CT sont compatibles à cet effet. Le Nimbus 100A ne dispose pas d'entrée numérique et ne peut être utilisé dans le MLM que comme compteur de référence pour la mesure du courant.
-
-Remarque :
-Pour que les entrées puissent être utilisées, elles doivent être configurées côté matériel sur « Entrée numérique » (Digitaler Eingang). (Paramètres du compteur, E1 --> Entrée numérique)
-
-Configurations de commande :
-
-Avec un seul signal :
-
-- 1 niveau : réduction de 0%, réduction variable (10-100%)
-
-Avec deux signaux :
-
-- 4 niveaux : réduction de 0%, réduction variable, réduction variable, réduction de 100%
-
-- 3 niveaux : réduction de 0%, réduction variable (même niveau pour les deux), réduction de 100%
-
-Application des pourcentages à l'EnWG14a en Allemagne :
-
-- Pour les installations de 22kW, une réduction de 82% correspond à la garantie de 4200W de puissance minimale par appareil dans l'installation.
-
-- Pour les installations de 11kW, une réduction de 73% correspond à la garantie de 4200W de puissance minimale par appareil dans l'installation.
-
-Interprétation du signal :
-
-Le signal peut être interprété de différentes manières.
-
-Si le fournisseur d'énergie coupe le signal en cas de délestage (230V --> 0V), la configuration correcte est « Actif bas » (Low-Aktiv).
-
-Pas de signal (0) = 1 = l'énergie disponible est réduite
-
-Si le fournisseur d'énergie applique le signal en cas de délestage (0V --> 230V), il faut choisir « Actif haut » (High-Aktiv).
-
-Signal (1) = 1 = l'énergie disponible est réduite.
-
-[Câblage et configuration des entrées de compteur](/schnittstellen/ein-und-ausgaenge)
+![Menu de la roue dentée avec l'entrée pour le délestage](/img/konfiguration-multilevel-lastmanagement-mlm-konfigurieren/12.png)
 
 </div>
 <div className="col col--5 bild--mitte">
 
-![Configurer la gestion de la charge multiniveau – Figure 11](/img/konfiguration-multilevel-lastmanagement-mlm-konfigurieren/11.png)
-
-![Configurer la gestion de la charge multiniveau – Figure 12](/img/konfiguration-multilevel-lastmanagement-mlm-konfigurieren/12.png)
-
-![Configurer la gestion de la charge multiniveau – Figure 13](/img/konfiguration-multilevel-lastmanagement-mlm-konfigurieren/13.png)
+![Réglages du délestage avec une entrée de compteur et 90 pour cent de réduction](/img/konfiguration-multilevel-lastmanagement-mlm-konfigurieren/13.png)
 
 </div>
 </div>
 
-### Activer et désactiver le processeur MLM
+### Interprétation du signal
 
-La configuration MLM peut être désactivée et réactivée à tout moment.
+| En cas de délestage | Réglage |
+| --- | --- |
+| Le fournisseur d'énergie coupe la tension (230 V → 0 V) | Actif à l'état bas (Low-Aktiv) |
+| Le fournisseur d'énergie applique une tension (0 V → 230 V) | Actif à l'état haut (High-Aktiv) |
 
-- Arrête le processus de calcul et l'attribution active des valeurs issues des points de référence.
+### Niveaux de réduction
 
-- Met la valeur de perte d'Internet définie à la libre disposition de tous les groupes de charge subordonnés.
+Avec un signal, il existe deux états : aucune réduction ou une réduction de 10 à 100 %.
 
+Avec deux signaux, il existe jusqu'à quatre états. Un exemple :
 
-Réglez la valeur sur actif ou inactif, puis enregistrez la configuration pour la transmettre au processeur.
+| Signal actif | Réduction |
+| --- | ---: |
+| aucun | 0 % |
+| uniquement compteur 2 | 10 % |
+| uniquement compteur 1 | 50 % |
+| les deux | 100 % |
 
-![Configurer la gestion de la charge multiniveau – Figure 14](/img/konfiguration-multilevel-lastmanagement-mlm-konfigurieren/14.png)
+Les deux valeurs intermédiaires peuvent être choisies librement. Si vous attribuez la même valeur aux deux, vous obtenez trois niveaux.
 
-## Exemple de configuration : maison avec départ e-mobilité + éclairage du garage, installation solaire et écrêtage des pics de midi
+### Valeurs pour le § 14a EnWG en Allemagne
 
-- Le tronc correspond ici au raccordement de la maison
+Cette réduction correspond à la puissance minimale garantie de 4200 W par appareil :
 
-- La protection du raccordement est de 100A par phase.
+| Installation | Réduction |
+| --- | ---: |
+| 22 kW | 82 % |
+| 11 kW | 73 % |
 
-- L'optimisation solaire se fait ici sur le raccordement de la maison.
+## Modifier, désactiver ou supprimer le MLM
 
-- La production de l'installation solaire ainsi que la consommation propre de la maison sont mesurées et prises en compte au moyen du compteur « Hausanschluss Telstar 80A ».
+### Déplacer ou supprimer une branche
 
+Vous déplacez les branches et les groupes de charge par glisser-déposer. Si vous supprimez une branche, vous supprimez également toutes les branches situées en dessous. Si vous souhaitez les conserver, faites-les glisser au préalable sur une autre branche.
+
+### Retirer un groupe de charge
+
+Retirez toujours un groupe de charge d'abord du MLM, puis supprimez-le sur les Pico. Dans l'ordre inverse, le MLM devient invalide et vous devez le reconfigurer.
+
+### Désactiver le MLM
+
+Réglez le « Mode arborescence » ("Baum-Modus") sur inactif et enregistrez. Le MLM ne répartit alors plus de courant. Chaque groupe de charge charge avec la valeur réglée pour la panne d'Internet. Vous pouvez réactiver le MLM à tout moment.
+
+### Supprimer le MLM
+
+Cliquez sur la roue dentée et sélectionnez l'entrée permettant de supprimer l'arborescence. Cette action supprime toute l'arborescence et est irréversible.
+
+![Menu de la roue dentée avec l'entrée permettant de supprimer l'arborescence](/img/konfiguration-multilevel-lastmanagement-mlm-konfigurieren/10.png)
+
+## Exemple : immeuble avec installation solaire et garage
+
+Un immeuble avec un raccordement de 100 A dispose d'une installation solaire et d'un départ e-mobilité de 63 A. L'éclairage du garage est également raccordé à ce départ.
 
 <div className="row">
-<div className="col col--4 bild--mitte">
+<div className="col col--3 bild--mitte">
 
-![Configurer la gestion de la charge multiniveau – Figure 15](/img/konfiguration-multilevel-lastmanagement-mlm-konfigurieren/15.png)
-
-</div>
-<div className="col col--8 bild--mitte">
-
-![Configurer la gestion de la charge multiniveau – Figure 16](/img/konfiguration-multilevel-lastmanagement-mlm-konfigurieren/16.png)
+![Arborescence avec raccordement de l'immeuble, départ e-mobilité et un groupe de charge](/img/konfiguration-multilevel-lastmanagement-mlm-konfigurieren/17.png)
 
 </div>
+<div className="col col--9">
+
+| | Tronc : raccordement de l'immeuble | Branche : départ e-mobilité |
+| --- | --- | --- |
+| Limite de courant | 100 A | 63 A |
+| Optimisation du courant solaire | activée | désactivée |
+| Charges non mesurées | activé | activé |
+| Raison | Appartements et installation solaire | Éclairage du garage |
+| Compteur de référence | Telstar 80A au raccordement de l'immeuble | Telstar 80A au départ |
+
+</div>
 </div>
 
-Le départ e-mobilité subordonné est ici mesuré activement afin de tenir compte de l'éclairage du garage. Les groupes de recharge doivent ainsi réagir dynamiquement à l'éclairage du garage.
+Pour que l'optimisation solaire soit efficace, le courant de charge minimal du groupe de charge est réduit pendant la journée :
 
-- L'éclairage du garage est pris en compte avec le compteur de référence « E-Mobilitätsabgang 63A Telstar 80A ».
+| Heure | Courant de charge minimal | Effet |
+| --- | ---: | --- |
+| 07:00 à 18:00 | 15 A | faible soutirage du réseau, complété par l'excédent solaire |
+| 12:00 à 13:00 | 0 A | uniquement l'excédent solaire, lisse la pointe de midi |
+| 18:00 à 22:00 | 30 A | environ la moitié de la puissance |
+| 22:00 à 07:00 | 63 A | pleine puissance, par exemple pendant les heures creuses |
 
-- La protection du départ est de 63A par phase.
+![Configuration du groupe de charge avec les valeurs horaires du tableau](/img/konfiguration-multilevel-lastmanagement-mlm-konfigurieren/20.png)
 
+## Exemple : site avec trois immeubles
+
+Un site RCP (regroupement dans le cadre de la consommation propre) comprend trois immeubles, chacun avec un parking souterrain. Deux immeubles disposent d'une installation solaire. L'optimisation solaire est placée au niveau du site afin que le troisième immeuble reçoive lui aussi du courant solaire.
+
+![Arborescence avec raccordement du site, trois raccordements d'immeuble, trois départs e-mobilité et sept groupes de charge](/img/konfiguration-multilevel-lastmanagement-mlm-konfigurieren/21.png)
+
+| | Tronc : site | Branche : raccordement de l'immeuble HAK TG1 | Branche : départ e-mobilité TG1 |
+| --- | --- | --- | --- |
+| Limite de courant | 300 A | 180 A | 63 A |
+| Optimisation du courant solaire | activée | désactivée | désactivée |
+| Charges non mesurées | désactivé | activé | activé |
+| Raison | tous les immeubles sont mesurés | Appartements, chauffage, éclairage, installation solaire | Éclairage du garage et ventilation |
+| Compteur de référence | aucun (virtuel) | Compteur au raccordement de l'immeuble | Compteur au départ |
+
+Les immeubles 2 et 3 sont structurés de la même manière.
+
+Le parking souterrain 1 comprend deux groupes de charge avec des priorités différentes :
+
+| | Places visiteurs | Places locataires |
+| --- | --- | --- |
+| Protection | 63 A | 32 A |
+| Objectif | toujours beaucoup de courant, priorité élevée | surtout du courant solaire pendant la journée |
+| Courant de charge minimal le jour | 63 A | 16 A |
+| Courant de charge minimal de 12:00 à 13:00 | 23 A | 0 A |
+| Courant de charge minimal la nuit | 63 A | 32 A |
 
 <div className="row">
-<div className="col col--4 bild--mitte">
+<div className="col col--6 bild--mitte">
 
-![Configurer la gestion de la charge multiniveau – Figure 17](/img/konfiguration-multilevel-lastmanagement-mlm-konfigurieren/17.png)
-
-</div>
-<div className="col col--8 bild--mitte">
-
-![Configurer la gestion de la charge multiniveau – Figure 18](/img/konfiguration-multilevel-lastmanagement-mlm-konfigurieren/18.png)
+![Configuration du groupe des places visiteurs](/img/konfiguration-multilevel-lastmanagement-mlm-konfigurieren/29.png)
 
 </div>
-</div>
+<div className="col col--6 bild--mitte">
 
-Pour que l'optimisation solaire soit efficace, le courant de recharge minimal est réduit pendant la journée.
-
-- Le courant minimal correspond au soutirage maximal possible du réseau à l'heure définie.
-
-- Dès que le courant minimal est couvert à 100% par l'installation solaire, les bornes reçoivent en plus l'excédent supplémentaire de l'installation solaire.
-
-- Optimisation solaire pour toute la semaine de 6:00 à 17:00 heures avec un courant de recharge minimal de 15A par phase
-
-- Écrêtage des pics à midi : de 12:00 à 13:00 heures, la recharge n'est possible qu'avec un excédent solaire, le soutirage du réseau reste à 0A
-
-- La recharge nocturne de 18:00 à 22:00 heures est possible à 50% de la capacité.
-
-- La recharge nocturne de 22:00 à 7:00 heures du matin est possible à 100% de la capacité.
-    (p. ex. exploitation des heures creuses)
-
-
-<div className="row">
-<div className="col col--4 bild--mitte">
-
-![Configurer la gestion de la charge multiniveau – Figure 19](/img/konfiguration-multilevel-lastmanagement-mlm-konfigurieren/19.png)
-
-</div>
-<div className="col col--8 bild--mitte">
-
-![Configurer la gestion de la charge multiniveau – Figure 20](/img/konfiguration-multilevel-lastmanagement-mlm-konfigurieren/20.png)
+![Configuration du groupe des places locataires](/img/konfiguration-multilevel-lastmanagement-mlm-konfigurieren/31.png)
 
 </div>
 </div>
 
-## Exemple de configuration : site avec plusieurs maisons, installations solaires et départs e-mobilité
-
-- Site RCP (regroupement dans le cadre de la consommation propre) avec 3 maisons
-
-- Chaque maison dispose d'un parking souterrain
-
-- Plusieurs groupes de recharge dans les parkings souterrains
-
-- Le TG1 dispose de places de stationnement extérieures pour les visiteurs ainsi que de places pour les locataires
-
-- Les maisons TG1 et TG2 disposent d'installations solaires
-
-- Optimisation solaire sur le site, afin que le TG3 puisse aussi profiter de l'énergie solaire.
-
-- Protection du site 300A par phase
-
-- Protections des maisons 180A par phase
-
-- Départs e-mobilité 63 A ou 32A par phase
-
-
-![Configurer la gestion de la charge multiniveau – Figure 21](/img/konfiguration-multilevel-lastmanagement-mlm-konfigurieren/21.png)
-
-- La valeur en ampères correspond à la protection de la ligne d'alimentation
-
-- Le point de mesure est protégé, mais n'est lui-même pas mesuré.
-    Comme toutes les branches en aval disposent de mesures et que celles-ci correspondent à 100% de la consommation du site, le tronc peut être limité virtuellement.
-
-- Optimisation du courant solaire active sur le tronc (site). (Disponibilité du courant solaire pour les trois maisons)
-
-
-<div className="row">
-<div className="col col--4 bild--mitte">
-
-![Configurer la gestion de la charge multiniveau – Figure 22](/img/konfiguration-multilevel-lastmanagement-mlm-konfigurieren/22.png)
-
-</div>
-<div className="col col--8 bild--mitte">
-
-![Configurer la gestion de la charge multiniveau – Figure 23](/img/konfiguration-multilevel-lastmanagement-mlm-konfigurieren/23.png)
-
-</div>
-</div>
-
-HAK TG1 : raccordement du bâtiment 1 du site
-
-- Protection 180A par phase
-
-- Charges non mesurées actives : appartements, chauffage, éclairage, parties communes, solaire
-
-- Prise en compte dynamique des appartements et des pompes à chaleur
-
-
-<div className="row">
-<div className="col col--4 bild--mitte">
-
-![Configurer la gestion de la charge multiniveau – Figure 24](/img/konfiguration-multilevel-lastmanagement-mlm-konfigurieren/24.png)
-
-</div>
-<div className="col col--8 bild--mitte">
-
-![Configurer la gestion de la charge multiniveau – Figure 25](/img/konfiguration-multilevel-lastmanagement-mlm-konfigurieren/25.png)
-
-</div>
-</div>
-
-TG1 départ e-mobilité
-
-- Protection 63A par phase
-
-- Charges non mesurées actives : éclairage du garage et ventilation en plus
-    des bornes de recharge
-
-- Prise en compte dynamique de l'éclairage du garage et de la ventilation
-
-
-<div className="row">
-<div className="col col--4 bild--mitte">
-
-![Configurer la gestion de la charge multiniveau – Figure 26](/img/konfiguration-multilevel-lastmanagement-mlm-konfigurieren/26.png)
-
-</div>
-<div className="col col--8 bild--mitte">
-
-![Configurer la gestion de la charge multiniveau – Figure 27](/img/konfiguration-multilevel-lastmanagement-mlm-konfigurieren/27.png)
-
-</div>
-</div>
-
-Places visiteurs du site (bornes de recharge publiques)
-
-- Disponibilité énergétique et priorisation élevées, à un prix de vente plus élevé.
-    Publiées via le backend eCarUp. (Authentification backend)
-
-- En permanence 100% de la capacité possible du réseau + couverture solaire.
-
-- Écrêtage des pics à midi de 12:00 à 13:00 : seulement 23A par phase du réseau + excédent solaire.
-
-- Protection du câble 63A par phase
-
-
-<div className="row">
-<div className="col col--4 bild--mitte">
-
-![Configurer la gestion de la charge multiniveau – Figure 28](/img/konfiguration-multilevel-lastmanagement-mlm-konfigurieren/28.png)
-
-</div>
-<div className="col col--8 bild--mitte">
-
-![Configurer la gestion de la charge multiniveau – Figure 29](/img/konfiguration-multilevel-lastmanagement-mlm-konfigurieren/29.png)
-
-</div>
-</div>
-
-Places locataires du site
-
-- Disponibilité énergétique et priorisation moyennes, accent sur l'énergie solaire pendant la journée.
-
-- En permanence 50% de la capacité possible du réseau.
-
-- Protection du câble 32A par phase.
-
-- Écrêtage des pics à midi : 0A de 12:00 à 13:00.
-    Seule la recharge solaire est possible, si la production n'est pas utilisée par le site à d'autres fins.
-
-
-<div className="row">
-<div className="col col--4 bild--mitte">
-
-![Configurer la gestion de la charge multiniveau – Figure 30](/img/konfiguration-multilevel-lastmanagement-mlm-konfigurieren/30.png)
-
-</div>
-<div className="col col--8 bild--mitte">
-
-![Configurer la gestion de la charge multiniveau – Figure 31](/img/konfiguration-multilevel-lastmanagement-mlm-konfigurieren/31.png)
-
-</div>
-</div>
-
-<div className="row">
-<div className="col col--4">
-
-Parties de l'installation non traitées :
-
-- Les raccordements et départs e-mobilité des maisons 2 et 3 sont configurés de manière identique.
-
-- Les 4 groupes de recharge du parking souterrain 3 (TG3) sont configurés de manière similaire aux places locataires du parking souterrain 1 (TG1)
-
-- Chaque groupe de recharge peut adopter un comportement distinct et recevoir également des courants d'alimentation de secours différents en cas de perte d'Internet.
-
-</div>
-<div className="col col--8 bild--mitte">
-
-![Configurer la gestion de la charge multiniveau – Figure 32](/img/konfiguration-multilevel-lastmanagement-mlm-konfigurieren/32.png)
-
-</div>
-</div>
+Les quatre groupes de charge du parking souterrain 3 sont réglés de manière similaire aux places locataires. Chaque groupe de charge peut avoir ses propres valeurs, y compris pour la panne d'Internet.

@@ -1,214 +1,164 @@
 ---
-title: 'Gestione del carico multilivello'
+title: 'Gestione del carico multilivello: teoria'
 slug: '/konfiguration/multilevel-lastmanagement'
-description: 'Webinar gestione del carico multilivello (50 min)'
-sidebar_label: 'Gestione del carico multilivello'
+description: 'Come funziona la gestione del carico multilivello (MLM): albero, contatore di riferimento, ottimizzazione solare, priorità, interruzione di Internet, distacco del carico e valori limite.'
+sidebar_label: 'Gestione del carico multilivello: teoria'
 ---
-<Menueweg>Automation → Gestione del carico</Menueweg>
+
+Questa pagina spiega come funziona la gestione del carico multilivello (MLM). Vuoi configurare un MLM? Allora vai direttamente alle istruzioni passo per passo: [Configurazione della gestione del carico multilivello](/konfiguration/multilevel-lastmanagement/mlm-konfigurieren).
+
+## Cosa fa l'MLM
+
+L'MLM distribuisce la corrente disponibile tra più gruppi di carico Pico. Misura costantemente quanta corrente è ancora libera su un allacciamento e la assegna alle stazioni di ricarica a valle. In questo modo nessuna protezione viene sovraccaricata, anche quando nell'edificio si cucina, si riscalda e si ricarica contemporaneamente.
+
+Inoltre l'MLM può:
+
+- distribuire l'eccedenza solare tra le stazioni di ricarica
+- ridurre i picchi di carico
+- privilegiare singoli gruppi di carico
+- ridurre la potenza di ricarica in presenza di un segnale dell'azienda elettrica (distacco del carico)
+
+Un singolo gruppo di carico che non deve tenere conto di altri utilizzatori non richiede un MLM. In questo caso basta la [gestione del carico Pico](/produkte/pico-ladestation/pico-lastmanagement) statica.
+
+## Struttura ad albero
+
+L'MLM rappresenta l'impianto elettrico come un albero. La corrente scorre dall'alto verso il basso.
+
+| Termine | Che cos'è nell'impianto | Esempi |
+| --- | --- | --- |
+| Tronco | punto di allacciamento più in alto | allacciamento domestico, allacciamento dell'areale |
+| Ramo | partenza con protezione propria | allacciamento domestico nell'areale, sottodistribuzione, partenza per il garage |
+| Foglia | gruppo di carico Pico | stazioni di ricarica su un cavo piatto |
+
+![Albero di un MLM con allacciamento dell'areale, tre edifici e più gruppi di carico](/img/konfiguration-multilevel-lastmanagement/01.png)
+
+Il tronco e i rami hanno ciascuno un limite di corrente. Corrisponde alla protezione della linea di alimentazione in ampere per fase ed è il limite massimo assoluto. L'MLM rispetta il limite in ogni punto dell'albero.
+
+## Carichi non misurati e contatori di riferimento
+
+L'MLM conosce il consumo delle stazioni di ricarica Pico. Tutto il resto deve essere misurato da un contatore: appartamenti, pompa di calore, illuminazione, impianto solare o accumulatore a batteria. Nell'MLM questi utilizzatori e produttori si chiamano "Carichi non misurati" (Nicht gemessene Lasten).
+
+Ne derivano due tipi di rami.
+
+### Ramo con contatore di riferimento
+
+Al ramo sono collegati, oltre ai gruppi di carico, altri utilizzatori o produttori. Un contatore di riferimento misura la corrente totale in questo punto.
+
+Casi tipici:
+
+- Allacciamento domestico con appartamenti, impianto solare, accumulatore a batteria e illuminazione esterna
+- Sottodistribuzione che alimenta più edifici
+- Partenza per la mobilità elettrica a cui è collegata anche l'illuminazione del garage
+
+Come contatori di riferimento sono adatti [Telstar 80A](/produkte/telstar-80a), [Telstar CT](/produkte/telstar-ct) e [Nimbus 100A](/produkte/nimbus-100a).
+
+Senza contatore di riferimento l'MLM non conosce questi carichi. In tal caso puoi limitare il ramo solo in modo statico: imposta il limite di corrente a un valore abbastanza basso da lasciare sempre spazio al carico di base degli altri utilizzatori.
+
+### Ramo virtuale senza contatore
+
+Al ramo sono collegati solo gruppi di carico o rami già misurati. L'MLM somma questi valori e conosce così la corrente totale. Non è necessario un contatore dedicato.
+
+Casi tipici:
+
+- Limitare un areale quando ogni edificio ha un contatore di riferimento. Il contatore dell'areale non serve.
+- Proteggere più cavi piatti che si diramano da una partenza protetta comune.
+
+![Ramo virtuale (viola) sopra due gruppi di carico e un ramo misurato](/img/konfiguration-multilevel-lastmanagement/03.png)
+
+### Esempio di un complesso edilizio
+
+In questo complesso edilizio i quattro edifici e le partenze per la mobilità elettrica hanno ciascuno un contatore di riferimento. I rami "Nord" e "Süd" e il tronco "Areal" sono virtuali e calcolano con la somma degli edifici.
+
+![Complesso edilizio con rami virtuali (viola) e rami con contatore di riferimento](/img/konfiguration-multilevel-lastmanagement/04.png)
+
+## Ottimizzazione solare
+
+Con l'ottimizzazione solare i gruppi di carico ricevono l'eccedenza solare disponibile in un punto dell'albero. Il requisito è almeno un ramo con contatore di riferimento.
+
+Dall'alto verso il basso, attivi l'ottimizzazione solare su un solo livello. I rami affiancati possono averla attiva contemporaneamente.
+
+| Attiva su | Effetto |
+| --- | --- |
+| Allacciamento dell'areale (tronco) | Tutti gli edifici condividono l'eccedenza. Le stazioni di ricarica nell'edificio A ricaricano anche con la corrente solare dell'edificio B. |
+| Allacciamento domestico (rami) | L'eccedenza rimane nel rispettivo edificio. |
+
+![Due edifici con impianto solare, contatore e gruppi di carico propri](/img/konfiguration-multilevel-lastmanagement/05.png)
+
+## Corrente di ricarica minima
+
+Per ogni gruppo di carico definisci una corrente di ricarica minima per ogni ora del giorno. Essa determina quanta corrente il gruppo di carico preleva al massimo dalla rete in quell'ora.
+
+Se l'impianto solare fornisce più di questo valore, la corrente di ricarica aumenta con l'eccedenza. Il limite di corrente dei rami vale in ogni caso e ha la precedenza sulla corrente di ricarica minima.
+
+![Corrente di ricarica nell'arco della giornata: quota di rete in verde scuro, quota solare in verde chiaro](/img/konfiguration-multilevel-lastmanagement/06.png)
+
+In questo modo risolvi tre compiti:
+
+- **Ricaricare più corrente solare:** valore basso di giorno, valore alto di notte
+- **Ridurre i picchi di carico:** valore basso a mezzogiorno o durante gli orari di produzione
+- **Privilegiare gruppi di carico:** valore più alto per il gruppo che deve ricaricare per primo
+
+### Priorità tra gruppi di carico
+
+Se la corrente non basta per tutti, l'MLM alimenta per primo il gruppo di carico con la corrente di ricarica minima più alta.
+
+Esempio: sono disponibili 26 A per fase.
+
+| Gruppo di carico | Corrente di ricarica minima | Riceve |
+| --- | ---: | ---: |
+| B | 20 A | 20 A |
+| A | 10 A | 6 A |
+
+## Comportamento in caso di interruzione di Internet
+
+L'MLM esegue i calcoli nel cloud. Se un gruppo di carico perde la connessione, torna al valore "Corrente max. (per gruppo)" (Max. Strom (pro Gruppe)) impostato sulle Pico. Le stazioni ripartiscono tra loro questa corrente sulle sessioni di ricarica attive.
+
+L'MLM presuppone che il gruppo di carico prelevi interamente questo valore e lo sottrae dalla corrente disponibile. Tutti i gruppi di carico connessi continuano a ricaricare normalmente con la corrente restante.
+
+Per questo l'MLM accetta solo gruppi di carico con l'impostazione "Corrente max. (per gruppo)" (Max. Strom (pro Gruppe)). Le impostazioni "Nessuna azione" (Keine Aktion) e "Corrente minima" (Minimal Strom) sono possibili solo senza MLM.
+
+## Distacco del carico
+
+Le aziende elettriche inviano un segnale quando le stazioni di ricarica devono ridurre la propria potenza (segnale RSE). Puoi collegare questo segnale in due modi.
+
+| | Ingresso della Pico | Ingresso di un contatore (tramite MLM) |
+| --- | --- | --- |
+| Agisce su | un gruppo di carico | tutti i gruppi di carico nell'MLM |
+| Cablaggio | almeno una Pico per gruppo di carico | uno o due contatori |
+| Entità della riduzione | predefinita e fissa | impostabile nell'MLM |
+| In caso di interruzione di Internet | continua a funzionare | i gruppi di carico tornano a "Corrente max. (per gruppo)" (Max. Strom (pro Gruppe)) |
+| Apparecchi adatti | Pico | Telstar 80A, Telstar CT |
+
+Il Nimbus 100A non ha un ingresso digitale. È adatto come contatore di riferimento, ma non per il distacco del carico.
+
+Ecco come configurare il distacco del carico:
+
+- [Distacco del carico tramite l'MLM](/konfiguration/multilevel-lastmanagement/mlm-konfigurieren#configurazione-del-distacco-del-carico)
+- [Distacco del carico tramite gli ingressi della Pico](/produkte/pico-ladestation#distacco-del-carico-ingressi-esterni)
+
+## Valori limite
+
+| Elemento | Minimo | Massimo |
+| --- | ---: | ---: |
+| Pico e contatori di riferimento insieme | | 1000 |
+| Punti di riferimento (con contatore o virtuali) | 1 | 50 |
+| Punti di riferimento in serie | | 6 |
+| Gruppi di carico | | 60 |
+| Pico per gruppo di carico | 1 | 200 |
+
+Esempi di dimensionamento:
+
+- Impianto più piccolo: 1 partenza con 1 fino a 200 stazioni di ricarica e 1 punto di riferimento
+- Grande complesso edilizio con RCP (raggruppamento ai fini del consumo proprio): 60 partenze con 16 stazioni di ricarica ciascuna e 8 punti di riferimento
+- Parcheggio pubblico: 6 partenze con 150 stazioni di ricarica ciascuna e 50 punti di riferimento
+- Parcheggio pubblico: 4 partenze con 200 stazioni di ricarica ciascuna e 50 punti di riferimento
+
+## Webinar
+
+Il webinar illustra la gestione del carico multilivello in 50 minuti.
 
 <Video src="YiiACL00jko" title="Video YouTube, registrazione del webinar sul rilascio della gestione del carico multilivello" />
 
-Webinar gestione del carico multilivello (50 min)
+## Prossimo passo
 
-### Requisiti tecnici per l'utilizzo della gestione del carico multilivello
-
-- Versione firmware Pico 0.0.25 o superiore --> [Eseguire l'aggiornamento del firmware](/konfiguration/firmware-update)
-
-- Tutte le regole se/allora con Pico sono state eliminate, per non inviare comandi contrari al MLM.
-
-- Come contatori di riferimento per la misurazione della corrente sono adatti [Telstar 80A](/produkte/telstar-80a), [Telstar CT](/produkte/telstar-ct) e [Nimbus 100A](/produkte/nimbus-100a).
-
-- Il distacco del carico tramite il MLM funziona solo con Telstar 80A o Telstar CT, perché il segnale del fornitore di energia è applicato all'ingresso digitale (E1) del contatore. Il Nimbus 100A non dispone di un ingresso digitale. In alternativa, il segnale può essere cablato direttamente ai Pico.
-
-
-## Gestione del carico multilivello dinamica
-
-La gestione del carico multilivello dinamica coordina le capacità di limitazione e dinamiche dei singoli gruppi di carico a livello di allacciamento dell'edificio e di area.
-
-Il suo compito consiste nel mettere a disposizione dei gruppi di carico subordinati le capacità di corrente ancora libere in ogni punto di riferimento, proteggendo così i punti di diramazione dal sovraccarico.
-
-Esempi di punti di diramazione importanti:
-
-- Allacciamento dell'area
-
-- Allacciamento dell'edificio
-
-- Linea di alimentazione della sottodistribuzione
-
-- Partenza del garage
-
-Allo stesso tempo, la gestione del carico multilivello consente l'ottimizzazione solare e offre funzioni per il livellamento dei picchi di carico.
-
-Limiti della gestione del carico multilivello dinamica:
-
-- Max. 1000 dispositivi (stazioni di ricarica + contatori di riferimento)
-
-- Max. 50 diramazioni (punti di riferimento)
-
-![Gestione del carico multilivello – Figura 1](/img/konfiguration-multilevel-lastmanagement/01.png)
-
-### Protezione da sovraccarico dei punti di diramazione (allacciamento dell'area, sottodistribuzioni, allacciamento dell'edificio)
-
-Per tutti i rami creati nella gestione del carico multilivello è possibile definire valori di corrente massimi. Questi agiscono come limite superiore assoluto del prelievo di corrente e corrispondono al valore di protezione delle linee di alimentazione.
-
-Un ramo può esistere solo secondo lo schema seguente:
-
-- Ramo con "carichi non misurati" :
-    Dietro questo ramo si trovano altre utenze o altri produttori che non sono esclusivamente gruppi Pico. Per la determinazione è necessario un contatore di riferimento.
-
-- Ramo senza "carichi non misurati", virtuale:
-    Le utenze a valle sono costituite esclusivamente da gruppi di carico Pico o da "rami con carichi non misurati" con il relativo contatore di riferimento.
-    La corrente totale può quindi essere calcolata dalla somma di queste misurazioni disponibili e corrisponde al 100% della corrente da controllare.
-
-    Campi d'impiego:
-    \- Limitazione della corrente totale dell'area mediante sottodistribuzioni misurate (risparmio di un contatore d'area)
-    \- Proteggere più cavi piatti che si diramano da una partenza protetta
-
-
-![Gestione del carico multilivello – Figura 2](/img/konfiguration-multilevel-lastmanagement/02.png)
-
-![Gestione del carico multilivello – Figura 3](/img/konfiguration-multilevel-lastmanagement/03.png)
-
-Ramo virtuale (viola) limitato sulla base del ramo con carichi non misurati e dei gruppi Pico.
-
-### Esempio di configurazione di un complesso residenziale con MLM
-
-![Gestione del carico multilivello – Figura 4](/img/konfiguration-multilevel-lastmanagement/04.png)
-
-### Ottimizzazione solare
-
-L'ottimizzazione solare consente un'assegnazione efficiente della corrente in eccesso ai gruppi di ricarica Pico subordinati. Il presupposto è almeno un "ramo con carichi non misurati" con il relativo contatore di riferimento.
-
-L'ottimizzazione può avvenire solo 1 volta in serie (albero dall'alto verso il basso) oppure più volte in ramificazioni parallele.
-
-In questo modo è possibile attuare un'ottimizzazione solare sull'intera area o solo per singoli edifici.
-
-Esempio:
-
-- Ottimizzazione dell'area: ottimizzazione solare attiva sul ramo, riferimento al contatore d'area o ramo creato virtualmente sulla base dei sottorami misurati.
-
-- Ottimizzazione dell'edificio: ottimizzazione solare attiva su più rami con riferimento ai rispettivi contatori dell'edificio.
-
-
-Con l'ottimizzazione solare sull'allacciamento dell'area, l'infrastruttura di ricarica nell'edificio A può disporre anche dell'eccedenza prodotta nell'edificio B.
-
-![Gestione del carico multilivello – Figura 5](/img/konfiguration-multilevel-lastmanagement/05.png)
-
-### Corrente di ricarica minima: prioritizzazione indiretta e livellamento dei picchi di carico
-
-<div className="row">
-<div className="col col--6">
-
-Ogni singolo gruppo di carico Pico può essere dotato di una corrente di ricarica minima dipendente dal tempo.
-
-L'impostazione avviene in modo flessibile per ogni ora del giorno.
-
-Questa funzione consente di mettere a disposizione una corrente di ricarica minima indipendentemente da altre ottimizzazioni parallele.
-
-Solo il superamento della limitazione di corrente di un ramo avrebbe un effetto contrario.
-
-Se la corrente di ricarica minima può essere garantita, questa limita il prelievo diretto dalla rete alla misura impostata. 
-
-Se è presente un'ottimizzazione solare, la corrente di ricarica disponibile può tuttavia superare il minimo impostato e viene aumentata di conseguenza.
-
-Esempio d'impiego:
-
-Ridurre la corrente di ricarica durante gli orari di produzione per ridurre i picchi di carico.
-
-Ridurre la corrente di ricarica a mezzogiorno per ridurre i picchi di carico.
-
-Ridurre la corrente di ricarica durante il giorno per ottenere una maggiore priorità della corrente solare.
-
-Preferire i gruppi dei parcheggi esterni rispetto ai posteggi in autorimessa sotterranea (prioritizzazione dei gruppi)
-
-Prioritizzazione
-
-L'impostazione della corrente minima disponibile di un gruppo presuppone una certa priorità rispetto agli altri gruppi di stazioni di ricarica. Il gruppo di stazioni di ricarica con la corrente minima disponibile più elevata in un dato momento viene sempre trattato in modo preferenziale dall'algoritmo.
-
-Esempio:
-
-Attualmente nel MLM sono disponibili per la distribuzione 26 A per fase:
-Gruppo di ricarica A : corrente minima = 10A
-Gruppo di ricarica B: corrente minima = 20A
-
-Il gruppo di ricarica B viene alimentato per primo con 20A e il gruppo di ricarica A riceve il resto.
-
-</div>
-<div className="col col--6 bild--mitte">
-
-![Gestione del carico multilivello – Figura 6](/img/konfiguration-multilevel-lastmanagement/06.png)
-
-![Gestione del carico multilivello – Figura 7](/img/konfiguration-multilevel-lastmanagement/07.png)
-
-</div>
-</div>
-
-### Comportamento della gestione del carico multilivello in caso di interruzione di Internet
-
-Tutte le stazioni di ricarica Pico devono essere configurate con l'impostazione per l'interruzione della connessione "Corrente max. (per gruppo)" (Max. Strom (pro Gruppe)). Le altre due modalità sono ammesse solo per il funzionamento singolo.
-
-Funzionamento:
-I gruppi di ricarica interessati dalla perdita della connessione Internet vengono riportati alla misura definita dal gruppo. La distribuzione della corrente avviene automaticamente tramite il gestore di ricarica e tiene conto delle sessioni di ricarica attive.
-La gestione del carico multilivello presuppone che i rami persi prelevino la corrente di gruppo definita e la sottrae dalla corrente residua disponibile.
-
-La parte funzionante dell'installazione con connessione Internet attiva continua a operare in modalità normale con questa limitazione definita.
-
-![Gestione del carico multilivello – Figura 8](/img/konfiguration-multilevel-lastmanagement/08.png)
-
-### Distacco del carico con MLM
-
-Il distacco del carico può essere risolto in diverse varianti con l'aiuto del
-segnale RSE del fornitore di energia.
-
-- Ingressi hardware posteriori del Pico per la trasmissione a un gruppo Pico.
-
-- Segnale sull'ingresso digitale (E1) di un Telstar 80A o Telstar CT e trasmissione tramite MLM a tutti i gruppi di carico.
-
-
-Maggiori informazioni in 
-
-[Configurazione del distacco del carico con MLM](/konfiguration/multilevel-lastmanagement/mlm-konfigurieren#configurazione-del-distacco-di-carico)
-
-[Configurazione del distacco del carico tramite ingressi esterni](/produkte/pico-ladestation#distacco-del-carico-ingressi-esterni)
-
-![Gestione del carico multilivello – Figura 9](/img/konfiguration-multilevel-lastmanagement/09.png)
-
-Ingressi hardware Pico
-
-![Gestione del carico multilivello – Figura 10](/img/konfiguration-multilevel-lastmanagement/10.png)
-
-Distacco del carico basato su cloud (MLM)
-
-### Valori limite della gestione del carico multilivello
-
-Numero massimo di Pico e punti contatore di riferimento : 1000 pezzi
-
-Numero massimo di punti di riferimento virtuali e hardware: 50 pezzi, 6 pezzi in serie
-
-Dimensione massima del singolo gruppo di stazioni di ricarica: 200 stazioni di ricarica
-
-Numero minimo di Pico per gruppo di stazioni di ricarica: 1 pezzo
-
-Numero minimo di punti di riferimento nel MLM: 1 pezzo (hardware o virtuale)
-
-Numero massimo di gruppi di ricarica: 60 gruppi
-
-
-Esempi di dimensionamenti minimi:
-
-- 1 partenza con 1-200 stazioni di ricarica incl. 1 punto di riferimento
-
-
-Esempi di un tipico dimensionamento massimo:
-
-- 60 partenze con 16 stazioni di ricarica ciascuna incl. 8 punti di riferimento creati. (Grandi complessi residenziali con RCP (raggruppamento ai fini del consumo proprio))
-
-
-- 6 partenze con 150 stazioni ciascuna incl. 50 punti di riferimento (complessi di parcheggi pubblici)
-
-- 4 partenze con 200 stazioni ciascuna incl. 50 punti di riferimento (complessi di parcheggi pubblici)
-
-
-## Configurazione del MLM
-
-[Maggiori informazioni](/konfiguration/multilevel-lastmanagement/mlm-konfigurieren)
+[Configurare l'MLM passo per passo](/konfiguration/multilevel-lastmanagement/mlm-konfigurieren)

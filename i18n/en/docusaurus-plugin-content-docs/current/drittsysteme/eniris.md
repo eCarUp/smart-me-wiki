@@ -49,7 +49,7 @@ In SmartgridOne, these devices are available under **Devices** as a standard int
 
 ## Quick guide
 
-1.  [Enable Modbus TCP on the smart-me device](/schnittstellen/modbus-tcp#activating-modbus-tcp).
+1.  [Enable Modbus TCP on the smart-me device](/schnittstellen/modbus-tcp).
 
 2.  Note the IP address or host name of the device. Both are shown in the portal under **Device → Configuration → Advanced Settings (Gerät → Konfiguration → Erweiterte Einstellungen)**. Other ways to determine the address are described under [Finding the address of the device](/schnittstellen/modbus-tcp#finding-the-device-address).
 
@@ -57,7 +57,7 @@ In SmartgridOne, these devices are available under **Devices** as a standard int
 
 4.  Enter the IP address or host name and save.
 
-Restrictions apply to the Pico in load management: only a single device or the master of a group can be reached via Modbus TCP. The details are described under [Pico and Modbus TCP specifics](/schnittstellen/modbus-tcp#pico-specific-notes-on-modbus-tcp).
+Restrictions apply to the Pico in load management: only a single device or the master of a group can be reached via Modbus TCP. The details are described under [Pico and Modbus TCP specifics](/schnittstellen/modbus-tcp).
 
 ## Contact
 

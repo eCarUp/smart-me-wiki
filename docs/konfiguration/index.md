@@ -18,9 +18,9 @@ Vom in Betrieb genommenen Zähler zur fertigen Abrechnung. Die Schritte bauen au
 
 <Schritt seite="konfiguration/visualisierung">Visualisierungen für Besitzer und Mieter konfigurieren</Schritt>
 
-<Schritt seite="konfiguration/billing/index">Konfiguration der Rechnungserstellung und der Mietverhältnisse</Schritt>
+<Schritt seite="konfiguration/billing/index">Konfiguration der Abrechnung und der Mietverhältnisse</Schritt>
 
-<Schritt seite="konfiguration/billing-deutschland/index">Konfiguration der Rechnungserstellung und der Mietverhältnisse</Schritt>
+<Schritt seite="konfiguration/billing-deutschland/index">Konfiguration der Abrechnung und der Mietverhältnisse</Schritt>
 
 <Schritt seite="konfiguration/multilevel-lastmanagement/index" optional>Wenn E-Mobilität mit smart-me Pico umgesetzt wird</Schritt>
 

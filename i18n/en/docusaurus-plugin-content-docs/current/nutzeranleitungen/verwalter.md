@@ -1,21 +1,21 @@
 ---
 title: 'Guide for Property Managers'
 slug: '/nutzeranleitungen/verwalter'
-description: 'smart-me home page -> User Configuration'
-sidebar_label: 'Property Manager'
+description: 'smart-me home page → Setup → Users'
+sidebar_label: 'Property Managers'
 ---
 ## Video
 
-<Video src="1xeND8RbkO4" title="YouTube video, video tutorial on defining prices & adjusting the tenant list (2026)" />
+<Video src="1xeND8RbkO4" title="YouTube video, video tutorial on defining prices & adjusting the tenant register (2026)" />
 
 ## Navigation
 
-### Getting to tenant access
+### How to reach tenant access
 
 <div className="row">
 <div className="col col--5">
 
-smart-me home page -> User Configuration (Benutzerkonfiguration)
+smart-me home page → Setup (Konfiguration) → Users (Benutzer)
 
 </div>
 <div className="col col--7 bild--mitte">
@@ -25,7 +25,7 @@ smart-me home page -> User Configuration (Benutzerkonfiguration)
 </div>
 </div>
 
-### Getting to Billing
+### How to reach Billing
 
 <div className="row">
 <div className="col col--5">
@@ -42,7 +42,7 @@ smart-me home page -> Billing (Rechnungsstellung)
 
 ## Requirements and checks at handover
 
-Note: Partners are the first point of contact for property management companies if they have not attended our property manager training.
+Note: Partners are the first point of contact for property management companies, unless the property manager training with us has been attended.
 
 - Alarm (or agree on who takes care of it)
 
@@ -50,9 +50,9 @@ Note: Partners are the first point of contact for property management companies 
 
 - Calculated date (virtual tariffs) is today.
 
-- VEWA has been set up, if applicable.
+- VEWA (consumption-based energy and water cost billing) has been set up, if applicable.
 
-- Tenant accounts have been set up, if agreed.
+- Tenant accesses have been set up, if agreed.
 
 
 ### Global settings
@@ -63,7 +63,7 @@ Note: Partners are the first point of contact for property management companies 
 
 3.  Define the currency (CHF or EURO)
 
-4.  Define taxes (global); different taxes per tariff or for other items can be defined in the respective tariff / other item.
+4.  Define taxes (global); different taxes per tariff or other item can be defined in the respective tariff / other item.
 
 5.  Logo (max 1MB, 5000x5000 pixels)
 
@@ -76,17 +76,17 @@ Note: Partners are the first point of contact for property management companies 
 
 ## Change of tenant
 
-How to create a tenant account, carry out a change of tenant in smart-me Billing and renew tariffs.
+How to create a tenant access, carry out a change of tenant in smart-me Billing and renew tariffs.
 
 ![Guide for property managers – Figure 4](/img/nutzeranleitungen-verwalter/04.png)
 
-### Creating a tenant account
+### Create tenant access
 
 Create tenant
 
-1.  Navigate to "User Configuration" ("Benutzerkonfiguration")
+1.  Navigate to **Setup → Users** (Konfiguration → Benutzer)
 
-2.  Select "Add user" ("Benutzer hinzufügen")
+2.  Select "Add user" (Benutzer hinzufügen)
 
 3.  Username and email address
     (Tip: best practice username = email address)
@@ -95,27 +95,27 @@ Create tenant
     (Tip: make accounts fictitious, as in the example on the right)
 
 5.  Permission level
-    (Tip: for tenants, “Read rights: Selected folders and all subfolders and meters” (“Leserechte: Ausgewühlte Ordner und alle Unterordner und Zähler”) is sufficient)
+    (Tip: for tenants, “Read rights: Selected folders and all subfolders and meters" (Leserechte: Ausgewühlte Ordner und alle Unterordner und Zähler) is sufficient)
 
 6.  Validity of the access
     (Tip: Access from = move-in date / Access until: 31.12.2099)
 
-7.  Set password
+7.  Set the password
 
-8.  Assign to the authorized node by drag and drop. (As a rule, the tenant gets access to the graphics, technical meters and their apartment)
+8.  Assign to the authorized node by drag and drop. (As a rule, the tenant gets access to the graphics, technical meters and their residential unit)
 
 
 ![Guide for property managers – Figure 5](/img/nutzeranleitungen-verwalter/05.png)
 
-### Changing a tenant account
+### Change tenant access
 
-When a new tenant moves in, you can prevent the previous tenant from accessing the old data.
+When a new tenant moves in, you can prevent them from accessing the old data.
 
 1.  Select and edit the user
 
 2.  Set Access until to the move-out date
 
-3.  Alternatively, delete the tenant account
+3.  Alternatively, delete the tenant access
 
 
 ![Guide for property managers – Figure 6](/img/nutzeranleitungen-verwalter/05.png)
@@ -128,20 +128,20 @@ Billing unit
 
 2.  Configuration (Konfiguration)
 
-3.  Select billing unit
+3.  Select the billing unit
 
-4.  Select existing tenant
+4.  Select the existing tenant
 
 5.  Edit
 
 6.  Change Valid until to the move-out date.
 
-7.  Add / edit billing address
+7.  Add / edit the billing address
 
 8.  Name and address (or vacancy)
 
 9.  Email address for
-    automatic invoice dispatch (optional)
+    automatic invoice delivery (optional)
 
 10.  Validity
      (Valid from = move-in / Valid until = 31.12.2099)
@@ -149,7 +149,7 @@ Billing unit
 
 ![Guide for property managers – Figure 7](/img/nutzeranleitungen-verwalter/07.png)
 
-### Defining the solar tariff
+### Define the solar tariff
 
 The general reference points
 
@@ -160,7 +160,7 @@ The general reference points
     - [Electricity tariff calculator](/konfiguration/billing/stromtarife-definieren/stromtarif-rechner)
 
 
-### Changing the payment account
+### Change the payment account
 
 The payout account can be maintained in two places in smart-me Billing.
 
@@ -188,7 +188,7 @@ As a QR invoice
 
 ![Guide for property managers – Figure 9](/img/nutzeranleitungen-verwalter/09.png)
 
-### Entering electricity tariffs
+### Enter electricity tariffs
 
 Grid electricity tariffs
 
@@ -209,32 +209,32 @@ Grid electricity tariffs
 
 
 
-Note: If anything other than the price is changed (e.g. the name or the validity), you must click “Recalculate” (“Neu rechnen”).
+Note: If anything other than the price is changed (e.g. the name or the validity), you must click “Recalculate” (Neu rechnen).
 
 ![Guide for property managers – Figure 10](/img/nutzeranleitungen-verwalter/10.png)
 
 ![Guide for property managers – Figure 11](/img/nutzeranleitungen-verwalter/11.png)
 
-### Adding another item
+### Record other items
 
-Other costs can also be added. General costs such as meter rental or administrative effort can be added at property level. 
+Other costs can be added in addition. General costs such as meter rental or administrative effort can be added at the property level. 
 
 1.  Select the property
 
-2.  Scroll all the way down to "Other" ("Sonstiges")
+2.  Scroll all the way down to "Other" (Sonstiges)
 
 3.  We recommend per month (adjusts dynamically pro rata)
 
 
-Apartment-specific additional costs (additional meter rental or parking fees) can be added at apartment level.
+Apartment-specific additional costs (additional meter rental or parking fees) can be added at the apartment level.
 
 1.  Select the apartment
 
-2.  Scroll all the way down to "Other" ("Sonstiges")
+2.  Scroll all the way down to "Other" (Sonstiges)
 
 
-Costs are not split; the same amount is added to each.
-Example: Meter rental from the energy supplier 5CHF per month. 5x billing units -> 1CHF/month in the other item
+Costs are not split, but added equally to all.
+Example: meter rental from the energy supplier 5CHF per month. 5x billing units -> 1CHF/month in the other item
 
 ![Guide for property managers – Figure 12](/img/nutzeranleitungen-verwalter/12.png)
 
@@ -242,14 +242,14 @@ Example: Meter rental from the energy supplier 5CHF per month. 5x billing units 
 
 If VEWA is not used, the price components of the multi-energy meters must be added. With VEWA, these are overwritten.
 
-Defining tariffs for heating and domestic hot water
+Define tariffs for heating and domestic hot water
 
 - Set the period and add price components. 
 
 
-## Creating an invoice
+## Create invoice
 
-### Creating an invoice (electricity only)
+### Create invoice (electricity only)
 
 E.g. 01.10.2024 to 04.11.2024 can now be billed.
 
@@ -259,18 +259,18 @@ E.g. 01.10.2024 to 04.11.2024 can now be billed.
 
 3.  Select the property or billing unit
 
-4.  Define the billing period (Note: The commissioning day and the current day cannot be billed)
+4.  Define the invoice period (Note: the commissioning day and the current day cannot be billed)
 
 5.  Define the invoice number (then counts up)
 
-6.  Create invoice.
+6.  Create the invoice.
 
-7.  Make sure there are no warnings; if there are, please check with the installation partner if the property manager training has not been attended.
+7.  Make sure there are no warnings; if there are, please check with the installation partner unless the property manager training has been attended.
 
 
 ![Guide for property managers – Figure 13](/img/nutzeranleitungen-verwalter/13.png)
 
-### Creating an invoice (electricity and VEWA)
+### Create invoice (electricity and VEWA)
 
 <div className="row">
 <div className="col col--4">
@@ -293,11 +293,11 @@ E.g. 01.10.2024 to 04.11.2024 can now be billed.
 </div>
 </div>
 
-### Viewing a created invoice
+### View created invoice
 
-1.  Billing (Rechnungserstellung) -> select Invoices (Rechnungen)
+1.  Select **Billing → Invoices** (Abrechnung → Rechnungen)
 
-2.  Select the property or an individual billing unit
+2.  Select the property or individual billing unit
 
 3.  View invoices and download documents in the desired format
 
@@ -306,56 +306,56 @@ E.g. 01.10.2024 to 04.11.2024 can now be billed.
 
 ![Guide for property managers – Figure 17](/img/nutzeranleitungen-verwalter/17.png)
 
-### Changing the QR code invoice to portrait format
+### Change the QR code invoice to portrait format
 
 To print the QR code invoice correctly in portrait format, the following settings must be changed in the print dialog. Example with Adobe Acrobat Reader.
 
-- Enable Actual size
+- Enable actual size
 
-- Orientation: Portrait
+- Orientation: portrait
 
 
 ![Guide for property managers – Figure 18](/img/nutzeranleitungen-verwalter/18.png)
 
-## Changing the email address (account)
+## Change email address (account)
 
-Note: An account with the new email address must not already exist.
+Note: An account with the new email must not already exist.
 
-1.  Click the rocket. 
+1.  Click on the rocket. 
 
-2.  Click Account settings (Kontoeinstellungen)
+2.  Click on Account settings (Kontoeinstellungen)
 
 
 ![Guide for property managers – Figure 19](/img/nutzeranleitungen-verwalter/19.png)
 
-3\. Enter the current email address
+3\. Enter the current email
 
-4\. Enter the new email address, confirm it and click Change email (E-Mail ändern)
+4\. Enter the new email, confirm it and click Change email (E-Mail ändern)
 
 5\. You will receive a confirmation link at the new email address.
 
-Important: If this link is opened on a different device, you must log in again with the old login details.
+Important: If this link is opened on another device, you must log in again with the old login details.
 
 ![Guide for property managers – Figure 20](/img/nutzeranleitungen-verwalter/20.png)
 
-## Transferring an account
+## Transfer account
 
-Note: An account with the new email address must not already exist.
+Note: An account with the new email must not already exist.
 
-1.  Click the rocket. 
+1.  Click on the rocket. 
 
-2.  Click Account settings (Kontoeinstellungen)
+2.  Click on Account settings (Kontoeinstellungen)
 
 
 ![Guide for property managers – Figure 21](/img/nutzeranleitungen-verwalter/19.png)
 
-3\. Click Transfer account (Konto übertragen)
+3\. Click on Transfer account (Konto übertragen)
 
-4\. Enter and confirm the new email address.
+4\. Enter and confirm the new email.
 
 5\. Select the new language.
 
-6\. Click Transfer account (Übertragungskonto)
+6\. Click on Transfer account (Übertragungskonto)
 
 7\. You will receive a link at the new email address to accept the transfer.
 

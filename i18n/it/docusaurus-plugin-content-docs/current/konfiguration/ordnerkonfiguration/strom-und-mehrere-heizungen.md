@@ -5,7 +5,7 @@ description: 'Configurazione senza fatturazione automatica dell''elettricità'
 sidebar_label: 'Elettricità e più riscaldamenti'
 naechste_schritte: [konfiguration/wenndann-aktionen/alarme]
 ---
-<Menueweg>Configurazione di contatori e cartelle</Menueweg>
+<Menueweg>Setup → Contatori e cartelle</Menueweg>
 
 ## Configurazione senza fatturazione automatica dell'elettricità
 
@@ -18,17 +18,17 @@ Svantaggio:
 
 - Nessuna fatturazione automatica per l'elettricità
 
-- Inserimento multiplo delle tariffe elettriche (per immobile)
+- Inserimento multiplo delle tariffe elettriche (per ogni proprietà)
 
 
 ### Elettricità con o senza mobilità elettrica e multienergia con più edifici e riscaldamenti individuali. (Complesso residenziale)
 
-Rilevante per i RCP (raggruppamento ai fini del consumo proprio) con contatori elettrici, contatori multienergia, più edifici e, facoltativamente, stazioni di ricarica.
+Rilevante per RCP (raggruppamento ai fini del consumo proprio) con contatori elettrici, contatori multienergia, più edifici e, facoltativamente, stazioni di ricarica.
 
-Nelle aree con più edifici e sistemi di riscaldamento individuali occorre creare un immobile per ciascun sistema di riscaldamento. Se quindi tre edifici hanno sistemi di riscaldamento diversi, la configurazione deve essere eseguita secondo il punto 3c.
+Nei complessi con più edifici e sistemi di riscaldamento individuali occorre creare una proprietà per ogni sistema di riscaldamento. Se quindi tre edifici hanno sistemi di riscaldamento diversi, la configurazione deve essere eseguita secondo il punto 3c.
 
 Nota:
-Se solo un edificio dispone di un riscaldamento individuale e gli altri due condividono un riscaldamento centralizzato, bastano due immobili che raggruppino in modo adeguato i consumatori.
+Se solo un edificio dispone di un riscaldamento individuale e gli altri due condividono un riscaldamento centralizzato, bastano due proprietà che raggruppino in modo adeguato i consumatori.
 
 Esempio:
 Tre edifici denominati Altgasse 13, Altgasse 15+17, Altgasse 19.
@@ -40,11 +40,11 @@ Ognuno dispone di una propria pompa di calore per il riscaldamento e la produzio
 
 ### Assegnazione dei contatori
 
-Assegna ai nodi i contatori pertinenti tramite la funzione drag and drop.
+Assegna i contatori pertinenti ai nodi con la funzione drag and drop.
 
 Informazioni importanti sull'assegnazione:
 
-Elettricità / calore / acqua
+Elettricità / Calore / Acqua
 
 Assegna i punti di misura direttamente alle unità di conteggio solo se il destinatario della fattura dovrà poi pagare il 100% del prelievo.
 
@@ -61,11 +61,11 @@ Esempi:
 
 Stazioni di ricarica con smart-me Pico / Zaptec / Easee
 
-Non assegnare le stazioni di ricarica direttamente agli appartamenti, crea piuttosto un'unità di conteggio separata per la stazione di ricarica. In questo modo i cambi di inquilino possono essere gestiti più facilmente.
+Non assegnare le stazioni di ricarica direttamente agli appartamenti, crea piuttosto un'unità di conteggio separata per la stazione di ricarica. In questo modo i cambi di inquilino si gestiscono più facilmente.
 
 Stazioni di ricarica di altri produttori
 
-Le stazioni di ricarica di altri produttori non vengono gestite né conteggiate direttamente in smart-me. In questo caso crea un nodo per la partenza della mobilità elettrica e assegna il contatore di partenza al nodo. In questo modo ottieni il consumo complessivo di tutte le stazioni di ricarica.
+Le stazioni di ricarica di altri produttori non vengono gestite né conteggiate direttamente in smart-me. In questo caso crea un nodo per la partenza della mobilità elettrica e assegna al nodo il contatore di partenza. Così ottieni il consumo complessivo di tutte le stazioni di ricarica.
 
 
 
@@ -75,7 +75,7 @@ Le stazioni di ricarica di altri produttori non vengono gestite né conteggiate 
 
 ### Infine, crea gli allarmi per un'interruzione della connessione.
 
-In questo modo ti accorgi per tempo quando un contatore smette di funzionare e riduci al minimo la lacuna nei dati di misura che ne deriva. 
+In questo modo ti accorgi tempestivamente se un contatore smette di funzionare e riduci al minimo la lacuna nei dati di misura che ne deriva. 
 
 
 ## Configurazione con fatturazione automatica dell'elettricità
@@ -93,9 +93,9 @@ Svantaggio:
 
 - Registrazione multipla dei contratti degli inquilini
 
-Per questa configurazione occorre creare un immobile aggiuntivo solo per l'elettricità, che comprenda tutti gli appartamenti dei tre edifici.
+Per questa configurazione occorre creare una proprietà aggiuntiva solo per l'elettricità, che comprenda tutti gli appartamenti dei tre edifici.
 
-In questo immobile vengono assegnati solo i contatori elettrici.
+In questa proprietà vengono assegnati solo i contatori elettrici.
 
 </div>
 <div className="col col--5 bild--mitte">
@@ -107,4 +107,4 @@ In questo immobile vengono assegnati solo i contatori elettrici.
 
 ### Infine, crea gli allarmi per un'interruzione della connessione.
 
-In questo modo ti accorgi per tempo quando un contatore smette di funzionare e riduci al minimo la lacuna nei dati di misura che ne deriva.
+In questo modo ti accorgi tempestivamente se un contatore smette di funzionare e riduci al minimo la lacuna nei dati di misura che ne deriva.

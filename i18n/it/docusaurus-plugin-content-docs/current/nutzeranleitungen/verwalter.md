@@ -1,7 +1,7 @@
 ---
 title: 'Guida per l''amministrazione immobiliare'
 slug: '/nutzeranleitungen/verwalter'
-description: 'Pagina iniziale smart-me -> Configurazione utente'
+description: 'Pagina iniziale smart-me → Setup → Utenti'
 sidebar_label: 'Amministrazione immobiliare'
 ---
 ## Video
@@ -10,12 +10,12 @@ sidebar_label: 'Amministrazione immobiliare'
 
 ## Navigazione
 
-### Come accedere agli accessi degli inquilini
+### Il percorso verso l'accesso inquilino
 
 <div className="row">
 <div className="col col--5">
 
-Pagina iniziale smart-me -> Configurazione utente (Benutzerkonfiguration)
+Pagina iniziale smart-me → Setup → Utenti (Konfiguration → Benutzer)
 
 </div>
 <div className="col col--7 bild--mitte">
@@ -25,7 +25,7 @@ Pagina iniziale smart-me -> Configurazione utente (Benutzerkonfiguration)
 </div>
 </div>
 
-### Come accedere al Billing
+### Il percorso verso il Billing
 
 <div className="row">
 <div className="col col--5">
@@ -44,15 +44,15 @@ Pagina iniziale smart-me -> Fatturazione (Rechnungsstellung)
 
 Nota: i partner sono il primo punto di contatto per le amministrazioni immobiliari, se la formazione per amministrazioni immobiliari non è stata frequentata presso di noi.
 
-- Allarme (o concordare chi se ne occupa)
+- Allarme (oppure concordare chi se ne occupa)
 
 - Le tariffe virtuali devono essere impostate.
 
-- La data calcolata (tariffe virtuali) corrisponde alla data odierna.
+- La data calcolata (tariffe virtuali) corrisponde al giorno odierno.
 
-- La CISE (Conteggio individuale delle spese dell'energia e dell'acqua) è stata configurata, se presente.
+- Il CISE (Conteggio individuale delle spese dell'energia e dell'acqua) è stato configurato, se presente.
 
-- Gli accessi degli inquilini sono stati configurati, se concordato.
+- Gli accessi inquilino sono stati configurati, se concordato.
 
 
 ### Impostazioni globali
@@ -63,7 +63,7 @@ Nota: i partner sono il primo punto di contatto per le amministrazioni immobilia
 
 3.  Definire la valuta (CHF o EURO)
 
-4.  Definire le imposte (globali); imposte diverse per singola tariffa o per voci varie possono essere definite nella rispettiva tariffa / voce Altro (Sonstiges).
+4.  Definire le imposte (globali); imposte diverse per tariffa o per voci varie possono essere definite nella rispettiva tariffa / voce varia (Sonstiges).
 
 5.  Logo (max 1MB, 5000x5000 pixel)
 
@@ -76,17 +76,17 @@ Nota: i partner sono il primo punto di contatto per le amministrazioni immobilia
 
 ## Cambio di inquilino
 
-Come creare un accesso per l'inquilino, come effettuare un cambio di inquilino nello smart-me Billing e come rinnovare le tariffe.
+Come creare un accesso inquilino, eseguire un cambio di inquilino nello smart-me Billing e rinnovare le tariffe.
 
 ![Guida per l'amministrazione immobiliare – Figura 4](/img/nutzeranleitungen-verwalter/04.png)
 
-### Creare un accesso per l'inquilino
+### Creare un accesso inquilino
 
 Creare un inquilino
 
-1.  Navigare in "Configurazione utente (Benutzerkonfiguration)"
+1.  Vai a **Setup → Utenti** (Konfiguration → Benutzer)
 
-2.  Selezionare "Aggiungi utente (Benutzer hinzufügen)"
+2.  Seleziona "Aggiungi utente" ("Benutzer hinzufügen")
 
 3.  Nome utente e indirizzo e-mail
     (Suggerimento: best practice nome utente = indirizzo e-mail)
@@ -95,27 +95,27 @@ Creare un inquilino
     (Suggerimento: creare account fittizi, come nell'esempio a destra)
 
 5.  Livello di autorizzazione
-    (Suggerimento: per gli inquilini è sufficiente “Diritti di lettura: cartelle selezionate e tutte le sottocartelle e i contatori (Leserechte: Ausgewühlte Ordner und alle Unterordner und Zähler)")
+    (Suggerimento: per gli inquilini è sufficiente “Diritti di lettura: cartelle selezionate e tutte le sottocartelle e i contatori” (“Leserechte: Ausgewühlte Ordner und alle Unterordner und Zähler"))
 
 6.  Validità dell'accesso
-    (Suggerimento: accesso da = data di trasloco / accesso fino al 31.12.2099)
+    (Suggerimento: accesso da = data di trasloco in entrata / accesso fino al 31.12.2099)
 
 7.  Impostare la password
 
-8.  Assegnare al nodo autorizzato tramite drag and drop. (Di norma l'inquilino ottiene l'accesso ai grafici, ai contatori tecnici e alla propria unità abitativa)
+8.  Assegnare al nodo autorizzato tramite drag and drop. (Di norma l'inquilino riceve l'accesso ai grafici, ai contatori tecnici e alla propria unità abitativa)
 
 
 ![Guida per l'amministrazione immobiliare – Figura 5](/img/nutzeranleitungen-verwalter/05.png)
 
-### Modificare l'accesso dell'inquilino
+### Modificare un accesso inquilino
 
-Quando subentra un nuovo inquilino, è possibile impedire che possa accedere ai dati precedenti.
+Quando subentra un nuovo inquilino, si può impedire che acceda ai dati precedenti.
 
 1.  Selezionare l'utente e modificarlo
 
 2.  Impostare l'accesso fino alla data di trasloco in uscita
 
-3.  In alternativa, eliminare l'accesso dell'inquilino
+3.  In alternativa, eliminare l'accesso inquilino
 
 
 ![Guida per l'amministrazione immobiliare – Figura 6](/img/nutzeranleitungen-verwalter/05.png)
@@ -126,15 +126,15 @@ Unità di conteggio
 
 1.  Fatturazione (Rechnungsstellung)
 
-2.  Configurazione (Konfiguration)
+2.  Setup (Konfiguration)
 
 3.  Selezionare l'unità di conteggio
 
-4.  Selezionare l'inquilino esistente
+4.  Selezionare l'inquilino attuale
 
 5.  Modificare
 
-6.  Modificare la validità fino alla data di trasloco in uscita.
+6.  Modificare "Valido fino a" (Gültig bis) alla data di trasloco in uscita.
 
 7.  Aggiungere / modificare l'indirizzo di fatturazione
 
@@ -144,7 +144,7 @@ Unità di conteggio
     l'invio automatico delle fatture (opzionale)
 
 10.  Validità
-     (Valido da = trasloco in entrata / Valido fino al = 31.12.2099)
+     (Valido da (Gültig von) = trasloco in entrata / Valido fino a (Gültig bis) = 31.12.2099)
 
 
 ![Guida per l'amministrazione immobiliare – Figura 7](/img/nutzeranleitungen-verwalter/07.png)
@@ -172,7 +172,7 @@ Nel piè di pagina
 
 - Piè di pagina (Fusszeile)
 
-- Salvare
+- Salva (Speichern)
 
 
 ![Guida per l'amministrazione immobiliare – Figura 8](/img/nutzeranleitungen-verwalter/08.png)
@@ -181,9 +181,9 @@ Come fattura QR
 
 - Fatturazione (Rechnungsstellung) 
 
-- Configurazione (Konfiguration)
+- Setup (Konfiguration)
 
-- Sezione: Fattura QR (QR-Rechnung)
+- Sezione: fattura QR (QR-Rechnung)
 
 
 ![Guida per l'amministrazione immobiliare – Figura 9](/img/nutzeranleitungen-verwalter/09.png)
@@ -194,9 +194,9 @@ Tariffe elettriche di rete
 
 1.  Fatturazione (Rechnungsstellung)
 
-2.  Configurazione (Konfiguration)
+2.  Setup (Konfiguration)
 
-3.  Selezionare l'immobile e la tariffa virtuale
+3.  Selezionare la proprietà e selezionare la tariffa virtuale
 
 4.  Modificare
 
@@ -204,12 +204,12 @@ Tariffe elettriche di rete
 
 6.  Adattare l'imposta speciale (se necessario)
 
-7.  Salvare
+7.  Salva (Speichern)
 
 
 
 
-Nota: se viene modificato qualcosa di diverso dal prezzo (ad es. il nome o la validità), è obbligatorio cliccare su “Ricalcola (Neu rechnen)”.
+Nota: se viene modificato qualcosa di diverso dal prezzo (ad es. il nome o la validità), è obbligatorio premere “Ricalcola” (“Neu rechnen”).
 
 ![Guida per l'amministrazione immobiliare – Figura 10](/img/nutzeranleitungen-verwalter/10.png)
 
@@ -217,65 +217,65 @@ Nota: se viene modificato qualcosa di diverso dal prezzo (ad es. il nome o la va
 
 ### Registrare una voce varia
 
-È possibile aggiungere ulteriori costi vari. I costi generali, come ad es. il noleggio del contatore o le spese amministrative, possono essere aggiunti a livello di immobile. 
+È possibile aggiungere ulteriori costi vari. I costi generali, come ad es. il noleggio del contatore o le spese amministrative, possono essere aggiunti a livello di proprietà. 
 
-1.  Selezionare l'immobile
+1.  Selezionare la proprietà
 
-2.  Scorrere fino in fondo a "Altro (Sonstiges)"
+2.  Scorrere fino in fondo a "Varie" ("Sonstiges")
 
 3.  Consigliamo per mese (si adatta dinamicamente pro rata)
 
 
-I costi aggiuntivi legati all'appartamento (noleggio di un contatore supplementare o tasse per il parcheggio) possono essere aggiunti a livello di appartamento.
+I costi aggiuntivi legati all'appartamento (noleggio supplementare del contatore o tasse di parcheggio) possono essere aggiunti a livello di appartamento.
 
 1.  Selezionare l'appartamento
 
-2.  Scorrere fino in fondo a "Altro (Sonstiges)"
+2.  Scorrere fino in fondo a "Varie" ("Sonstiges")
 
 
-I costi non vengono ripartiti, ma aggiunti in egual misura a tutti.
+I costi non vengono ripartiti, ma aggiunti in modo uguale a tutti.
 Esempio: noleggio del contatore dell'azienda elettrica 5CHF al mese. 5x unità di conteggio -> 1CHF/mese nella voce varia
 
 ![Guida per l'amministrazione immobiliare – Figura 12](/img/nutzeranleitungen-verwalter/12.png)
 
 ### Tariffe calore / acqua calda sanitaria
 
-Se non viene utilizzata la CISE (Conteggio individuale delle spese dell'energia e dell'acqua), è necessario aggiungere le componenti di prezzo dei contatori multienergia. Con la CISE queste vengono sovrascritte.
+Se non si utilizza il CISE, devono essere aggiunte le componenti di prezzo dei contatori multienergia. Con il CISE queste vengono sovrascritte.
 
-Determinare le tariffe per riscaldamento e acqua calda sanitaria
+Definire le tariffe per riscaldamento e acqua calda sanitaria
 
 - Impostare il periodo e aggiungere le componenti di prezzo. 
 
 
-## Emettere una fattura
+## Creare una fattura
 
-### Emettere una fattura (solo elettricità)
+### Creare una fattura (solo elettricità)
 
-Es. il periodo dal 01.10.2024 al 04.11.2024 può ora essere conteggiato.
+Es. dal 01.10.2024 al 04.11.2024 può ora essere conteggiato.
 
 1.  Fatturazione (Rechnungsstellung)
 
 2.  Selezionare Fatture (Rechnungen)
 
-3.  Selezionare l'immobile o l'unità di conteggio
+3.  Selezionare la proprietà o l'unità di conteggio
 
 4.  Definire il periodo di fatturazione (Nota: il giorno della messa in servizio e il giorno corrente non possono essere conteggiati)
 
-5.  Definire il numero di fattura (viene poi incrementato automaticamente)
+5.  Definire il numero di fattura (viene poi incrementato)
 
-6.  Emettere la fattura.
+6.  Creare la fattura.
 
-7.  Assicurarsi che non siano presenti avvisi; in caso contrario, verificare con il partner di installazione, se la formazione per amministrazioni immobiliari non è stata frequentata.
+7.  Assicurarsi che non vi siano avvisi; in caso contrario, verificare con il partner di installazione se la formazione per amministrazioni immobiliari non è stata frequentata.
 
 
 ![Guida per l'amministrazione immobiliare – Figura 13](/img/nutzeranleitungen-verwalter/13.png)
 
-### Emettere una fattura (elettricità e CISE)
+### Creare una fattura (elettricità e CISE)
 
 <div className="row">
 <div className="col col--4">
 
-1.  Navigare all'immobile.
+1.  Andare alla proprietà.
 
 2.  Modificare e registrare un nuovo periodo
 
@@ -293,13 +293,13 @@ Es. il periodo dal 01.10.2024 al 04.11.2024 può ora essere conteggiato.
 </div>
 </div>
 
-### Visualizzare la fattura emessa
+### Visualizzare una fattura creata
 
-1.  Fatturazione (Rechnungserstellung) -> selezionare Fatture (Rechnungen)
+1.  Selezionare **Fatturazione → Fatture** (Abrechnung → Rechnungen)
 
-2.  Selezionare l'immobile o la singola unità di conteggio
+2.  Selezionare la proprietà o la singola unità di conteggio
 
-3.  Visualizzare le fatture e scaricare i documenti nel formato desiderato
+3.  Consultare le fatture e scaricare i documenti nel formato desiderato
 
 
 ![Guida per l'amministrazione immobiliare – Figura 16](/img/nutzeranleitungen-verwalter/16.png)
@@ -319,20 +319,20 @@ Per poter stampare correttamente la fattura con codice QR in formato verticale, 
 
 ## Modificare l'indirizzo e-mail (account)
 
-Nota: non deve esistere già un account con il nuovo indirizzo e-mail.
+Nota: non deve già esistere un account con la nuova e-mail.
 
-1.  Cliccare sul razzo. 
+1.  Fare clic sul razzo. 
 
-2.  Cliccare su Impostazioni dell'account (Kontoeinstellungen)
+2.  Fare clic su Impostazioni account (Kontoeinstellungen)
 
 
 ![Guida per l'amministrazione immobiliare – Figura 19](/img/nutzeranleitungen-verwalter/19.png)
 
 3\. Inserire l'e-mail attuale
 
-4\. Inserire la nuova e-mail, confermarla e cliccare su Modifica e-mail (E-Mail ändern)
+4\. Inserire la nuova e-mail, confermarla e fare clic su Cambia e-mail (E-Mail ändern)
 
-5\. Riceverà un link di conferma al nuovo indirizzo e-mail.
+5\. Riceverai sulla nuova e-mail un link di conferma.
 
 Importante: se il link viene aperto su un altro dispositivo, è necessario accedere nuovamente con i vecchi dati di login.
 
@@ -340,25 +340,25 @@ Importante: se il link viene aperto su un altro dispositivo, è necessario acced
 
 ## Trasferire l'account
 
-Nota: non deve esistere già un account con il nuovo indirizzo e-mail.
+Nota: non deve già esistere un account con la nuova e-mail.
 
-1.  Cliccare sul razzo. 
+1.  Fare clic sul razzo. 
 
-2.  Cliccare su Impostazioni dell'account (Kontoeinstellungen)
+2.  Fare clic su Impostazioni account (Kontoeinstellungen)
 
 
 ![Guida per l'amministrazione immobiliare – Figura 21](/img/nutzeranleitungen-verwalter/19.png)
 
-3\. Cliccare su Trasferisci account (Konto übertragen)
+3\. Fare clic su Trasferisci account (Konto übertragen)
 
 4\. Inserire la nuova e-mail e confermarla.
 
 5\. Selezionare la nuova lingua.
 
-6\. Cliccare su Account di trasferimento (Übertragungskonto)
+6\. Fare clic su Trasferisci account (Übertragungskonto)
 
-7\. Riceverà al nuovo indirizzo e-mail un link per accettare il trasferimento.
+7\. Riceverai sulla nuova e-mail un link per accettare il trasferimento.
 
-Importante: il link è valido solo 6h. Trascorso questo tempo, la procedura deve essere avviata di nuovo. 
+Importante: il link è valido solo 6h. Dopodiché il processo deve essere avviato nuovamente. 
 
 ![Guida per l'amministrazione immobiliare – Figura 22](/img/nutzeranleitungen-verwalter/22.png)

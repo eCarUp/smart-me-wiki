@@ -133,7 +133,7 @@ Technische Erklärung
 <details id="werte-stimmen-nicht">
 <summary>Zählerwerte stimmen nicht mit physischem Zähler überein</summary>
 
-- Überprüfe die Zählerkonfiguration.
+- Überprüfe die Einstellungen unter **Konfiguration → Zähler und Ordner**.
 
 - Prüfe die Verdrahtung zwischen Zähler und Gateway.
 

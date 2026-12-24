@@ -4,7 +4,7 @@ slug: '/schnittstellen/api'
 description: 'The basic functions of the API are available in the Basic model for non-commercial use.'
 sidebar_label: 'API'
 ---
-<Menueweg>Interfaces → API</Menueweg>
+<Menueweg>Integrations → API</Menueweg>
 
 ### Requirements
 
@@ -17,7 +17,7 @@ The API interface provides simple and secure access to the data of smart-me devi
 
 <Kacheln min="22rem">
 
-<Kachel titel="smart-me Swagger Seite" href="https://api.smart-me.com/swagger/index.html">
+<Kachel titel="smart-me Swagger page" href="https://api.smart-me.com/swagger/index.html">
 
 All API calls are documented here and can be tried out directly.
 
@@ -27,7 +27,7 @@ All API calls are documented here and can be tried out directly.
 
 ### Obis codes
 
-Obis codes are standardized identifiers for measured values in energy meters. Each Obis code uniquely describes which value is measured (e.g. current power consumption, meter reading, voltage per phase).
+Obis codes are standardized identifiers for measured values in energy meters. Each Obis code clearly describes which value is being measured (e.g. current power consumption, meter reading, voltage per phase).
 
 [Obis codes (Excel)](https://drive.google.com/open?id=1eTs4ZXD9AUagGxNEQSof0IWHkZg54nsK6SyHp4ygDSc&authuser=0)
 
@@ -36,7 +36,7 @@ Tip for decoding: On this [website](https://www.kbr.de/de/obis-kennzeichen/obis-
 ### DeviceID
 
 The DeviceID is a unique, name-independent assignment to a metering point.
-It is shown both in the API and in [System Health](/stoerungsbehebung/systemgesundheit) (Systemgesundheit) (Professional feature)
+It is shown both in the API and under [System → Status](/stoerungsbehebung/systemgesundheit) (Professional feature)
 
 ![API – Figure 1](/img/schnittstellen-api/01.png)
 
@@ -81,7 +81,7 @@ Claims
 
 ## OAuth 2.0 (recommended)
 
-smart-me supports the OAuth 2.0 authorization framework. External applications can request access to an account without knowing the login credentials. You can find more information below.
+smart-me supports the OAuth 2.0 authorization framework. External applications can request access to an account without knowing the login credentials. You will find more information further below.
 
 ### OAuth information
 
@@ -93,12 +93,12 @@ To use oAuth, you need an account with the Professional [license model](/planung
 
 - [Log in to the smart-me portal](https://www.smart-me.com/Login.aspx)
 
-- Click API on the left
+- On the left, click API
 
 
 ![API – Figure 4](/img/schnittstellen-api/04.png)
 
-Add oAuth applications
+Add oAuth applications (oAuth Applikationen hinzufügen)
 
 - Confidential (limited to 3 client IDs)
 
@@ -122,7 +122,7 @@ Add oAuth applications
 
     - Can be used as a replacement for Basic Authentication in embedded devices that have no graphical interface.
 
-    - Only supports the OAuth flow "client credentials".
+    - Supports only the "client credentials" OAuth flow.
 
 
 Required information:
@@ -138,7 +138,7 @@ Required information:
 
 ### Grants & Endpoints
 
-The implementation of OAuth is not described in our wiki. You can find the information you need to implement oAuth on this page: [https://oauth.net/2/](https://oauth.net/2/) 
+The implementation of OAuth is not described in our wiki. You will find the information needed to implement oAuth on this page: [https://oauth.net/2/](https://oauth.net/2/) 
 
 Supported Grants (Flows) for oAuth Confidential and Public Applications:
 
@@ -258,7 +258,7 @@ message DeviceValue {
 
 ## Gold partner API
 
-To use our Gold partner API, you need the smart-me Gold partner license model. Further information on this license model can be requested from our sales team.
+To use our gold partner API, you need the smart-me Goldpartner license model. Further information about this license model can be requested from our sales team.
 
 ### Endpoints
 
@@ -400,7 +400,7 @@ PartnerVisualization
 
 ### REST API samples
 
-With this, you can retrieve any data sets that we provide. [https://api.smart-me.com/swagger/index.html](https://api.smart-me.com/swagger/index.html) 
+This lets you retrieve any data sets we make available. [https://api.smart-me.com/swagger/index.html](https://api.smart-me.com/swagger/index.html) 
 
 Python (controlling inputs and outputs)
 
@@ -457,7 +457,7 @@ except requests.exceptions.RequestException as e:
 
 
 
-HTML / Javascript (display all devices with meter reading and last connection)
+HTML / JavaScript (show all devices with meter reading and last connection)
 
 ```
 <html>
@@ -572,13 +572,13 @@ print('OAuth:', oauth_response.status_code) #Returns 200 if successful
 
 
 
-API client library for .Net
+API client library for .NET
 
-To integrate the smart-me API functionality into your .Net application, you can use [this library](https://github.com/eCarUp/smartme-api-client-library-dotnet). It makes HTTP requests to the smart-me REST API. All HTTP request and response bodies are mapped to .Net classes.
+To integrate the smart-me API functionality into your .NET application, you can use [this library](https://github.com/eCarUp/smartme-api-client-library-dotnet). It makes HTTP requests to the smart-me REST API. All HTTP request and response bodies are mapped to .NET classes.
 
 ## Real-time API (webhook) examples
 
-The smart-me Realtime API sends the data serialized with Google protobuffer
+The smart-me real-time API sends the data serialized with Google protobuffer
 
 Proto file
 

@@ -4,20 +4,20 @@ slug: '/schnittstellen/dta-vhka-files'
 description: 'General description of the interface'
 sidebar_label: 'DTA-VHKA Files'
 ---
-<Menueweg>Billing → Create invoice → Export</Menueweg>
+<Menueweg>Billing → Invoices → Export</Menueweg>
 
 ## General description of the interface
 
-DTA-VHKA (data carrier exchange for consumption-based heating and hot water cost billing) is the name of the interface for the electronic exchange of consumption-based data between billing companies and property managers.
+DTA-VHKA (data carrier exchange for consumption-based heating and domestic hot water cost billing) is the name of the interface for the electronic exchange of consumption-based data between billing companies and property managers.
 
-A uniform, Switzerland-wide interface for importing consumption data into property management software ensures efficiency and flexibility.
+A uniform Switzerland-wide interface for importing consumption data into property management software ensures efficiency and flexibility.
 This allows property management companies to work with all meter reading companies, regardless of the software they use.
 
-## Working notes for VHKA files
+## Working notes on VHKA files
 
 - The tenant list is maintained in the property management software. In the smart-me portal, the contracts and vacancies are automatically transferred under "Invoice recipients" ("Rechnungsempfänger").
 
-- The tenant list in the property management software must be complete; vacancies must always be transferred.
+- The tenant list in the property management software must be complete; vacancies must be transferred.
 
 
 ## DTA-VHKA import and export process description
@@ -35,17 +35,17 @@ This allows property management companies to work with all meter reading compani
 - The per mille value for basic costs and variable costs
     (VEWA must be configured in smart-me)
 
-- The price of the accrued costs in a currency, as a total or split into basic costs and variable costs.
+- The price, in a currency, of the accrued costs as a total or split into basic costs and variable costs.
     (VEWA must be configured in smart-me)
 
 
-2.  The billing units and corresponding cost centers must be matchable in both software systems. This is achieved using the external keys in smart-me.
+2.  The billing units and the corresponding cost centres must be matchable in both software systems. This is done using the external keys in smart-me.
 
 3.  The exported VHKA request file can then be uploaded to smart-me Billing.
 
 4.  smart-me Billing calculates the consumption of the individual billing units per energy type and fills the uploaded file with the data.
 
-5.  The file, now supplemented with the data, is exported again.
+5.  The file, supplemented with the data, is exported again.
 
 6.  The supplemented VHKA file can now be uploaded back into the property management software.
 
@@ -70,27 +70,27 @@ This allows property management companies to work with all meter reading compani
 
 3\. Download the supplemented file to your computer using "Download" ("Herunterladen").
 
-## Linking cost centers with smart-me energy tariffs and residential units
+## Linking the cost centres with smart-me energy tariffs and residential units
 
-For the connection between the property management software and the smart-me property to work, matching cost centers and residential units must be created in both systems.
+For the connection between the property management software and the smart-me property to work, matching cost centres and residential units must be created in both systems.
 
-These in turn are linked once to the tariffs and residential units in smart-me via ID numbers from the order file.
+These are in turn linked once to the tariffs and residential units in smart-me via ID numbers from the order file.
 
 The overview below applies in principle to all property management systems.
 
-### Cost centers and tariff links when one cost center = one tariff system
+### Cost centres and tariff links when one cost centre = one tariff system
 
-Cost centers for heating, cooling, domestic hot water and cold water
+Cost centres for heating, cooling, domestic hot water and cold water
 
 ![DTA-VHKA Files Import / Export (Beta) – Figure 4](/img/schnittstellen-dta-vhka-files/04.png)
 
-Cost centers for electricity
+Cost centres for electricity
 
 ![DTA-VHKA Files Import / Export (Beta) – Figure 5](/img/schnittstellen-dta-vhka-files/05.png)
 
-### Cost centers and tariff links when one cost center = several tariffs combined
+### Cost centres and tariff links when one cost centre = several tariffs combined
 
-Cost centers for heating, cooling, domestic hot water and cold water when combined
+Cost centres for heating, cooling, domestic hot water and cold water when combined
 
 Combinations:
 
@@ -101,43 +101,43 @@ Combinations:
 
 ![DTA-VHKA Files Import / Export (Beta) – Figure 6](/img/schnittstellen-dta-vhka-files/06.png)
 
-Cost centers for combined electricity
+Cost centres for combined electricity
 
 Most common combinations:
 
-- Grid electricity cost center: HT and NT tariffs + peak electricity
+- Grid electricity cost centre: tariffs HT and NT + peak-load electricity
 
-- Local electricity cost center: solar electricity HT + solar electricity NT tariffs 
+- Local electricity cost centre: tariffs solar electricity HT + solar electricity NT 
 
 
 ![DTA-VHKA Files Import / Export (Beta) – Figure 7](/img/schnittstellen-dta-vhka-files/07.png)
 
-### Linking cost centers with energy tariffs (defining VKA keys)
+### Linking cost centres with energy tariffs (defining VKA keys)
 
-External keys are required to match the billing units and cost centers in the request file with the tariffs and billing units of the smart-me platform. 
+External keys are required to match the billing units and cost centres in the request file with the tariffs and billing units of the smart-me platform. 
 
 Note:
-As long as there are no changes on the property management software side (additional rooms or cost centers), the external keys are static and do not need to be renewed each time.
+As long as there are no changes on the property management software side (additional rooms or cost centres), the external keys are static and do not need to be renewed each time.
 
 ![DTA-VHKA Files Import / Export (Beta) – Figure 8](/img/schnittstellen-dta-vhka-files/08.png)
 
-So that the cost centers in the VHKA order file can be assigned unambiguously, a matching tariff must be defined and linked in the smart-me portal for each queried energy source.
+So that the cost centres in the VHKA order file can be assigned unambiguously, a matching tariff must be defined and linked in the smart-me portal for each queried energy source.
 
 The link is made via the respective external key of the created tariff.
 
-If several tariffs are linked to the same cost center, several tariffs simply receive the same cost center ID.
+If several tariffs are linked to the same cost centre, several tariffs simply receive the same cost centre ID.
 
 Single:
-Grid electricity cost center (ID= 6) --> Uniform grid tariff ( External key = 6)
+Grid electricity cost centre (ID= 6) --> Single tariff grid ( External key = 6)
 
 Combined:
-Grid electricity cost center (ID= 6) \-->  Peak tariff ( External key = 6) and off-peak tariff (External key = 6)
+Grid electricity cost centre (ID= 6) \-->  Peak tariff ( External key = 6) and off-peak tariff (External key = 6)
 
 Note: 
 
-- If electricity tariffs are transmitted in combination, the prices for the electrical tariffs must be stored in smart-me!
+- If electricity tariffs are transmitted combined, the prices for the electricity tariffs must be stored in smart-me!
 
-- For heating and water tariffs in combination, the costs are not required in smart-me.
+- For combined heat and water tariffs, the costs are not required in smart-me.
 
 
 ![DTA-VHKA Files Import / Export (Beta) – Figure 9](/img/schnittstellen-dta-vhka-files/09.png)
@@ -149,7 +149,7 @@ List according to Qualipool: [https://qualipool.ch/projekt/](https://qualipool.c
 
 - [Immotop2](/schnittstellen/dta-vhka-files/immotop2)
 
-- Rimo R5 (see Immotop2 instructions )
+- Rimo R5 (Immotop2 instructions )
 
 - [Garaio REM](/schnittstellen/dta-vhka-files/garaio-rem)
 

@@ -1,7 +1,7 @@
 ---
-title: 'Décompte de l''énergie (Suisse)'
+title: 'Décompte d''énergie (Suisse)'
 slug: '/konfiguration/billing'
-description: 'Vous avez besoin d''un abonnement smart-me Professional pour pouvoir établir des décomptes des coûts énergétiques.'
+description: 'Vous avez besoin d''un abonnement smart-me Professional pour pouvoir établir des décomptes de frais d''énergie.'
 sidebar_label: 'Facturation'
 naechste_schritte: [konfiguration/billing/einstellungen]
 vorheriger_schritt: konfiguration/wenndann-aktionen/alarme
@@ -12,13 +12,13 @@ vorheriger_schritt: konfiguration/wenndann-aktionen/alarme
 
 ### Prérequis
 
-Vous avez besoin d'un abonnement smart-me Professional pour pouvoir établir des décomptes des coûts énergétiques. 
+Vous avez besoin d'un abonnement smart-me Professional pour pouvoir établir des décomptes de frais d'énergie. 
 
 ## Configurer le décompte étape par étape
 
-Ce guide étape par étape a pour but de vous aider à configurer votre Billing. Veuillez noter qu'il ne s'agit que d'un exemple dont vous pouvez vous inspirer. Selon la structure de votre immeuble, il y aura des différences par rapport à notre exemple. 
+Avec ce guide étape par étape, nous souhaitons vous aider à configurer votre Billing. Veuillez noter qu'il s'agit uniquement d'un exemple dont vous pouvez vous inspirer. Selon la structure de votre immeuble, il y aura des différences par rapport à notre exemple. 
 
-Chaque étape a sa propre page. Vous pouvez les parcourir dans l'ordre — au bas de chaque page figure la suite — ou passer directement d'ici à l'étape où vous en êtes.
+Chaque étape a sa propre page. Vous pouvez les parcourir dans l'ordre — au bas de chaque page, vous trouverez la suite — ou accéder directement ici à l'étape où vous en êtes.
 
 <Ablauf land="ch" bis="konfiguration/billing/rechnung-erstellen" />
 
@@ -28,7 +28,7 @@ Chaque étape a sa propre page. Vous pouvez les parcourir dans l'ordre — au ba
 
 ## Webinaire smart-me Billing de A à Z
 
-Notre webinaire explique étape par étape comment établir des décomptes des coûts énergétiques avec l'outil Billing :
+Notre webinaire explique étape par étape comment établir des décomptes de frais d'énergie avec l'outil Billing :
 
 <div className="row">
 <div className="col col--6">
@@ -42,7 +42,7 @@ Notre webinaire explique étape par étape comment établir des décomptes des c
 
 Contenu de la vidéo
 
-- Configuration des heures pleines et heures creuses en tarif unique
+- Configuration des heures pleines et des heures creuses en tarif unique
 
 - Adaptation des prix des tarifs virtuels
 
@@ -58,7 +58,7 @@ Contenu de la vidéo
 <div className="row">
 <div className="col col--6 bild--mitte">
 
-<Embed src="https://drive.google.com/file/d/1vVJ5y0_sV8l2NgH8Pf-gJCn36MmDXWfe/preview" height="340px" title="Drive, exemple de décompte des coûts énergétiques.pdf" />
+<Embed src="https://drive.google.com/file/d/1vVJ5y0_sV8l2NgH8Pf-gJCn36MmDXWfe/preview" height="340px" title="Drive, exemple de décompte des frais d'énergie.pdf" />
 
 [Exemple : décompte d'électricité (.pdf)](https://drive.google.com/file/d/1vVJ5y0_sV8l2NgH8Pf-gJCn36MmDXWfe/view?usp=sharing)
 
@@ -79,12 +79,12 @@ Contenu de la vidéo
 <div className="row">
 <div className="col col--7">
 
-Une nouvelle tuile s'affiche désormais dans la vue standard du dossier de l'unité de décompte (p. ex. un appartement). Elle indique les relevés du compteur pour les tarifs virtuels. Un clic sur cette tuile affiche la courbe de charge des tarifs virtuels. 
+Dans la vue standard du dossier de l'unité de décompte (p. ex. un appartement), une nouvelle tuile s'affiche désormais. Elle indique les relevés du compteur pour les tarifs virtuels. Un clic sur cette tuile affiche la courbe de charge des tarifs virtuels. 
 
 </div>
 <div className="col col--5 bild--mitte">
 
-![Décompte de l'énergie – Illustration 12](/img/konfiguration-billing/12.jpg)
+![Billing : décompte d'énergie – Illustration 12](/img/konfiguration-billing/12.jpg)
 
 </div>
 </div>
@@ -93,7 +93,7 @@ Une nouvelle tuile s'affiche désormais dans la vue standard du dossier de l'uni
 
 La plateforme smart-me utilise le compteur de production (compteur PV) pour déterminer la quantité d'électricité produite et le compteur virtuel de consommation totale pour déterminer la quantité d'électricité consommée. Une part en pourcentage de l'électricité solaire en est déduite. 
 
-Chaque compteur d'électricité (locataire) a ainsi droit à la même part d'électricité solaire par tranche de 15 minutes, p. ex. 40 % de sa consommation en kWh.
+Chaque compteur d'électricité (locataire) a ainsi droit à la même part d'électricité solaire par tranche de 15 minutes, p. ex. 40% de sa consommation en kWh.
 
 Exemple de répartition de l'électricité solaire
 
@@ -109,6 +109,6 @@ La précision peut être améliorée en configurant le compteur de bilan pour le
 
 <div className="bild--voll">
 
-![Décompte de l'énergie – Illustration 13](/img/konfiguration-billing/13.png)
+![Billing : décompte d'énergie – Illustration 13](/img/konfiguration-billing/13.png)
 
 </div>

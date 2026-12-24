@@ -1,13 +1,13 @@
 ---
 title: 'Cloud License'
 slug: '/planung/cloud-lizenzen'
-description: 'Note that the account only reaches Professional status if every metering point has an equivalent licence.'
+description: 'Note that the account only reaches Professional status if every metering point has an equivalent license.'
 sidebar_label: 'Cloud License'
 symbol: 'lizenz'
 ---
-Note that the account only reaches Professional status if every metering point has an equivalent licence.
+Note that the account only reaches Professional status if every metering point has an equivalent license.
 
-## The three licence levels
+## The three license tiers
 
 <Kacheln min="14rem">
 
@@ -33,14 +33,14 @@ Standard for:
 - [3-Phase Meter Telstar](/produkte/telstar-80a)
 - [3-Phase Meter Telstar CT](/produkte/telstar-ct)
 - [Kamstrup Module](/produkte/kamstrup-modul) (discontinued)
-- [Pico EV Charger](/produkte/pico-ladestation)
+- [Pico charging station](/produkte/pico-ladestation)
 
 **Scope**
 
-- [If / Then Actions](/konfiguration/wenndann-aktionen) (without Pico control)
+- [If/then actions](/konfiguration/wenndann-aktionen) (without Pico control)
 - Reports
 - Load profiles
-- Extended folder and meter management
+- Advanced folder and meter management
 - [Public Links](/konfiguration/visualisierung)
 - 1 measured value per minute (API)
 - API: private use and control only \*\*
@@ -49,19 +49,19 @@ Standard for:
 
 <Kachel titel="Professional *">
 
-Upgrade available for all metering points in the smart-me Cloud.
+Upgrade possible for all metering points in the smart-me Cloud.
 
-**Scope: everything from Limited, plus**
+**Scope: everything in Limited, plus**
 
 - [Billing](/konfiguration/billing)
-- [Virtual Meters](/konfiguration/virtuelle-zaehler)
+- [Virtual meters](/konfiguration/virtuelle-zaehler)
 - [Auto Export](/schnittstellen/auto-export)
-- [User configuration](/konfiguration/benutzerkonfiguration)
+- [Users](/konfiguration/benutzerkonfiguration)
 - [Pico dynamic load management](/produkte/pico-ladestation/pico-lastmanagement)
-- If/Then → Pico control
+- If/then → Pico control
 - oAuth
 - [Modbus TCP](/schnittstellen/modbus-tcp)
-- [System Health](/stoerungsbehebung/systemgesundheit)
+- [System status](/stoerungsbehebung/systemgesundheit)
 - 1 measured value per second (API)
 - API: for private **and commercial** use
 
@@ -69,25 +69,25 @@ Upgrade available for all metering points in the smart-me Cloud.
 
 </Kacheln>
 
-\*The respective subscription level is only reached if every meter point in the account has the same licence level.
+\*The respective subscription tier is only reached if every meter point in the account has the same license tier.
 
-\*\* Commercial use of the API always requires the Professional subscription level.
+\*\* Commercial use of the API always requires the Professional subscription tier.
 
-Professional = All meters in the account have a Professional licence.
+Professional = All meters in the account have a Professional license.
 
-The meter with the lowest subscription level in the account determines the overall subscription level of the account.
+The meter with the lowest subscription tier in the account determines the overall subscription tier of the account.
 
-Mixed accounts are not possible; they remain at Basic or Limited status if the number of licences is insufficient.
+Mixed accounts are not possible and remain in Basic or Limited status if the number of licenses is insufficient.
 
-## Calculating the correct number of Professional licences
+## Calculating the correct number of Professional licenses
 
-For your account to reach Professional status, you need at least one Professional licence for every meter (including virtual meters) in the account.
+For your account to reach Professional status, you need at least one Professional license for every meter (including virtual meters) in the account.
 
-It is not possible to mix licensed and unlicensed meters in one account.
+It is not possible to mix licensed meters with unlicensed ones in one account.
 
-Rule of thumb for ZEV and vZEV with a uniform solar and / or battery tariff:
+Rule of thumb for ZEV and vZEV with a uniform solar and/or battery tariff:
 
-- ZEV with 1x PV system: number of meters = number of licences
+- ZEV with 1x PV system: number of meters = number of licenses
 - ZEV with \>1x PV system (visualizations): number of meters + 1 (virtual)
 
 Rule of thumb for ZEV systems with separate solar and battery tariffs (AC-coupled systems only):
@@ -107,7 +107,7 @@ Total Professional all energy types: 5 units
 - 3x Telstar 80A
 - 2x Telstar CT
 
-Professional licences all energy types: 5 units
+Professional licenses all energy types: 5 units
 
 1x M-Bus Gateway with connected heat / water meters
 
@@ -116,43 +116,43 @@ Professional licences all energy types: 5 units
 - 3x domestic hot water meters
 - 3x cold water meters
 
-Professional licences for heat / water / gas: 12 units
+Professional licenses for heat / water / gas: 12 units
 
-**Total Professional licences: 17 units**
+**Total Professional licenses: 17 units**
 
-**Note:** The M-Bus Gateway itself does not require a licence.
+**Note:** The M-Bus Gateway itself does not require a license.
 
-## Licence fulfilment
+## License fulfilment
 
-The installation described above with different energy sources can now be licensed in two ways.
+The installation described above with various energy sources can now be licensed in two ways.
 
 ### Monthly subscription
 
-The installation requires 18 Professional licences.
+The installation requires 18 Professional licenses.
 
-These can be purchased for a monthly fee and cover all energy types at all times.
+These can be purchased for a monthly fee and cover all energy types at any time.
 
-- 18x Monthly Professional licence all energy types
+- 18x monthly Professional license all energy types
 
 The monthly subscription is subject to inflation and deflation effects.
 
-### Multi-year licence model
+### Multi-year license model
 
-The installation requires a total of 18 Professional licences.
+The installation requires a total of 18 Professional licenses.
 
-- 6x Professional licence all energy types, 10 years (electricity + virtual meters)
-- 12x Professional licence heat / water / gas, 10 years
+- 6x Professional license all energy types, 10 years (electricity + virtual meters)
+- 12x Professional license heat / water / gas, 10 years
 
 
-On average, multi-year licences are more cost-effective and are not subject to inflation or deflation effects during the period of use.
+On average, the multi-year licenses are more cost-effective and are not subject to inflation or deflation effects during the period of use.
 
 ## Are you a "Professional" customer?
 
-The figures below make it easy to find out whether you need Professional licences in your account. 
+The figures below make it easy to find out whether you need Professional licenses in your account. 
 
 ### ZEV billing
 
-For ZEV billing, the decisive factors are which tariff system is to be mapped and whether billing is to be automated.
+For ZEV (association for own consumption) billing, the decisive factors are which tariff system is to be mapped and whether billing is to be automated.
 
 <div className="bild--voll">
 

@@ -2,11 +2,11 @@
 title: 'Créer des utilisateurs'
 slug: '/konfiguration/benutzerkonfiguration'
 description: 'Vous avez besoin d''un abonnement smart-me Professional pour utiliser cette fonction.'
-sidebar_label: 'Configuration des utilisateurs'
+sidebar_label: 'Créer des utilisateurs'
 naechste_schritte: [konfiguration/visualisierung]
 vorheriger_schritt: [konfiguration/billing/rechnung-erstellen, konfiguration/billing-deutschland/rechnung-erstellen]
 ---
-<Menueweg>Configuration de l'utilisateur</Menueweg>
+<Menueweg>Réglages → Utilisateurs</Menueweg>
 
 ### Prérequis
 
@@ -24,11 +24,11 @@ Pour créer de nouveaux utilisateurs, procédez comme suit :
 
 Veuillez noter que vous devez d'abord [créer des dossiers](/konfiguration/ordnerkonfiguration).
 
-1.  Connectez-vous sur le [site web](https://web.smart-me.com/login/) de smart-me.
+1.  Connectez-vous sur le [site web](https://web.smart-me.com/login/) smart-me.
 
-2.  Cliquez en haut à droite sur Configuration (Konfiguration)
+2.  Ouvrez le groupe **Réglages** (Konfiguration) dans le menu.
 
-3.  Sélectionnez Configuration de l'utilisateur (Benutzerkonfiguration)
+3.  Sélectionnez **Utilisateurs** (Benutzer).
 
 4.  Créez un nouvel utilisateur en cliquant sur Ajouter un utilisateur (Benutzer hinzufügen).
 
@@ -67,8 +67,8 @@ Créez maintenant les visualisations pour les locataires ou pour le propriétair
 
 Une vue spéciale pour les locataires est disponible pour les tarifs virtuels. Elle affiche la consommation d'énergie actuelle (électricité) et sa provenance (solaire ou réseau). En outre, la barre indique la source d'approvisionnement en électricité au cours de la période écoulée.
 
-Cette vue doit être configurée en plus pour chaque nœud d'appartement.
+Cette vue doit en plus être configurée pour chaque nœud d'appartement.
 
-La visualisation s'appelle : "Tarifs virtuels simples appartement" ("Einfache virtuelle Tarife Wohnung")
+La visualisation s'appelle : « Tarifs virtuels simples – appartement » (Einfache virtuelle Tarife Wohnung)
 
 ![Créer des utilisateurs – figure 4](/img/konfiguration-benutzerkonfiguration/04.png)

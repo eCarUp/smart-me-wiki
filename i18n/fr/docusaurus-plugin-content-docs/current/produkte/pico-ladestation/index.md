@@ -202,7 +202,7 @@ COM est le conducteur neutre, IN1 et IN2 doivent être alimentés par une tensio
 Attention :
 Le délestage peut être câblé soit sur tous les Pico, soit au minimum sur un Pico de chaque groupe de charge. Cette fonction est également garantie sans connexion Internet.
 
-Le délestage peut aussi être effectué avec la [gestion de la charge multiniveau](/konfiguration/multilevel-lastmanagement/mlm-konfigurieren#configuration-du-délestage) via l'entrée numérique (E1) d'un Telstar 80A ou d'un Telstar CT.
+Le délestage peut aussi être effectué avec la [gestion de la charge multiniveau](/konfiguration/multilevel-lastmanagement/mlm-konfigurieren) via l'entrée numérique (E1) d'un Telstar 80A ou d'un Telstar CT.
 
 </div>
 <div className="col col--5 bild--mitte">

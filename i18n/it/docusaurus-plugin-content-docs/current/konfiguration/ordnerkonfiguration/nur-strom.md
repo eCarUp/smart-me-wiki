@@ -1,11 +1,11 @@
 ---
-title: 'Immobile solo con elettricità'
+title: 'Proprietà solo con elettricità'
 slug: '/konfiguration/ordnerkonfiguration/nur-strom'
 description: 'Solo elettricità con o senza mobilità elettrica in edifici singoli o complessi residenziali'
-sidebar_label: 'Immobile solo con elettricità'
+sidebar_label: 'Proprietà solo con elettricità'
 naechste_schritte: [konfiguration/wenndann-aktionen/alarme]
 ---
-<Menueweg>Configurazione di contatori e cartelle</Menueweg>
+<Menueweg>Setup → Contatori e cartelle</Menueweg>
 
 ### Solo elettricità con o senza mobilità elettrica in edifici singoli o complessi residenziali
 
@@ -13,37 +13,37 @@ Rilevante per i RCP (raggruppamento ai fini del consumo proprio) con contatori e
 
 Struttura delle cartelle per lo smart-me Billing elettricità
 
-Struttura delle cartelle: la struttura a due livelli è obbligatoria.
+Struttura delle cartelle: la struttura su due livelli è obbligatoria.
 
-A questo livello si configura un conteggio, che comprende come cartelle subordinate tutti gli appartamenti, i locali e i parcheggi con i relativi contatori elettrici.
+A questo livello viene impostato un conteggio, che comprende tutti gli appartamenti, i locali e i posteggi come cartelle subordinate e i relativi contatori elettrici.
 
-- 1 cartella per l'immobile (ad es. Altgasse RCP)
+- 1 cartella per la proprietà (ad es. Altgasse ZEV)
 
-    - 1 sottocartella per ogni unità di conteggio, ossia per ogni appartamento o destinatario della fattura. La nostra proposta per la denominazione delle cartelle
+    - 1 sottocartella per ogni unità di conteggio, cioè per ogni appartamento o destinatario della fattura. La nostra proposta per la denominazione delle cartelle
 
 
 Denominazione delle unità di conteggio (consigli):
 
-- -   RCP con un solo edificio: denominazione dell'appartamento (ad es. APP 1° piano sinistra, APP 1° piano, destra, ecc....)
+- -   RCP con un edificio: denominazione dell'appartamento (ad es. WHG OG Links, WHG OG, rechts, ecc....)
 
-    - RCP con più edifici:  denominazione della casa e denominazione dell'appartamento (ad es. Altgasse 13 APP 1° piano sinistra, Altgasse13 APP 1° piano, destra, ecc....)
+    - RCP con più edifici:  denominazione della casa e denominazione dell'appartamento (ad es. Altgasse 13 WHG OG Links, Altgasse13 WHG OG, rechts, ecc....)
 
 
 3a. Struttura di base
 
-![Immobile solo con elettricità – Figura 1](/img/konfiguration-ordnerkonfiguration-nur-strom/01.png)
+![Proprietà solo con elettricità – Figura 1](/img/konfiguration-ordnerkonfiguration-nur-strom/01.png)
 
 ### Assegnazione dei contatori
 
-Assegni i contatori rilevanti ai nodi tramite la funzione drag and drop.
+Assegna i contatori rilevanti ai nodi con la funzione drag and drop.
 
 Informazioni importanti sull'assegnazione:
 
 Elettricità / calore / acqua
 
-Assegni i punti di misura direttamente alle unità di conteggio solo se il destinatario della fattura dovrà in seguito pagare il 100% del prelievo.
+Assegna i punti di misura direttamente alle unità di conteggio solo se il destinatario della fattura dovrà poi pagare il 100% del prelievo.
 
-Se desidera assegnare un contatore solo in parte a una singola unità di conteggio, sposti il contatore in un nodo all'interno del nodo "Contatori tecnici" ("Technischen Zähler").
+Se vuoi assegnare un contatore solo in parte a una singola unità di conteggio, sposta il contatore in un nodo all'interno del nodo "Contatori tecnici" ("Technische Zähler").
 
 In seguito, nel Billing, un contatore di questo tipo può essere ripartito in percentuale.
 
@@ -56,18 +56,18 @@ Esempi:
 
 Stazioni di ricarica con smart-me Pico / Zaptec / Easee
 
-Non assegni le stazioni di ricarica direttamente agli appartamenti; crei piuttosto un'unità di conteggio separata per la stazione di ricarica. In questo modo i cambi di inquilino sono più semplici da gestire.
+Non assegnare le stazioni di ricarica direttamente agli appartamenti: crea piuttosto un'unità di conteggio separata per la stazione di ricarica. In questo modo i cambi di inquilino si gestiscono più facilmente.
 
 Stazioni di ricarica di altri produttori
 
-Le stazioni di ricarica di altri produttori non vengono gestite né conteggiate direttamente in smart-me. In questo caso crei un nodo per la partenza della mobilità elettrica come unità di conteggio e assegni il contatore di partenza al nodo. In questo modo ottiene il consumo complessivo di tutte le stazioni di ricarica.
+Le stazioni di ricarica di altri produttori non vengono gestite né conteggiate direttamente in smart-me. In questo caso crea un nodo per la partenza della mobilità elettrica come unità di conteggio e assegna il contatore di partenza al nodo. Così ottieni il consumo complessivo di tutte le stazioni di ricarica.
 
 
 
 3a. Struttura dettagliata con contatori
 
-![Immobile solo con elettricità – Figura 2](/img/konfiguration-ordnerkonfiguration-nur-strom/02.png)
+![Proprietà solo con elettricità – Figura 2](/img/konfiguration-ordnerkonfiguration-nur-strom/02.png)
 
-### Infine, crei gli allarmi per un'interruzione della connessione.
+### Infine, crea gli allarmi per un'interruzione della connessione.
 
-In questo modo si accorge per tempo se un contatore smette di funzionare e riduce al minimo la conseguente lacuna nei dati di misura.
+In questo modo ti accorgi per tempo se un contatore smette di funzionare e riduci al minimo la lacuna nei dati di misura che ne deriva.

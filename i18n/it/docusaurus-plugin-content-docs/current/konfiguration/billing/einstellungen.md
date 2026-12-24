@@ -1,7 +1,7 @@
 ---
 title: 'Impostazioni della fatturazione'
 slug: '/konfiguration/billing/einstellungen'
-description: 'Valuta, IVA, logo, intestazione e piè di pagina: le impostazioni generali che valgono per ogni conteggio.'
+description: 'Valuta, imposta sul valore aggiunto, logo, intestazione e piè di pagina: le impostazioni generali valide per ogni conteggio.'
 sidebar_label: 'Impostazioni'
 naechste_schritte: [konfiguration/billing/konfiguration-rechnungsstellung]
 vorheriger_schritt: konfiguration/billing/index
@@ -19,7 +19,7 @@ Qui configuri la valuta e l'applicazione dell'IVA.
 
 Impostazioni concrete per l'IVA:
 
-- Caso A: sei un RCP (raggruppamento ai fini del consumo proprio), realizzi sicuramente meno di 100'000CHF di fatturato con l'elettricità e non ti sei assoggettato volontariamente all'IVA:
+- Caso A: sei un RCP (raggruppamento ai fini del consumo proprio), realizzi con certezza meno di 100'000CHF di fatturato con l'elettricità e non ti sei assoggettato volontariamente all'IVA:
 
     \- IVA 0%
 
@@ -45,9 +45,9 @@ Impostazioni concrete per l'IVA:
 <div className="row">
 <div className="col col--6">
 
-Approfittane per configurare anche il tuo logo per la fattura.
+Già che ci sei, configura anche il tuo logo per la fattura.
 
-Inserisci nell'intestazione il contatto e l'indirizzo del mittente della fattura e rivolgi qualche parola cordiale ai tuoi clienti nel piè di pagina.
+Completa l'intestazione con i contatti e l'indirizzo di chi invia la fattura e rivolgi qualche parola cordiale ai tuoi clienti nel piè di pagina.
 
 </div>
 <div className="col col--6 bild--mitte">

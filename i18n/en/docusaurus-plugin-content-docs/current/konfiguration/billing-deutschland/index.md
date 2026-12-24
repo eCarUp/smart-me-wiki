@@ -1,7 +1,7 @@
 ---
 title: 'Energy Billing (Germany)'
 slug: '/konfiguration/billing-deutschland'
-description: 'Electricity billing under § 42 of the German Energy Industry Act (EnWG): billing units, virtual tariffs, metering concept and invoicing for German tenant electricity.'
+description: 'Electricity billing under § 42 of the German Energy Industry Act (EnWG): billing units, virtual tariffs, metering concept and invoice creation for German tenant electricity.'
 sidebar_label: 'Billing Germany'
 naechste_schritte: [konfiguration/billing-deutschland/einstellungen]
 vorheriger_schritt: konfiguration/wenndann-aktionen/alarme
@@ -18,18 +18,18 @@ This page guides you through billing for **German tenant electricity**.
 
 ## Configuring billing step by step
 
-Each step has its own page. You can work through them in order — the bottom of each page tells you what comes next — or jump straight to the step you are currently on.
+Each step has its own page. You can work through them in order — the bottom of each page tells you how to continue — or jump directly from here to where you currently are.
 
 <Ablauf land="de" bis="konfiguration/billing-deutschland/rechnung-erstellen" />
 
-## Video Tutorial
+## Video tutorial
 
 Our video tutorial explains the additional settings required, step by step.
 
 <div className="row">
 <div className="col col--4">
 
-<Video src="KSCBESne84M" title="YouTube video, smartRED webinar: How tenant electricity works – simple implementation and features explained" />
+<Video src="KSCBESne84M" title="YouTube video, smartRED webinar: How tenant electricity works – simple implementation and functions explained" />
 
 Introduction to tenant electricity
 

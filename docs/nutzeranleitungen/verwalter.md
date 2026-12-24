@@ -1,7 +1,7 @@
 ---
 title: 'Anleitung für Verwalter'
 slug: '/nutzeranleitungen/verwalter'
-description: 'smart-me Startseite -> Benutzerkonfiguration'
+description: 'smart-me Startseite → Konfiguration → Benutzer'
 sidebar_label: 'Verwalter'
 ---
 ## Video
@@ -15,7 +15,7 @@ sidebar_label: 'Verwalter'
 <div className="row">
 <div className="col col--5">
 
-smart-me Startseite -> Benutzerkonfiguration
+smart-me Startseite → Konfiguration → Benutzer
 
 </div>
 <div className="col col--7 bild--mitte">
@@ -84,7 +84,7 @@ Wie man einen Mieterzugang erstellt, einen Mieterwechsel im smart-me Billing vol
 
 Mieter erstellen
 
-1.  Navigiere zu "Benutzerkonfiguration"
+1.  Navigiere zu **Konfiguration → Benutzer**
 
 2.  Wähle "Benutzer hinzufügen"
 
@@ -295,7 +295,7 @@ Bsp. 01.10.2024 bis 04.11.2024 kann nun abgerechnet werden.
 
 ### Erstellte Rechnung anschauen
 
-1.  Rechnungserstellung -> Rechnungen anwählen
+1.  **Abrechnung → Rechnungen** anwählen
 
 2.  Liegenschaft oder einzelne Abrechnungseinheit auswählen
 

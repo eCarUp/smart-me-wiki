@@ -1,11 +1,11 @@
 ---
 title: 'Licences cloud'
 slug: '/planung/cloud-lizenzen'
-description: 'Veuillez noter que le statut Professional du compte n''est atteint que si chaque point de mesure dispose d''une licence équivalente.'
+description: 'Notez que le statut Professional du compte n''est atteint que si chaque point de mesure dispose d''une licence équivalente.'
 sidebar_label: 'Licences cloud'
 symbol: 'lizenz'
 ---
-Veuillez noter que le statut Professional du compte n'est atteint que si chaque point de mesure dispose d'une licence équivalente.
+Notez que le statut Professional du compte n'est atteint que si chaque point de mesure dispose d'une licence équivalente.
 
 ## Les trois niveaux de licence
 
@@ -15,7 +15,7 @@ Veuillez noter que le statut Professional du compte n'est atteint que si chaque 
 
 Standard pour les compteurs API, OCPP et M-Bus :
 
-- [Passerelle M-Bus](/produkte/m-bus-gateway)
+- [M-Bus Gateway](/produkte/m-bus-gateway)
 
 **Étendue**
 
@@ -56,14 +56,14 @@ Extension possible pour tous les points de mesure dans le cloud smart-me.
 - [Billing](/konfiguration/billing)
 - [Compteurs virtuels](/konfiguration/virtuelle-zaehler)
 - [Auto Export](/schnittstellen/auto-export)
-- [Configuration des utilisateurs](/konfiguration/benutzerkonfiguration)
+- [Utilisateurs](/konfiguration/benutzerkonfiguration)
 - [Gestion dynamique de la charge Pico](/produkte/pico-ladestation/pico-lastmanagement)
 - Si/alors → régulation Pico
 - oAuth
 - [Modbus TCP](/schnittstellen/modbus-tcp)
-- [Santé du système](/stoerungsbehebung/systemgesundheit)
+- [État du système](/stoerungsbehebung/systemgesundheit)
 - 1 valeur mesurée par seconde (API)
-- API : pour un usage privé **et commercial**
+- API : pour usage privé **et commercial**
 
 </Kachel>
 
@@ -75,22 +75,22 @@ Extension possible pour tous les points de mesure dans le cloud smart-me.
 
 Professional = tous les compteurs du compte disposent d'une licence Professional.
 
-Le compteur ayant le niveau d'abonnement le plus bas dans le compte détermine le niveau d'abonnement global du compte.
+Le compteur ayant le niveau d'abonnement le plus bas du compte détermine le niveau d'abonnement global du compte.
 
 Les comptes mixtes ne sont pas possibles et restent au statut Basic ou Limited si le nombre de licences est insuffisant.
 
-## Calculer le bon nombre de licences Professional
+## Calculer le nombre correct de licences Professional
 
-Pour que votre compte obtienne le statut Professional, vous avez besoin d'au moins une licence Professional pour chaque compteur (y compris les compteurs virtuels) du compte.
+Pour que votre compte passe au statut Professional, vous avez besoin d'au moins une licence Professional pour chaque compteur (y compris virtuel) du compte.
 
-Il n'est pas possible de combiner des compteurs sous licence et des compteurs sans licence dans un même compte.
+Il n'est pas possible de mélanger des compteurs sous licence et des compteurs sans licence dans un même compte.
 
-Règle empirique pour les RCP (regroupement dans le cadre de la consommation propre) et RCP virtuels (vRCP) avec un tarif solaire et / ou batterie uniforme :
+Règle empirique pour les RCP (regroupement dans le cadre de la consommation propre) et les RCP virtuels (vRCP) avec un tarif solaire et / ou de batterie uniforme :
 
 - RCP avec 1x installation PV : nombre de compteurs = nombre de licences
 - RCP avec \>1x installation PV (visualisations) : nombre de compteurs + 1 (virtuel)
 
-Règle empirique pour les systèmes RCP avec tarifs solaire et batterie séparés (uniquement systèmes couplés AC) :
+Règle empirique pour les systèmes RCP avec tarifs solaire et de batterie séparés (uniquement systèmes couplés AC) :
 
 - RCP avec 1x installation PV : nombre de compteurs + 1 (virtuel)
 - RCP avec >1x installation PV : nombre de compteurs + 2 (virtuels)
@@ -100,31 +100,31 @@ Règle empirique pour les systèmes RCP avec tarifs solaire et batterie séparé
 - 3x Telstar 80A
 - 2x Telstar CT
 
-Total Professional tous types d'énergie : 5 unités
+Total Professional tous types d'énergie : 5 pièces
 
 ### Exemple électricité avec compteurs smart-me + chaleur / eau avec M-Bus (1x PV)
 
 - 3x Telstar 80A
 - 2x Telstar CT
 
-Licences Professional tous types d'énergie : 5 unités
+Licences Professional tous types d'énergie : 5 pièces
 
-1x passerelle M-Bus avec compteurs de chaleur / d'eau raccordés
+1x M-Bus Gateway avec compteurs de chaleur / d'eau raccordés
 
 - 3x chaleur
 - 3x froid
 - 3x compteurs d'eau chaude sanitaire
 - 3x compteurs d'eau froide
 
-Licences Professional pour chaleur / eau / gaz : 12 unités
+Licences Professional pour chaleur / eau / gaz : 12 pièces
 
-**Total licences Professional : 17 unités**
+**Total licences Professional : 17 pièces**
 
-**Remarque :** la passerelle M-Bus elle-même ne nécessite pas de licence.
+**Remarque :** le M-Bus Gateway lui-même ne nécessite pas de licence.
 
 ## Couverture des licences
 
-L'installation décrite ci-dessus, avec différents vecteurs énergétiques, peut désormais être couverte par des licences de deux manières.
+L'installation décrite ci-dessus avec différents agents énergétiques peut être couverte par des licences de deux manières.
 
 ### Abonnement mensuel
 
@@ -134,7 +134,7 @@ Celles-ci peuvent être achetées pour un montant mensuel et couvrent à tout mo
 
 - 18x licence Professional mensuelle tous types d'énergie
 
-L'abonnement mensuel est soumis aux effets de l'inflation et de la déflation.
+L'abonnement mensuel est soumis aux effets d'inflation et de déflation.
 
 ### Modèle de licence pluriannuelle
 

@@ -5,17 +5,17 @@ description: 'Électricité uniquement, avec ou sans électromobilité, dans des
 sidebar_label: 'Immeuble avec électricité uniquement'
 naechste_schritte: [konfiguration/wenndann-aktionen/alarme]
 ---
-<Menueweg>Configuration du compteur et du dossier</Menueweg>
+<Menueweg>Réglages → Compteurs et dossiers</Menueweg>
 
 ### Électricité uniquement, avec ou sans électromobilité, dans des bâtiments individuels ou des lotissements
 
 Concerne les RCP (regroupement dans le cadre de la consommation propre) avec compteurs d'électricité et, en option, bornes de recharge.
 
-Structure des dossiers pour le smart-me Billing électricité
+Structure des dossiers pour smart-me Billing électricité
 
 Structure des dossiers : deux niveaux sont obligatoires.
 
-C'est à cet endroit que vous configurez un décompte. Il comprend tous les appartements, locaux et places de stationnement sous forme de sous-dossiers, ainsi que les compteurs d'électricité correspondants.
+C'est à cet endroit que le décompte est configuré ; il comprend tous les appartements, locaux et places de stationnement sous forme de sous-dossiers ainsi que leurs compteurs d'électricité concernés.
 
 - 1 dossier pour l'immeuble (p. ex. Altgasse RCP)
 
@@ -24,28 +24,28 @@ C'est à cet endroit que vous configurez un décompte. Il comprend tous les appa
 
 Désignation des unités de décompte (conseils) :
 
-- -   RCP avec un seul bâtiment : désignation de l'appartement (p. ex. APP étage gauche, APP étage droite, etc.)
+- -   RCP avec un seul bâtiment : désignation de l'appartement (p. ex. APP étage gauche, APP étage, droite, etc....)
 
-    - RCP avec plusieurs bâtiments : désignation de la maison et de l'appartement (p. ex. Altgasse 13 APP étage gauche, Altgasse13 APP étage droite, etc.)
+    - RCP avec plusieurs bâtiments :  désignation de la maison désignation de l'appartement (p. ex. Altgasse 13 APP étage gauche, Altgasse13 APP étage, droite, etc....)
 
 
 3a. Structure de base
 
-![Immeuble avec électricité uniquement – Illustration 1](/img/konfiguration-ordnerkonfiguration-nur-strom/01.png)
+![Immeuble avec électricité uniquement – illustration 1](/img/konfiguration-ordnerkonfiguration-nur-strom/01.png)
 
 ### Attribution des compteurs
 
 Attribuez les compteurs concernés aux nœuds par glisser-déposer.
 
-Informations importantes concernant l'attribution :
+Information importante concernant l'attribution :
 
 Électricité / chaleur / eau
 
-N'attribuez des points de mesure directement aux unités de décompte que si le destinataire de la facture doit ensuite payer 100 % du soutirage.
+N'attribuez des points de mesure directement aux unités de décompte que si le destinataire de la facture devra ensuite payer 100% du soutirage.
 
-Si vous souhaitez attribuer un compteur seulement en partie à une unité de décompte individuelle, déplacez le compteur dans un nœud situé à l'intérieur du nœud « Compteurs techniques » (« Technischen Zähler »).
+Si vous souhaitez attribuer un compteur seulement en partie à une unité de décompte individuelle, déplacez le compteur dans un nœud situé à l'intérieur du nœud « Compteurs techniques » (Technische Zähler).
 
-Un tel compteur peut ensuite être réparti en pourcentage dans le Billing.
+Un tel compteur pourra ensuite être réparti en pourcentage dans le Billing.
 
 Exemples :
 
@@ -56,7 +56,7 @@ Exemples :
 
 Bornes de recharge avec smart-me Pico / Zaptec / Easee
 
-N'attribuez pas les bornes de recharge directement aux appartements ; créez plutôt une unité de décompte distincte pour la borne de recharge. Les changements de locataire sont ainsi plus simples à effectuer.
+N'attribuez pas les bornes de recharge directement aux appartements ; créez plutôt une unité de décompte séparée pour la borne de recharge. Les changements de locataire sont ainsi plus simples à effectuer.
 
 Bornes de recharge d'autres fabricants
 
@@ -66,8 +66,8 @@ Les bornes de recharge d'autres fabricants ne sont pas gérées ni décomptées 
 
 3a. Structure détaillée avec compteurs
 
-![Immeuble avec électricité uniquement – Illustration 2](/img/konfiguration-ordnerkonfiguration-nur-strom/02.png)
+![Immeuble avec électricité uniquement – illustration 2](/img/konfiguration-ordnerkonfiguration-nur-strom/02.png)
 
 ### Pour terminer, créez les alarmes en cas de perte de connexion.
 
-Vous remarquez ainsi rapidement la défaillance d'un compteur et réduisez au minimum la lacune dans les données de mesure qui en résulte.
+Vous remarquerez ainsi rapidement la défaillance d'un compteur et réduirez la lacune de données de mesure qui en résulte.

@@ -4,7 +4,7 @@ slug: '/schnittstellen/p1-schnittstelle'
 description: 'L''interfaccia P1 consente di trasferire i dati in tempo reale dal nostro hardware di misura a sistemi di terzi.'
 sidebar_label: 'Interfaccia P1'
 ---
-<Menueweg>Pannello di controllo → Dispositivo → Impostazioni (ingranaggio)</Menueweg>
+<Menueweg>Monitor → Dashboard → Dispositivo → Impostazioni (ingranaggio)</Menueweg>
 
 ## Interfaccia P1
 

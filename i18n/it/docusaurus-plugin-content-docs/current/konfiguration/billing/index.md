@@ -1,7 +1,7 @@
 ---
 title: 'Conteggio dell''energia (Svizzera)'
 slug: '/konfiguration/billing'
-description: 'Per poter allestire i conteggi dei costi energetici ti serve un abbonamento smart-me Professional.'
+description: 'Per poter creare conteggi dei costi energetici ti serve un abbonamento smart-me Professional.'
 sidebar_label: 'Fatturazione'
 naechste_schritte: [konfiguration/billing/einstellungen]
 vorheriger_schritt: konfiguration/wenndann-aktionen/alarme
@@ -12,13 +12,13 @@ vorheriger_schritt: konfiguration/wenndann-aktionen/alarme
 
 ### Requisito
 
-Per poter allestire i conteggi dei costi energetici ti serve un abbonamento smart-me Professional. 
+Per poter creare conteggi dei costi energetici ti serve un abbonamento smart-me Professional. 
 
 ## Configurare il conteggio passo dopo passo
 
-Con queste istruzioni passo dopo passo vogliamo aiutarti a configurare il tuo Billing. Tieni presente che si tratta solo di un esempio a cui puoi fare riferimento. A seconda della struttura del tuo immobile, ci saranno differenze rispetto al nostro esempio. 
+Con queste istruzioni passo dopo passo vogliamo aiutarti a configurare il tuo Billing. Tieni presente che si tratta solo di un esempio a cui puoi fare riferimento. A seconda della struttura del tuo immobile ci saranno differenze rispetto al nostro esempio. 
 
-Ogni passo ha una sua pagina. Puoi seguirle in ordine (in fondo a ogni pagina trovi il passo successivo) oppure passare da qui direttamente al punto in cui ti trovi.
+Ogni passo ha una pagina dedicata. Puoi seguirle in ordine (in fondo a ogni pagina trovi come proseguire) oppure passare direttamente da qui al punto in cui ti trovi.
 
 <Ablauf land="ch" bis="konfiguration/billing/rechnung-erstellen" />
 
@@ -28,7 +28,7 @@ Ogni passo ha una sua pagina. Puoi seguirle in ordine (in fondo a ogni pagina tr
 
 ## Webinar smart-me Billing dalla A alla Z
 
-Il nostro webinar spiega passo dopo passo come allestire i conteggi dei costi energetici con lo strumento Billing:
+Nel nostro webinar viene spiegato passo dopo passo come creare conteggi dei costi energetici con lo strumento Billing:
 
 <div className="row">
 <div className="col col--6">
@@ -84,14 +84,14 @@ Nella vista standard della cartella dell'unità di conteggio (ad es. un appartam
 </div>
 <div className="col col--5 bild--mitte">
 
-![Billing: conteggio dell'energia – Figura 12](/img/konfiguration-billing/12.jpg)
+![Conteggio dell'energia – figura 12](/img/konfiguration-billing/12.jpg)
 
 </div>
 </div>
 
 ### Come viene ripartita l'energia solare
 
-La piattaforma smart-me utilizza il contatore di produzione (contatore FV) per determinare la quantità di energia elettrica prodotta e il contatore virtuale del consumo totale per determinare la quantità di energia elettrica consumata. Da questi dati viene calcolata una quota percentuale di energia solare. 
+La piattaforma smart-me utilizza il contatore di produzione (contatore FV) per determinare la quantità di energia prodotta e il contatore virtuale del consumo totale per determinare la quantità di energia consumata. Da questi dati viene calcolata una quota percentuale di energia solare. 
 
 Ogni contatore elettrico (inquilino) ha quindi diritto alla stessa quota di energia solare ogni 15 minuti, ad es. il 40% del suo consumo in kWh.
 
@@ -109,6 +109,6 @@ La precisione può essere migliorata configurando il contatore di bilancio per l
 
 <div className="bild--voll">
 
-![Billing: conteggio dell'energia – Figura 13](/img/konfiguration-billing/13.png)
+![Conteggio dell'energia – figura 13](/img/konfiguration-billing/13.png)
 
 </div>

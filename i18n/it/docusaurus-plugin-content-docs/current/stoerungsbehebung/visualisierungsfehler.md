@@ -7,14 +7,14 @@ sidebar_label: 'Errori di visualizzazione'
 In questa sezione sono descritti i messaggi di errore noti relativi alle visualizzazioni e le possibili soluzioni.
 
 <details id="energiefluss-lese-user">
-<summary>L'utente in sola lettura non vede il flusso energetico.</summary>
+<summary>L'utente con accesso in sola lettura non vede il flusso di energia.</summary>
 
 <div className="row">
 <div className="col col--6">
 
 I dati energetici non vengono visualizzati.
 
-- Soluzione: menu Configurazione utente (Benutzerkonfiguration) --> Assicurarsi che l'utente in sola lettura abbia accesso ai contatori che generano il grafico. Di norma si tratta dei contatori tecnici (contatore di bilancio e contatore solare)
+- Soluzione: menu **Setup → Utenti** (Konfiguration → Benutzer) → assicurarsi che l'utente con accesso in sola lettura abbia accesso ai contatori che generano il grafico. Di norma si tratta dei contatori tecnici (contatori di bilancio e contatori solari)
 
 </div>
 <div className="col col--6 bild--mitte">
@@ -31,13 +31,13 @@ I dati energetici non vengono visualizzati.
 </details>
 
 <details id="virtuelle-tarife-leer">
-<summary>Tariffe virtuali semplici (appartamento) («Einfache virtuelle Tarife (Wohnung)») viene visualizzato vuoto</summary>
+<summary>Le tariffe virtuali semplici (appartamento) vengono visualizzate vuote</summary>
 
-La visualizzazione non funziona o viene mostrata vuota
+La visualizzazione non funziona o appare vuota
 
 - Soluzione 1: verificare che nello smart-me Billing il calcolo delle tariffe virtuali (riquadro blu) non presenti errori. [Messaggi di errore del Billing](/stoerungsbehebung/billing-fehlermeldungen) 
 
-- Soluzione 2: assicurarsi di aver selezionato la cartella dell'appartamento. Se si seleziona il contatore, non funziona.
+- Soluzione 2: assicurarsi che sia stata selezionata la cartella dell'appartamento. Se si seleziona il contatore, non funziona.
 
 
 ![Errori di visualizzazione – Figura 4](/img/stoerungsbehebung-visualisierungsfehler/04.png)
@@ -45,11 +45,11 @@ La visualizzazione non funziona o viene mostrata vuota
 </details>
 
 <details id="einfacher-energiefluss">
-<summary>Flusso energetico semplice («Einfacher Energiefluss»)</summary>
+<summary>Flusso di energia semplice</summary>
 
 I valori non vengono visualizzati correttamente:
 
-- Soluzione 1: assicurarsi che nella configurazione siano registrati solo due dei tre contatori. Se vengono indicati tutti e tre i contatori, la visualizzazione può risultare errata. Raccomandiamo sempre, se possibile, di indicare misurazioni dirette e non contatori virtuali
+- Soluzione 1: assicurarsi che nella configurazione siano registrati solo due contatori su tre. Se vengono indicati tutti e tre i contatori, possono verificarsi visualizzazioni errate. Raccomandiamo sempre, se possibile, di indicare misurazioni dirette e non contatori virtuali
 
 - Soluzione 2: verificare che i contatori forniscano i valori corretti.
 
@@ -74,11 +74,11 @@ Il contatore FV era collegato in modo errato. Dopo averlo collegato correttament
 </details>
 
 <details id="verbrauch-produktion-monitoring">
-<summary>Monitoraggio di consumo e produzione («Verbrauchs und Produktions Monitoring»)</summary>
+<summary>Monitoring del consumo e della produzione</summary>
 
 Viene visualizzato NaN%
 
-- Soluzione 1: il contatore solare non ha ancora prodotto nulla in questa giornata. Attendere 24h oppure selezionare il periodo "Personalizzato" ("Individuell"), in modo da visualizzare il giorno corrente.
+- Soluzione 1: il contatore solare in questo giorno non ha ancora prodotto nulla. Attendere 24 ore oppure selezionare il periodo "Personalizzato" ("Individuell"), in modo che venga visualizzato il giorno corrente.
 
 
 ![Errori di visualizzazione – Figura 7](/img/stoerungsbehebung-visualisierungsfehler/07.png)
@@ -88,7 +88,7 @@ Viene visualizzato NaN%
 <details id="kuchendiagramm-unvollstaendig">
 <summary>Il grafico a torta non mostra tutti i contatori</summary>
 
-Ciò accade quando solo alcuni contatori sono online, ad es. da 7 giorni: in tal caso vengono visualizzati solo questi e gli altri non ancora.
+Questo accade quando solo alcuni contatori sono online, ad esempio, da 7 giorni: in tal caso vengono visualizzati solo questi e gli altri non ancora.
 
 ![Errori di visualizzazione – Figura 8](/img/stoerungsbehebung-visualisierungsfehler/08.png)
 

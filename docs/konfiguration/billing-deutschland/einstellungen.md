@@ -10,7 +10,7 @@ vorheriger_schritt: konfiguration/billing-deutschland/index
 
 ## Einstellungen allgemein
 
-Logge dich in den gewünschten smart-me Account ein und öffne die Einstellungen der Rechnungserstellung.
+Logge dich in den gewünschten smart-me Account ein und öffne **Abrechnung → Einstellungen**.
 
 Hier nimmst du die allgemeinen Einstellungen für die Darstellung des Rechnungsdokuments vor.
 - Währung (bei Mieterstrom immer EUR)

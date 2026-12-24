@@ -2,7 +2,7 @@
 title: 'Benutzer erstellen'
 slug: '/konfiguration/benutzerkonfiguration'
 description: 'Du brauchst ein smart-me Professional Abo um diese Funktion zu nutzen.'
-sidebar_label: 'Benutzerkonfiguration'
+sidebar_label: 'Benutzer erstellen'
 naechste_schritte: [konfiguration/visualisierung]
 vorheriger_schritt: [konfiguration/billing/rechnung-erstellen, konfiguration/billing-deutschland/rechnung-erstellen]
 ---
@@ -26,9 +26,9 @@ Bitte beachten Sie, dass Sie zuerst [Ordner erstellen](/konfiguration/ordnerkonf
 
 1.  Logge dich auf der smart-me [Webseite](https://web.smart-me.com/login/) ein.
 
-2.  Klicke oben rechts auf Konfiguration
+2.  Öffne im Menü die Gruppe **Konfiguration**.
 
-3.  Wähle Benutzerkonfiguration
+3.  Wähle **Benutzer**.
 
 4.  Erstelle einen neuen Benutzer mit einem Klick auf Benutzer hinzufügen.
 

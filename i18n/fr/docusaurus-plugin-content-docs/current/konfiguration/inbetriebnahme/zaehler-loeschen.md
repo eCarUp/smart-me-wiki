@@ -5,17 +5,17 @@ description: 'Cette page décrit comment supprimer ou désactiver un compteur.'
 sidebar_label: 'Supprimer / désactiver un compteur'
 displayed_sidebar: wikiSidebar
 ---
-<Menueweg>Dashboard → Appareil (Gerät) → Paramètres (Einstellungen) (roue dentée)</Menueweg>
+<Menueweg>Suivi → Dashboard → Appareil → Paramètres (roue dentée)</Menueweg>
 
 Cette page décrit comment supprimer ou désactiver un compteur.
 
 ## Généralités
 
-Les données d'un compteur supprimé sont effacées définitivement et ne peuvent pas être restaurées.
+Les données d'un compteur supprimé sont définitivement effacées et ne peuvent pas être restaurées.
 
-smart-me déconseille en principe de supprimer des compteurs. Nous recommandons de manière générale de désactiver les compteurs. Les compteurs désactivés n'engendrent aucun coût de licence et il reste possible d'accéder à tout moment aux données historiques.
+smart-me déconseille en principe de supprimer des compteurs. Nous recommandons de manière générale de désactiver les compteurs. Les compteurs désactivés n'entraînent aucun coût de licence et il reste possible à tout moment d'accéder aux données historiques.
 
-Pour les compteurs M-Bus, la suppression n'est pas efficace, car les compteurs réapparaissent dans le portail lors du relevé suivant s'ils sont toujours en ligne. Dans ce cas, la désactivation est la seule possibilité.
+Pour les compteurs M-Bus, la suppression n'est pas efficace : si les compteurs sont toujours en ligne, ils réapparaissent dans le portail lors du relevé suivant. Dans ce cas, la désactivation est la seule possibilité.
 
 ## Désactiver un compteur
 
@@ -33,31 +33,31 @@ Pour les compteurs M-Bus, la suppression n'est pas efficace, car les compteurs r
 
 - Sélectionnez la flèche en haut à gauche pour revenir à la vue d'ensemble principale
 
-- Le compteur est maintenant grisé
+- Le compteur est maintenant gris
 
 
-![Supprimer / désactiver un compteur – Illustration 1](/img/konfiguration-inbetriebnahme-zaehler-loeschen/01.png)
+![Supprimer / désactiver un compteur – Figure 1](/img/konfiguration-inbetriebnahme-zaehler-loeschen/01.png)
 
 ## Désactiver une Pico
 
 - Connectez-vous au portail
 
-- Sélectionnez Configuration du compteur et du dossier (Zähler und Ordner Konfiguration)
+- Sélectionnez Configuration des compteurs et dossiers (Zähler und Ordner Konfiguration)
 
 - Sélectionnez la Pico dans l'arborescence
 
 - Modifier le nœud (Knoten editieren)
 
-- Désélectionnez Compteur actif (Zähler aktiv)
+- Décochez Compteur actif (Zähler aktiv)
 
 - Oui (Ja)
 
 - Enregistrer (Speichern)
 
-- La Pico est maintenant grisée
+- La Pico est maintenant grise
 
 
-![Supprimer / désactiver un compteur – Illustration 2](/img/konfiguration-inbetriebnahme-zaehler-loeschen/02.png)
+![Supprimer / désactiver un compteur – Figure 2](/img/konfiguration-inbetriebnahme-zaehler-loeschen/02.png)
 
 ## Supprimer un compteur
 
@@ -81,4 +81,4 @@ Pour les compteurs M-Bus, la suppression n'est pas efficace, car les compteurs r
 
 - Le compteur est maintenant supprimé.
 
-![Supprimer / désactiver un compteur – Illustration 3](/img/konfiguration-inbetriebnahme-zaehler-loeschen/03.png)
+![Supprimer / désactiver un compteur – Figure 3](/img/konfiguration-inbetriebnahme-zaehler-loeschen/03.png)

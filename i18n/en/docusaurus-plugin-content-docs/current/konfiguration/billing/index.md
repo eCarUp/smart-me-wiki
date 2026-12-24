@@ -1,7 +1,7 @@
 ---
 title: 'Energy Billing (Switzerland)'
 slug: '/konfiguration/billing'
-description: 'You need a smart-me Professional subscription to create energy cost bills.'
+description: 'You need a smart-me Professional subscription to create energy cost billings.'
 sidebar_label: 'Billing'
 naechste_schritte: [konfiguration/billing/einstellungen]
 vorheriger_schritt: konfiguration/wenndann-aktionen/alarme
@@ -10,15 +10,15 @@ vorheriger_schritt: konfiguration/wenndann-aktionen/alarme
 
 <Knopf href="/konfiguration/billing-deutschland">Go to billing for Germany</Knopf>
 
-### Requirement
+### Prerequisite
 
-You need a smart-me Professional subscription to create energy cost bills. 
+You need a smart-me Professional subscription to create energy cost billings. 
 
-## Configure billing step by step
+## Configuring billing step by step
 
-This step-by-step guide is meant to help you configure your billing. Please note that this is only an example you can use as orientation. Depending on how your property is set up, there will be differences from our example. 
+This step-by-step guide is intended to help you configure your billing. Please note that this is only an example for you to follow. Depending on the layout of your property, there will be differences from our example. 
 
-Each step has its own page. You can work through them in order — the bottom of each page tells you how to continue — or jump straight to the step you are at from here.
+Each step has its own page. You can go through them in order — the bottom of each page tells you how to continue — or jump directly from here to where you currently are.
 
 <Ablauf land="ch" bis="konfiguration/billing/rechnung-erstellen" />
 
@@ -28,7 +28,7 @@ Each step has its own page. You can work through them in order — the bottom of
 
 ## Webinar smart-me Billing from A to Z
 
-Our webinar explains step by step how to create energy cost bills with the billing tool:
+Our webinar explains step by step how to create energy cost billings with the Billing tool:
 
 <div className="row">
 <div className="col col--6">
@@ -40,11 +40,11 @@ Our webinar explains step by step how to create energy cost bills with the billi
 
 <Video src="mK1HYLRtBUI" title="YouTube video, smart-me Billing - virtual tariffs, peak power, changing meter rental" />
 
-Video contents
+Video content
 
-- Configuring peak and off-peak tariff as a uniform tariff
+- Configuration from peak and off-peak tariff to single tariff
 
-- Adjusting the prices of the virtual tariffs
+- Price adjustment of the virtual tariffs
 
 - Peak power
 
@@ -58,7 +58,7 @@ Video contents
 <div className="row">
 <div className="col col--6 bild--mitte">
 
-<Embed src="https://drive.google.com/file/d/1vVJ5y0_sV8l2NgH8Pf-gJCn36MmDXWfe/preview" height="340px" title="Drive, example energy cost bill.pdf" />
+<Embed src="https://drive.google.com/file/d/1vVJ5y0_sV8l2NgH8Pf-gJCn36MmDXWfe/preview" height="340px" title="Drive, example energy cost billing.pdf" />
 
 [Example: electricity billing (.pdf)](https://drive.google.com/file/d/1vVJ5y0_sV8l2NgH8Pf-gJCn36MmDXWfe/view?usp=sharing)
 
@@ -72,14 +72,14 @@ Video contents
 </div>
 </div>
 
-## Useful notes on the tariff data
+## Helpful notes on the tariff data
 
 ### Visualization
 
 <div className="row">
 <div className="col col--7">
 
-A new tile is now shown in the default view of the folder of the billing unit (e.g. an apartment). It shows the meter readings for the virtual tariffs. Clicking this tile displays the load profile for the virtual tariffs. 
+A new tile is now displayed in the standard view of the folder of the billing unit (e.g. an apartment). It shows the meter readings for the virtual tariffs. Clicking this tile displays the load profile for the virtual tariffs. 
 
 </div>
 <div className="col col--5 bild--mitte">
@@ -89,7 +89,7 @@ A new tile is now shown in the default view of the folder of the billing unit (e
 </div>
 </div>
 
-### How is the solar power allocated
+### How is the solar power distributed
 
 The smart-me platform uses the production meter (PV meter) to determine the amount of electricity generated and the virtual total consumption meter to determine the amount of electricity consumed. From this, a percentage share of solar power is calculated. 
 
@@ -105,7 +105,7 @@ Example of solar power allocation
 
 - Tenant 2 consumption 4kWh (2.4kWh solar / 1.6 kWh grid)
 
-Accuracy can be improved by configuring the balance meter for the solar tariff.
+Accuracy can be improved by configuring the balancing meter for the solar tariff.
 
 <div className="bild--voll">
 

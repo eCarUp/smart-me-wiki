@@ -49,7 +49,7 @@ Points matériels fonctionnellement nécessaires pour la gestion globale de la c
 - En option mais expressément recommandé : 1x compteur de site ([Telstar 80A](/produkte/telstar-80a), [Telstar CT](/produkte/telstar-ct) ou [Nimbus 100A](/produkte/nimbus-100a))
     \- S'il est déjà présent dans le RCP, ce point peut être pris en compte. Si le compteur de site fait défaut, il peut être représenté virtuellement.
 
-Remarque : le délestage piloté de manière centralisée nécessite au moins un Telstar 80A ou un Telstar CT, car le Nimbus 100A ne possède pas d'entrée numérique. [En savoir plus](/konfiguration/multilevel-lastmanagement/mlm-konfigurieren#configuration-du-délestage)
+Remarque : le délestage piloté de manière centralisée nécessite au moins un Telstar 80A ou un Telstar CT, car le Nimbus 100A ne possède pas d'entrée numérique. [En savoir plus](/konfiguration/multilevel-lastmanagement/mlm-konfigurieren)
 
 
 ### Informations complémentaires sur la gestion de la charge de la borne de recharge Pico

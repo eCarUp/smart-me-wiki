@@ -1,12 +1,12 @@
 ---
-title: 'Salute del sistema'
+title: 'Stato del sistema'
 slug: '/stoerungsbehebung/systemgesundheit'
-description: 'La salute del sistema richiede una licenza Professional'
-sidebar_label: 'Salute del sistema'
+description: 'La panoramica Stato sotto Sistema mostra lo stato di tutti i dispositivi e richiede una licenza Professional.'
+sidebar_label: 'Stato del sistema'
 ---
-<Menueweg>Sistema → Salute del sistema</Menueweg>
+<Menueweg>Sistema → Stato</Menueweg>
 
-La salute del sistema richiede una licenza Professional 
+La panoramica **Stato** (Status) (in precedenza «Systemgesundheit») richiede una licenza Professional.
 
 Visualizzazione:
 
@@ -16,7 +16,7 @@ I dispositivi sono ordinati per tipo.
 
 - Dispositivi Pico (Pico Geräte): stazioni di ricarica Pico
 
-- M-Bus Gateways: tutti i gateway
+- Gateway M-Bus (M-Bus Gateways): tutti i gateway
 
 - Dispositivi M-Bus (M-Bus Geräte):
     tutti i contatori generati dal gateway M-Bus.
@@ -34,12 +34,12 @@ Device ID:
 
 
 
-![Salute del sistema – Figura 1](/img/stoerungsbehebung-systemgesundheit/01.png)
+![Stato del sistema – Figura 1](/img/stoerungsbehebung-systemgesundheit/01.png)
 
 <div className="row">
 <div className="col col--4 bild--mitte">
 
-![Salute del sistema – Figura 2](/img/stoerungsbehebung-systemgesundheit/02.png)
+![Stato del sistema – Figura 2](/img/stoerungsbehebung-systemgesundheit/02.png)
 
 </div>
 <div className="col col--8">

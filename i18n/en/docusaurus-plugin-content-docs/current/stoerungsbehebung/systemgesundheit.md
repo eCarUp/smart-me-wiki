@@ -1,12 +1,12 @@
 ---
-title: 'System Health'
+title: 'System status'
 slug: '/stoerungsbehebung/systemgesundheit'
-description: 'System Health requires a Professional license'
-sidebar_label: 'System Health'
+description: 'The Status overview under System shows the condition of all devices and requires a Professional license.'
+sidebar_label: 'System status'
 ---
-<Menueweg>System → System Health</Menueweg>
+<Menueweg>System → Status</Menueweg>
 
-System Health (Systemgesundheit) requires a Professional license 
+The **Status** overview (formerly "System health" («Systemgesundheit»)) requires a Professional license.
 
 Display:
 
@@ -16,7 +16,7 @@ The devices are sorted by type.
 
 - Pico devices (Pico Geräte): Pico charging stations
 
-- M-Bus Gateways: All gateways
+- M-Bus gateways (M-Bus Gateways): All gateways
 
 - M-Bus devices (M-Bus Geräte):
     All meters created by the M-Bus gateway.
@@ -34,12 +34,12 @@ This is the ID with which this meter can be addressed directly via the API.
 
 
 
-![System Health – Figure 1](/img/stoerungsbehebung-systemgesundheit/01.png)
+![System health – Figure 1](/img/stoerungsbehebung-systemgesundheit/01.png)
 
 <div className="row">
 <div className="col col--4 bild--mitte">
 
-![System Health – Figure 2](/img/stoerungsbehebung-systemgesundheit/02.png)
+![System health – Figure 2](/img/stoerungsbehebung-systemgesundheit/02.png)
 
 </div>
 <div className="col col--8">

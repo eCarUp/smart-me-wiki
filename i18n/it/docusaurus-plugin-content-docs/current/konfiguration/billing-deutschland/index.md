@@ -1,7 +1,7 @@
 ---
 title: 'Conteggio dell''energia (Germania)'
 slug: '/konfiguration/billing-deutschland'
-description: 'Conteggio dell''elettricità secondo il § 42 della legge tedesca sull''economia energetica (EnWG): unità di conteggio, tariffe virtuali, schema di misura e fatturazione per l''elettricità per gli inquilini in Germania.'
+description: 'Conteggio dell''elettricità secondo il § 42 della legge tedesca sull''economia energetica (EnWG): unità di conteggio, tariffe virtuali, schema di misura e creazione delle fatture per l''elettricità per gli inquilini in Germania.'
 sidebar_label: 'Fatturazione Germania'
 naechste_schritte: [konfiguration/billing-deutschland/einstellungen]
 vorheriger_schritt: konfiguration/wenndann-aktionen/alarme
@@ -12,24 +12,24 @@ vorheriger_schritt: konfiguration/wenndann-aktionen/alarme
 
 ### Requisito
 
-Per poter creare conteggi dell'elettricità secondo la legge tedesca sull'economia energetica (EnWG) ti serve un abbonamento smart-me Professional.
+Per poter creare conteggi dell'elettricità secondo la legge tedesca sull'economia energetica (EnWG) è necessario un abbonamento smart-me Professional.
 
-Questa pagina ti guida nel conteggio per l'**elettricità per gli inquilini in Germania**.
+Questa pagina La guida attraverso il conteggio per l'**elettricità per gli inquilini in Germania**.
 
 ## Configurare il conteggio passo dopo passo
 
-Ogni passaggio ha una pagina dedicata. Puoi seguirli in ordine — in fondo a ogni pagina trovi come proseguire — oppure passare direttamente da qui al punto in cui ti trovi.
+Ogni passaggio ha una propria pagina. Può seguirle in ordine — in fondo a ogni pagina è indicato come proseguire — oppure passare direttamente da qui al punto in cui si trova.
 
 <Ablauf land="de" bis="konfiguration/billing-deutschland/rechnung-erstellen" />
 
 ## Video tutorial
 
-Il nostro video tutorial ti spiega passo dopo passo le impostazioni aggiuntive necessarie.
+Il nostro video tutorial Le spiega passo dopo passo le impostazioni aggiuntive necessarie.
 
 <div className="row">
 <div className="col col--4">
 
-<Video src="KSCBESne84M" title="Video YouTube, webinar smartRED: come funziona l'elettricità per gli inquilini – implementazione semplice e funzioni spiegate" />
+<Video src="KSCBESne84M" title="Video YouTube, webinar smartRED: come funziona l'elettricità per gli inquilini – attuazione semplice e funzioni spiegate" />
 
 Presentazione dell'elettricità per gli inquilini
 

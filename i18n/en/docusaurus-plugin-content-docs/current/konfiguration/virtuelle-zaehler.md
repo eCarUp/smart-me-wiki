@@ -4,35 +4,35 @@ slug: '/konfiguration/virtuelle-zaehler'
 description: 'Virtual meters let you perform mathematical operations across several physical meters.'
 sidebar_label: 'Virtual Meters'
 ---
-<Menueweg>Virtual Meters</Menueweg>
+<Menueweg>Setup → Virtual Meters</Menueweg>
 
-Virtual meters let you perform mathematical operations across several physical meters. They are mostly used together with smart-me Billing.
+Virtual meters let you perform mathematical operations across several physical meters. This is mostly used in connection with smart-me Billing.
 
-## Requirement
+## Prerequisite
 
-You need Professional licenses for the real meters you create the virtual meter from, and also for the virtual meter itself.
+You need Professional licenses for the real meters from which you create the virtual meter, as well as for the virtual meter itself.
 
 ## Purpose
 
 Virtual meters are used in [Billing](/konfiguration/billing) to bill the solar tariff.
 
-- They calculate the sum of all consumers (total consumption in the solar tariff).
+- They are used to calculate the sum of all consumers (total consumption in the solar tariff).
 
-- They can add up all solar systems, if these are metered separately in a property.
+- The sum of all solar systems can be formed, provided these are metered separately in a property.
 
 
 Visualizations
 
-- If a property has no balance meter installed, some [visualizations](/konfiguration/visualisierung) may need the total consumption to be calculated.
+- If no balance meter has been installed in a property, it may be necessary to calculate the total consumption for individual [visualizations](/konfiguration/visualisierung).
 
-- If a property has separately metered solar systems and you want a visualization that includes solar.
+- If a property has separately metered solar systems and a visualization with solar is required.
 
 
-### Restriction
+### Limitation
 
 In Billing, virtual meters cannot be assigned to a billing unit.
 
-- You can use virtual meters for the virtual tariff structures in Billing, but billing with virtually calculated meters is not allowed. This is why Billing does not offer virtual meters for selection.
+- Virtual meters can be used for the virtual tariff structures in Billing, but billing with virtually calculated meters is not permitted. For this reason, Billing does not offer the option of selecting a virtual meter.
 
 
 ## Creating a virtual meter
@@ -41,7 +41,7 @@ To create a virtual meter, proceed as follows:
 
 - Log in to the smart-me [website](https://web.smart-me.com/login/).
 
-- Click Configuration (Konfiguration)
+- Click Setup (Konfiguration)
 
 - Select Virtual Meters (Virtuelle Zähler)
 
@@ -49,16 +49,16 @@ To create a virtual meter, proceed as follows:
 
 - Enter a name for the virtual meter.
 
-- Click in the formula text field to display all available meters.
+- Clicking in the formula text field displays all available meters.
 
-- Then insert an operator and confirm with Enter (e.g. "+")
+- Next, an operator must be inserted and confirmed with Enter (e.g. "+")
 
-- Add all the meters you need and connect them with the appropriate operator.
+- Add all required meters and complete them with an appropriate operator.
 
 
-Note: If you create the virtual meter as a total consumption meter for Billing, we recommend naming it Total consumption (Gesamtverbrauch).
+Note: If the virtual meter is created as a total consumption meter for Billing, we recommend naming it Total consumption (Gesamtverbrauch).
 
-![Virtual meters – figure 1](/img/konfiguration-virtuelle-zaehler/01.png)
+![Virtual meters – Figure 1](/img/konfiguration-virtuelle-zaehler/01.png)
 
 ### Supported operators
 
@@ -77,7 +77,7 @@ Note: If you create the virtual meter as a total consumption meter for Billing, 
 
 ## Creating a total consumption meter for the solar tariff and battery tariff
 
-The Sum all electricity meters (Summiere alle Stromzähler) function is useful in environments with many meters. It lets you add up all meters.
+The Sum all electricity meters (Summiere alle Stromzähler) function is helpful in an environment with many meters. It lets you form the sum of all meters.
 
 - Enter a name for the virtual meter.
 
@@ -85,17 +85,17 @@ The Sum all electricity meters (Summiere alle Stromzähler) function is useful i
 
 - Select Sum all electricity meters (Summieren alle Stromzähler).
 
-- If meters (e.g. solar or balance meters) are not needed, you must remove them. Remove both the meters and their associated "+".
+- If meters (e.g. solar or balance) are not needed, they must be removed. The meters and the associated "+" must be removed.
 
 
-![Virtual meters – figure 2](/img/konfiguration-virtuelle-zaehler/02.png)
+![Virtual meters – Figure 2](/img/konfiguration-virtuelle-zaehler/02.png)
 
 ### Adding the correct meters to the virtual total consumption
 
-- Make sure that the sum of the meters covers exactly 100% of the power drawn.
+- Make sure that the sum of the meters covers exactly 100% of the power consumed.
 
 - For devices connected in series, only the devices closer to the sub-distribution board or the building connection are relevant. (Example: e-mobility)
-    If you reference the outgoing circuit, make sure to remove the charging stations behind it from the sum.
+    Make sure that if the outgoing circuit is referenced, the charging stations behind it are removed from the sum.
 
 
-![Virtual meters – figure 3](/img/konfiguration-virtuelle-zaehler/03.png)
+![Virtual meters – Figure 3](/img/konfiguration-virtuelle-zaehler/03.png)

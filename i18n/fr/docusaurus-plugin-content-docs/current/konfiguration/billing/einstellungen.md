@@ -1,5 +1,5 @@
 ---
-title: 'Paramètres de la facturation'
+title: 'Paramètres de facturation'
 slug: '/konfiguration/billing/einstellungen'
 description: 'Devise, TVA, logo, en-tête et pied de page : les paramètres généraux qui s''appliquent à chaque décompte.'
 sidebar_label: 'Paramètres'
@@ -13,11 +13,11 @@ vorheriger_schritt: konfiguration/billing/index
 <div className="col col--7">
 
 
-Rendez-vous d'abord dans les paramètres de la facturation.
+Commencez par ouvrir les paramètres de facturation.
 
-Configurez-y la devise et l'application de la TVA.
+Configurez ici la devise et l'application de la TVA.
 
-Paramètres concrets pour la TVA :
+Réglages concrets pour la TVA :
 
 - Cas A : vous êtes un RCP (regroupement dans le cadre de la consommation propre), votre chiffre d'affaires lié à l'électricité est assurément inférieur à 100'000CHF et vous ne vous êtes pas assujetti volontairement à la TVA :
 
@@ -25,7 +25,7 @@ Paramètres concrets pour la TVA :
 
     \- Taxe déjà incluse dans les prix (Steuer in Preise bereits inbegriffen) : OUI (JA)
 
-- Cas B : vous êtes un RCP et votre chiffre d'affaires issu des ventes d'électricité atteint 100'000 CHF ou plus, ou vous vous êtes assujetti volontairement à la TVA :
+- Cas B : vous êtes un RCP et votre chiffre d'affaires lié aux ventes d'électricité atteint 100'000 CHF ou plus, ou vous vous êtes assujetti volontairement à la TVA :
 
     \- TVA 8.1%
 
@@ -35,7 +35,7 @@ Paramètres concrets pour la TVA :
 </div>
 <div className="col col--5 bild--mitte">
 
-![Décompte de l'énergie – illustration 2](/img/konfiguration-billing/02_FR.png)
+![Facturation : décompte de l'énergie – figure 2](/img/konfiguration-billing/02_FR.png)
 
 </div>
 </div>
@@ -47,12 +47,12 @@ Paramètres concrets pour la TVA :
 
 Profitez-en pour configurer également votre logo pour la facture.
 
-Complétez l'en-tête avec les coordonnées et l'adresse de l'expéditeur de la facture et adressez quelques mots aimables à vos clients dans le pied de page.
+Complétez l'en-tête avec le contact et l'adresse de l'expéditeur de la facture et adressez quelques mots aimables à vos clients dans le pied de page.
 
 </div>
 <div className="col col--6 bild--mitte">
 
-![Décompte de l'énergie – illustration 3](/img/konfiguration-billing/03.png)
+![Facturation : décompte de l'énergie – figure 3](/img/konfiguration-billing/03.png)
 
 </div>
 </div>

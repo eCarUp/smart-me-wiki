@@ -2,21 +2,21 @@
 title: 'Folder and Meter Configuration'
 slug: '/konfiguration/ordnerkonfiguration'
 description: 'Video tutorial: creating folders and assigning meters'
-sidebar_label: 'Folder Configuration'
+sidebar_label: 'Folder configuration'
 naechste_schritte: [konfiguration/ordnerkonfiguration/nur-strom, konfiguration/ordnerkonfiguration/strom-und-eine-heizung, konfiguration/ordnerkonfiguration/strom-und-mehrere-heizungen, konfiguration/ordnerkonfiguration/mieterstrom-standard, konfiguration/ordnerkonfiguration/mieterstrom-nicht-teilnehmer]
 ---
-<Menueweg>Meter & Folder Configuration</Menueweg>
+<Menueweg>Setup → Meters and folders</Menueweg>
 
 <div className="row">
 <div className="col col--6">
 
 ## Node functions
 
-![Folder and Meter Configuration – Figure 2](/img/konfiguration-ordnerkonfiguration/02.png)
+![Folder and meter configuration – Figure 2](/img/konfiguration-ordnerkonfiguration/02.png)
 
-### Add node (Knoten Hinzufügen):
+### Add node:
 
-Adds a node with a name and an icon of your choice.
+Adds a node with a name and a freely selectable icon.
 
 The name determines the order in which the node is displayed in the tree. 
 
@@ -25,9 +25,9 @@ The name determines the order in which the node is displayed in the tree.
 2.  Sorted alphabetically
 
 
-### Edit folder node (Ordner Knoten Editieren) 
+### Edit folder node 
 
-Lets you change the node name, icon and parent folder.
+Allows changes to the node name, icon and parent folder.
 
 </div>
 <div className="col col--6 text--center">
@@ -38,29 +38,29 @@ Video tutorial: creating folders and assigning meters
 </div>
 </div>
 
-### Edit meter node (Zähler Knoten editieren)
+### Edit meter node
 
-Name:  Set the name of the meter.
+Name (Name):  Set the name of the meter.
 Description (Beschreibung):
 Optionally add a description for the meter.
 Value correction (Wert Korrektur): 
-Corrects the meter's measured value on the cloud side. (Position calculations)
+Corrects the meter's measured value on the cloud side. (position calculations)
 Parent folder value correction (Überordner Wert Korrektur):
-Defines as a percentage how much of the measured value is added up in the parent folder.
+Defines as a percentage how much of the measured value is summed up in the parent folder.
 Meter active (Zähler aktiv):
-Activate or deactivate a meter to save licences. Deactivated meters no longer show any data. For more information on deactivated meters, see our FAQ under [How do I deactivate my meter?](/faq#wie-deaktiviere-ich-meinen-zähler)
+Activate or deactivate a meter to save licences. Deactivated meters no longer show any data. You can find more information about deactivated meters in our FAQ under [How do I deactivate my meter?](/faq#wie-deaktiviere-ich-meinen-zähler)
 
-To activate or deactivate several meters at once, move them into a folder in the meter / folder configuration, right-click the folder and select a bulk action. 
+To activate or deactivate several meters at once, you can move them into a folder under **Setup → Meters and folders** (Konfiguration → Zähler und Ordner), right-click the folder and select a bulk action. 
 
-![Deactivating meters](/img/konfiguration-ordnerkonfiguration/03.jpg)
+![Deactivate meters](/img/konfiguration-ordnerkonfiguration/03.jpg)
 
-### Delete node (Knoten Löschen)
+### Delete node
 
 Deletes the selected node or metering point from the tree. 
 
-The meters then drop back to the left-hand side as unassigned meters.
+Meters then fall back to the left-hand side as unassigned meters.
 
-![Folder and Meter Configuration – Figure 4](/img/konfiguration-ordnerkonfiguration/04.png)
+![Folder and meter configuration – Figure 4](/img/konfiguration-ordnerkonfiguration/04.png)
 
 ## Labelling meters
 
@@ -71,14 +71,14 @@ The meters then drop back to the left-hand side as unassigned meters.
 
 - All meters must be labelled. Our suggestions for meter names 
 
-    - Usage unit, meter number (e.g. APT 1 6352415)
+    - Usage unit meter number (e.g. APT 1 6352415)
 
-    - Medium, usage unit, meter number (e.g. Heat APT 1)
+    - Medium usage unit meter number (e.g. Heat APT 1)
 
 </div>
 <div className="col col--4 bild--mitte">
 
-![Folder and Meter Configuration – Figure 5](/img/konfiguration-ordnerkonfiguration/05.png)
+![Folder and meter configuration – Figure 5](/img/konfiguration-ordnerkonfiguration/05.png)
 
 </div>
 </div>
@@ -88,13 +88,13 @@ The meters then drop back to the left-hand side as unassigned meters.
 <div className="row">
 <div className="col col--7">
 
-Some M-Bus meter manufacturers report during data transmission that the meter is a cold water meter, even though it should be a domestic hot water meter. In this case, the meter type must be overridden in smart-me.
+Some M-Bus meter manufacturers indicate during data transmission that the device is a cold water meter, even though it should be a domestic hot water meter. In this case, the meter type must be overridden in smart-me.
 
 - Navigate to the Dashboard
 
 - Select the meter in the Dashboard menu
 
-- Select the gear icon in the top right
+- Click the gear icon at the top right
 
 - Advanced settings (Erweiterte Einstellungen)
 
@@ -102,25 +102,25 @@ Some M-Bus meter manufacturers report during data transmission that the meter is
 
 - Save (Speichern)
 
-Note: This adjustment is supported in smart-me Billing. It does not change the Auto Export for energy suppliers.
+Note: This adjustment provides support in smart-me Billing. It does not change the Auto Export for energy suppliers.
 
-Note: For technical reasons, this change is not possible with heat meters and cooling meters.
+Note: For technical reasons, this change is not possible with heat and cooling meters.
 
 </div>
 <div className="col col--5 bild--mitte">
 
-![Folder and Meter Configuration – Figure 6](/img/konfiguration-ordnerkonfiguration/06.png)
+![Folder and meter configuration – Figure 6](/img/konfiguration-ordnerkonfiguration/06.png)
 
 </div>
 </div>
 
 ## Folder structures and their impact on downstream processes
 
-The current system allows billing for electricity to be created automatically. For this to work, heat and water must be kept separate from electricity. Mixed systems are still possible to reduce the effort for tenant lists, but you then lose the automated invoice creation.
+The current system allows automated billing of electricity. For this to work, heat and water must be kept separate from electricity. Mixed systems are still possible to save effort with the tenant lists, but unfortunately the automated invoice creation is lost as a result.
 
-In systems with several heating systems, however, splitting into several properties is unavoidable.
+For systems with several heating systems, however, splitting into several properties is unavoidable.
 
-Each individually created property can generally represent 1x electricity and 1x heat/water.
+Each individually created property can generally map 1x electricity and 1x heat/water.
 
 <Embed src="/embeds/konfiguration-ordnerkonfiguration-02.html" aspect="2.308" title="Folder configuration" />
 
@@ -130,9 +130,9 @@ To prepare a building for billing, the appropriate properties and billing units 
 
 Basic folder structure of each individual property
 
-The basic structure for each form of energy and each building consists of two basic nodes and multiple sub-nodes:
+The basic structure for each form of energy and each building consists of two basic nodes and multiple subnodes:
 
-- Property (later configured as a billing)
+- Property (later configuration of a billing)
 
     - -   Billing unit 1 of the property (apartment or rooms)
 
@@ -150,37 +150,37 @@ The basic structure for each form of energy and each building consists of two ba
 
             - Solar system meter
 
-            - Common area meters distributed as a percentage across billing units
+            - General meters that are distributed as a percentage to billing units
 
-            - Heat meters distributed as a percentage across billing units
+            - Heat meters that are distributed as a percentage to billing units
 
-            - Water meters distributed as a percentage across billing units
+            - Water meters that are distributed as a percentage to billing units
 
-![Folder and Meter Configuration – Figure 7](/img/konfiguration-ordnerkonfiguration/07.png)
+![Folder and meter configuration – Figure 7](/img/konfiguration-ordnerkonfiguration/07.png)
 
 ## Create the structure for your project
 
-Based on your project, now choose which guide you want to follow at the end of this page.
+Based on your project, now choose which guide you want to follow at the end of the page.
 
 
 ## CSV upload of folder structures
 
 <details id="ordner-mit-csv-erstellen">
-<summary>Creating folders automatically with CSV files</summary>
+<summary>Automatically creating folders with CSV files</summary>
 
-### Creating folders automatically with CSV files
+### Automatically creating folders with CSV files
 
-smart-me lets you automate creating folders, assigning meters and renaming meters using a CSV file. This function requires a smart-me Professional subscription.
+smart-me offers the option of automating the creation of folders, assignments and the renaming of meters using a CSV file. This function requires a smart-me Professional subscription.
 
-CSV files contain tabular data stored as text. They can be edited with a text editor (e.g. notepad++).
+CSV files contain tabular data stored in text form. They can be edited with a text editor (e.g. notepad++).
 
-Caution: existing folders are deleted when you use this function. This means that all functions used with these folders will no longer work (e.g. if/then actions, smart-me billing configurations, etc.). 
+Caution: existing folders are deleted when this function is used. This means that all functions used with these folders will no longer work (e.g. if/then actions, smart-me billing configurations, etc.). 
 
 
 
-<Video src="YQVcTxPgdzM" title="YouTube video, creating folders using a csv file" />
+<Video src="YQVcTxPgdzM" title="YouTube video, creating folders using a CSV file" />
 
-![Folder and Meter Configuration – Figure 8](/img/konfiguration-ordnerkonfiguration/08.png)
+![Folder and meter configuration – Figure 8](/img/konfiguration-ordnerkonfiguration/08.png)
 
 A configuration CSV file contains the following columns (do not change the order):
 
@@ -214,20 +214,20 @@ MeterSerialNumber;MeterName;FolderPath;MeterPointId;ExportFormat;UploadType;Expo
 
 ### Editing CSV files in Excel
 
-Excel can also be used to edit CSV files. There are two points to bear in mind:
+Excel also supports editing CSV files. There are two points to keep in mind:
 
 1.  You must prevent Excel from rounding the meter serial number or displaying it in exponential notation (e.g. by having Excel treat numbers as text.)
 
 2.  The CSV file must use the UTF-8 character set. Excel does not display umlauts correctly. In a text editor (e.g. notepad++), however, these characters are displayed correctly.
 
 
-![Folder and Meter Configuration – Figure 9](/img/konfiguration-ordnerkonfiguration/09.png)
+![Folder and meter configuration – Figure 9](/img/konfiguration-ordnerkonfiguration/09.png)
 
 The recommended workflow is as follows:
 
 1.  Log in to the [smart-me website](https://web.smart-me.com/login/).
 
-2.  Click Configuration (Konfiguration) in the top right
+2.  Click Setup (Konfiguration) at the top right
 
 3.  Click Meter / Folder Configuration (Zähler / Ordner Konfiguration)
 

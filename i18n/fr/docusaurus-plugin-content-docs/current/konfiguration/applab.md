@@ -1,15 +1,15 @@
 ---
 title: 'AppLAB'
 slug: '/konfiguration/applab'
-description: 'Dans cette section, vous trouverez de nouvelles applications expérimentales que nous évaluons afin de proposer éventuellement une solution plus complète par la suite.'
+description: 'Dans cette section, tu trouveras de nouvelles applications expérimentales que nous évaluons afin de proposer éventuellement plus tard une solution plus complète.'
 sidebar_label: 'AppLAB'
 ---
-<Menueweg>Laboratoire d'applications</Menueweg>
+<Menueweg>Outils → AppLAB</Menueweg>
 
-Dans cette section, vous trouverez de nouvelles applications expérimentales que nous évaluons afin de proposer éventuellement une solution plus complète par la suite.
+Dans cette section, tu trouveras de nouvelles applications expérimentales que nous évaluons afin de proposer éventuellement plus tard une solution plus complète.
 
 
 
-Essayez-les tout simplement.
+Essaie-les, tout simplement.
 
 ![AppLAB – Figure 2](/img/konfiguration-applab/02_EN.png)

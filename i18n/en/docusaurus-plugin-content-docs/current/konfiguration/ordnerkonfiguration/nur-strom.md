@@ -5,7 +5,7 @@ description: 'Electricity only, with or without e-mobility, in single buildings 
 sidebar_label: 'Property with electricity only'
 naechste_schritte: [konfiguration/wenndann-aktionen/alarme]
 ---
-<Menueweg>Meter & Folder Configuration</Menueweg>
+<Menueweg>Setup → Meters and folders</Menueweg>
 
 ### Electricity only, with or without e-mobility, in single buildings or housing developments
 
@@ -24,9 +24,9 @@ This is where a billing is set up. It contains all apartments, rooms and parking
 
 Naming billing units (tips):
 
-- -   ZEV with one building: apartment name (e.g. APT UF left, APT UF, right, etc....)
+- -   ZEV with one building: apartment name (e.g. WHG OG Links, WHG OG, rechts, etc....)
 
-    - ZEV with several buildings:  building name apartment name (e.g. Altgasse 13 APT UF left, Altgasse13 APT UF, right, etc....)
+    - ZEV with several buildings:  building name and apartment name (e.g. Altgasse 13 WHG OG Links, Altgasse13 WHG OG, rechts, etc....)
 
 
 3a. Basic structure
@@ -37,19 +37,19 @@ Naming billing units (tips):
 
 Use drag and drop to add the relevant meters to the nodes.
 
-Important information on assignment:
+Important information on the assignment:
 
 Electricity / heat / water
 
 Only assign metering points directly to billing units if the invoice recipient will later have to pay 100% of the consumption.
 
-If you want to assign a meter only partially to an individual billing unit, move the meter into a node within the "Technical meters" ("Technische Zähler") node.
+If you only want to assign a meter partially to an individual billing unit, move the meter into a node inside the "Technical meters" ("Technische Zähler") node.
 
-Such a meter can later be distributed by percentage in Billing.
+Later, such a meter can be distributed by percentage in Billing.
 
 Examples:
 
-- General meter
+- Common area meter
 
 - Heat meter of a floor that serves 4 billing units
 
@@ -60,7 +60,7 @@ Do not assign charging stations directly to apartments; instead, create a separa
 
 Charging stations from other manufacturers
 
-Charging stations from other manufacturers are not managed or billed directly in smart-me. In this case, create a node for the e-mobility outgoing feeder as a billing unit and assign the feeder meter to the node. This gives you the total consumption of all charging stations.
+Charging stations from other manufacturers are not managed or billed directly in smart-me. In this case, create a node for the e-mobility outgoing circuit as a billing unit and assign the outgoing circuit meter to the node. This gives you the total consumption of all charging stations.
 
 
 
@@ -70,4 +70,4 @@ Charging stations from other manufacturers are not managed or billed directly in
 
 ### Finally, create the alarms for a connection failure.
 
-This way you notice early when a meter fails and you minimise the resulting gap in the measurement data.
+This way you notice early when a meter fails and minimise the resulting gap in the measurement data.

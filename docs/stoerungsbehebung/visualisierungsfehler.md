@@ -14,7 +14,7 @@ In diesem Abschnitt werden bekannte Fehlermeldungen im Zusammenhang mit den Visu
 
 Energiedaten werden nicht angezeigt.
 
-- Lösung: Menu Benutzerkonfiguration --> Sicherstellen, dass der Lese-User Zugriff auf die Zähler hat, welche die Graphik erzeugt. In der Regel sind das die technischen Zähler (Bilanz- und Solar-Zähler)
+- Lösung: Menü **Konfiguration → Benutzer** → Sicherstellen, dass der Lese-User Zugriff auf die Zähler hat, welche die Graphik erzeugt. In der Regel sind das die technischen Zähler (Bilanz- und Solar-Zähler)
 
 </div>
 <div className="col col--6 bild--mitte">

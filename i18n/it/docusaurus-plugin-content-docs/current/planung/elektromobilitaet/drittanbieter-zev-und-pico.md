@@ -43,7 +43,7 @@ Punti hardware necessari dal punto di vista funzionale per la gestione del caric
 - Opzionale, se tutti gli edifici sono misurati: 1x contatore dell'areale ([Telstar 80A](/produkte/telstar-80a), [Telstar CT](/produkte/telstar-ct) o [Nimbus 100A](/produkte/nimbus-100a))
     \- Questo punto può essere creato virtualmente a partire dai due contatori degli edifici. Il presupposto è che il 100% dei carichi nell'areale sia misurato dai contatori degli edifici.
 
-Nota: per il distacco del carico con controllo centralizzato è necessario almeno un Telstar 80A o un Telstar CT, perché il Nimbus 100A non dispone di un ingresso digitale. [Per saperne di più](/konfiguration/multilevel-lastmanagement/mlm-konfigurieren#configurazione-del-distacco-del-carico)
+Nota: per il distacco del carico con controllo centralizzato è necessario almeno un Telstar 80A o un Telstar CT, perché il Nimbus 100A non dispone di un ingresso digitale. [Per saperne di più](/konfiguration/multilevel-lastmanagement/mlm-konfigurieren)
 
 
 ### Informazioni avanzate sulla gestione del carico della stazione di ricarica Pico

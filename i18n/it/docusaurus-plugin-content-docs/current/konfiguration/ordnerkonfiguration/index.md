@@ -1,18 +1,18 @@
 ---
-title: 'Configurazione di contatori e cartelle'
+title: 'Configurazione dei contatori e delle cartelle'
 slug: '/konfiguration/ordnerkonfiguration'
-description: 'Video tutorial: creare cartelle e assegnare contatori'
+description: 'Video tutorial: creare cartelle e assegnare i contatori'
 sidebar_label: 'Configurazione delle cartelle'
 naechste_schritte: [konfiguration/ordnerkonfiguration/nur-strom, konfiguration/ordnerkonfiguration/strom-und-eine-heizung, konfiguration/ordnerkonfiguration/strom-und-mehrere-heizungen, konfiguration/ordnerkonfiguration/mieterstrom-standard, konfiguration/ordnerkonfiguration/mieterstrom-nicht-teilnehmer]
 ---
-<Menueweg>Configurazione di contatori e cartelle</Menueweg>
+<Menueweg>Setup → Contatori e cartelle</Menueweg>
 
 <div className="row">
 <div className="col col--6">
 
 ## Funzioni dei nodi
 
-![Configurazione di contatori e cartelle – figura 2](/img/konfiguration-ordnerkonfiguration/02.png)
+![Configurazione dei contatori e delle cartelle – Figura 2](/img/konfiguration-ordnerkonfiguration/02.png)
 
 ### Aggiungere un nodo:
 
@@ -20,7 +20,7 @@ Aggiunge un nodo con un nome e un simbolo a scelta.
 
 Il nome influisce sull'ordine in cui il nodo viene visualizzato nell'albero. 
 
-1.  Ordinamento per numeri
+1.  Ordinamento numerico
 
 2.  Ordinamento alfabetico
 
@@ -33,34 +33,34 @@ Consente di modificare il nome, il simbolo e la subordinazione del nodo.
 <div className="col col--6 text--center">
 
 <Embed src="https://player.vimeo.com/video/661999827" aspect="1.291" title="Configurazione delle cartelle" />
-Video tutorial: creare cartelle e assegnare contatori
+Video tutorial: creare cartelle e assegnare i contatori
 
 </div>
 </div>
 
 ### Modificare un nodo contatore
 
-Nome (Name):  definisci il nome del contatore.
+Nome (Name):  Definisci il nome del contatore.
 Descrizione (Beschreibung):
-aggiungi facoltativamente una descrizione per il contatore.
+Aggiungi facoltativamente una descrizione per il contatore.
 Correzione del valore (Wert Korrektur): 
-corregge lato cloud il valore misurato del contatore. (Calcoli di posizione)
-Correzione del valore nella cartella superiore (Überordner Wert Korrektur):
-definisce in percentuale quanta parte del valore misurato deve essere sommata nella cartella superiore.
+Corregge lato cloud il valore misurato del contatore. (Calcoli di posizione)
+Correzione del valore della cartella superiore (Überordner Wert Korrektur):
+Definisce in percentuale quanta parte del valore misurato deve essere sommata nella cartella superiore.
 Contatore attivo (Zähler aktiv):
-attiva o disattiva un contatore per risparmiare licenze. I contatori disattivati non mostrano più dati. Per ulteriori informazioni sui contatori disattivati consulta le nostre FAQ alla voce [Come disattivo il mio contatore?](/faq#wie-deaktiviere-ich-meinen-zähler)
+Attiva o disattiva un contatore per risparmiare licenze. I contatori disattivati non mostrano più dati. Ulteriori informazioni sui contatori disattivati sono disponibili nelle nostre FAQ alla voce [Come disattivo il mio contatore?](/faq#wie-deaktiviere-ich-meinen-zähler)
 
-Per attivare o disattivare più contatori contemporaneamente, puoi spostarli in una cartella nella configurazione di contatori e cartelle, fare clic destro su di essa e scegliere un'azione di massa. 
+Per attivare o disattivare più contatori contemporaneamente, puoi spostarli in una cartella sotto **Setup → Contatori e cartelle** (Konfiguration → Zähler und Ordner), fare clic destro su di essa e scegliere un'azione di massa. 
 
 ![Disattivare i contatori](/img/konfiguration-ordnerkonfiguration/03.jpg)
 
 ### Eliminare un nodo
 
-Elimina dall'albero il nodo o il punto contatore selezionato. 
+Elimina dall'albero il nodo o il punto di misura selezionato. 
 
 I contatori tornano quindi sul lato sinistro come contatori non assegnati.
 
-![Configurazione di contatori e cartelle – figura 4](/img/konfiguration-ordnerkonfiguration/04.png)
+![Configurazione dei contatori e delle cartelle – Figura 4](/img/konfiguration-ordnerkonfiguration/04.png)
 
 ## Etichettare i contatori
 
@@ -71,30 +71,30 @@ I contatori tornano quindi sul lato sinistro come contatori non assegnati.
 
 - Tutti i contatori devono essere etichettati. I nostri suggerimenti per le denominazioni dei contatori 
 
-    - Unità d'uso Numero del contatore (ad es. APP 1 6352415)
+    - Unità d'uso numero del contatore (ad es. APP 1 6352415)
 
-    - Fluido Unità d'uso Numero del contatore (ad es. Calore APP 1)
+    - Vettore unità d'uso numero del contatore (ad es. Calore APP 1)
 
 </div>
 <div className="col col--4 bild--mitte">
 
-![Configurazione di contatori e cartelle – figura 5](/img/konfiguration-ordnerkonfiguration/05.png)
+![Configurazione dei contatori e delle cartelle – Figura 5](/img/konfiguration-ordnerkonfiguration/05.png)
 
 </div>
 </div>
 
-## Convertire contatori dell'acqua fredda in contatori dell'acqua calda sanitaria
+## Convertire i contatori dell'acqua fredda in contatori dell'acqua calda sanitaria
 
 <div className="row">
 <div className="col col--7">
 
 Alcuni produttori di contatori M-Bus indicano nella trasmissione dei dati che si tratta di un contatore dell'acqua fredda, anche se dovrebbe essere un contatore dell'acqua calda sanitaria. In questo caso il tipo di contatore deve essere sovrascritto in smart-me.
 
-- Vai al Pannello di controllo (Dashboard)
+- Vai alla Dashboard
 
-- Seleziona il contatore nel menu Pannello di controllo (Dashboard)
+- Seleziona il contatore nel menu Dashboard
 
-- Seleziona la rotella in alto a destra
+- Seleziona la rotella dentata in alto a destra
 
 - Impostazioni avanzate (Erweiterte Einstellungen)
 
@@ -102,47 +102,47 @@ Alcuni produttori di contatori M-Bus indicano nella trasmissione dei dati che si
 
 - Salva (Speichern)
 
-Nota: questa modifica viene supportata in smart-me Billing. L'Auto Export per le aziende elettriche non viene modificato.
+Nota: questa modifica è supportata nello smart-me Billing. L'Auto Export per le aziende elettriche non viene modificato.
 
-Nota: per motivi tecnici questa modifica non è possibile con i contatori di calore e di freddo.
+Nota: per motivi tecnici, questa modifica non è possibile con i contatori di calore e di freddo.
 
 </div>
 <div className="col col--5 bild--mitte">
 
-![Configurazione di contatori e cartelle – figura 6](/img/konfiguration-ordnerkonfiguration/06.png)
+![Configurazione dei contatori e delle cartelle – Figura 6](/img/konfiguration-ordnerkonfiguration/06.png)
 
 </div>
 </div>
 
-## Strutture delle cartelle e loro influsso sui processi successivi
+## Strutture delle cartelle e loro influenza sui processi successivi
 
-Il sistema attuale consente la creazione automatizzata del conteggio dell'elettricità. Perché ciò funzioni, calore e acqua devono rimanere separati dall'elettricità. Sono comunque possibili sistemi misti per risparmiare lavoro negli elenchi degli inquilini, ma in questo caso si perde purtroppo l'automazione della fatturazione.
+Il sistema attuale consente la creazione automatizzata del conteggio dell'elettricità. Affinché ciò funzioni, calore e acqua devono rimanere separati dall'elettricità. Sono comunque possibili sistemi misti per risparmiare lavoro con gli elenchi degli inquilini, ma in questo caso purtroppo si perde l'automazione della fatturazione.
 
-Nei sistemi con più riscaldamenti è tuttavia inevitabile una suddivisione in più immobili.
+Nei sistemi con più riscaldamenti, tuttavia, una suddivisione in più proprietà è inevitabile.
 
-Ogni immobile creato individualmente è in linea di principio in grado di rappresentare 1x elettricità e 1x calore/acqua.
+Ogni proprietà creata individualmente è in linea di principio in grado di rappresentare 1x elettricità e 1x calore/acqua.
 
 <Embed src="/embeds/konfiguration-ordnerkonfiguration-02.html" aspect="2.308" title="Configurazione delle cartelle" />
 
 ## Basi della struttura ad albero e creazione dei nodi
 
-Per preparare un edificio al conteggio, devono essere creati gli immobili e le unità di conteggio adeguati.
+Per preparare un edificio al conteggio, è necessario creare le proprietà e le unità di conteggio adeguate.
 
-Struttura di base delle cartelle di ogni singolo immobile
+Struttura di base delle cartelle di ogni proprietà individuale
 
 La struttura di base per ogni forma di energia e ogni edificio è composta da due nodi fondamentali e da più sottonodi:
 
-- Immobile (successiva configurazione di un conteggio)
+- Proprietà (configurazione successiva di un conteggio)
 
-    - -   Unità di conteggio 1 dell'immobile (appartamento o locali)
+    - -   Unità di conteggio 1 della proprietà (appartamento o locali)
 
             - -   Contatore dell'appartamento (quota 100%)
 
-        - Unità di conteggio 2 dell'immobile (appartamento o locali)
+        - Unità di conteggio 2 della proprietà (appartamento o locali)
 
         - ...
 
-- Contatori tecnici (raccolta di punti contatore non conteggiati direttamente)
+- Contatori tecnici (raccolta di punti di misura non conteggiati direttamente)
 
     Qui è possibile creare un numero qualsiasi di sottocartelle per la strutturazione. 
 
@@ -150,37 +150,37 @@ La struttura di base per ogni forma di energia e ogni edificio è composta da du
 
             - Contatore dell'impianto solare
 
-            - Contatori delle parti comuni ripartiti in percentuale sulle unità di conteggio
+            - Contatori generali ripartiti in percentuale sulle unità di conteggio
 
             - Contatori di calore ripartiti in percentuale sulle unità di conteggio
 
             - Contatori dell'acqua ripartiti in percentuale sulle unità di conteggio
 
-![Configurazione di contatori e cartelle – figura 7](/img/konfiguration-ordnerkonfiguration/07.png)
+![Configurazione dei contatori e delle cartelle – Figura 7](/img/konfiguration-ordnerkonfiguration/07.png)
 
 ## Crea la struttura per il tuo progetto
 
-In base al tuo progetto, scegli ora quale guida seguire alla fine della pagina.
+Scegli ora, in base al tuo progetto, quale guida seguire alla fine della pagina.
 
 
-## Caricamento CSV delle strutture delle cartelle
+## Caricamento CSV di strutture di cartelle
 
 <details id="ordner-mit-csv-erstellen">
 <summary>Creazione automatica di cartelle con file CSV</summary>
 
 ### Creazione automatica di cartelle con file CSV
 
-smart-me offre la possibilità di automatizzare la creazione di cartelle, le assegnazioni e la rinomina dei contatori tramite un file CSV. Per questa funzione è necessario un abbonamento smart-me Professional.
+smart-me offre la possibilità di automatizzare la creazione di cartelle, le assegnazioni e la ridenominazione dei contatori tramite un file CSV. Per questa funzione è necessario un abbonamento smart-me Professional.
 
 I file CSV contengono dati tabellari salvati in forma di testo. Possono essere modificati con un editor di testo (ad es. notepad++).
 
-Attenzione: utilizzando questa funzione, le cartelle già esistenti vengono eliminate. Ciò significa che tutte le funzioni utilizzate con queste cartelle non funzionano più (ad es. azioni se/allora, configurazioni di smart-me billing ecc.). 
+Attenzione: utilizzando questa funzione, le cartelle già esistenti vengono eliminate. Ciò significa che tutte le funzioni utilizzate con queste cartelle non funzionano più (ad es. azioni se/allora, configurazioni smart-me billing ecc.). 
 
 
 
 <Video src="YQVcTxPgdzM" title="Video YouTube, creazione di cartelle tramite file csv" />
 
-![Configurazione di contatori e cartelle – figura 8](/img/konfiguration-ordnerkonfiguration/08.png)
+![Configurazione dei contatori e delle cartelle – Figura 8](/img/konfiguration-ordnerkonfiguration/08.png)
 
 Un file CSV di configurazione contiene le seguenti colonne (non modificarne l'ordine):
 
@@ -214,14 +214,14 @@ MeterSerialNumber;MeterName;FolderPath;MeterPointId;ExportFormat;UploadType;Expo
 
 ### Modifica dei file CSV in Excel
 
-Anche Excel supporta la modifica dei file CSV. Occorre però tenere conto di due aspetti:
+Anche Excel supporta la modifica dei file CSV. Occorre però tenere conto di due punti:
 
-1.  Bisogna evitare che Excel arrotondi il numero di serie del contatore o lo rappresenti in forma esponenziale (ad es. trattando in Excel i numeri come testo).
+1.  Bisogna evitare che Excel arrotondi il numero di serie del contatore o lo rappresenti in forma esponenziale (ad es. trattando i numeri come testo in Excel.)
 
-2.  Il file CSV deve essere codificato con il set di caratteri UTF-8. Excel non visualizza correttamente le dieresi. In un editor di testo (ad es. notepad++) questi caratteri vengono invece visualizzati correttamente.
+2.  Il file CSV deve essere nel set di caratteri UTF-8. Excel non visualizza correttamente le dieresi. In un editor di testo (ad es. notepad++) questi caratteri vengono invece visualizzati correttamente.
 
 
-![Configurazione di contatori e cartelle – figura 9](/img/konfiguration-ordnerkonfiguration/09.png)
+![Configurazione dei contatori e delle cartelle – Figura 9](/img/konfiguration-ordnerkonfiguration/09.png)
 
 La procedura consigliata è la seguente:
 

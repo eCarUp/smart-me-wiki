@@ -56,12 +56,12 @@ Erweiterung möglich für alle Messpunkte in der smart-me Cloud.
 - [Billing](/konfiguration/billing)
 - [Virtuelle Zähler](/konfiguration/virtuelle-zaehler)
 - [Auto Export](/schnittstellen/auto-export)
-- [Benutzerkonfiguration](/konfiguration/benutzerkonfiguration)
+- [Benutzer](/konfiguration/benutzerkonfiguration)
 - [Pico Dynamisches Lastmanagement](/produkte/pico-ladestation/pico-lastmanagement)
 - Wenn/Dann → Pico Regelung
 - oAuth
 - [Modbus TCP](/schnittstellen/modbus-tcp)
-- [Systemgesundheit](/stoerungsbehebung/systemgesundheit)
+- [Systemstatus](/stoerungsbehebung/systemgesundheit)
 - 1 Messwert pro Sekunde (API)
 - API: für private **und kommerzielle** Nutzung
 

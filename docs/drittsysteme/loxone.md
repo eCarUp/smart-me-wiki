@@ -68,7 +68,7 @@ Allgemein: Weitere Infos zu den Berechtigungen: [API](/schnittstellen/api) 
 
 Wenn das Konto auf Professional ist, kann die DeviceID ganz einfach 
 
-1.  Menu System --> Systemgesundheit
+1.  Menü **System → Status**
 2.  Geräte suchen
 3.  Die Geräte-ID wird später verwendet. z.B. 61c71d00-3d40-4963-745b2-7c6b0c512gf3
 
@@ -157,7 +157,7 @@ Diese Anleitung bietet nur eine kleine Übersicht, wie ein Messpunkt erstellt we
     curl -i -X POST "https://api.smart-me.com/Devices" -H "accept: text/plain" -H "Authorization: ApiKey &lt;apikey> " -H "Content-Type: application/json" -d "&#123;\\"activePower\\": 0, \\"counterReading\\": 0, \\"counterReadingExport\\": 0, \\"valueDate\\": \\"2025-12-05T00:00:00.000Z\\", \\"name\\": \\"Loxone Beispiel\\", \\"deviceEnergyType\\": 1&#125;"
 
 3.  Die UUID des Zählers aus dem Response nehmen.
-    Alternative 1: UUID aus Systemgesundheit im Dashboard holen
+    Alternative 1: UUID unter **System → Status** im Portal holen
     Alternative 2: [https://api.smart-me.com/Devices](https://api.smart-me.com/Devices) GET verwenden, um alle IDs zu erhalten.
 
 4.  Diese Daten müssen in der Loxone Library eingetragen werden.

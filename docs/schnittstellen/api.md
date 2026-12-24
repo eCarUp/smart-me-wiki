@@ -36,7 +36,7 @@ Tipp zur Entschlüsselung: Auf dieser [Website](https://www.kbr.de/de/obis-kennz
 ### DeviceID
 
 Die DeviceID ist eine einzigartige, namensunabhängige Zuweisung zu einem Messpunkt.
-Sie wird sowohl in der API angegeben, wie auch  in der [Systemgesundheit](/stoerungsbehebung/systemgesundheit) (Professional Feature)
+Sie wird sowohl in der API angegeben, wie auch  unter [System → Status](/stoerungsbehebung/systemgesundheit) (Professional Feature)
 
 ![API – Abbildung 1](/img/schnittstellen-api/01.png)
 

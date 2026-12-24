@@ -15,11 +15,11 @@ vorheriger_schritt: konfiguration/billing/index
 
 First, navigate to the billing settings.
 
-Configure the currency and how VAT is applied here.
+Here you configure the currency and how VAT is applied.
 
 Specific VAT settings:
 
-- Case A: You are a ZEV (association for own consumption), your electricity revenue is definitely less than 100'000CHF and you have not voluntarily registered for VAT:
+- Case A: You are a ZEV (association for own consumption), your electricity revenue is definitely below 100'000CHF and you have not voluntarily registered for VAT:
 
     \- VAT 0%
 
@@ -47,7 +47,7 @@ Specific VAT settings:
 
 While you are at it, also configure your logo for the invoice.
 
-Add the contact details and address of the invoice sender to the header, and address a few friendly words to your customers in the footer.
+Fill the header with the contact details and address of the invoice sender, and add a few friendly words to your customers in the footer.
 
 </div>
 <div className="col col--6 bild--mitte">

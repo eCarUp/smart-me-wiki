@@ -43,7 +43,7 @@ Points matériels nécessaires au fonctionnement de la gestion globale de la cha
 - En option, si tous les bâtiments sont mesurés, 1x compteur de site ([Telstar 80A](/produkte/telstar-80a), [Telstar CT](/produkte/telstar-ct) ou [Nimbus 100A](/produkte/nimbus-100a))
     \- Ce point peut être formé virtuellement à partir des deux compteurs de bâtiment. La condition est que 100% des charges du site soient mesurées par les compteurs de bâtiment.
 
-Remarque : le délestage piloté de manière centralisée nécessite au moins un Telstar 80A ou un Telstar CT, car le Nimbus 100A ne possède pas d'entrée numérique. [En savoir plus](/konfiguration/multilevel-lastmanagement/mlm-konfigurieren#configuration-du-délestage)
+Remarque : le délestage piloté de manière centralisée nécessite au moins un Telstar 80A ou un Telstar CT, car le Nimbus 100A ne possède pas d'entrée numérique. [En savoir plus](/konfiguration/multilevel-lastmanagement/mlm-konfigurieren)
 
 
 ### Informations complémentaires sur la gestion de la charge de la borne de recharge Pico

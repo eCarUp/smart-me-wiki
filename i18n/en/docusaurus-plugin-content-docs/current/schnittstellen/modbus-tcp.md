@@ -4,13 +4,13 @@ slug: '/schnittstellen/modbus-tcp'
 description: 'Modbus TCP lets you query a device''s measured values directly over the network connection.'
 sidebar_label: 'Modbus TCP'
 ---
-<Menueweg>Dashboard → Device → Settings (gear)</Menueweg>
+<Menueweg>Monitor → Dashboard → Device → Settings (gear)</Menueweg>
 
 Modbus TCP lets you query a device's measured values directly over the network connection. There is no need to go through the cloud.
 
 ### Requirements
 
-A smart-me Professional subscription is required to activate Modbus TCP
+A smart-me Professional subscription is required to enable Modbus TCP
 
 ## Supported devices
 
@@ -25,22 +25,22 @@ The following smart-me devices support Modbus TCP
 
 ## Limitations
 
-You cannot assign a fixed IP address. If you need one, you have to configure it on the router. smart-me does not know the MAC address of the individual devices. You can find it using the instructions below.
+You cannot assign a fixed IP address. If you need one, you must configure it on the router. smart-me does not know the MAC address of the individual devices. You can find it using the instructions below.
 
-Queries should not be made more often than every 2 seconds. A higher query frequency can lead to unanswered queries in certain setups. A query interval of &lt; 2 seconds cannot damage the device.
+Queries should not be sent more often than every 2 seconds. In certain setups, a higher query frequency can lead to unanswered queries. A query interval of &lt; 2 seconds cannot damage the device.
 
-## Activating Modbus TCP
+## Enabling Modbus TCP
 
 <div className="row">
 <div className="col col--6">
 
 1.  Log in to the smart-me website.
 
-2.  Select the device.
+2.  Select the device you want.
 
 3.  Select the gear icon at the top right.
 
-4.  Under advanced settings (Erweiterte Einstellungen), activate Modbus-TCP
+4.  Under advanced settings (erweiterte Einstellungen), enable Modbus-TCP
 
 5.  Save (Speichern)
 
@@ -52,7 +52,7 @@ Queries should not be made more often than every 2 seconds. A higher query frequ
 </div>
 </div>
 
-## Pico-specific notes on Modbus TCP
+## Pico and Modbus TCP: specifics
 
 Modbus TCP can be used with the Pico if:
 
@@ -61,37 +61,37 @@ Modbus TCP can be used with the Pico if:
 2.  The Pico is in a load management group and is the master (determined automatically)
 
 
-Modbus TCP is deactivated for all slaves in a load management group, because they do not have their own IP address.
-We recommend using Modbus TCP only for controlling individual devices without MESH.
+Modbus TCP is disabled for all slaves in a load management group, because they do not have their own IP address.
+We recommend using Modbus TCP only for controlling single devices without MESH.
 If you want to read or control Picos in a load management group, we recommend the [Rest API](/schnittstellen/api). 
 
 ## Finding the device address
 
 The Modbus register of a smart-me device can be read via DNS or IP address. 
 
-- DNS can be activated in the portal.
+- DNS can be enabled in the portal.
 
 - The IP address is assigned by the local DHCP server. You can find the IP address using the following instructions.
 
 
-### Activating DNS
+### Enabling DNS
 
 <div className="row">
 <div className="col col--4">
 
 1.  Log in to the smart-me website.
 
-2.  Select the device.
+2.  Select the device you want.
 
 3.  Select the gear icon at the top right.
 
-4.  Under advanced settings (Erweiterte Einstellungen), activate DNS (DNS aktivieren).
+4.  Under advanced settings (erweiterte Einstellungen), enable DNS (DNS aktivieren).
 
-5.  In most cases you need the internal IP (Interne IP). See below for details.
+5.  In most cases, the internal IP (Interne IP) is needed. See below for details.
 
 6.  Save (Speichern)
 
-7.  The DNS name is shown in the text below Activate DNS (DNS aktivieren).
+7.  The DNS name is shown in the text below "Enable DNS" (DNS aktivieren).
 
 </div>
 <div className="col col--8 bild--mitte">
@@ -101,7 +101,7 @@ The Modbus register of a smart-me device can be read via DNS or IP address.
 </div>
 </div>
 
-You can choose either a public IP address or the device's internal IP address:
+You can choose either a public IP address or the device's internal IP address as the IP address:
 
 Internal IP (Interne IP)
 
@@ -113,23 +113,23 @@ The public IP address is used. This is usually the IP address of your router.
 
 Background information
 
-The dns-me service lets you connect directly to a smart-me device without knowing its IP address. When the DNS address is activated for a smart-me device, its local or public IP address is automatically mapped to a DNS name (e.g. smart-me\_123456.dns-me.com).
+The dns-me service lets you connect directly to a smart-me device without knowing its IP address. If the DNS address is enabled for a smart-me device, its local or public IP address is automatically mapped to a DNS name (e.g. smart-me\_123456.dns-me.com).
 
 smart-me uses the dns-me.com service for this.
 
-### Finding the IP address using the DNS name
+### Finding the IP address with the DNS name
 
-Once DNS has been activated, you can use the DNS name shown in the advanced settings under DNS activation to run a ping.
+Once DNS has been enabled, you can use the DNS name shown in the advanced settings under DNS activation for a ping.
 
 e.g. ping smart-me\_6301587.dns-me.com
 
-The response gives you the ping results, including the device's IP address.
+The response is the ping result, including the IP address of the device.
 
 ![Modbus TCP – Figure 3](/img/schnittstellen-modbus-tcp/03.png)
 
 ### Finding the IP address directly on the router
 
-smart-me does not know the MAC address of the individual devices. Finding the IP address without first activating the DNS service is therefore more complicated. One option is to query all IP addresses via Modbus TCP and check which serial numbers are returned in the response.
+smart-me does not know the MAC address of the individual devices. Finding the IP address without first enabling the DNS service is therefore more complicated. One option is to query all IP addresses via Modbus TCP and check which serial numbers are returned in the response.
 
 ## Data transmission
 
@@ -143,7 +143,7 @@ The smart-me meter supports the following Modbus functions:
 
 
 Register addressing
-For historical reasons, the Modbus address is 1 lower than the internal register address. The start address must therefore be "register address - 1"
+For historical reasons, the address in Modbus is 1 lower than the internal register address. The start address must therefore be "register address - 1"
 
 ### Modbus example
 
@@ -171,15 +171,15 @@ Pico-Modbus TCP
 
 ## Controlling Pico load management with Modbus TCP
 
-A Pico charging station can be controlled via Modbus TCP and its charging current can be set.
+A Pico charging station can be controlled via Modbus TCP, and the charging current can be specified.
 
 ### For firmware versions &lt; 0.0.53:
 
-The charging current can be set once via register 0x206E as a charging current in mA for all three phases at the same time.
+The charging current can be specified once via register 0x206E as the charging current in mA for all three phases at the same time.
 
-Addressing a single station in a charging group (individual control):
+Addressing a single station in a charging group (single control):
 
-- -   Only starts charging from the device's minimum setting, e.g. 6000 mA.
+- -   Charges only from the device's minimum setting, e.g. 6000 mA.
         The device tries to use as much of the available current as possible.
         In this case, the device will charge 3-phase at 3x6A
         Single-phase charging cannot be specified explicitly. A single-phase vehicle is charged in 3-phase mode.
@@ -189,7 +189,7 @@ Addressing a station group with several stations:
 
 - Only the master device of the Pico group has an addressable IP address.
 
-- Only starts charging from the device's minimum setting, e.g. 6000 mA.
+- Charges only from the device's minimum setting, e.g. 6000 mA.
     With a group setting of 12000 mA
     With three active charging sessions: results in one single-phase charging session each at 12 A on L1, L2 and L3
     With two active charging sessions: results in two 3-phase charging sessions at 6A
@@ -200,16 +200,16 @@ Addressing a station group with several stations:
 
 The charging current can be:
 
-- Set for all three phases together via register 0x206E in mA (all the same value)
+- Specified for all three phases together via register 0x206E in mA (all the same value)
 
-- Set together but individually per phase in mA or A (up to 499A, above that mA is assumed) via register 0x2071 
+- Specified together but individually per phase in mA or A (up to 499A, above that mA is assumed) via register 0x2071 
 
-- Set individually one after another per phase in mA or A (up to 499A, above that mA is assumed) via registers 0x2071, 0x 2073, 0x2075
+- Specified individually one after the other per phase in mA or A (up to 499A, above that mA is assumed) via registers 0x2071, 0x 2073, 0x2075
 
 
-General notes on the function:
+General information on the function:
 
-- Switching between single-phase and 3-phase should be limited by the controller to  1x every 10 minutes.
+- Switching between single-phase and 3-phase should be limited on the controller side to  1x every 10 minutes.
 
 - You can switch to a predefined phase L1, L2, L3 by specifying the current availability. (The largest is used)
 
@@ -218,14 +218,14 @@ General notes on the function:
 
 Important note on external control:
 
-There is no limit on switching between individual phases; make sure to limit this in your control algorithm.
+There is no limit on switching between individual phases; make sure your control algorithm limits this.
 The same applies to switching from single-phase to 3-phase charging and vice versa.
-Intensive use of relay contacts can lead to premature failure of the relay switches. We recommend not switching between individual phases if the additional power is not proportionate. Changeable weather, other large consumers and other factors can lead to unintended switching. Ideally, a phase assignment should not change if the surplus is only missing briefly.
+Intensive use of relay contacts can lead to premature failure of the relay switches. We recommend not switching between individual phases if the additional power is not proportionate. Changeable weather, other large consumers and other factors can lead to unintended switching. Ideally, a phase assignment should not change if the surplus is missing only briefly.
 smart-me accepts no responsibility whatsoever for premature relay failure when third-party controllers are used.
 
-Addressing a single station in a charging group (individual control):
+Addressing a single station in a charging group (single control):
 
-- -   Only starts charging from the device's minimum setting, e.g. 6000,6000,8000 mA.
+- -   Charges only from the device's minimum setting, e.g. 6000,6000,8000 mA.
         All three currents can have different values. The device tries to use as much of the available current as possible.
         In this case, the device will charge 3-phase at 3x6A)
 
@@ -238,7 +238,7 @@ Addressing a station group with several stations:
 
 - Only the master device of the Pico group has an addressable IP address.
 
-- Only starts charging from the device's minimum setting, e.g. 6000,6000,8000 mA.
+- Charges only from the device's minimum setting, e.g. 6000,6000,8000 mA.
     All three currents can have a different value.
     The group tries to use the available current as well as possible.
 
@@ -249,4 +249,4 @@ Addressing a station group with several stations:
 
 - 0,16000,10000 mA and three active units: results in one single-phase charging session at 10 A on L3 and two single-phase charging sessions at 8 A each on L2
 
-- 20000,20000,20000 mA and three active units: results in three 3-phase charging sessions at between 6 and 7 A each.
+- 20000,20000,20000 mA and three active units: results in three 3-phase charging sessions, each between 6 and 7 A.

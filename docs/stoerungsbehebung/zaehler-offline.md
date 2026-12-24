@@ -25,7 +25,7 @@ Ein smart-me Zähler ist offline, wenn sich dieser seit mehr als 15 Minuten nich
 
 ![Zähler offline – Abbildung 2](/img/stoerungsbehebung-zaehler-offline/02.png)
 
-Zusätzlich bietet die Systemgesundheit eine Übersicht aller Geräte
+Zusätzlich bietet **System → Status** eine Übersicht aller Geräte
 
 ### Firmware Version (Telstar 80A und Telstar CT)
 

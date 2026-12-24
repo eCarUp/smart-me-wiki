@@ -88,7 +88,7 @@ Am einfachsten lässt sich die Datenübertragung im ZEV so arrangieren:
 
 ![AbaImmo – Abbildung 5](/img/schnittstellen-dta-vhka-files-abaimmo/05.png)
 
-12\. Navigiere im smart-me Rechnungserstellung zu "Konfiguration" und prüfe, ob VEWA aktiviert oder inaktiv ist.
+12\. Navigiere in smart-me zu **Abrechnung → Liegenschaften und Tarife → VEWA** und prüfe, ob VEWA aktiviert oder inaktiv ist.
 
 \--> ist es aktiviert, so muss geprüft werden, ob eine Abrechnungsperiode gleich dem Abfragefile aus AbaImmo besteht, falls nicht eine entsprechende erfassen.
 

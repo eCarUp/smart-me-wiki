@@ -4,7 +4,7 @@ slug: '/konfiguration/my-dashboards'
 description: 'Create a personalised energy map of your building.'
 sidebar_label: 'My Dashboards'
 ---
-<Menueweg>My Dashboards</Menueweg>
+<Menueweg>Monitor → My dashboards</Menueweg>
 
 ## My energy map
 
@@ -18,6 +18,6 @@ Use an image or a Google Maps view for this and display selected live values dir
 
 Create a personalised energy flow for your house or for several houses.
 
-Freely choose from all measuring points which ones are displayed on each map, and get a quick overview of consumption.
+Choose freely from all metering points which ones are shown on each map, and get a quick overview of consumption.
 
 ![My Dashboards – Figure 3](/img/konfiguration-my-dashboards/03.png)

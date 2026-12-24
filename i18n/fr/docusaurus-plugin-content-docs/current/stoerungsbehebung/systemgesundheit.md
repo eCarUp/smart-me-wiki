@@ -1,12 +1,12 @@
 ---
-title: 'Santé du système'
+title: 'État du système'
 slug: '/stoerungsbehebung/systemgesundheit'
-description: 'La santé du système nécessite une licence Professional'
-sidebar_label: 'Santé du système'
+description: 'L''aperçu État sous Système affiche l''état de tous les appareils et nécessite une licence Professional.'
+sidebar_label: 'État du système'
 ---
-<Menueweg>Système → Santé du système</Menueweg>
+<Menueweg>Système → État</Menueweg>
 
-La santé du système nécessite une licence Professional 
+L'aperçu **État** (Status) (anciennement « Santé du système » (Systemgesundheit)) nécessite une licence Professional.
 
 Affichage :
 
@@ -19,7 +19,7 @@ Les appareils sont triés par type.
 - Passerelles M-Bus (M-Bus Gateways) : toutes les passerelles
 
 - Appareils M-Bus (M-Bus Geräte) :
-    tous les compteurs créés par la passerelle M-Bus.
+    tous les compteurs générés par la passerelle M-Bus.
 
 - Autres appareils (Andere Geräte) : appareils API ou importés
 
@@ -30,16 +30,16 @@ Les colonnes peuvent être triées, mais elles sont disposées par défaut de ma
 
 Device ID :
 
-Il s'agit de l'ID qui permet d'adresser directement ce compteur via l'API.
+Il s'agit de l'ID avec lequel ce compteur peut être adressé directement via l'API.
 
 
 
-![Santé du système – Illustration 1](/img/stoerungsbehebung-systemgesundheit/01.png)
+![Santé du système – Figure 1](/img/stoerungsbehebung-systemgesundheit/01.png)
 
 <div className="row">
 <div className="col col--4 bild--mitte">
 
-![Santé du système – Illustration 2](/img/stoerungsbehebung-systemgesundheit/02.png)
+![Santé du système – Figure 2](/img/stoerungsbehebung-systemgesundheit/02.png)
 
 </div>
 <div className="col col--8">

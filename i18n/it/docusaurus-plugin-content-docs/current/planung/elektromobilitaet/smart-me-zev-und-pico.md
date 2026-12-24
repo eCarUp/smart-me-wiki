@@ -49,7 +49,7 @@ Punti hardware necessari dal punto di vista funzionale per la gestione complessi
 - Opzionale ma espressamente consigliato: 1x contatore dell'areale ([Telstar 80A](/produkte/telstar-80a), [Telstar CT](/produkte/telstar-ct) o [Nimbus 100A](/produkte/nimbus-100a))
     \- Se già presente nel RCP, questo punto può essere considerato. Se il contatore dell'areale manca, può essere rappresentato virtualmente.
 
-Nota: per il distacco del carico a controllo centralizzato è necessario almeno un Telstar 80A o un Telstar CT, perché il Nimbus 100A non dispone di un ingresso digitale. [Ulteriori informazioni](/konfiguration/multilevel-lastmanagement/mlm-konfigurieren#configurazione-del-distacco-del-carico)
+Nota: per il distacco del carico a controllo centralizzato è necessario almeno un Telstar 80A o un Telstar CT, perché il Nimbus 100A non dispone di un ingresso digitale. [Ulteriori informazioni](/konfiguration/multilevel-lastmanagement/mlm-konfigurieren)
 
 
 ### Informazioni avanzate sulla gestione del carico della stazione di ricarica Pico

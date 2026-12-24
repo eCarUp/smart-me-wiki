@@ -14,7 +14,7 @@ This section describes known error messages related to the visualizations and po
 
 Energy data is not displayed.
 
-- Solution: Menu User Configuration (Benutzerkonfiguration) --> Make sure that the read-only user has access to the meters that generate the graphic. As a rule, these are the technical meters (balance and solar meters)
+- Solution: Menu **Setup → Users** (**Konfiguration → Benutzer**) → Make sure that the read-only user has access to the meters that generate the graphic. These are usually the technical meters (balance and solar meters)
 
 </div>
 <div className="col col--6 bild--mitte">
@@ -33,7 +33,7 @@ Energy data is not displayed.
 <details id="virtuelle-tarife-leer">
 <summary>Simple virtual tariffs (apartment) is displayed empty</summary>
 
-The display does not work or is shown empty
+Display does not work or is displayed empty
 
 - Solution 1: Check that the calculation of the virtual tariffs (blue box) in smart-me Billing has no error. [Billing error messages](/stoerungsbehebung/billing-fehlermeldungen) 
 
@@ -49,7 +49,7 @@ The display does not work or is shown empty
 
 Values are not displayed correctly:
 
-- Solution 1: Make sure that only two of the three meters are entered in the configuration. If all three meters are specified, incorrect displays may occur. Whenever possible, we always recommend specifying direct measurements and not virtual meters
+- Solution 1: Make sure that only two of three meters are stored in the configuration. If all three meters are specified, the display may be incorrect. Whenever possible, we always recommend specifying direct measurements and not virtual meters
 
 - Solution 2: Check whether the meters are delivering the correct values.
 
@@ -59,9 +59,9 @@ Values are not displayed correctly:
 <div className="row">
 <div className="col col--8">
 
-The PV meter was connected incorrectly. After it was connected correctly, the graphic is no longer correct.
+The PV meter was connected incorrectly. After it was connected correctly, the graphic is now no longer correct.
 
-- Solution 1: The arrow in the graphic is determined by the meter reading. You simply have to wait until the meter reading is negative.
+- Solution 1: The arrow of the graphic is determined by the meter reading. You simply have to wait until the meter reading is negative.
 
 </div>
 <div className="col col--4 bild--mitte">

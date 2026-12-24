@@ -1,12 +1,12 @@
 ---
 title: 'AppLAB'
 slug: '/konfiguration/applab'
-description: 'In questa sezione trovi nuove app sperimentali che stiamo valutando per offrire eventualmente in futuro una soluzione più completa.'
+description: 'In questa sezione trovi nuove app sperimentali che stiamo valutando per offrire in seguito, eventualmente, una soluzione più completa.'
 sidebar_label: 'AppLAB'
 ---
-<Menueweg>Laboratorio delle app</Menueweg>
+<Menueweg>Strumenti → AppLAB</Menueweg>
 
-In questa sezione trovi nuove app sperimentali che stiamo valutando per offrire eventualmente in futuro una soluzione più completa.
+In questa sezione trovi nuove app sperimentali che stiamo valutando per offrire in seguito, eventualmente, una soluzione più completa.
 
 
 

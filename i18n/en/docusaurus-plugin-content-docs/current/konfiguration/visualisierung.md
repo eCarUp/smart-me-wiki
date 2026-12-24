@@ -5,9 +5,9 @@ description: 'You need a smart-me Limited or Professional subscription to use th
 sidebar_label: 'Visualization and Public Links'
 naechste_schritte: [konfiguration/billing/index, konfiguration/billing-deutschland/index]
 ---
-<Menueweg>Meter & Folder Configuration → Select node → Edit visualization</Menueweg>
+<Menueweg>Setup → Meters and folders → Select node → Edit visualization</Menueweg>
 
-### Requirement
+### Prerequisite
 
 You need a smart-me Limited or Professional subscription to use this function.
 
@@ -18,15 +18,15 @@ A visualization is created on a folder. When you click the folder in the app or 
 
 ### Creating visualizations
 
-Proceed as follows to create a visualization:
+To create a visualization, proceed as follows:
 
 1.  Log in to the [smart-me website](https://web.smart-me.com/).
 
-2.  Click Meter & Folder Configuration (Zähler / Ordner Konfiguration).
+2.  Click Meter / Folder Configuration (Zähler / Ordner Konfiguration).
 
 3.  Select the folder on which the visualization is to be created.
 
-4.  Click edit (editieren) next to Visualization (Visualisierung). 
+4.  Next to Visualization (Visualisierung), click Edit (editieren). 
 
 5.  Select the desired visualization and add the corresponding meters. 
 
@@ -37,9 +37,9 @@ Proceed as follows to create a visualization:
 
 ## View for tenants
 
-A special view for tenants is available for the virtual tariffs. It shows the current energy consumption (electricity) and its origin (solar or grid). In addition, the bar shows the past sources of electricity consumption.
+A special view for tenants is available for the virtual tariffs. It shows the current energy consumption (electricity) and its source (solar or grid). In addition, the bar shows the past electricity supply source.
 
-This view must additionally be configured for each apartment node.
+This must also be configured for each apartment node.
 
 The visualization is called: "Simple virtual tariffs apartment" ("Einfache virtuelle Tarife Wohnung")
 
@@ -61,13 +61,13 @@ The energy flow of the building can optionally be visualized.
 
 Automatic name recognition details
 
-German
+Deutsch
 
-Balance meter:
-Bilan… (Bilanz, Bilanzmessung) · Netz… (Netzbezug, Netzanschluss) · Bezug · Einspeis… · Hauptz… (Hauptzähler) · HAK · Anschluss (also Hausanschluss) · Zählpunkt / Zaehlpunkt · Messpunkt · Übergabe / Uebergabe · Transformat… (Transformator) · Trafo
-Solar meter:
+Bilanzzähler:
+Bilan… (Bilanz, Bilanzmessung) · Netz… (Netzbezug, Netzanschluss) · Bezug · Einspeis… · Hauptz… (Hauptzähler) · HAK · Anschluss (auch Hausanschluss) · Zählpunkt / Zaehlpunkt · Messpunkt · Übergabe / Uebergabe · Transformat… (Transformator) · Trafo
+Solarzähler:
 Solar… (Solar, Solaranlage) · PV · PVA · Photovolta… (Photovoltaik) · Fotovolta… · Produktion
-Battery meter:
+Batteriezähler:
 Batteri… (Batterie) · Akkumul… (Akkumulator) · Akku · Speicher · Powerwall
 
 English
@@ -79,7 +79,7 @@ Solar… (Solar) · PV · PVA · Photovolta… (Photovoltaic) · Production
 Battery meter:
 Battery · Storage · Accumul… (Accumulator) · Powerwall
 
-French
+Français
 
 Compteur de bilan (réseau) :
 Bilan… (Bilan) · Réseau / Reseau · Soutirage · Injection · Raccordement · Point de mesure / de raccordement / de livraison · Transformat… (Transformateur) · Trafo
@@ -88,7 +88,7 @@ Solair… (Solaire, solaires) · PV · PVA · Photovolta… (Photovoltaïque) ·
 Compteur de batterie :
 Batteri… (Batterie) · Stockage · Accumul… (Accumulateur) · Powerwall
 
-Italian
+Italiano
 
 Contatore di bilancio (rete):
 Bilan… (Bilancio) · Rete · Prelievo · Immissione · Allacciamento · Punto di misura / di consegna / di prelievo · Trasformat… (Trasformatore) · Trafo
@@ -97,7 +97,7 @@ Solar… (Solare) · PV · PVA · Fotovolta… (Fotovoltaico) · Produzione
 Contatore batteria:
 Batteri… (Batteria) · Accumul… (Accumulatore) · Powerwall
 
-Croatian / Serbian / Bosnian
+Hrvatski / Srpski / Bosanski
 
 Bilančno brojilo (mreža):
 Bilan… (Bilans) · Mreža / Mreza · Priključak / Prikljucak · Merno mesto / Mjerno mjesto · Transformat… (Transformator) · Trafo
@@ -106,9 +106,9 @@ Solar… (Solarni) · PV · PVA · Fotonapon… · Proizvodnja
 Brojilo baterije:
 Bateri… (Baterija) · Akumul… (Akumulator) · Skladište / Skladiste · Powerwall
 
-## Different visualizations for the entire property
+## Various visualizations for the entire property
 
-This is an overview of various possible visualizations. The list is not exhaustive.
+This is a selection of various possible visualizations. The list is not exhaustive.
 
 Empty nodes can be created in order to set up as many visualizations as required.
 
@@ -141,17 +141,17 @@ All relevant data on your ZEV (association for own consumption) at a glance:
 
 ### Simple energy flow
 
-Shows the energy flow for a solar installation, grid consumption and household consumption.
+Shows the energy flow for a solar system, grid consumption and household consumption.
 
-Two of these three meters must be specified; the third is calculated automatically. If all three meters are specified, incorrect values may be displayed. Wherever possible, we always recommend specifying direct measurements rather than virtual meters.
+Two of these three meters must be specified; the third is calculated automatically. If all three meters are specified, incorrect values may be displayed. We always recommend specifying direct measurements wherever possible rather than virtual meters.
 
 ![Visualization and Public Links – Figure 10](/img/konfiguration-visualisierung/10.png)
 
-### House with multiple consumers and producers
+### House with several consumers and producers
 
-Up to ten consumers or producers can be visualized for one house.
+Up to ten consumers or producers can be visualized for a house.
 
-You can choose to display either the power (now) or the consumption values of the last 30 or 365 days.
+You can choose to display either the power (now) or the consumption values for the last 30 or 365 days.
 
 ## Visualizations for ZEV and vZEV
 
@@ -161,25 +161,25 @@ You can choose to display either the power (now) or the consumption values of th
 
 Shows where the produced energy is consumed 
 
-ZEV: 
+ZEV (association for own consumption): 
 
 - Local consumption in the house 
 
 - Fed into the grid
 
 
-For this, the production system and the (physical) house connection meter must be defined.
+For this, the production system and the (physical) building connection meter must be defined.
 
-vZEV: 
+vZEV (virtual ZEV): 
 
 - Local consumption
 
-- Supplied to neighbours
+- Supplied to neighbors
 
 - Fed into the grid
 
 
-For this, the production systems of the vZEV (virtual ZEV) and the (physical) house connection meters of the vZEV participants must be defined.
+For this, the production systems of the vZEV and the (physical) building connection meters of the vZEV participants must be defined.
 
 ![Visualization and Public Links – Figure 12](/img/konfiguration-visualisierung/12.png)
 
@@ -189,7 +189,7 @@ The self-consumption rate and self-sufficiency rate of a building are displayed.
 
 Self-consumption rate: How much of the solar energy is consumed directly in the house.
 
-Self-sufficiency rate: How much of the total consumption is produced by the solar installation.
+Self-sufficiency rate: How much of the total consumption is produced by the solar system.
 
 Attention: The main meter must not be a virtual meter!
 
@@ -220,9 +220,9 @@ For the historical consumption values, a comparison with a reference apartment i
 
 ## Further options (optional)
 
-Finally, you can now activate interfaces or implement controls.
+To finish, you can now activate interfaces or implement controls.
 
-To do this, navigate in the wiki main menu (at the top) to:
+To do this, navigate in the main wiki menu (at the top) to:
 
 Configuration or Interfaces.
 
@@ -230,8 +230,8 @@ Configuration or Interfaces.
 
 With the smart-me Limited or Professional subscription, you can use a Public Link to display the power and/or the meter reading of any metering point or folder from your smart-me metering infrastructure in real time on a website of your choice.
 
-To do this, click Configuration (Konfiguration) at the top right of the smart-me portal and then select the Public Links (Öffentliche Links) tile.
+To do this, click Setup (Konfiguration) at the top right of the smart-me portal and then select the Public Links tile.
 
-In the interface that now appears, you can use the Add (Hinzufügen) button to define the name of your Public Link and select the desired metering point and display format. The HTML code for embedding on the website of your choice is then generated for you. Insert it using copy and paste.
+In the interface that now appears, use the Add (Hinzufügen) button to define the name of your Public Link and select the desired metering point and display format. The HTML code for embedding on the website of your choice is then generated for you. Insert it using copy and paste.
 
 ![Visualization and Public Links – Figure 15](/img/konfiguration-visualisierung/15.png)

@@ -6,18 +6,18 @@ sidebar_label: 'Create invoice'
 naechste_schritte: [konfiguration/benutzerkonfiguration]
 vorheriger_schritt: konfiguration/billing/vewa-abrechnung
 ---
-<Menueweg>Billing → Create invoice</Menueweg>
+<Menueweg>Billing → New invoice</Menueweg>
 
 <div className="row">
 <div className="col col--5">
 
-When the blue box under Virtual tariffs (Virtuelle Tarife) is on today's date, you can create a test invoice.
+When the blue box for the virtual tariffs has reached today's date, you can create a test invoice.
 
 - Enter the date
 
 - Create invoice preview (Rechnungsvorschau erstellen)
 
-If you are satisfied with the preview, you can go back and create the real invoices.
+If you are happy with the preview, go back and create the real invoices.
 
 This page describes the most common error messages and possible solutions: [Billing error messages](/stoerungsbehebung/billing-fehlermeldungen)
 
@@ -31,49 +31,49 @@ This page describes the most common error messages and possible solutions: [Bill
 
 ## Reading the invoice overview
 
-At the top, the invoice preview (Rechnungsvorschau) shows three key figures: the number of recipient invoices, the electricity consumption across all recipients and the expected total amount, split into net amount and VAT.
+At the top, the invoice preview shows three key figures: the number of recipient invoices, the electricity consumption across all recipients and the expected grand total, split into net amount and VAT.
 
-Below that, the revenues are listed separately by source:
+Below that, the revenue is broken down by source:
 
-- **Grid electricity (including additional services)** (Netzstrom (einschliesslich Zusatzleistung)) — quantity, average price and revenue per tariff, for example peak tariff and off-peak tariff
+- **Grid electricity (including additional services) (Netzstrom (einschliesslich Zusatzleistung))** — quantity, average price and revenue per tariff, for example peak tariff and off-peak tariff
 
-- **Peak load tariffs** (Spitzenlasttarife) — for each billing month, the measured grid peak, the price per kW and the resulting costs for the property
+- **Peak load tariffs (Spitzenlasttarife)** — for each billing month, the measured grid peak, the price per kW and the resulting costs for the property
 
-- **Local electricity** (Lokaler Strom) — the quantity from your own production, for example via the solar tariff
+- **Local electricity (Lokaler Strom)** — the quantity from your own production, for example via the solar tariff
 
-- **Additional costs** (Weitere Kosten) — whatever is stored under [Other costs](/konfiguration/billing/sonstige-kosten), for example a basic fee or a grid connection fee
+- **Other costs (Weitere Kosten)** — whatever is stored under [Other costs](/konfiguration/billing/sonstige-kosten), for example a basic fee or a grid connection fee
 
 <div className="bild--voll">
 
-![Electricity invoice overview: at the top, the key figures for recipient invoices, electricity consumption and expected total amount; below, the sections Grid electricity, Peak load tariffs, Local electricity and Additional costs with their subtotals](/img/konfiguration-billing/15.png)
+![Electricity invoice overview: at the top the key figures for recipient invoices, electricity consumption and expected grand total, below them the sections Grid electricity, Peak load tariffs, Local electricity and Other costs with their subtotals](/img/konfiguration-billing/15.png)
 
 </div>
 
-Together, the four subtotals make up the net amount of the expected total amount.
+Together, the four subtotals add up to the net amount of the expected grand total.
 
 ## Checking against the energy supplier's invoice
 
 To make the check quick, add up these three items:
 
-**Grid electricity + Peak load tariffs + Additional costs**
+**Grid electricity + Peak load tariffs + Other costs**
 
-The sum must cover the energy supplier's invoices for the same period. If it does not, something is missing in the configuration — usually a tariff that is set too low, or a fee that has not yet been entered under Other costs (Sonstige Kosten).
+The sum must cover the energy supplier's invoices for the same period. If it does not, something is missing in the configuration — usually a tariff that is set too low, or a fee that has not yet been entered under Other costs.
 
-Local electricity is deliberately left out of this calculation. This energy comes from your own production and does not appear on any of the energy supplier's invoices.
+Local electricity is deliberately left out of this calculation. This energy comes from your own production and does not appear on any invoice from the energy supplier.
 
 ## Heat and water with VEWA
 
-If [VEWA billing](/konfiguration/billing/vewa-abrechnung) is set up, a toggle between **Electricity** (Elektrizität) and **Heat** (Wärme) appears above the recipient list. Under Heat you will find the VEWA cost allocation for heating, cooling, domestic hot water and cold water, as well as the quantities and average prices for heat, water and gas.
+If [VEWA billing](/konfiguration/billing/vewa-abrechnung) is set up, a toggle between **Electricity (Elektrizität)** and **Heat (Wärme)** appears above the recipient list. Under Heat you will find the VEWA cost distribution across heating, cooling, domestic hot water and cold water, as well as the quantities and average prices for heat, water and gas.
 
 The recipient list itself can be viewed in two ways:
 
-- **Consumption and costs** (Verbrauch und Kosten) — the measured quantities per recipient and the resulting costs
+- **Consumption and costs (Verbrauch und Kosten)** — the measured quantities per recipient and the resulting costs
 
-- **Per mille and costs** (Promille und Kosten) — the allocation keys in per mille, separated by floor area and consumption, together with the allocated costs
+- **Per mille and costs (Promille und Kosten)** — the allocation keys in per mille, split by floor area and consumption, together with the allocated costs
 
 <div className="bild--voll">
 
-![Heat invoice overview: the VEWA cost allocation for heating, cooling, domestic hot water and cold water, below it the quantities per category and the recipient list in the Per mille and costs view](/img/konfiguration-billing/16.png)
+![Heat invoice overview: the VEWA cost distribution across heating, cooling, domestic hot water and cold water, below it the quantities per category and the recipient list in the Per mille and costs view](/img/konfiguration-billing/16.png)
 
 </div>
 

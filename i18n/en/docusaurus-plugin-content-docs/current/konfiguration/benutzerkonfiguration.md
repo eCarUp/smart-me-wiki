@@ -2,11 +2,11 @@
 title: 'Creating users'
 slug: '/konfiguration/benutzerkonfiguration'
 description: 'You need a smart-me Professional subscription to use this function.'
-sidebar_label: 'User Configuration'
+sidebar_label: 'Creating users'
 naechste_schritte: [konfiguration/visualisierung]
 vorheriger_schritt: [konfiguration/billing/rechnung-erstellen, konfiguration/billing-deutschland/rechnung-erstellen]
 ---
-<Menueweg>User Configuration</Menueweg>
+<Menueweg>Setup → Users</Menueweg>
 
 ### Prerequisite
 
@@ -14,7 +14,7 @@ You need a smart-me Professional subscription to use this function.
 
 In smart-me, you can create new users and give them the appropriate permissions for meters or folders. These users only have read access.
 
-This lets you give tenants access to their data for as long as they live in the property.
+This allows you to give tenants access to their data for as long as they live in the property.
 
 
 <div className="row">
@@ -24,11 +24,11 @@ To create new users, proceed as follows:
 
 Please note that you must first [create folders](/konfiguration/ordnerkonfiguration).
 
-1.  Log in on the smart-me [website](https://web.smart-me.com/login/).
+1.  Log in to the smart-me [website](https://web.smart-me.com/login/).
 
-2.  Click Configuration (Konfiguration) at the top right
+2.  Open the **Setup** (Konfiguration) group in the menu.
 
-3.  Select User Configuration (Benutzerkonfiguration)
+3.  Select **Users** (Benutzer).
 
 4.  Create a new user by clicking Add user (Benutzer hinzufügen).
 
@@ -49,7 +49,7 @@ Please note that you must first [create folders](/konfiguration/ordnerkonfigurat
 
 Users always have read-only access.
 
-You can share either only the explicit node or the node including all subnodes.
+You can share either only the specific node or the node including all its subnodes.
 
 If a visualization that accesses meter data is used on the node, the user must be authorized to see the meters.
 
@@ -65,7 +65,7 @@ Now create the visualizations for the tenants or for the property owner.
 
 ### View for tenants
 
-A special view for tenants is available for the virtual tariffs. It shows the current energy consumption (electricity) and its source (solar or grid). The bar also shows the past electricity source over time.
+A special view for tenants is available for the virtual tariffs. It shows the current energy consumption (electricity) and its source (solar or grid). The bar also shows the past electricity consumption source.
 
 This view must also be configured for each apartment node.
 

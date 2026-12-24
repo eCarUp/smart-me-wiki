@@ -1,12 +1,12 @@
 ---
-title: 'Manually assigning meters to a billing unit'
+title: 'Manually assign meters to a billing unit'
 slug: '/konfiguration/billing/zaehler-zuweisen'
-description: 'Split meters across billing units according to an allocation key, or change an automatic assignment afterwards.'
-sidebar_label: 'Assigning meters'
+description: 'Split meters across billing units using an allocation key, or change an automatic assignment afterwards.'
+sidebar_label: 'Assign meters'
 naechste_schritte: [konfiguration/billing/zahlungsdaten-erfassen, konfiguration/billing-deutschland/mieterspiegel-erfassen]
 vorheriger_schritt: [konfiguration/billing/konfiguration-rechnungsstellung, konfiguration/billing-deutschland/konfiguration-rechnungsstellung]
 ---
-<Menueweg>Billing → Properties & tariffs → Billing unit</Menueweg>
+<Menueweg>Billing → Properties and tariffs → Billing unit</Menueweg>
 
 <div className="row">
 <div className="col col--7">
@@ -17,7 +17,7 @@ If you want to split a meter (e.g. common areas) according to an allocation key,
 
 - On the left, select the billing unit (subfolder, e.g. WHG 1)
 
-- Click Add (Hinzufügen), e.g. under Electricity (Elektrizität)
+- Click Add (Hinzufügen), e.g. for Electricity (Elektrizität)
 
 - Select the meter you want and enter the percentage to be billed.
 

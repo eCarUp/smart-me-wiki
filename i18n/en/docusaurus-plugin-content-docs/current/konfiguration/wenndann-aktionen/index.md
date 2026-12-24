@@ -1,20 +1,20 @@
 ---
 title: 'If / Then Actions'
 slug: '/konfiguration/wenndann-aktionen'
-description: 'To use if/then actions, you need a smart-me Limited or Professional license.'
+description: 'To use if/then actions, you need a smart-me Limited or Professional licence.'
 sidebar_label: 'If / Then Actions'
 ---
-<Menueweg>If-Then Actions</Menueweg>
+<Menueweg>Automation → If-then actions</Menueweg>
 
 ## Requirements
 
-To use if/then actions, you need a smart-me Limited or Professional license.
+To use if/then actions, you need a smart-me Limited or Professional licence.
 
-To use the if/then action Pico control (Pico Regelung), you need a smart-me Professional license.
+To use the if/then action Pico control (Pico Regelung), you need a smart-me Professional licence.
 
 ## What IF / THEN actions are used for
 
-- Tariff time basis for dual and multiple tariffs in billing
+- Tariff time basis for dual and multiple tariffs in Billing
 
 - Controls using the meter inputs and outputs 
 
@@ -27,9 +27,9 @@ To use the if/then action Pico control (Pico Regelung), you need a smart-me Prof
 
 [Define alarms](/konfiguration/wenndann-aktionen/alarme)
 
-Automatic controls can be created for any device in the smart-me platform. There are two ways to define such actions. You create either [event-related actions](/konfiguration/wenndann-aktionen/ereignisaktionen) or if / then actions. This article explains if/then actions.  Compared to event-related actions, more complex triggers and actions can be defined:
+Automatic controls can be created for every device in the smart-me platform. There are two ways to define such actions. You create either [event actions](/konfiguration/wenndann-aktionen/ereignisaktionen) or if/then actions. This article explains if/then actions.  Compared to event actions, more complex triggers and actions can be defined:
 
-- -   multiple triggers (AND and OR operators) are possible
+- -   multiple triggers (AND and OR operations) are possible
 
     - multiple actions are possible
 
@@ -40,26 +40,26 @@ Automatic controls can be created for any device in the smart-me platform. There
     - meter standstill
 
 
-## If/Then Actions
+## If/then actions
 
-If /then actions are stored in the cloud and therefore only work if the device concerned has a Wi-Fi connection. You can create an unlimited number of if/then actions for all smart-me devices. If/then actions can only be created and changed in the web portal. 
+If/then actions are stored in the cloud and therefore only work if the device in question has a Wi-Fi connection. You can create an unlimited number of if/then actions for all smart-me devices. If/then actions can only be created and edited in the web portal. 
 
 ### Procedure
 
 1.  Log in to our [website](https://web.smart-me.com/login/) with your username and password
 
-2.  Click Configuration (Konfiguration)
+2.  Click Setup (Konfiguration)
 
-3.  Click the If /Then Actions (Wenn /Dann-Aktionen) tile
+3.  Click the If/then actions (Wenn /Dann-Aktionen) tile
 
 4.  Click the + symbol to create a new action, or click an existing one to edit it.
 
 
 ## Requirements for working if/then actions:
 
-1.  At least one if event must be defined, as this triggers the action. If several if events have been defined, they can be combined with AND and OR operators.
+1.  At least one if event must be defined, as this triggers the action. If several if events have been defined, they can be linked with AND and OR operators.
 
-2.  At least one then action must be defined (exception: condition for tariffs). If several then actions have been defined, they are all executed simultaneously as soon as the if condition(s) are met.
+2.  At least one then action must be defined (except for conditions for tariffs). If several then actions have been defined, all of them are executed simultaneously as soon as the if condition(s) have been met.
 
 3.  A name for this action
 
@@ -68,25 +68,25 @@ If /then actions are stored in the cloud and therefore only work if the device c
 
 The following if events (triggers) are available:
 
-![Measured value greater / less](/img/konfiguration-wenndann-aktionen/02_EN.png)
+![Measured value greater / less than](/img/konfiguration-wenndann-aktionen/02_EN.png)
 
-Measured value greater/less (Messwert grösser/kleiner)
+Measured value greater/less than (Messwert grösser/kleiner)
 
-- Define which energy measuring device is to be monitored.
+- Define which energy meter is to be monitored.
 
-    You can also select entire folders; the average of all meters in that folder is then monitored. You can use any energy meter connected to the cloud. In addition to electricity meters, this also includes gas, heat or water meters (gateway). 
+    Entire folders can also be selected; in that case, the average value of all meters in this folder is monitored. You can use any energy meter that is connected to the cloud. This means gas, heat or water meters (gateway) in addition to electricity meters. 
 
 
 The test value always refers to the main attribute. 
 
-- For the electricity meter, the 3-phase power in W or kW.
+- For electricity meters, the 3-phase power in W or kW.
 
-- For the heat or cooling meter, W or kW.
+- For heat or cooling meters, W or kW.
 
-- For the water meter and gas meter, m3/h.
+- For water meters and gas meters, m3/h.
 
 
-Also specify how long the measured value must be below or above the threshold to trigger the then action.
+Also specify how long the measured value must fall below or exceed the threshold in order to trigger the then action.
 
 ![If / Then Actions – Figure 3](/img/konfiguration-wenndann-aktionen/03.png)
 
@@ -94,18 +94,18 @@ Also specify how long the measured value must be below or above the threshold to
 
 Date and time (Datum und Uhrzeit)
 
-You can define single events or time spans as an if event. 
+You can define individual events or time spans as an if event. 
 
-The following variants are distinguished:
+A distinction is made between the following variants:
 
-- Single events
+- Individual events
 
 - Time span events
 
 
-Single events:
+Individual events:
 
-Single events are always executed at a specific point in time. If this was not possible at that time for technical reasons (e.g. no internet), the command is only repeated the next time the condition occurs. This variant is suitable if other sources are to change the affected switching state in the meantime.
+Individual events are always executed at a specific point in time. If this was not possible at that time for technical reasons (e.g. no internet), the command is only repeated the next time the condition occurs. This variant is suitable if other sources are meant to change the affected switching state in the meantime.
 
 Time span events:
 
@@ -128,8 +128,8 @@ Tip: If a folder is selected, all meters below it in the hierarchy are monitored
 
 Note: 
 
-This if action is only executed once. This command is only executed again after all meters (folder) affected by this alarm have been back online.
-(so in the event of an alarm, briefly check all meters for their current connection)
+This if action is executed only once. This command is only executed again after all meters (folders) affected by this alarm have been back online.
+(in the event of an alarm, therefore briefly check all meters for their current connection)
 
 ![Meter standstill](/img/konfiguration-wenndann-aktionen/07.png)
 
@@ -139,18 +139,18 @@ An if event can be defined for a meter standstill. The following settings must b
 
 - Which meter is to be monitored
 
-- How long the meter standstill must persist until the condition is met.
+- How long the meter standstill must last before the condition is met.
 
 
 Note: 
 
-Use more than one day (1440 minutes) as the time unit here, or at least twice the longest meter read-out interval.
+Use more than one day (1440 minutes) as the time unit here, or at least twice the longest meter reading interval.
 
 ![Switching states](/img/konfiguration-wenndann-aktionen/08.png)
 
 Switching states (Schaltzustände)
 
-Instead of monitoring the power of a meter, you can also monitor the switching state. The following settings must be made:
+Instead of monitoring the power of a meter, the switching state can also be monitored. The following settings must be made:
 
 - Which meter is to be monitored
 
@@ -162,20 +162,20 @@ Instead of monitoring the power of a meter, you can also monitor the switching s
 
     - [Digital input](/schnittstellen/ein-und-ausgaenge)
 
-- In which state the then action should trigger: "On" ("Ein"), "Off" ("Aus") or when a state changes.
+- In which state the then action is to be triggered: "On" (Ein), "Off" (Aus) or when a state changes.
 
-- Minimum time: How long the meter must be in this state until the condition for the then action is met.
+- Minimum time: how long the meter must be in this state before the condition for the then action is met.
 
 
-![Current greater / less](/img/konfiguration-wenndann-aktionen/09.png)
+![Current greater / less than](/img/konfiguration-wenndann-aktionen/09.png)
 
-The Currents greater / less (Ströme grösser / kleiner) function allows loads to be controlled in order to avoid overload situations at reference points. 
+The function Currents greater / less than (Ströme grösser / kleiner) enables loads to be controlled in order to avoid overload situations at reference points. 
 
 Specifically, it can serve as a trigger for a Pico control (Pico Regelung).
 
-The function automatically tracks the strongest positive current of the device. 
+The function automatically tracks the highest positive current of the device. 
 
-Note: This also applies if the threshold "below" is selected.
+Note: This also applies when the threshold "below" (unter) is selected.
 
 Example 3-phase meter:
 
@@ -185,7 +185,7 @@ Phase 3: 7A
 
 Resulting test current for the evaluation: 7A
 
-Then the test threshold (Threshold) is defined, along with whether the trigger occurs when it is exceeded or fallen below.
+Then the test threshold (Threshold) is defined, along with whether triggering occurs when it is exceeded or fallen below.
 
 A minimum time can also be specified.
 
@@ -199,31 +199,31 @@ The following then actions are available:
 
 - Alarm
 
-- Switch on/off (Ein-/Ausschalten)
+- Switch on/off
 
-- Pico control (Pico Regelung) (dynamic load management for EV charging stations and solar optimization)
+- Pico control (Pico Regelung) (dynamic load management for the EV charging stations and solar optimisation)
 
 
 ![Alarm](/img/konfiguration-wenndann-aktionen/11.png)
 
 [Alarm](/konfiguration/wenndann-aktionen/alarme)
 
-When the if events have occurred, an e-mail is sent. The following settings must be made:
+When the if events have occurred, an email is sent. The following settings must be made:
 
 - Name of the alarm
 
-- Subject: subject line of the alarm e-mails
+- Subject: subject line of the alarm emails
 
-- Message: text contained in the alarm e-mail
+- Message: text contained in the alarm email
 
 
-Placeholders can be defined in the subject and in the message. AlarmnName and EventActionName are then replaced in the sent e-mail by the entered "alarm name" or the "if-then event name".
+Placeholders can be defined in the subject and in the message. AlarmnName and EventActionName are then replaced in the sent email by the entered "alarm name" or the "if-then event name" respectively.
 
 ![Switch on / off](/img/konfiguration-wenndann-aktionen/12.png)
 
 Switch on/off (Ein- /Ausschalten)
 
-When the if events occur, the selected device switches. You can also select folders; all switchable devices in that folder are then switched accordingly.
+When the if events occur, the selected device switches. Folders can also be selected; in that case, all switchable devices in this folder are switched accordingly.
 
 Note: Meters only have switching states if these have also been enabled on the hardware.
 
@@ -242,7 +242,7 @@ The following settings must be made:
 
 ![If / Then Actions – Figure 13](/img/konfiguration-wenndann-aktionen/13.png)
 
-## Examples: Boiler control with IF/THEN
+## Examples: boiler control with IF/THEN
 
 [Example boiler control](/konfiguration/wenndann-aktionen/beispiel-boilersteuerung) 
 
@@ -254,7 +254,7 @@ This configuration discusses the structural setup of a heat pump control dependi
 
 Goal: The heat pump should be controllable in four power levels via two electrical contacts (meter Telstar S0\_0 and S1).
 
-SG-Ready or Smartgrid-Ready is a control logic that represents 4 states with two signals according to the following scheme:
+SG-Ready or Smartgrid-Ready is a control logic that maps 4 states with two signals according to the following scheme:
 
 Operating state 1: S0\_0 OFF and S1 OFF --> heat pump OFF (0W)
 Operating state 2: S0\_0 OFF and S1 ON --> heat pump power level 1 (800W)
@@ -264,7 +264,7 @@ Operating state 4: S0\_0 ON and S1 ON --> heat pump power level 3 (5800W)
 To carry out such a configuration successfully, a so-called state machine is required.
 For 4 power levels, we therefore need one action each to switch from one level to the next and to return again.
 
-Switching takes place in the following power levels:
+Switching takes place in the power levels:
 
 Level 0--> 1: surplus of >800W
 Level 1--> 2: surplus of >2000W
@@ -274,10 +274,10 @@ Level 3 -->2: consumption of >500W
 Level 2 -->1: consumption of >500W
 Level 1-->0: consumption of >200W
 
-For each level, the if statement checks which level we are in and at the same time also checks the balance value.
-In the then action, we specify which level to switch to if all the if actions apply.
+At each level, the if statement checks which level we are in and at the same time also checks the balance value.
+In the then action, we specify which level must be switched to if all the if actions apply.
 
-Important: Switching must not take place immediately and should be set to approx. 5 minutes for each level using the measured value minimum time.
+Important: Switching must not take place immediately and should be set to approx. 5 minutes at each level using the measured value minimum time.
 
 ![If / Then Actions – Figure 14](/img/konfiguration-wenndann-aktionen/14.png)
 
@@ -315,7 +315,7 @@ This configuration discusses the structural setup of a heat pump control dependi
 
 Goal: The heat pump should be controllable in four power levels via two electrical contacts (meter Telstar S0\_0 and S1).
 
-SG-Ready or Smartgrid-Ready is a control logic that represents 4 states with two signals according to the following scheme:
+SG-Ready or Smartgrid-Ready is a control logic that maps 4 states with two signals according to the following scheme:
 
 Operating state 1: S0\_0 OFF and S1 OFF --> heat pump OFF (0W)
 Operating state 2: S0\_0 OFF and S1 ON --> heat pump power level 1 (800W)
@@ -325,7 +325,7 @@ Operating state 4: S0\_0 ON and S1 ON --> heat pump power level 3 (5800W)
 To carry out such a configuration successfully, a so-called state machine is required.
 For 4 power levels, we therefore need one action each to switch from one level to the next and to return again.
 
-Switching takes place in the following power levels:
+Switching takes place in the power levels:
 
 Level 0--> 1: surplus of >800W
 Level 1--> 2: surplus of >2000W
@@ -335,10 +335,10 @@ Level 3 -->2: consumption of >500W
 Level 2 -->1: consumption of >500W
 Level 1-->0: consumption of >200W
 
-For each level, the if statement checks which level we are in and at the same time also checks the balance value.
-In the then action, we then specify which level to switch to if all the if actions apply.
+At each level, the if statement checks which level we are in and at the same time also checks the balance value.
+In the then action, we then specify which level must be switched to if all the if actions apply.
 
-Important: Switching must not take place immediately and should be set to approx. 5 minutes for each level using the measured value minimum time.
+Important: Switching must not take place immediately and should be set to approx. 5 minutes at each level using the measured value minimum time.
 
 ![If / Then Actions – Figure 23](/img/konfiguration-wenndann-aktionen/14.png)
 

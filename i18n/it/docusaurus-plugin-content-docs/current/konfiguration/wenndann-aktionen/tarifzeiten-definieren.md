@@ -1,13 +1,13 @@
 ---
 title: 'Definire le fasce tariffarie'
 slug: '/konfiguration/wenndann-aktionen/tarifzeiten-definieren'
-description: 'Struttura dell''azione "se" per le tariffe virtuali'
+description: 'Struttura dell''azione se per le tariffe virtuali'
 sidebar_label: 'Definire le fasce tariffarie'
 naechste_schritte: [konfiguration/billing/stromtarife-definieren/index]
 ---
-<Menueweg>Azioni "se-quando</Menueweg>
+<Menueweg>Automation → Azioni se-allora</Menueweg>
 
-## Struttura dell'azione "se" per le tariffe virtuali
+## Struttura dell'azione se per le tariffe virtuali
 
 <div className="row">
 <div className="col col--6">
@@ -16,17 +16,17 @@ Con una condizione aggiuntiva puoi definire da quando questa tariffa deve essere
 
 Note:
 
-- Dopo aver definito tutte le tariffe, devi assolutamente fare clic su Ricalcola (Neu rechnen). In questo modo tutte le tariffe virtuali vengono calcolate correttamente. Questa operazione può richiedere alcune ore.
+- Dopo aver definito tutte le tariffe, devi assolutamente cliccare su Ricalcola (Neu rechnen). In questo modo tutte le tariffe virtuali vengono calcolate correttamente. Questa operazione può richiedere alcune ore.
 
 </div>
 <div className="col col--6">
 
-<Video src="0LTDpKKA3-k" title="Video YouTube, conteggiare l'energia solare in ore di punta e ore fuori punta" />
+<Video src="0LTDpKKA3-k" title="Video YouTube, conteggiare il solare in ore di punta e ore fuori punta" />
 
 </div>
 </div>
 
-### Interfaccia se/allora
+### Interfaccia Se / Allora
 
 ![Definire le fasce tariffarie – Figura 2](/img/konfiguration-wenndann-aktionen-tarifzeiten-definieren/02.png)
 
@@ -37,40 +37,40 @@ Consulta sul foglio tariffario gli orari delle ore di punta. Nel nostro esempio 
 <div className="row">
 <div className="col col--6">
 
-**Fascia HT (ore di punta):**
+**Ore di punta (HT):**
 
-Lu-Ve: dalle 7:00 alle 22:00
+lu-ve: dalle 7:00 alle 22:00
 
-Sa: dalle 7:00 alle 13:00
+sa: dalle 7:00 alle 13:00
 
 </div>
 <div className="col col--6">
 
-**Fascia NT (ore fuori punta):**
+**Ore fuori punta (NT):**
 
-Lu-Ve: dalle 22:00 alle 7:00
+lu-ve: dalle 22:00 alle 7:00
 
-Sa: dalle 13:00 alle 00:00
+sa: dalle 13:00 alle 00:00
 
-Do: tutto il giorno
+do: tutto il giorno
 
 </div>
 </div>
 
-### Creare la fascia HT
+### Creare le ore di punta
 
 <div className="row">
 <div className="col col--6">
 
-Fai clic su "+" per creare un nuovo timing.
+Clicca su "+" per creare un nuovo timing.
 
-Seleziona il collegamento O (Oder-Verknüpfung)
+Scegli il collegamento O (Oder)
 
 Funzione O (ODER):
 
-Se una delle condizioni SE (WENN) è soddisfatta, è fascia HT.
+Se una delle condizioni SE (WENN) è soddisfatta, è in vigore l'orario delle ore di punta.
 
-In Eventi SE (WENN Ereignisse) fai clic su "+" per creare la fascia HT Lu-Ve.
+Clicca su "+" in Eventi SE (WENN Ereignisse) per creare le ore di punta lu-ve.
 
 </div>
 <div className="col col--6 bild--mitte">
@@ -80,16 +80,16 @@ In Eventi SE (WENN Ereignisse) fai clic su "+" per creare la fascia HT Lu-Ve.
 </div>
 </div>
 
-#### Fascia HT Lu-Ve
+#### Ore di punta lu-ve
 
 ![Data e ora](/img/konfiguration-wenndann-aktionen-tarifzeiten-definieren/04.png)
 
 <div className="row">
 <div className="col col--6">
 
-Seleziona Data e ora (Datum & Uhrzeit)
+Scegli Data e ora (Datum & Uhrzeit)
 
-Definisci gli orari per Lu-Ve
+Definisci gli orari per lu-ve
 
 dalle 7:00 alle 22:00
 
@@ -103,16 +103,16 @@ e salva l'impostazione.
 </div>
 </div>
 
-#### Fascia HT sabato
+#### Ore di punta sabato
 
 ![Data e ora](/img/konfiguration-wenndann-aktionen-tarifzeiten-definieren/04.png)
 
 <div className="row">
 <div className="col col--6">
 
-Sotto gli Eventi SE (WENN Ereignisse) fai di nuovo clic su "+" per definire il sabato.
+Sotto gli eventi SE (WENN Ereignisse) clicca di nuovo su "+" per definire il sabato.
 
-Seleziona Data e ora (Datum & Uhrzeit)
+Scegli Data e ora (Datum & Uhrzeit)
 
 Definisci gli orari per il sabato
 
@@ -120,7 +120,7 @@ dalle 7:00 alle 13:00
 
 e salva l'impostazione.
 
-La fascia HT è ora definita.
+Le ore di punta sono ora definite.
 
 </div>
 <div className="col col--6 bild--mitte">
@@ -134,14 +134,14 @@ La fascia HT è ora definita.
 </div>
 </div>
 
-### Creare la fascia NT
+### Creare le ore fuori punta
 
 <div className="row">
 <div className="col col--6">
 
-Fai clic su "+" per creare un nuovo timing.
+Clicca su "+" per creare un nuovo timing.
 
-Fai clic su "+" per registrare un'ulteriore azione per la fascia NT
+Clicca su "+" per registrare un'ulteriore azione per le ore fuori punta
 
 </div>
 <div className="col col--6 bild--mitte">
@@ -153,18 +153,18 @@ Fai clic su "+" per registrare un'ulteriore azione per la fascia NT
 </div>
 </div>
 
-#### Fascia NT Lu-Ve
+#### Ore fuori punta lu-ve
 
 ![Data e ora](/img/konfiguration-wenndann-aktionen-tarifzeiten-definieren/04.png)
 
 <div className="row">
 <div className="col col--6">
 
-Seleziona Data e ora (Datum & Uhrzeit)
+Scegli Data e ora (Datum & Uhrzeit)
 
-Definisci la fascia NT per Lu-Ve
+Definisci le ore fuori punta per lu-ve
 
-In questo caso corrisponde all'orario dalle 22:00 alle 7:00
+In questo caso corrispondono all'orario dalle 22:00 alle 7:00
 
 Salva l'impostazione.
 
@@ -176,20 +176,20 @@ Salva l'impostazione.
 </div>
 </div>
 
-#### Fascia NT sabato
+#### Ore fuori punta sabato
 
 ![Data e ora](/img/konfiguration-wenndann-aktionen-tarifzeiten-definieren/04.png)
 
 <div className="row">
 <div className="col col--6">
 
-Fai clic su "+" per definire il sabato
+Clicca su "+" per definire il sabato
 
-Seleziona Data e ora (Datum & Uhrzeit)
+Scegli Data e ora (Datum & Uhrzeit)
 
-Il sabato si definisce come segue:
+Il sabato si definisce nel modo seguente:
 
-dalle 13:00 alle 00:00 del giorno
+dalle 13:00 alle 00:00 dello stesso giorno
 
 Salva l'impostazione.
 
@@ -203,18 +203,18 @@ Salva l'impostazione.
 </div>
 </div>
 
-#### Fascia NT domenica
+#### Ore fuori punta domenica
 
 ![Data e ora](/img/konfiguration-wenndann-aktionen-tarifzeiten-definieren/04.png)
 
 <div className="row">
 <div className="col col--6">
 
-Fai clic su "+" per definire la domenica che ancora manca
+Clicca su "+" per definire la domenica, che ancora manca
 
-Seleziona Data e ora (Datum & Uhrzeit)
+Scegli Data e ora (Datum & Uhrzeit)
 
-Per applicare le ore fuori punta alla domenica per l'intera giornata, per la domenica si inserisce dalle 00:00 alle 00:00.
+Per una tariffa fuori punta valida tutto il giorno la domenica, per la domenica si inserisce dalle 00:00 alle 00:00.
 
 Salva l'impostazione
 
@@ -245,256 +245,256 @@ Ora che hai definito le fasce tariffarie rilevanti, torna alla definizione delle
 
 ## Altri esempi
 
-A seconda del modello tariffario del tuo fornitore di energia, l'azione "se" ha un aspetto diverso. Apri la struttura che corrisponde al tuo caso.
+A seconda del modello tariffario del tuo fornitore di energia, l'azione se ha un aspetto diverso. Apri la struttura che corrisponde al tuo caso.
 
 <details id="hoch-und-niedertarif-netzstrom-einheitstarif-solar">
-<summary>Ore di punta e ore fuori punta per l'elettricità di rete e tariffa unica per l'energia solare</summary>
+<summary>Ore di punta e ore fuori punta per l'elettricità di rete e tariffa unica per l'elettricità solare</summary>
 
-- Tariffa unica energia solare: definire la tariffa solare senza azione "se"
+- Elettricità solare tariffa unica: definire la tariffa solare senza azione se
 
-- Ore di punta elettricità di rete: definire la tariffa normale con azione "se"
+- Elettricità di rete ore di punta: definire la tariffa normale con azione se
 
     - Esempio: da lu a ve dalle 7h00 alle 22h00 oppure sa dalle 7h00 alle 13h00 
 
-- Ore fuori punta elettricità di rete: definire la tariffa normale senza azione "se"
+- Elettricità di rete ore fuori punta: definire la tariffa normale senza azione se
 
 
-Logica: per prima cosa viene ripartita l'energia solare disponibile. Se ce n'è troppo poca o non ce n'è, viene utilizzata la tariffa normale che soddisfa una condizione. Infine, per l'elettricità restante viene applicata la tariffa senza condizione.
+Logica: dapprima viene distribuita l'elettricità solare disponibile. Se ce n'è troppo poca o non ce n'è, viene utilizzata la tariffa normale che soddisfa una condizione. Infine, per l'elettricità rimanente viene applicata la tariffa senza condizione.
 
 </details>
 
 <details id="hoch-und-niedertarif-netz-und-solarstrom">
-<summary>Ore di punta e ore fuori punta per l'elettricità di rete e l'energia solare</summary>
+<summary>Ore di punta e ore fuori punta per l'elettricità di rete e solare</summary>
 
-- Ore di punta energia solare: definire la tariffa solare con azione "se"
+- Elettricità solare ore di punta: definire la tariffa solare con azione se
 
     - Esempio: da lu a ve dalle 7h00 alle 22h00 oppure sa dalle 7h00 alle 13h00 
 
-- Ore fuori punta energia solare: definire la tariffa solare con azione "se"
+- Elettricità solare ore fuori punta: definire la tariffa solare con azione se
 
     - Esempio: da lu a ve dalle 22h00 alle 7h00 oppure sa dalle 13h00 alle 7h00 oppure do dalle 0h00 alle 0h00
 
-- Ore di punta elettricità di rete: definire la tariffa normale con azione "se"
+- Elettricità di rete ore di punta: definire la tariffa normale con azione se
 
-    - Utilizzare la stessa azione "se" delle ore di punta dell'energia solare 
+    - Utilizzare la stessa azione se dell'elettricità solare ore di punta 
 
-- Ore fuori punta elettricità di rete: definire la tariffa normale con azione "se"
+- Elettricità di rete ore fuori punta: definire la tariffa normale con azione se
 
-    - Utilizzare la stessa azione "se" delle ore fuori punta dell'energia solare 
+    - Utilizzare la stessa azione se dell'elettricità solare ore fuori punta 
 
 
-Logica: per prima cosa viene utilizzata l'energia solare disponibile con la condizione valida. Se ce n'è troppo poca o non ce n'è, viene utilizzata la tariffa normale con la condizione valida. In questo caso d'uso è importante che le 24 ore al giorno siano coperte da una condizione "se".
+Logica: dapprima viene utilizzata l'elettricità solare disponibile con la condizione valida. Se ce n'è troppo poca o non ce n'è, viene utilizzata la tariffa normale con la condizione valida. In questo caso d'uso è importante che le 24 ore del giorno siano coperte da una condizione se.
 
 </details>
 
 <details id="sommer-winter-netzstrom-einheitstarif-solar">
-<summary>Estate e inverno con ore di punta e ore fuori punta per l'elettricità di rete e tariffa unica per l'energia solare</summary>
+<summary>Estate e inverno con ore di punta e ore fuori punta per l'elettricità di rete e tariffa unica per l'elettricità solare</summary>
 
-- Ore di punta energia solare: definire la tariffa solare senza azione "se"
+- Elettricità solare ore di punta: definire la tariffa solare senza azione se
 
-- Ore di punta elettricità di rete estate: definire la tariffa normale con azione "se"
+- Elettricità di rete ore di punta estate: definire la tariffa normale con azione se
 
-    - Esempio: Intervallo di tempo Ogni giorno (Zeitspanne Jeden Tag): da lu a do dalle 7h00 alle 22h00 e Intervallo di tempo Ogni anno (Zeitspanne Jedes Jahr) dal 1 / 04 / 00:00 al 1 / 10 / 00:00.
+    - Esempio: intervallo Ogni giorno (Jeden Tag): da lu a do dalle 7h00 alle 22h00 e intervallo Ogni anno (Jedes Jahr) da 1 / 04 / 00:00 a 1 / 10 / 00:00.
 
-- Ore fuori punta elettricità di rete estate: definire la tariffa normale con azione "se"
+- Elettricità di rete ore fuori punta estate: definire la tariffa normale con azione se
 
-    - Esempio: Intervallo di tempo Ogni giorno (Zeitspanne Jeden Tag): da lu a do dalle 22h00 alle 07h00 e Intervallo di tempo Ogni anno (Zeitspanne Jedes Jahr) dal 1 / 04 / 00:00 al 1 / 10 / 00:00.
+    - Esempio: intervallo Ogni giorno (Jeden Tag): da lu a do dalle 22h00 alle 07h00 e intervallo Ogni anno (Jedes Jahr) da 1 / 04 / 00:00 a 1 / 10 / 00:00.
 
-- Ore di punta elettricità di rete inverno: definire la tariffa normale con azione "se"
+- Elettricità di rete ore di punta inverno: definire la tariffa normale con azione se
 
-    - Esempio: Intervallo di tempo Ogni giorno (Zeitspanne Jeden Tag): da lu a do dalle 7h00 alle 22h00 e Intervallo di tempo Ogni anno (Zeitspanne Jedes Jahr) dal 1 / 10 / 00:00 al 1 / 4 / 00:00.
+    - Esempio: intervallo Ogni giorno (Jeden Tag): da lu a do dalle 7h00 alle 22h00 e intervallo Ogni anno (Jedes Jahr) da 1 / 10 / 00:00 a 1 / 4 / 00:00.
 
-- Ore fuori punta elettricità di rete inverno: definire la tariffa normale con azione "se"
+- Elettricità di rete ore fuori punta inverno: definire la tariffa normale con azione se
 
-    - Esempio: Intervallo di tempo Ogni giorno (Zeitspanne Jeden Tag): da lu a do dalle 22h00 alle 07h00 e Intervallo di tempo Ogni anno (Zeitspanne Jedes Jahr) dal 1 / 10 / 00:00 al 1 / 4 / 00:00.
+    - Esempio: intervallo Ogni giorno (Jeden Tag): da lu a do dalle 22h00 alle 07h00 e intervallo Ogni anno (Jedes Jahr) da 1 / 10 / 00:00 a 1 / 4 / 00:00.
 
 
-Logica: per prima cosa viene utilizzata l'energia solare disponibile. Se ce n'è troppo poca o non ce n'è, viene utilizzata la tariffa normale con la condizione valida. In questo caso d'uso è importante che le 24 ore al giorno siano coperte da una condizione "se".
+Logica: dapprima viene utilizzata l'elettricità solare disponibile. Se ce n'è troppo poca o non ce n'è, viene utilizzata la tariffa normale con la condizione valida. In questo caso d'uso è importante che le 24 ore del giorno siano coperte da una condizione se.
 
 </details>
 
 <details id="sommer-winter-mit-mittagsniedertarif-im-winter">
-<summary>Estate e inverno con ore di punta e ore fuori punta per l'elettricità di rete e tariffa unica per l'energia solare e ore fuori punta a mezzogiorno solo in inverno (ad es. EWS/EBS)</summary>
+<summary>Estate e inverno con ore di punta e ore fuori punta per l'elettricità di rete e tariffa unica per l'elettricità solare e ore fuori punta a mezzogiorno solo in inverno (ad es. EWS/EBS)</summary>
 
 Esempio
 
-- Ore fuori punta elettricità di rete ed energia solare inverno 
+- Elettricità di rete e solare ore fuori punta inverno 
 
-    - Esempio: inverno NT dalle 22h00 alle 07h00 tra il 1.10 e il 1.4.
+    - Esempio: inverno NT dalle 22h00 alle 07h00 tra l'1.10 e l'1.4.
 
-    - Azione se/allora con collegamento E (UND)
+    - Azione se allora con collegamento E (UND)
 
-        - Intervallo di tempo Ogni giorno (Zeitspanne Jeden Tag): da lu a do dalle 22h00 alle 07h00 
+        - Intervallo Ogni giorno (Jeden Tag): da lu a do dalle 22h00 alle 07h00 
 
-        - Intervallo di tempo Ogni anno (Zeitspanne Jedes Jahr) dal 1 / 10 / 00:00 al 1 / 04 / 00:00.
+        - Intervallo Ogni anno (Jedes Jahr) da 1 / 10 / 00:00 a 1 / 04 / 00:00.
 
-- Ore di punta elettricità di rete ed energia solare inverno 
+- Elettricità di rete e solare ore di punta inverno 
 
-    - Esempio: inverno HT dalle 07h00 alle 22h00 tra il 1.10 e il 1.4.
+    - Esempio: inverno HT dalle 07h00 alle 22h00 tra l'1.10 e l'1.4.
 
-    - Azione se/allora con collegamento E (UND)
+    - Azione se allora con collegamento E (UND)
 
-        - Intervallo di tempo Ogni giorno (Zeitspanne Jeden Tag): da lu a do dalle 7h00 alle 22h00 
+        - Intervallo Ogni giorno (Jeden Tag): da lu a do dalle 7h00 alle 22h00 
 
-        - Intervallo di tempo Ogni anno (Zeitspanne Jedes Jahr) dal 1 / 10 / 00:00 al 1 / 04 / 00:00.
+        - Intervallo Ogni anno (Jedes Jahr) da 1 / 10 / 00:00 a 1 / 04 / 00:00.
 
-- Ore fuori punta elettricità di rete ed energia solare estate
+- Elettricità di rete e solare ore fuori punta estate
 
-    - Esempio: estate NT dalle 00h00 alle 06h00 e dalle 12h00 alle 15h00 tra il 1.4 e il 1.10
+    - Esempio: estate NT dalle 00h00 alle 06h00 e dalle 12h00 alle 15h00 tra l'1.4 e l'1.10
 
-    - Azione se/allora con collegamento E (UND)
+    - Azione se allora con collegamento E (UND)
 
-        - Intervallo di tempo Ogni giorno (Zeitspanne Jeden Tag): da lu a do dalle 12h00 alle 06h00 
+        - Intervallo Ogni giorno (Jeden Tag): da lu a do dalle 12h00 alle 06h00 
 
-        - Intervallo di tempo Ogni giorno (Zeitspanne Jeden Tag): da lu a do dalle 00h00 alle 15h00 
+        - Intervallo Ogni giorno (Jeden Tag): da lu a do dalle 00h00 alle 15h00 
 
-        - Intervallo di tempo Ogni anno (Zeitspanne Jedes Jahr) dal 1 / 4 / 00:00 al 1 / 10 / 00:00.
+        - Intervallo Ogni anno (Jedes Jahr) da 1 / 4 / 00:00 a 1 / 10 / 00:00.
 
-- Ore di punta elettricità di rete ed energia solare estate 
+- Elettricità di rete e solare ore di punta estate 
 
-    - Esempio: estate HT dalle 06h00 alle 12h00 e dalle 15h00 alle 00h00 tra il 1.4 e il 1.10
+    - Esempio: estate HT dalle 06h00 alle 12h00 e dalle 15h00 alle 00h00 tra l'1.4 e l'1.10
 
-    - Azione se/allora con collegamento E (UND)
+    - Azione se allora con collegamento E (UND)
 
-        - Intervallo di tempo Ogni giorno (Zeitspanne Jeden Tag): da lu a do dalle 06h00 alle 00h00 
+        - Intervallo Ogni giorno (Jeden Tag): da lu a do dalle 06h00 alle 00h00 
 
-        - Intervallo di tempo Ogni giorno (Zeitspanne Jeden Tag): da lu a do dalle 15h00 alle 12h00 
+        - Intervallo Ogni giorno (Jeden Tag): da lu a do dalle 15h00 alle 12h00 
 
-        - Intervallo di tempo Ogni anno (Zeitspanne Jedes Jahr) dal 1 / 4 / 00:00 al 1 / 10 / 00:00.
+        - Intervallo Ogni anno (Jedes Jahr) da 1 / 4 / 00:00 a 1 / 10 / 00:00.
 
 
-Logica: per prima cosa viene utilizzata l'energia solare disponibile. Se ce n'è troppo poca o non ce n'è, viene utilizzata la tariffa normale con la condizione valida. In questo caso d'uso è importante che le 24 ore al giorno siano coperte da una condizione "se".
+Logica: dapprima viene utilizzata l'elettricità solare disponibile. Se ce n'è troppo poca o non ce n'è, viene utilizzata la tariffa normale con la condizione valida. In questo caso d'uso è importante che le 24 ore del giorno siano coperte da una condizione se.
 
 </details>
 
 <details id="sommer-winter-tagsueber-wechselnd-energie-uri">
-<summary>Estate e inverno con ore di punta e ore fuori punta per l'elettricità di rete e l'energia solare, di giorno ore fuori punta in estate e ore di punta in inverno (ad es. Energie Uri dal 1.10.2025)</summary>
+<summary>Estate e inverno con ore di punta e ore fuori punta per l'elettricità di rete e solare, di giorno ore fuori punta in estate e ore di punta in inverno (ad es. Energie Uri dall'1.10.2025)</summary>
 
-Descrizione: qui occorre procedere in due fasi. 1x con se/allora e 1x con gli orari nelle tariffe virtuali
+Descrizione: qui occorre procedere in due fasi. 1x con l'azione se allora e 1x con gli orari nelle tariffe virtuali
 
-Innanzitutto occorre definire le azioni "se".
+Per prima cosa occorre definire le azioni se.
 
-- Elettricità di rete ed energia solare estate NT
+- Elettricità di rete e solare estate NT
 
     - Esempio: estate NT da lu a ve dalle 06h00 alle 22h00 da lu a ve e sa e do sempre
 
     - Nome: Uri Sommer NT
 
-    - Azione se/allora con collegamento O (ODER)
+    - Azione se allora con collegamento O (ODER)
 
-        - Intervallo di tempo da lu a ve: dalle 6h00 alle 22h00 
+        - Intervallo da lu a ve: dalle 6h00 alle 22h00 
 
-        - Intervallo di tempo sa e do: dalle 00h00 alle 00h00
-
-
+        - Intervallo sa e do: dalle 00h00 alle 00h00
 
 
-- Elettricità di rete ed energia solare estate HT
+
+
+- Elettricità di rete e solare estate HT
 
     - Esempio: estate HT da lu a ve dalle 22h00 alle 06h00
 
     - Nome: Uri Sommer HT
 
-    - Azione se/allora
+    - Azione se allora
 
-        - Intervallo di tempo da lu a ve: dalle 22h00 alle 06h00 
-
-
+        - Intervallo da lu a ve: dalle 22h00 alle 06h00 
 
 
-- Elettricità di rete ed energia solare inverno NT
+
+
+- Elettricità di rete e solare inverno NT
 
     - Esempio: inverno NT da lu a ve dalle 22h00 alle 06h00 da lu a ve e sa e do sempre
 
     - Nome: Uri Winter NT
 
-    - Azione se/allora con collegamento O (ODER)
+    - Azione se allora con collegamento O (ODER)
 
-        - Intervallo di tempo da lu a ve: dalle 22h00 alle 06h00 
+        - Intervallo da lu a ve: dalle 22h00 alle 06h00 
 
-        - Intervallo di tempo sa e do: dalle 00h00 alle 00h00
-
-
+        - Intervallo sa e do: dalle 00h00 alle 00h00
 
 
-- Elettricità di rete ed energia solare inverno HT
+
+
+- Elettricità di rete e solare inverno HT
 
     - Esempio: inverno HT da lu a ve dalle 06h00 alle 22h00
 
     - Nome: Uri Winter HT
 
-    - Azione se/allora con collegamento O (ODER)
+    - Azione se allora con collegamento O (ODER)
 
-        - Intervallo di tempo da lu a ve: dalle 06h00 alle 22h00 
+        - Intervallo da lu a ve: dalle 06h00 alle 22h00 
 
 
 Poi occorre definire i prezzi per ciascun periodo.
 
-In questo caso i periodi o la durata devono essere registrati. Con questo modello tariffario è necessaria una combinazione di se/allora e periodo.
+In questo caso i periodi, ovvero la durata, devono essere registrati. Con questo modello tariffario è necessaria una combinazione di azione se allora e periodo.
 
 - Nome: Uri Sommer HT Netz
 
-    - Tipo: Tariffa di rete (Netztarif)
+    - Tipo (Type): Tariffa di rete (Netztarif)
 
-    - Durata: dal 1.4.2026 al 30.9.2026
+    - Durata (Dauer): dall'1.4.2026 al 30.9.2026
 
     - Condizione aggiuntiva (Zusätzliche Bedingung): Uri Sommer HT
 
 - Nome: Uri Sommer HT Solar
 
 
-- Tipo: Tariffa solare incl. vRCP (Solartarif inkl. vZEV) 
+- Tipo (Type): Tariffa solare incl. vZEV (Solartarif inkl. vZEV) 
 
-- Durata: dal 1.4.2026 al 30.9.2026
+- Durata (Dauer): dall'1.4.2026 al 30.9.2026
 
 - Condizione aggiuntiva (Zusätzliche Bedingung): Uri Sommer HT
 
 
 - Nome: Uri Sommer NT Netz
 
-    - Tipo: Tariffa di rete (Netztarif)
+    - Tipo (Type): Tariffa di rete (Netztarif)
 
-    - Durata: dal 1.4.2026 al 30.9.2026
+    - Durata (Dauer): dall'1.4.2026 al 30.9.2026
 
     - Condizione aggiuntiva (Zusätzliche Bedingung): Uri Sommer NT
 
 - Nome: Uri Sommer NT Solar
 
-    - Tipo: Tariffa solare incl. vRCP (bilancio/produzioni) (Solartarif inkl. vZEV (Bilanz/Produktionen))
+    - Tipo (Type): Tariffa solare incl. vZEV (bilancio/produzioni) (Solartarif inkl. vZEV (Bilanz/Produktionen))
 
-    - Durata: dal 1.4.2026 al 30.9.2026
+    - Durata (Dauer): dall'1.4.2026 al 30.9.2026
 
     - Condizione aggiuntiva (Zusätzliche Bedingung): Uri Sommer NT
 
 - Nome: Uri Winter HT Netz
 
-    - Tipo: Tariffa di rete (Netztarif)
+    - Tipo (Type): Tariffa di rete (Netztarif)
 
-    - Durata: dal 1.10.2025 al 31.3.2026
+    - Durata (Dauer): dall'1.10.2025 al 31.3.2026
 
     - Condizione aggiuntiva (Zusätzliche Bedingung): Uri Winter HT 
 
 - Nome: Uri Winter HT Solar
 
-    - Tipo: Tariffa solare incl. vRCP (bilancio/produzioni) (Solartarif inkl. vZEV (Bilanz/Produktionen))
+    - Tipo (Type): Tariffa solare incl. vZEV (bilancio/produzioni) (Solartarif inkl. vZEV (Bilanz/Produktionen))
 
-    - Durata: dal 1.10.2025 al 31.3.2026
+    - Durata (Dauer): dall'1.10.2025 al 31.3.2026
 
     - Condizione aggiuntiva (Zusätzliche Bedingung): Uri Winter HT
 
 - Nome: Uri Winter NT Netz
 
-    - Tipo: Tariffa di rete (Netztarif)
+    - Tipo (Type): Tariffa di rete (Netztarif)
 
-    - Durata: dal 1.10.2025 al 31.3.2026
+    - Durata (Dauer): dall'1.10.2025 al 31.3.2026
 
     - Condizione aggiuntiva (Zusätzliche Bedingung): Uri Winter NT
 
 - Nome: Uri Winter NT Solar
 
-    - Tipo: Tariffa solare incl. vRCP (bilancio/produzioni) (Solartarif inkl. vZEV (Bilanz/Produktionen))
+    - Tipo (Type): Tariffa solare incl. vZEV (bilancio/produzioni) (Solartarif inkl. vZEV (Bilanz/Produktionen))
 
-    - Durata: dal 1.10.2025 al 31.3.2026
+    - Durata (Dauer): dall'1.10.2025 al 31.3.2026
 
     - Condizione aggiuntiva (Zusätzliche Bedingung): Uri Winter NT 
 

@@ -5,7 +5,7 @@ description: 'Vous avez besoin d''un abonnement smart-me Limited ou Professional
 sidebar_label: 'Visualisation et liens publics'
 naechste_schritte: [konfiguration/billing/index, konfiguration/billing-deutschland/index]
 ---
-<Menueweg>Configuration du compteur et du dossier → Sélectionner un nœud → Modifier la visualisation</Menueweg>
+<Menueweg>Réglages → Compteurs et dossiers → Sélectionner le nœud → Modifier la visualisation</Menueweg>
 
 ### Prérequis
 
@@ -22,11 +22,11 @@ Procédez comme suit pour créer une visualisation :
 
 1.  Connectez-vous sur le [site web smart-me](https://web.smart-me.com/).
 
-2.  Cliquez sur Configuration du compteur et du dossier (Zähler / Ordner Konfiguration).
+2.  Cliquez sur Configuration compteurs / dossiers (Zähler / Ordner Konfiguration).
 
 3.  Sélectionnez le dossier sur lequel la visualisation doit être créée.
 
-4.  Cliquez sur modifier (editieren) à côté de Visualisation (Visualisierung). 
+4.  À côté de Visualisation (Visualisierung), cliquez sur modifier (editieren). 
 
 5.  Sélectionnez la visualisation souhaitée et ajoutez les compteurs correspondants. 
 
@@ -37,22 +37,22 @@ Procédez comme suit pour créer une visualisation :
 
 ## Vue pour les locataires
 
-Pour les tarifs virtuels, une vue spéciale est disponible pour les locataires. Elle affiche la consommation d'énergie actuelle (électricité) et sa provenance (solaire ou réseau). En outre, la barre indique la source de soutirage d'électricité dans le passé.
+Pour les tarifs virtuels, une vue spéciale est disponible pour les locataires. Elle affiche la consommation d'énergie actuelle (électricité) et sa provenance (solaire ou réseau). En outre, la barre indique la source d'approvisionnement en électricité au cours du temps écoulé.
 
 Cette vue doit être configurée en plus pour chaque nœud d'appartement.
 
 La visualisation s'appelle : « Tarifs virtuels simples appartement » ("Einfache virtuelle Tarife Wohnung")
 
-Attention : il faut sélectionner ici le dossier pertinent de l'appartement, et non les compteurs qu'il contient !
+Attention : il faut sélectionner ici le dossier concerné de l'appartement, et non les compteurs qu'il contient !
 
 
 
 Facultatif :
 Flux d'énergie du bâtiment
 
-Le flux d'énergie du bâtiment peut être visualisé de manière facultative. 
+Le flux d'énergie du bâtiment peut être visualisé en option. 
 
-- Pour cela, le locataire doit en plus avoir accès aux points de mesure Bilan, Production et Batterie. Le choix des compteurs de référence est automatique et basé sur leur nom.
+- Pour cela, le locataire doit en plus obtenir l'accès aux points de mesure bilan, production et batterie. Le choix des compteurs de référence est automatique et basé sur les noms.
 
     Ajoutez par exemple le compte utilisateur au dossier des compteurs techniques qui contient les points de mesure mentionnés.
 
@@ -110,9 +110,9 @@ Bateri… (Baterija) · Akumul… (Akumulator) · Skladište / Skladiste · Powe
 
 Voici un aperçu de différentes visualisations possibles. La liste n'est pas exhaustive.
 
-Vous pouvez créer des nœuds vides afin de créer autant de visualisations que vous le souhaitez.
+Il est possible de créer des nœuds vides afin de créer autant de visualisations que souhaité.
 
-## Visualisations pour les RCP
+## Visualisations pour RCP
 
 ![Visualisation et liens publics – Figure 5](/img/konfiguration-visualisierung/05.png)
 
@@ -134,7 +134,7 @@ Toutes les données pertinentes de votre RCP (regroupement dans le cadre de la c
 
 - Graphiques de flux d'énergie
 
-- Heat-map solaire
+- Carte thermique solaire
 
 
 ![Visualisation et liens publics – Figure 9](/img/konfiguration-visualisierung/09.png)
@@ -143,7 +143,7 @@ Toutes les données pertinentes de votre RCP (regroupement dans le cadre de la c
 
 Affiche le flux d'énergie pour une installation solaire, le soutirage du réseau et la consommation de la maison.
 
-Deux de ces trois compteurs doivent être indiqués, le troisième est calculé automatiquement. Si les trois compteurs sont indiqués, des affichages erronés peuvent se produire. Nous recommandons toujours, si possible, d'indiquer des mesures directes et non des compteurs virtuels.
+Deux de ces trois compteurs doivent être indiqués, le troisième est calculé automatiquement. Si les trois compteurs sont indiqués, des affichages erronés peuvent survenir. Nous recommandons toujours, dans la mesure du possible, d'indiquer des mesures directes et non des compteurs virtuels.
 
 ![Visualisation et liens publics – Figure 10](/img/konfiguration-visualisierung/10.png)
 
@@ -153,15 +153,15 @@ Jusqu'à dix consommateurs ou producteurs peuvent être visualisés pour une mai
 
 Au choix, les puissances (instantanées) ou les valeurs de consommation des 30 ou 365 derniers jours peuvent être affichées.
 
-## Visualisations pour RCP et RCP virtuel
+## Visualisations pour RCP et vRCP
 
 ![Visualisation et liens publics – Figure 11](/img/konfiguration-visualisierung/11.png)
 
 ### Monitoring de la consommation et de la production
 
-Montre où l'énergie produite est consommée 
+Indique où l'énergie produite est consommée 
 
-RCP (regroupement dans le cadre de la consommation propre) : 
+RCP : 
 
 - Consommation locale dans la maison 
 
@@ -174,9 +174,9 @@ RCP virtuel (vRCP) :
 
 - Consommation locale
 
-- Livrée aux voisins
+- livrée aux voisins
 
-- Injectée dans le réseau
+- injectée dans le réseau
 
 
 Pour cela, les installations de production du vRCP et les compteurs de raccordement (physiques) des participants au vRCP doivent être définis.
@@ -203,7 +203,7 @@ Toutes les données pertinentes de vos bornes de recharge en un coup d'œil :
 
 - Gestion de la charge et courants libérés
 
-- Statut en ligne
+- État en ligne
 
 - Activité de délestage
 
@@ -228,10 +228,10 @@ Configuration ou Interfaces.
 
 ## Liens publics
 
-Avec l'abonnement Limited ou Professional de smart-me, vous pouvez, au moyen d'un lien public, afficher en temps réel la puissance et/ou le relevé du compteur de n'importe quel point de mesure ou dossier de votre infrastructure de mesure smart-me sur une page web de votre choix.
+Avec l'abonnement Limited ou Professional de smart-me, vous pouvez, au moyen d'un lien public (Public Link), afficher en temps réel sur la page d'accueil de votre choix la puissance et/ou le relevé du compteur de n'importe quel point de mesure ou dossier de votre infrastructure de mesure smart-me.
 
-Pour cela, cliquez dans le portail smart-me en haut à droite sur  Configuration (Konfiguration), puis sélectionnez la tuile Liens publics (Public Links).
+Pour cela, cliquez en haut à droite dans le portail smart-me sur Réglages (Konfiguration), puis sélectionnez la tuile Liens publics (Public Links).
 
-Dans l'interface qui s'affiche alors, vous pouvez, via le bouton Ajouter (Hinzufügen), définir le nom de votre lien public et sélectionner le point de mesure ainsi que la forme de représentation souhaités. Le code HTML pour l'intégration sur la page web de votre choix est ensuite généré. Insérez-le par copier-coller.
+Dans l'interface qui s'affiche alors, vous pouvez, via le bouton Ajouter (Hinzufügen), définir le nom de votre lien public et sélectionner le point de mesure souhaité ainsi que la forme de représentation. Le code HTML destiné à l'intégration sur la page d'accueil de votre choix est ensuite généré. Insérez-le par copier-coller.
 
 ![Visualisation et liens publics – Figure 15](/img/konfiguration-visualisierung/15.png)

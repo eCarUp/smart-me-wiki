@@ -345,7 +345,7 @@ Ihr Bexio-Login ist nicht mehr gültig. Du musst dich neu einloggen.
 
 Die Währung ist nicht auf CHF oder EUR gesetzt. 
 
-Login--> Rechnungserstellung --> Einstellungen --> Währung ändern und auf "CHF" setzen --> Speichern.
+Login → Abrechnung → Einstellungen → Währung ändern und auf "CHF" setzen --> Speichern.
 
 </details>
 
@@ -428,7 +428,7 @@ Es wurde kein Verbrauch gemessen
 
 Es muss jeweils ein Tarif hinterlegt sein (Platzhalter) für die jeweiligen Energietypen. Wärme, Warmwasser, etc.
 
-Login --> Rechnung erstellen --> Einstellungen (oben Mitte) --> Liegenschaft editieren --> Tarife für Wärme / Warmwasser / etc. mit 0 CHF hinterlegen. --> Speichern.
+Login → Abrechnung → Liegenschaften und Tarife → Liegenschaft editieren → Tarife für Wärme / Warmwasser / etc. mit 0 CHF hinterlegen. --> Speichern.
 
 </details>
 

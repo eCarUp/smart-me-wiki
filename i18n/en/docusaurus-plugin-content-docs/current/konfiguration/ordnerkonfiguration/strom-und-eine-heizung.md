@@ -5,7 +5,7 @@ description: 'Configuration without automatic electricity billing'
 sidebar_label: 'Property with electricity and heat / water'
 naechste_schritte: [konfiguration/wenndann-aktionen/alarme]
 ---
-<Menueweg>Meter & Folder Configuration</Menueweg>
+<Menueweg>Setup → Meters and folders</Menueweg>
 
 ## Configuration without automatic electricity billing
 
@@ -14,7 +14,7 @@ Advantage:
 - No need to enter tenant contracts twice
 
 
-Disadvantages:
+Disadvantage:
 
 - No automatic billing for electricity
 
@@ -23,7 +23,7 @@ Disadvantages:
 
 ### 3b. Electricity with or without e-mobility and multi-energy with one building.
 
-Possible differences: For properties with electricity meters only and no multi-energy, the heat pump can be assigned directly to the apartments using an allocation key. With multi-energy, the heat pump is set up as a sub-meter (separate folder) so that a separate invoice is created, which must then be transferred as a cost factor in the VEWA configuration.
+Possible differences: For properties with electricity meters only and no multi-energy, the heat pump can be assigned directly to the apartments using a distribution key. With multi-energy, the heat pump is set up as a sub-meter (separate folder) so that a separate invoice is created, which must then be transferred as a cost factor in the configuration of VEWA (consumption-based energy and water cost billing).
 
 3b. Basic structure
 
@@ -39,13 +39,13 @@ Electricity / heat / water
 
 Only assign metering points directly to billing units if the invoice recipient will later have to pay 100% of the consumption.
 
-If you only want to assign part of a meter to an individual billing unit, move the meter into a node within the "Technical meters" ("Technische Zähler") node.
+If you only want to assign a meter to part of an individual billing unit, move the meter into a node within the "Technical meters" ("Technische Zähler") node.
 
-Such a meter can later be distributed by percentage in Billing.
+Later, such a meter can be distributed by percentage in Billing.
 
 Examples:
 
-- Common area meter
+- General-purpose meter
 
 - Heat meter of a floor that serves 4 billing units
 
@@ -56,7 +56,7 @@ Do not assign charging stations directly to apartments; instead, create a separa
 
 Charging stations from other manufacturers
 
-Charging stations from other manufacturers are not managed or billed directly in smart-me. In this case, create a node for the e-mobility feeder and assign the feeder meter to the node. This gives you the total consumption of all charging stations.
+Charging stations from other manufacturers are not managed or billed directly in smart-me. In this case, create a node for the e-mobility outgoing circuit and assign the outgoing circuit meter to the node. This gives you the total consumption of all charging stations.
 
 
 
@@ -66,16 +66,16 @@ Charging stations from other manufacturers are not managed or billed directly in
 
 ### Finally, create the alarms for a connection failure.
 
-This way, you notice early on when a meter fails and minimize the resulting gap in the measurement data. 
+This way, you notice early on when a meter fails and minimise the resulting gap in the measurement data. 
 
 
 ## Configuration with automatic electricity billing
 
-Advantages:
+Advantage:
 
 - Automatic billing for electricity
 
-- No duplicate entry of electricity tariffs
+- No need to enter electricity tariffs twice
 
 
 Disadvantage:
@@ -93,4 +93,4 @@ Only the electricity meters are assigned in this property.
 
 ### Finally, create the alarms for a connection failure.
 
-This way, you notice early on when a meter fails and minimize the resulting gap in the measurement data.
+This way, you notice early on when a meter fails and minimise the resulting gap in the measurement data.

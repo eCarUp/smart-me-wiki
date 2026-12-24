@@ -53,7 +53,7 @@ Beantrage zuerst beim Energieversorger die Freigabe der relevanten Messpunkte. E
 </div>
 </div>
 
-Sobald die ersten Daten eines Messpunkts importiert sind, erscheint er in der [Zählerkonfiguration](/konfiguration/ordnerkonfiguration) und kann der Ordnerstruktur hinzugefügt werden.
+Sobald die ersten Daten eines Messpunkts importiert sind, erscheint er unter [Konfiguration → Zähler und Ordner](/konfiguration/ordnerkonfiguration) und kann der Ordnerstruktur hinzugefügt werden.
 
 ## Messpunkt erfassen
 

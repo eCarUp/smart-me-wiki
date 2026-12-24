@@ -1,10 +1,10 @@
 ---
 title: 'Erreurs de visualisation'
 slug: '/stoerungsbehebung/visualisierungsfehler'
-description: 'Cette section décrit les messages d''erreur connus en lien avec les visualisations ainsi que les solutions possibles.'
+description: 'Cette section décrit les messages d''erreur connus en lien avec les visualisations ainsi que les pistes de solution possibles.'
 sidebar_label: 'Erreurs de visualisation'
 ---
-Cette section décrit les messages d'erreur connus en lien avec les visualisations ainsi que les solutions possibles.
+Cette section décrit les messages d'erreur connus en lien avec les visualisations ainsi que les pistes de solution possibles.
 
 <details id="energiefluss-lese-user">
 <summary>L'utilisateur en lecture seule ne voit pas le flux d'énergie.</summary>
@@ -14,7 +14,7 @@ Cette section décrit les messages d'erreur connus en lien avec les visualisatio
 
 Les données énergétiques ne s'affichent pas.
 
-- Solution : menu Configuration de l'utilisateur (Benutzerkonfiguration) --> Assurez-vous que l'utilisateur en lecture seule a accès aux compteurs qui génèrent le graphique. Il s'agit en général des compteurs techniques (compteurs de bilan et compteurs solaires)
+- Solution : menu **Réglages → Utilisateurs** (Konfiguration → Benutzer) → assurez-vous que l'utilisateur en lecture seule a accès aux compteurs qui génèrent le graphique. En règle générale, il s'agit des compteurs techniques (compteurs de bilan et compteurs solaires)
 
 </div>
 <div className="col col--6 bild--mitte">
@@ -31,13 +31,13 @@ Les données énergétiques ne s'affichent pas.
 </details>
 
 <details id="virtuelle-tarife-leer">
-<summary>Tarifs virtuels simples (appartement) (Einfache virtuelle Tarife (Wohnung)) s'affiche vide</summary>
+<summary>Les tarifs virtuels simples (appartement) s'affichent vides</summary>
 
-L'affichage ne fonctionne pas ou s'affiche vide
+L'affichage ne fonctionne pas ou reste vide
 
-- Solution 1 : vérifiez que, dans smart-me Billing, le calcul des tarifs virtuels (encadré bleu) ne présente aucune erreur. [Messages d'erreur Billing](/stoerungsbehebung/billing-fehlermeldungen) 
+- Solution 1 : vérifiez que le calcul des tarifs virtuels (encadré bleu) ne présente aucune erreur dans smart-me Billing. [Messages d'erreur Billing](/stoerungsbehebung/billing-fehlermeldungen) 
 
-- Solution 2 : assurez-vous que c'est le dossier de l'appartement qui a été sélectionné. Si c'est le compteur qui est sélectionné, cela ne fonctionne pas.
+- Solution 2 : assurez-vous que c'est bien le dossier de l'appartement qui a été sélectionné. Si le compteur est sélectionné, cela ne fonctionne pas.
 
 
 ![Erreurs de visualisation – Illustration 4](/img/stoerungsbehebung-visualisierungsfehler/04.png)
@@ -45,13 +45,13 @@ L'affichage ne fonctionne pas ou s'affiche vide
 </details>
 
 <details id="einfacher-energiefluss">
-<summary>Flux d'énergie simple (Einfacher Energiefluss)</summary>
+<summary>Flux d'énergie simple</summary>
 
 Les valeurs ne s'affichent pas correctement :
 
-- Solution 1 : assurez-vous que seuls deux des trois compteurs sont renseignés dans la configuration. Si les trois compteurs sont indiqués, l'affichage peut être erroné. Nous recommandons toujours, dans la mesure du possible, d'indiquer des mesures directes et non des compteurs virtuels
+- Solution 1 : assurez-vous que seuls deux des trois compteurs sont enregistrés dans la configuration. Si les trois compteurs sont indiqués, l'affichage peut être erroné. Nous recommandons toujours, dans la mesure du possible, d'indiquer des mesures directes et non des compteurs virtuels
 
-- Solution 2 : vérifiez que les compteurs fournissent les bonnes valeurs.
+- Solution 2 : vérifiez que les compteurs fournissent des valeurs correctes.
 
 
 ![Erreurs de visualisation – Illustration 5](/img/stoerungsbehebung-visualisierungsfehler/05.png)
@@ -61,7 +61,7 @@ Les valeurs ne s'affichent pas correctement :
 
 Le compteur PV était mal raccordé. Depuis qu'il a été raccordé correctement, le graphique n'est plus juste.
 
-- Solution 1 : la flèche du graphique est déterminée par le relevé du compteur. Il suffit maintenant d'attendre que le relevé du compteur soit négatif.
+- Solution 1 : la flèche du graphique est déterminée par le relevé du compteur. Il suffit donc d'attendre que le relevé du compteur soit négatif.
 
 </div>
 <div className="col col--4 bild--mitte">
@@ -74,11 +74,11 @@ Le compteur PV était mal raccordé. Depuis qu'il a été raccordé correctement
 </details>
 
 <details id="verbrauch-produktion-monitoring">
-<summary>Monitoring de la consommation et de la production (Verbrauchs und Produktions Monitoring)</summary>
+<summary>Suivi de la consommation et de la production</summary>
 
 NaN% s'affiche
 
-- Solution 1 : le compteur solaire n'a encore rien produit ce jour-là. Attendez 24h ou sélectionnez la période « Individuel » ("Individuell") afin que la journée en cours s'affiche.
+- Solution 1 : le compteur solaire n'a encore rien produit ce jour-là. Attendez 24h ou sélectionnez la période « Personnalisé » ("Individuell") afin d'afficher le jour en cours.
 
 
 ![Erreurs de visualisation – Illustration 7](/img/stoerungsbehebung-visualisierungsfehler/07.png)
@@ -88,7 +88,7 @@ NaN% s'affiche
 <details id="kuchendiagramm-unvollstaendig">
 <summary>Le diagramme circulaire n'affiche pas tous les compteurs</summary>
 
-Cela se produit lorsque seuls certains compteurs sont en ligne depuis, par exemple, 7 jours : seuls ceux-ci s'affichent alors, et les autres pas encore.
+Cela se produit lorsque seuls certains compteurs sont en ligne, p. ex. depuis 7 jours : seuls ceux-ci sont alors affichés, les autres pas encore.
 
 ![Erreurs de visualisation – Illustration 8](/img/stoerungsbehebung-visualisierungsfehler/08.png)
 

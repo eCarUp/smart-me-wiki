@@ -118,47 +118,46 @@ Weicht eine Übersetzung hier ab, sucht der Leser im Portal nach einem Eintrag,
 den es dort nicht gibt.
 
 Die Tabelle bildet die Navigation des Portals vollständig ab, abgelesen am
-24. Dezember 2026 (deutsche Fassung). **Für Menüpunkte gilt sie vor jeder anderen
+24. Dezember 2026 in allen vier Sprachen. **Für Menüpunkte gilt sie vor jeder anderen
 Tabelle dieses Glossars** — auch dort, wo derselbe Begriff im Fliesstext anders
-übersetzt wird. Die Hauptgruppen sind fett gesetzt; ein Menüweg beginnt immer mit
+übersetzt wird. Die Gruppen sind fett gesetzt. Sie lauten nicht in jeder Sprache wörtlich
+gleich: „Konfiguration“ heisst englisch und italienisch „Setup“,
+„Schnittstellen“ heisst „Integrations“; ein Menüweg beginnt immer mit
 der Gruppe, weil sie im eingeklappten Menü der einzige sichtbare Eintrag ist:
 `<Menueweg>Abrechnung → Einstellungen</Menueweg>`. Eingerückte Einträge stehen
 im Menü unter der Gruppe darüber.
 
-> **TODO:** Englisch, Französisch und Italienisch nach dem neuen Menü
-> nachtragen. Bis dahin stehen dort die Begriffe des alten Menüs.
-
 | Deutsch | English | Français | Italiano |
 | --- | --- | --- | --- |
-| **Monitor** | Monitor | Monitor | Monitor |
-| → Dashboard | Dashboard | Dashboard | Pannello di controllo |
-| → Meine Dashboards | My Dashboards | Mes tableaux de bord | I miei dashboard |
-| **Konfiguration** | Configuration | Configuration | Configurazione |
-| → Zähler und Ordner | Meter & Folder Configuration | Configuration du compteur et du dossier | Configurazione di contatori e cartelle |
-| → Benutzer | User Configuration | Configuration de l'utilisateur | Configurazione utente |
+| **Monitor** | Monitor | Suivi | Monitor |
+| → Dashboard | Dashboard | Dashboard | Dashboard |
+| → Meine Dashboards | My dashboards | Mes dashboards | Le mie dashboard |
+| **Konfiguration** | Setup | Réglages | Setup |
+| → Zähler und Ordner | Meters and folders | Compteurs et dossiers | Contatori e cartelle |
+| → Benutzer | Users | Utilisateurs | Utenti |
 | → Virtuelle Zähler | Virtual Meters | Compteurs virtuels | Contatori virtuali |
-| **Automation** | Automation | Automatisation | Automazione |
-| → Wenn-dann Aktionen | If-Then Actions | Actions si-alors | Azioni "se-quando |
-| → Lastmanagement | Multilevel Load Management | Gestion de charge à plusieurs niveaux | Gestione del carico multilivello |
+| **Automation** | Automation | Automation | Automation |
+| → Wenn-dann Aktionen | If-then actions | Actions si-alors | Azioni se-allora |
+| → Lastmanagement | Load management | Gestion de charge | Gestione del carico |
 | **Abrechnung** | Billing | Facturation | Fatturazione |
 | → Einstellungen | Settings | Paramètres | Impostazioni |
-| → Liegenschaften und Tarife | Properties & tariffs | Immeubles & tarifs | Immobili & tariffe |
-| → Neue Rechnung | Create invoice | Établir une facture | Emettere una fattura |
+| → Liegenschaften und Tarife | Properties and tariffs | Immeubles et tarifs | Proprietà e tariffe |
+| → Neue Rechnung | New invoice | Nouvelle facture | Nuova fattura |
 | → Rechnungen | Invoices | Factures | Fatture |
 | **Tools** | Tools | Outils | Strumenti |
-| → Technische Werkzeuge | Technical Tools | Aides techniques | Ausili tecnici |
+| → Technische Werkzeuge | Technical tools | Outils techniques | Strumenti tecnici |
 | → AppLAB | AppLAB | AppLAB | AppLAB |
-| → Einrichtungsassistent | Setup Wizard | Assistant de configuration | Assistente di configurazione |
-| **Schnittstellen** | Interfaces | Interfaces | Interfacce |
+| → Einrichtungsassistent | Setup Assistant | Assistant de configuration | Assistente di configurazione |
+| **Schnittstellen** | Integrations | Intégrations | Integrazioni |
 | → API | API | API | API |
-| → Automatischer Export | Auto Export | Exportation automatique | Esportazione automatica |
-| → Öffentliche Links | Public Links | Liens publics | Link pubblici |
-| → Swisseldex-Import | Swisseldex Import | Importation Swisseldex | Importazione da Swisseldex |
+| → Automatischer Export | Auto export | Export automatique | Esportazione automatica |
+| → Öffentliche Links | Public links | Liens publics | Link pubblici |
+| → Swisseldex-Import | Swisseldex import | Import Swisseldex | Import Swisseldex |
 | → Drittanbieter-Import | 3rd Party Import | Importation de tiers | Importazione di terze parti |
-| → LoRa-Gateway | LoRa Gateway | Passerelle LoRa | Gateway LoRa |
+| → LoRa-Gateway | LoRa gateway | Passerelle LoRa | Gateway LoRa |
 | **System** | System | Système | Sistema |
-| → Status | System Health | Santé du système | Salute del sistema |
-| → Firmware | Firmware update | Mise à jour du firmware | Aggiornamento del firmware |
+| → Status | Status | État | Stato |
+| → Firmware | Firmware | Firmware | Firmware |
 | Neuigkeiten | News | Nouvelles | Ultime notizie |
 | Smart-Me Wiki | Smart-Me Wiki | Smart-Me Wiki | Wiki Smart-Me |
 | Funktioniert etwas nicht? | Something not working? | Quelque chose ne fonctionne pas ? | C'è qualcosa che non funziona? |

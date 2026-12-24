@@ -5,7 +5,7 @@ description: 'Structure of the if action for virtual tariffs'
 sidebar_label: 'Define tariff times'
 naechste_schritte: [konfiguration/billing/stromtarife-definieren/index]
 ---
-<Menueweg>If-Then Actions</Menueweg>
+<Menueweg>Automation → If-then actions</Menueweg>
 
 ## Structure of the if action for virtual tariffs
 
@@ -21,38 +21,38 @@ Notes:
 </div>
 <div className="col col--6">
 
-<Video src="0LTDpKKA3-k" title="YouTube video, billing solar power at peak and off-peak tariff" />
+<Video src="0LTDpKKA3-k" title="YouTube video, billing solar power in peak and off-peak tariff" />
 
 </div>
 </div>
 
-### If / Then interface
+### If / then interface
 
-![Define tariff times – Figure 2](/img/konfiguration-wenndann-aktionen-tarifzeiten-definieren/02.png)
+![Define tariff times – figure 2](/img/konfiguration-wenndann-aktionen-tarifzeiten-definieren/02.png)
 
-## Creating a dual tariff step by step
+## Step by step: creating a dual tariff
 
-Look up the peak tariff times on the tariff sheet. In our example, the situation is as follows:
+Check the tariff sheet for the peak tariff times. In our example, the situation is as follows:
 
 <div className="row">
 <div className="col col--6">
 
-**HT time:**
+**Peak tariff (HT) time:**
 
-Mon- Fri: 7:00 to 22:00
+Mon-Fri: 7:00 to 22:00
 
 Sat: 7:00 to 13:00
 
 </div>
 <div className="col col--6">
 
-**NT time:**
+**Off-peak tariff (NT) time:**
 
 Mon-Fri: 22:00 to 7:00
 
 Sat: 13:00 to 00:00
 
-Sun : All day
+Sun: all day
 
 </div>
 </div>
@@ -66,16 +66,16 @@ Click the "+" to create a new timing.
 
 Select the OR operator (Oder-Verknüpfung)
 
-OR function (ODER):
+OR function:
 
-If any of the IF conditions applies, it is HT time.
+If one of the IF conditions is met, it is HT time.
 
 Under IF events (WENN Ereignisse), click the "+" to create the HT time Mon-Fri.
 
 </div>
 <div className="col col--6 bild--mitte">
 
-![Define tariff times – Figure 3](/img/konfiguration-wenndann-aktionen-tarifzeiten-definieren/03.png)
+![Define tariff times – figure 3](/img/konfiguration-wenndann-aktionen-tarifzeiten-definieren/03.png)
 
 </div>
 </div>
@@ -98,7 +98,7 @@ and save the setting.
 </div>
 <div className="col col--6 bild--mitte">
 
-![Define tariff times – Figure 5](/img/konfiguration-wenndann-aktionen-tarifzeiten-definieren/05.png)
+![Define tariff times – figure 5](/img/konfiguration-wenndann-aktionen-tarifzeiten-definieren/05.png)
 
 </div>
 </div>
@@ -125,11 +125,11 @@ The HT time is now defined.
 </div>
 <div className="col col--6 bild--mitte">
 
-![Define tariff times – Figure 6](/img/konfiguration-wenndann-aktionen-tarifzeiten-definieren/06.png)
+![Define tariff times – figure 6](/img/konfiguration-wenndann-aktionen-tarifzeiten-definieren/06.png)
 
-![Define tariff times – Figure 8](/img/konfiguration-wenndann-aktionen-tarifzeiten-definieren/08.png)
+![Define tariff times – figure 8](/img/konfiguration-wenndann-aktionen-tarifzeiten-definieren/08.png)
 
-![Define tariff times – Figure 9](/img/konfiguration-wenndann-aktionen-tarifzeiten-definieren/09.png)
+![Define tariff times – figure 9](/img/konfiguration-wenndann-aktionen-tarifzeiten-definieren/09.png)
 
 </div>
 </div>
@@ -146,9 +146,9 @@ Click "+" to add another action for the NT time
 </div>
 <div className="col col--6 bild--mitte">
 
-![Define tariff times – Figure 10](/img/konfiguration-wenndann-aktionen-tarifzeiten-definieren/10.png)
+![Define tariff times – figure 10](/img/konfiguration-wenndann-aktionen-tarifzeiten-definieren/10.png)
 
-![Define tariff times – Figure 11](/img/konfiguration-wenndann-aktionen-tarifzeiten-definieren/11.png)
+![Define tariff times – figure 11](/img/konfiguration-wenndann-aktionen-tarifzeiten-definieren/11.png)
 
 </div>
 </div>
@@ -171,7 +171,7 @@ Save the setting.
 </div>
 <div className="col col--6 bild--mitte">
 
-![Define tariff times – Figure 13](/img/konfiguration-wenndann-aktionen-tarifzeiten-definieren/13.png)
+![Define tariff times – figure 13](/img/konfiguration-wenndann-aktionen-tarifzeiten-definieren/13.png)
 
 </div>
 </div>
@@ -189,16 +189,16 @@ Select Date & time (Datum & Uhrzeit)
 
 Saturday is defined as follows:
 
-13:00 to 00:00 of the same day
+13:00 to 00:00 of the day
 
 Save the setting.
 
 </div>
 <div className="col col--6 bild--mitte">
 
-![Define tariff times – Figure 14](/img/konfiguration-wenndann-aktionen-tarifzeiten-definieren/14.png)
+![Define tariff times – figure 14](/img/konfiguration-wenndann-aktionen-tarifzeiten-definieren/14.png)
 
-![Define tariff times – Figure 16](/img/konfiguration-wenndann-aktionen-tarifzeiten-definieren/16.png)
+![Define tariff times – figure 16](/img/konfiguration-wenndann-aktionen-tarifzeiten-definieren/16.png)
 
 </div>
 </div>
@@ -221,9 +221,9 @@ Save the setting
 </div>
 <div className="col col--6 bild--mitte">
 
-![Define tariff times – Figure 17](/img/konfiguration-wenndann-aktionen-tarifzeiten-definieren/17.png)
+![Define tariff times – figure 17](/img/konfiguration-wenndann-aktionen-tarifzeiten-definieren/17.png)
 
-![Define tariff times – Figure 19](/img/konfiguration-wenndann-aktionen-tarifzeiten-definieren/19.png)
+![Define tariff times – figure 19](/img/konfiguration-wenndann-aktionen-tarifzeiten-definieren/19.png)
 
 </div>
 </div>
@@ -238,83 +238,83 @@ Now that you have defined the relevant tariff times, return to the tariff defini
 </div>
 <div className="col col--6 bild--mitte">
 
-![Define tariff times – Figure 20](/img/konfiguration-wenndann-aktionen-tarifzeiten-definieren/20.png)
+![Define tariff times – figure 20](/img/konfiguration-wenndann-aktionen-tarifzeiten-definieren/20.png)
 
 </div>
 </div>
 
 ## Other examples
 
-The if action looks different depending on your energy supplier's tariff model. Expand the structure that matches your case.
+Depending on your energy supplier's tariff model, the if action looks different. Expand the structure that matches your case.
 
 <details id="hoch-und-niedertarif-netzstrom-einheitstarif-solar">
-<summary>Peak and off-peak tariff for grid power and a single tariff for solar power</summary>
+<summary>Peak and off-peak tariff for grid power and flat tariff for solar power</summary>
 
-- Solar power single tariff: define a solar tariff without an if action
+- Solar power flat tariff: define solar tariff without if action
 
-- Grid power peak tariff: define a normal tariff with an if action
+- Grid power peak tariff: define normal tariff with if action
 
-    - Example. Mon to Fri 7h00 to 22h00 or Sat 7h00 to 13h00 
+    - Example: Mon to Fri 7h00 to 22h00 or Sat 7h00 to 13h00 
 
-- Grid power off-peak tariff: define a normal tariff without an if action
+- Grid power off-peak tariff: define normal tariff without if action
 
 
-Logic: The available solar power is distributed first. If too little or none is available, the normal tariff that meets a condition is used. Finally, the tariff without a condition is used for the remaining electricity.
+Logic: First, the available solar power is distributed. If too little or none is available, the normal tariff that meets a condition is used. Finally, the tariff without a condition is applied to the remaining power.
 
 </details>
 
 <details id="hoch-und-niedertarif-netz-und-solarstrom">
 <summary>Peak and off-peak tariff for grid and solar power</summary>
 
-- Solar power peak tariff: define a solar tariff with an if action
+- Solar power peak tariff: define solar tariff with if action
 
     - Example: Mon to Fri 7h00 to 22h00 or Sat 7h00 to 13h00 
 
-- Solar power off-peak tariff: define a solar tariff with an if action
+- Solar power off-peak tariff: define solar tariff with if action
 
     - Example: Mon to Fri 22h00 to 7h00 or Sat 13h00 to 7h00 or Sun 0h00 to 0h00
 
-- Grid power peak tariff: define a normal tariff with an if action
+- Grid power peak tariff: define normal tariff with if action
 
     - Use the same if action as for the solar power peak tariff 
 
-- Grid power off-peak tariff: define a normal tariff with an if action
+- Grid power off-peak tariff: define normal tariff with if action
 
     - Use the same if action as for the solar power off-peak tariff 
 
 
-Logic: The available solar power with the valid condition is used first. If too little or none is available, the normal tariff with the valid condition is used. In this use case, it is important that 24h/day is covered by an if condition.
+Logic: First, the available solar power with the valid condition is used. If too little or none is available, the normal tariff with the valid condition is used. In this use case, it is important that 24h/day is covered by an if condition.
 
 </details>
 
 <details id="sommer-winter-netzstrom-einheitstarif-solar">
-<summary>Summer and winter with peak and off-peak tariff for grid power and a single tariff for solar power</summary>
+<summary>Summer and winter with peak and off-peak tariff for grid power and flat tariff for solar power</summary>
 
-- Solar power peak tariff: define a solar tariff without an if action
+- Solar power peak tariff: define solar tariff without if action
 
-- Grid power peak tariff summer: define a normal tariff with an if action
+- Grid power peak tariff summer: define normal tariff with if action
 
     - Example: Time span every day (Zeitspanne Jeden Tag): Mon to Sun 7h00 to 22h00 and time span every year (Zeitspanne Jedes Jahr) from 1 / 04 / 00:00 to 1 / 10 / 00:00.
 
-- Grid power off-peak tariff summer: define a normal tariff with an if action
+- Grid power off-peak tariff summer: define normal tariff with if action
 
     - Example: Time span every day (Zeitspanne Jeden Tag): Mon to Sun 22h00 to 07h00 and time span every year (Zeitspanne Jedes Jahr) from 1 / 04 / 00:00 to 1 / 10 / 00:00.
 
-- Grid power peak tariff winter: define a normal tariff with an if action
+- Grid power peak tariff winter: define normal tariff with if action
 
     - Example: Time span every day (Zeitspanne Jeden Tag): Mon to Sun 7h00 to 22h00 and time span every year (Zeitspanne Jedes Jahr) from 1 / 10 / 00:00 to 1 / 4 / 00:00.
 
-- Grid power off-peak tariff winter: define a normal tariff with an if action
+- Grid power off-peak tariff winter: define normal tariff with if action
 
     - Example: Time span every day (Zeitspanne Jeden Tag): Mon to Sun 22h00 to 07h00 and time span every year (Zeitspanne Jedes Jahr) from 1 / 10 / 00:00 to 1 / 4 / 00:00.
 
 
-Logic: The available solar power is used first. If too little or none is available, the normal tariff with the valid condition is used. In this use case, it is important that 24h/day is covered by an if condition.
+Logic: First, the available solar power is used. If too little or none is available, the normal tariff with the valid condition is used. In this use case, it is important that 24h/day is covered by an if condition.
 
 </details>
 
 <details id="sommer-winter-mit-mittagsniedertarif-im-winter">
-<summary>Summer and winter with peak and off-peak tariff for grid power, a single tariff for solar power and an off-peak tariff over midday in winter only (e.g. EWS/EBS)</summary>
+<summary>Summer and winter with peak and off-peak tariff for grid power, flat tariff for solar power and off-peak tariff over midday in winter only (e.g. EWS/EBS)</summary>
 
 Example
 
@@ -322,7 +322,7 @@ Example
 
     - Example: Winter NT 22h00 to 07h00 between 1.10 and 1.4.
 
-    - If-then action with AND operator (UND-Verknüpfung)
+    - If then action with AND operator
 
         - Time span every day (Zeitspanne Jeden Tag): Mon to Sun 22h00 to 07h00 
 
@@ -332,7 +332,7 @@ Example
 
     - Example: Winter HT 07h00 to 22h00 between 1.10 and 1.4.
 
-    - If-then action with AND operator (UND-Verknüpfung)
+    - If then action with AND operator
 
         - Time span every day (Zeitspanne Jeden Tag): Mon to Sun 7h00 to 22h00 
 
@@ -342,7 +342,7 @@ Example
 
     - Example: Summer NT 00h00 to 06h00 and 12h00 to 15h00 between 1.4 and 1.10
 
-    - If-then action with AND operator (UND-Verknüpfung)
+    - If then action with AND operator
 
         - Time span every day (Zeitspanne Jeden Tag): Mon to Sun 12h00 to 06h00 
 
@@ -354,7 +354,7 @@ Example
 
     - Example: Summer HT 06h00 to 12h00 and 15h00 to 00h00 between 1.4 and 1.10
 
-    - If-then action with AND operator (UND-Verknüpfung)
+    - If then action with AND operator
 
         - Time span every day (Zeitspanne Jeden Tag): Mon to Sun 06h00 to 00h00 
 
@@ -363,14 +363,14 @@ Example
         - Time span every year (Zeitspanne Jedes Jahr) from 1 / 4 / 00:00 to 1 / 10 / 00:00.
 
 
-Logic: The available solar power is used first. If too little or none is available, the normal tariff with the valid condition is used. In this use case, it is important that 24h/day is covered by an if condition.
+Logic: First, the available solar power is used. If too little or none is available, the normal tariff with the valid condition is used. In this use case, it is important that 24h/day is covered by an if condition.
 
 </details>
 
 <details id="sommer-winter-tagsueber-wechselnd-energie-uri">
 <summary>Summer and winter with peak and off-peak tariff for grid power and solar power, off-peak tariff during the day in summer and peak tariff in winter (e.g. Energie Uri from 1.10.2025)</summary>
 
-Description: Here you have to work in two steps. Once with if-then and once with the times in the virtual tariffs
+Description: This requires two steps. Once with if then and once with the times in the virtual tariffs
 
 First, the if actions must be defined.
 
@@ -380,7 +380,7 @@ First, the if actions must be defined.
 
     - Name: Uri Sommer NT
 
-    - If-then action with OR operator (ODER-Verknüpfung)
+    - If then action with OR operator
 
         - Time span Mon to Fri: 6h00 to 22h00 
 
@@ -395,7 +395,7 @@ First, the if actions must be defined.
 
     - Name: Uri Sommer HT
 
-    - If-then action
+    - If then action
 
         - Time span Mon to Fri: 22h00 to 06h00 
 
@@ -408,7 +408,7 @@ First, the if actions must be defined.
 
     - Name: Uri Winter NT
 
-    - If-then action with OR operator (ODER-Verknüpfung)
+    - If then action with OR operator
 
         - Time span Mon to Fri: 22h00 to 06h00 
 
@@ -423,20 +423,20 @@ First, the if actions must be defined.
 
     - Name: Uri Winter HT
 
-    - If-then action with OR operator (ODER-Verknüpfung)
+    - If then action with OR operator
 
         - Time span Mon to Fri: 06h00 to 22h00 
 
 
 Then the prices per time period must be defined.
 
-In this case, the periods or durations must be entered. This tariff model requires a combination of if-then and period.
+In this case, the periods or durations must be entered. This tariff model requires a combination of if then and period.
 
 - Name: Uri Sommer HT Netz
 
     - Type: Grid tariff (Netztarif)
 
-    - Duration (Dauer): 1.4.2026 to 30.9.2026
+    - Duration: 1.4.2026 to 30.9.2026
 
     - Additional condition (Zusätzliche Bedingung): Uri Sommer HT
 
@@ -445,7 +445,7 @@ In this case, the periods or durations must be entered. This tariff model requir
 
 - Type: Solar tariff incl. vZEV (Solartarif inkl. vZEV) 
 
-- Duration (Dauer): 1.4.2026 to 30.9.2026
+- Duration: 1.4.2026 to 30.9.2026
 
 - Additional condition (Zusätzliche Bedingung): Uri Sommer HT
 
@@ -454,7 +454,7 @@ In this case, the periods or durations must be entered. This tariff model requir
 
     - Type: Grid tariff (Netztarif)
 
-    - Duration (Dauer): 1.4.2026 to 30.9.2026
+    - Duration: 1.4.2026 to 30.9.2026
 
     - Additional condition (Zusätzliche Bedingung): Uri Sommer NT
 
@@ -462,7 +462,7 @@ In this case, the periods or durations must be entered. This tariff model requir
 
     - Type: Solar tariff incl. vZEV (balance/productions) (Solartarif inkl. vZEV (Bilanz/Produktionen))
 
-    - Duration (Dauer): 1.4.2026 to 30.9.2026
+    - Duration: 1.4.2026 to 30.9.2026
 
     - Additional condition (Zusätzliche Bedingung): Uri Sommer NT
 
@@ -470,7 +470,7 @@ In this case, the periods or durations must be entered. This tariff model requir
 
     - Type: Grid tariff (Netztarif)
 
-    - Duration (Dauer): 1.10.2025 to 31.3.2026
+    - Duration: 1.10.2025 to 31.3.2026
 
     - Additional condition (Zusätzliche Bedingung): Uri Winter HT 
 
@@ -478,7 +478,7 @@ In this case, the periods or durations must be entered. This tariff model requir
 
     - Type: Solar tariff incl. vZEV (balance/productions) (Solartarif inkl. vZEV (Bilanz/Produktionen))
 
-    - Duration (Dauer): 1.10.2025 to 31.3.2026
+    - Duration: 1.10.2025 to 31.3.2026
 
     - Additional condition (Zusätzliche Bedingung): Uri Winter HT
 
@@ -486,7 +486,7 @@ In this case, the periods or durations must be entered. This tariff model requir
 
     - Type: Grid tariff (Netztarif)
 
-    - Duration (Dauer): 1.10.2025 to 31.3.2026
+    - Duration: 1.10.2025 to 31.3.2026
 
     - Additional condition (Zusätzliche Bedingung): Uri Winter NT
 
@@ -494,7 +494,7 @@ In this case, the periods or durations must be entered. This tariff model requir
 
     - Type: Solar tariff incl. vZEV (balance/productions) (Solartarif inkl. vZEV (Bilanz/Produktionen))
 
-    - Duration (Dauer): 1.10.2025 to 31.3.2026
+    - Duration: 1.10.2025 to 31.3.2026
 
     - Additional condition (Zusätzliche Bedingung): Uri Winter NT 
 

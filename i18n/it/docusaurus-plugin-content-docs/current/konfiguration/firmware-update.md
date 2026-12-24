@@ -4,27 +4,27 @@ slug: '/konfiguration/firmware-update'
 description: 'Eseguire l''aggiornamento del firmware'
 sidebar_label: 'Aggiornamento del firmware'
 ---
-<Menueweg>Sistema → Aggiornamento del firmware</Menueweg>
+<Menueweg>Sistema → Firmware</Menueweg>
 
 ## Eseguire l'aggiornamento del firmware
 
-Durante il loro ciclo di vita, i prodotti smart-me ricevono continuamente miglioramenti ed estensioni delle funzionalità.
-Queste ottimizzazioni possono essere eseguite autonomamente dall'utente.
+Durante il loro ciclo di vita, i prodotti smart-me ricevono continuamente miglioramenti ed estensioni delle funzioni.
+L'utente può eseguire queste ottimizzazioni in autonomia.
 
-ⓘ Nota: gli aggiornamenti del firmware vanno applicati soprattutto quando hai riscontrato un comportamento anomalo o desideri utilizzare una nuova funzione che il firmware precedente non supportava ancora. I prodotti con funzioni in rapida evoluzione, come ad esempio la stazione di ricarica Pico, dovrebbero essere aggiornati regolarmente.
+ⓘ Nota: gli aggiornamenti del firmware vanno eseguiti soprattutto quando hai riscontrato un comportamento anomalo o quando vuoi usare una nuova funzione che il firmware precedente non supportava ancora. I prodotti con funzioni in rapida evoluzione, come ad esempio la stazione di ricarica Pico, dovrebbero essere aggiornati regolarmente.
 
-Visita la seguente pagina web tramite il portale oppure tramite il seguente link:
+Visita la seguente pagina web tramite il portale o tramite il seguente link:
 [Pagina web per l'aggiornamento del firmware](https://webforms.smart-me.com/Connect/DeviceOverview.aspx) 
 
 ## Procedura
 
 ### 1\. Seleziona il dispositivo da aggiornare:
 
-"Update" oppure "Update Communication"
+"Aggiorna" ("Update") oppure "Aggiorna comunicazione" ("Update Communication")
 
-- Update: firmware del dispositivo
+- Aggiorna ("Update"): firmware del dispositivo
 
-- Update Communication: aggiornamento del modulo di comunicazione
+- Aggiorna comunicazione ("Update Communication"): aggiornamento del modulo di comunicazione
 
 
 Nota:
@@ -56,13 +56,13 @@ Tempo fino all'avvio:
 <div className="row">
 <div className="col col--4">
 
-ⓘ Nota: una volta avviato l'aggiornamento (> 1%), non è necessario lasciare aperto il browser.
+ⓘ Nota: una volta avviato l'aggiornamento (> 1%), non è necessario tenere aperto il browser.
 
 Tempo fino al completamento dell'aggiornamento: 
 
 - Per Telstar (CT) circa 5 minuti.
 
-- Per Pico può richiedere fino a un giorno. Vedi più sotto come accelerare l'aggiornamento del firmware.
+- Per Pico può essere necessario fino a un giorno. Vedi sotto come accelerare l'aggiornamento del firmware.
 
 - Per il gateway M-Bus dipende dall'intervallo di upload.
 
@@ -84,11 +84,11 @@ Se l'aggiornamento viene monitorato attivamente, può essere accelerato come seg
 
 - Seleziona il contatore o la Pico in una seconda scheda del browser.
 
-- Seleziona la visualizzazione normale.
+- Seleziona la vista normale.
 
-- Lascia la scheda del browser aperta e attiva. In questo modo il contatore o la Pico comunica più spesso con la smart-me Cloud e possono quindi essere scambiati più pacchetti di dati, così da completare più rapidamente l'aggiornamento.
+- Lascia la scheda del browser aperta e attiva. In questo modo il contatore o la Pico comunica più spesso con il cloud smart-me e possono quindi essere scambiati più pacchetti di dati, per completare l'aggiornamento più rapidamente.
 
-- Puoi verificare se la comunicazione è attiva osservando la tensione. Poiché questa oscilla sempre leggermente, è facile vedere se il dispositivo invia ora dati ogni 1-2 secondi.
+- Puoi verificare se la comunicazione è attiva osservando la tensione. Poiché questa oscilla sempre leggermente, è facile osservare se il dispositivo invia ora dati ogni 1-2 secondi.
 
 
 ![Aggiornamento del firmware – Figura 6](/img/konfiguration-firmware-update/06.png)

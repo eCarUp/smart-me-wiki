@@ -1,12 +1,12 @@
 ---
-title: 'Systemgesundheit'
+title: 'Systemstatus'
 slug: '/stoerungsbehebung/systemgesundheit'
-description: 'Die Systemgesundheit benötigt eine Professonal Lizenz'
-sidebar_label: 'Systemgesundheit'
+description: 'Die Übersicht Status unter System zeigt den Zustand aller Geräte und benötigt eine Professional Lizenz.'
+sidebar_label: 'Systemstatus'
 ---
 <Menueweg>System → Status</Menueweg>
 
-Die Systemgesundheit benötigt eine Professonal Lizenz 
+Die Übersicht **Status** (früher «Systemgesundheit») benötigt eine Professional Lizenz.
 
 Anzeige:
 

@@ -4,27 +4,27 @@ slug: '/konfiguration/firmware-update'
 description: 'Performing a firmware update'
 sidebar_label: 'Firmware Update'
 ---
-<Menueweg>System → Firmware update</Menueweg>
+<Menueweg>System → Firmware</Menueweg>
 
 ## Performing a firmware update
 
 smart-me products receive improvements and new features throughout their product life cycle.
-Users can install these updates themselves.
+You can install these updates yourself.
 
-ⓘ Note: Install firmware updates mainly when you have noticed faulty behavior or want to use a new feature that the previous firmware did not support. Update products with fast-changing features, such as the Pico charging station, regularly.
+ⓘ Note: Install a firmware update mainly when you have noticed a fault or want to use a new feature that the previous firmware did not support. Products whose features change quickly, such as the Pico charging station, should be updated regularly.
 
-Open the following website through the portal or with this link:
+Open the following website from the portal or use this link:
 [Firmware update website](https://webforms.smart-me.com/Connect/DeviceOverview.aspx) 
 
 ## Procedure
 
-### 1\. Select the device to update:
+### 1\. Select the device you want to update:
 
 "Update" or "Update Communication"
 
-- Update: updates the device firmware
+- Update: the device firmware
 
-- Update Communication: updates the communication module
+- Update Communication: an update of the communication module
 
 
 Note:
@@ -51,7 +51,7 @@ Time until the update starts:
 </div>
 </div>
 
-### 3\. Wait until the update is complete and confirm with "OK"
+### 3\. Wait until the update is complete, then confirm with "OK"
 
 <div className="row">
 <div className="col col--4">
@@ -62,7 +62,7 @@ Time until the update is complete:
 
 - For Telstar (CT), about 5 minutes.
 
-- For Pico, it can take up to one day. To speed up the firmware update, see below.
+- For Pico, it can take up to one day. See below for how to speed up the firmware update.
 
 - For the M-Bus Gateway, it depends on the upload interval.
 
@@ -78,7 +78,7 @@ Time until the update is complete:
 
 ### Speeding up the firmware update
 
-The update normally continues even if nobody monitors it and no browser is open.
+The update usually continues even when you are not actively monitoring it and the browser is closed.
 
 If you actively monitor the update, you can speed it up as follows:
 
@@ -86,9 +86,9 @@ If you actively monitor the update, you can speed it up as follows:
 
 - Select the normal view.
 
-- Keep the tab open and active in the browser. The meter or the Pico then communicates with the smart-me Cloud more often. More data packets can be exchanged, so the update finishes sooner.
+- Keep the browser tab open and active. The meter or the Pico then communicates with the smart-me Cloud more often, so it can exchange more data packets and finish the update faster.
 
-- You can check whether communication is active by watching the voltage. It always fluctuates slightly, so you can easily see whether the device is now sending data every 1-2 seconds.
+- You can check whether communication is active by watching the voltage. The voltage always fluctuates slightly, so you can easily see whether the device is now sending data every 1-2 seconds.
 
 
 ![Firmware update – figure 6](/img/konfiguration-firmware-update/06.png)

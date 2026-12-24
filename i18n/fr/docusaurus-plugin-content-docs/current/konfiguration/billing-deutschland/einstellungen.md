@@ -1,7 +1,7 @@
 ---
 title: 'Paramètres de la facturation'
 slug: '/konfiguration/billing-deutschland/einstellungen'
-description: 'Paramètres généraux du décompte de l''électricité pour les locataires et activation des extensions électricité pour les locataires avec gestionnaire de réseau de distribution (GRD), service client et organe de conciliation.'
+description: 'Paramètres généraux du décompte de l''électricité pour les locataires et activation des extensions pour l''électricité pour les locataires avec gestionnaire de réseau de distribution (GRD), service client et organe de conciliation.'
 sidebar_label: 'Paramètres'
 naechste_schritte: [konfiguration/billing-deutschland/konfiguration-rechnungsstellung]
 vorheriger_schritt: konfiguration/billing-deutschland/index
@@ -10,9 +10,9 @@ vorheriger_schritt: konfiguration/billing-deutschland/index
 
 ## Paramètres généraux
 
-Connectez-vous au compte smart-me souhaité et ouvrez les paramètres de la facturation.
+Connectez-vous au compte smart-me souhaité et ouvrez **Facturation → Paramètres** (Abrechnung → Einstellungen).
 
-Vous y effectuez les réglages généraux concernant la présentation du document de facture.
+Vous y définissez les paramètres généraux pour la présentation du document de facture.
 - Devise (toujours EUR pour l'électricité pour les locataires)
 - Taxe 
 - Logo de votre entreprise (pour la présentation dans le document de facture)
@@ -24,19 +24,19 @@ Vous y effectuez les réglages généraux concernant la présentation du documen
 <div className="row">
 <div className="col col--6">
 
-Vous pouvez en outre activer le bouton en bas, dans la section « Électricité pour les locataires Allemagne » (Mieterstrom Deutschland). Les paramètres supplémentaires des extensions électricité pour les locataires sont ainsi débloqués.
+Vous pouvez en outre activer le bouton en bas, dans la zone « Électricité pour les locataires Allemagne » (Mieterstrom Deutschland). Les paramètres supplémentaires des extensions pour l'électricité pour les locataires sont ainsi déverrouillés.
 
 </div>
 <div className="col col--6 bild--mitte">
 
-![smart-me Billing pour l'électricité pour les locataires en Allemagne – Figure 4](/img/konfiguration-billing-mieterstrom/04.png)
+![smart-me Billing pour l'électricité pour les locataires en Allemagne – illustration 4](/img/konfiguration-billing-mieterstrom/04.png)
 
 </div>
 </div>
 
 ### Gestionnaire de réseau de distribution (GRD)
 
-Vous définissez ici qui est votre gestionnaire de réseau de distribution (GRD). Vous pouvez obtenir cette information auprès de votre installateur électricien ou de votre installateur photovoltaïque, ou sur Internet.
+Vous définissez ici qui est votre gestionnaire de réseau de distribution (GRD). Vous devriez obtenir cette information auprès de votre électricien/installateur photovoltaïque ou sur Internet.
 
 ### Service client / organe de conciliation
 
@@ -44,9 +44,9 @@ Vous définissez ici qui est votre gestionnaire de réseau de distribution (GRD)
 
 **Proposition de texte libre (pour toute l'Allemagne / sans garantie de sécurité juridique) :**
 
-« Le service client est notre priorité absolue. Vous pouvez nous joindre au numéro 01234 / 87589.
+« Chez nous, le service client passe avant tout. Vous pouvez nous joindre au numéro 01234 / 87589.
 
-Si toutefois vous deviez avoir une réclamation et que, contre toute attente, vous n'avez reçu de notre part ni réponse ni solution au bout de quatre semaines, vous pouvez demander une conciliation :
+Si toutefois une réclamation devait survenir et que, contre toute attente, vous n'avez reçu de notre part ni réponse ni solution au bout de quatre semaines, vous pouvez demander une conciliation :
 
 Schlichtungsstelle Energie e. V.
 

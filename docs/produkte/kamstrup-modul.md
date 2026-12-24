@@ -85,7 +85,7 @@ Achtung: Das Kamstrup Modul braucht den Verschlüsselungspin des Zählers, um di
 
 ### Wie wird der Korrekturfaktor berechnet?
 
-1.  Achtung: Dieser Text bezieht sich nicht auf das Wandlerverhältnis des Telstar CT, sondern auf den Korrekturfaktor in der Zähler-/Ordnerkonfiguration. Der Korrekturfaktor wird hauptsächlich beim Einsatz von Kamstrup-Zählern in Kombination mit Wandlern benötigt. 
+1.  Achtung: Dieser Text bezieht sich nicht auf das Wandlerverhältnis des Telstar CT, sondern auf den Korrekturfaktor, den du unter **Konfiguration → Zähler und Ordner** einstellst. Der Korrekturfaktor wird hauptsächlich beim Einsatz von Kamstrup-Zählern in Kombination mit Wandlern benötigt. 
 
 2.  Beispiel mit Wandler 600:5:
     Wird ein Wandler mit einem Verhältnis von 600:5 eingesetzt, muss der Wert um einen Faktor von 600 : 5 = 120 angepasst werden. Der Korrekturfaktor muss in der smart-me Cloud in Prozent angegeben werden. Daraus berechnet sich also ein Korrekturfaktor von 120 \* 100 % = 12'000 %

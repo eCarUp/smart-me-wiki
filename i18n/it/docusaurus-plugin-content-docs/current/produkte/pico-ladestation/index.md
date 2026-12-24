@@ -202,7 +202,7 @@ COM è il conduttore di neutro; con il segnale ON, a IN1 e IN2 deve essere appli
 Attenzione:
 Il distacco del carico può essere cablato su tutte le Pico oppure, come minimo, su una per ogni gruppo di carico. Questa funzione è garantita anche senza connessione a Internet.
 
-In alternativa, il distacco del carico può avvenire anche con la [gestione del carico multilivello](/konfiguration/multilevel-lastmanagement/mlm-konfigurieren#configurazione-del-distacco-del-carico) tramite l'ingresso digitale (E1) di un Telstar 80A o Telstar CT.
+In alternativa, il distacco del carico può avvenire anche con la [gestione del carico multilivello](/konfiguration/multilevel-lastmanagement/mlm-konfigurieren) tramite l'ingresso digitale (E1) di un Telstar 80A o Telstar CT.
 
 </div>
 <div className="col col--5 bild--mitte">

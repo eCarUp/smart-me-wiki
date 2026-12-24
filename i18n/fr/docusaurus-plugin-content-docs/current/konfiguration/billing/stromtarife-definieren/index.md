@@ -7,7 +7,7 @@ naechste_schritte: [konfiguration/billing/sonstige-kosten]
 optionale_schritte: [konfiguration/wenndann-aktionen/tarifzeiten-definieren]
 vorheriger_schritt: konfiguration/billing/mieterspiegel-erfassen
 ---
-<Menueweg>Facturation → Immeubles & tarifs</Menueweg>
+<Menueweg>Facturation → Immeubles et tarifs</Menueweg>
 
 ## Fixer le prix de l'électricité
 
@@ -15,36 +15,36 @@ Dans la vidéo à droite, Guy vous explique les bases de la composition généra
 
 
 
-Vous pouvez désormais aussi utiliser notre calculateur de tarifs d'électricité en ligne, qui vous aide dans cette tâche et repose sur cette explication.
+Vous pouvez désormais aussi utiliser notre calculateur de tarif d'électricité en ligne, qui vous donne un coup de main et se base sur cette explication.
 
-[Calculateur de tarifs d'électricité smart-me](/konfiguration/billing/stromtarife-definieren/stromtarif-rechner)
+[Calculateur de tarif d'électricité smart-me](/konfiguration/billing/stromtarife-definieren/stromtarif-rechner)
 
-<Video src="ju7m6Bs8U_M" title="Vidéo YouTube, smart-me Billing - Fixer les prix RCP" />
+<Video src="ju7m6Bs8U_M" title="Vidéo YouTube, smart-me Billing - Fixer les prix dans le RCP" />
 
-smart-me Billing : fixer les prix RCP, expliqué par Guy.
+smart-me Billing : fixer les prix dans le RCP, expliqué par Guy.
 
-Attention : la vidéo a été enregistrée avec une ancienne version du fichier Excel, dont les formules contenaient encore une erreur. Le fichier Excel a été corrigé.
+Attention : la vidéo a été enregistrée avec une ancienne version du fichier Excel, qui contenait encore une erreur dans les formules. Le fichier Excel a été corrigé.
 
 [Beispiel Preise im ZEV festlegen.xlsx](https://drive.google.com/uc?export=download&id=1cGOAL1UIo4ZmvW55drHcfdPw0v4vnJ9Z) 
 
 ## Configurer les tarifs d'électricité
 
-Dans smart-me Billing, vous pouvez travailler soit avec les tarifs d'électricité, soit avec les tarifs virtuels. La solution avec les tarifs d'électricité convient exclusivement aux systèmes alimentés uniquement par le réseau. Dans tous les autres cas, il faut utiliser les tarifs virtuels.
+Dans smart-me Billing, vous pouvez travailler soit avec les tarifs électricité, soit avec les tarifs virtuels. La solution avec les tarifs électricité convient exclusivement à la réalisation de systèmes purement alimentés par le réseau. Dans tous les autres cas, il faut utiliser les tarifs virtuels.
 
-### 1.Procurez-vous la grille tarifaire de votre fournisseur d'énergie
+### 1.Procurez-vous la feuille tarifaire de votre fournisseur d'énergie
 
-La grille tarifaire de votre fournisseur d'énergie est disponible en ligne sur son site web plusieurs mois avant le début de la nouvelle période tarifaire.
+La feuille tarifaire de votre fournisseur d'énergie est disponible en ligne sur son site web des mois avant le début de la nouvelle période tarifaire.
 
-Renseignez-vous également sur le tarif exact que vous achetez auprès du fournisseur d'énergie : 
+Renseignez-vous aussi sur le tarif exact que vous achetez auprès du fournisseur d'énergie : 
 
-- Vert, bleu, gris ou d'autres variantes
+- Vert, Bleu, Gris ou d'autres versions
 
-- Tarif unique, double tarif ou tarif dynamique.
+- Tarif unique, tarif double ou dynamique.
 
 
-Lire la grille tarifaire :
+Lire la feuille tarifaire :
 
-Les informations pertinentes sont parfois quelque peu dispersées. La grille tarifaire se compose généralement de 4 sections :
+Les informations pertinentes sont parfois quelque peu dispersées. La feuille tarifaire elle-même se compose généralement de 4 sections :
 
 - Prix de l'énergie
 
@@ -55,55 +55,55 @@ Les informations pertinentes sont parfois quelque peu dispersées. La grille tar
 - Redevances publiques
 
 
-Les redevances publiques en particulier ne figurent pas intégralement sur la grille tarifaire. Les redevances communales varient d'une commune à l'autre et sont fixées dans une grille tarifaire externe. Dans 99% des cas, le lien se trouve dans la note de bas de page de la grille tarifaire.
+Les redevances publiques en particulier ne figurent pas entièrement sur la feuille tarifaire. Les taxes communales varient d'une commune à l'autre et sont fixées dans une feuille tarifaire externe. Le lien se trouve dans 99% des cas dans la note de bas de page de la feuille tarifaire.
 
-Procurez-vous cette valeur pour votre tarification via le lien imprimé sur la grille tarifaire.
+Procurez-vous cette valeur pour votre tarification via le lien imprimé sur la feuille tarifaire.
 
-Elle est généralement exprimée en Rp. / kWh, mais peut aussi être indiquée en % de l'utilisation du réseau (composantes différentes).
+Il s'agit généralement aussi d'une valeur en Rp. / kWh, mais elle peut également être indiquée en % de l'utilisation du réseau (composantes différentes).
 
 ![Définir les tarifs d'électricité – Figure 2](/img/konfiguration-billing-stromtarife-definieren/02.png)
 
 ### 2\. Choisissez le calcul du tarif solaire à utiliser pour votre (v)RCP
 
-Vous avez le choix entre deux approches fondamentales :
+Vous pouvez choisir entre deux approches fondamentales :
 
-- Méthode forfaitaire à 80% du produit réseau standard
-    Il est important de noter que la méthode forfaitaire couvre automatiquement tous les autres coûts. Aucun coût ne peut être facturé pour la mesure, le décompte et la gestion de la vente d'électricité du RCP.
+- Méthode forfaitaire à 80% du produit standard du réseau
+    Il est important ici que la méthode forfaitaire couvre automatiquement tous les autres coûts. Aucun coût ne peut être facturé pour la mesure, le décompte et la gestion de la vente d'électricité du RCP.
 
     Ici, aucun coût ne peut être facturé pour la mesure du RCP, l'administration et le décompte du RCP.
-    La redevance de compteur du fournisseur d'énergie pour le compteur principal du RCP ne peut pas être facturée séparément en plus.
+    La taxe de compteur du fournisseur d'énergie pour le compteur principal du RCP ne peut pas être facturée séparément en plus.
 
     - -   Variante 1 : électricité du réseau facturée 1:1, électricité solaire à 80% des coûts de base et à 80% du prix d'achat de l'électricité du réseau
-            Cette variante convient à l'optimisation du bénéfice au sein du RCP, tant que le taux d'occupation des logements est élevé.
-            Cette méthode ne convient pas lorsque de gros consommateurs industriels se trouvent dans le même bâtiment et qu'un système multitarif est en place.
+            Cette variante convient à l'optimisation du bénéfice au sein du RCP, tant que le taux d'occupation des logements loués est élevé.
+            Cette méthode ne convient pas si de grands consommateurs industriels se trouvent dans le même bâtiment et qu'un système multitarif est en place.
             Meilleure solution pour les systèmes multitarifs.
 
         - Variante 2 : électricité du réseau 1:1, électricité solaire à 80% du prix de référence de l'Elcom (à utiliser en cas de tarifs dynamiques du fournisseur d'énergie)
-            Cette variante convient à tous les RCP sans gros consommateurs industriels et est la plus simple à mettre en œuvre.
-            Meilleure option en cas de vacance fréquente des logements.
-            Si cette variante est utilisée en combinaison avec de l'industrie et un multitarif (double tarif), il se peut que l'industriel paie au final davantage via le tarif solaire plus élevé qu'en dehors du RCP !
+            Cette variante convient à tous les RCP sans grands consommateurs industriels et est la plus simple à mettre en œuvre.
+            Meilleure option en cas de vacances locatives fréquentes.
+            Si cette variante est utilisée en lien avec l'industrie et un multitarif (tarif double), il se peut que l'industriel paie au final davantage via le tarif solaire plus élevé qu'en dehors du RCP !
 
 - Coûts effectifs (calcul des coûts de revient)
     Avec cette méthode, des coûts pour la mesure, le décompte et la gestion peuvent être facturés en plus de la valeur calculée de l'électricité solaire. Vous trouverez les détails à ce sujet dans le manuel DIFEE. 
 
-    - -   Cette méthode convient lorsque 80% du prix de l'électricité du réseau ne suffiraient éventuellement pas à couvrir les coûts de votre installation solaire. C'est très rarement le cas.
+    - -   Cette méthode convient lorsque 80% de l'électricité du réseau ne suffiraient éventuellement pas à couvrir les coûts de votre installation solaire. C'est très rarement le cas.
 
-        - Cette méthode doit être justifiée année après année par le calcul et augmente la charge administrative.
+        - Cette méthode doit être justifiée chaque année par le calcul et augmente la charge administrative.
 
 
 ### 3\. Calculez vos tarifs pour la période tarifaire
 
-Le plus simple est d'utiliser notre calculateur de tarifs. Selon la méthode choisie, il vous indique les saisies à effectuer dans smart-me.
+Pour le calcul, le plus simple est d'utiliser notre calculateur de tarifs. Selon la méthode choisie, il vous indique quelles saisies vous devez effectuer dans smart-me.
 
-En cas de tarif dynamique : choisissez la méthode 80% Elcom et recherchez dans le calculateur le tarif H4 de votre région et de votre fournisseur d'énergie comme référence.
+Pour le tarif dynamique : choisissez la méthode 80% Elcom et cherchez dans le calculateur le tarif H4 de votre région et de votre fournisseur d'énergie comme référence.
 
-[Calculateur de tarifs d'électricité smart-me](/konfiguration/billing/stromtarife-definieren/stromtarif-rechner)
+[Calculateur de tarif d'électricité smart-me](/konfiguration/billing/stromtarife-definieren/stromtarif-rechner)
 
 ### 4\. Configurez vos tarifs
 
 Retournez maintenant dans la configuration de l'immeuble.
 
-<Menueweg>Facturation → Immeubles & tarifs → Immeuble → Tarifs virtuels</Menueweg>
+<Menueweg>Facturation → Immeubles et tarifs → Immeuble → Tarifs virtuels</Menueweg>
 
 
 ![Définir les tarifs d'électricité – Figure 3](/img/konfiguration-billing-stromtarife-definieren/03.png)
@@ -118,9 +118,9 @@ Créez maintenant les tarifs réseau de votre période tarifaire
 </div>
 <div className="col col--6">
 
-### Exemple : double tarif
+### Exemple : tarif double
 
-Vous représentez le calendrier du tarif dans les actions si :
+Vous reproduisez le calendrier du tarif dans les actions Si :
 
 [Définir les plages tarifaires](/konfiguration/wenndann-aktionen/tarifzeiten-definieren)
 
@@ -146,15 +146,15 @@ Créez maintenant un tarif réseau avec le prix indiqué :
 
 ![Définir les tarifs d'électricité – Figure 6](/img/konfiguration-billing-stromtarife-definieren/06.png)
 
-Exemple de double tarif avec la méthode forfaitaire à 80% :
+Exemple de tarif double avec la méthode forfaitaire à 80% :
 
 Créez maintenant deux tarifs réseau avec les prix indiqués :
 
-- Tarif réseau HP 2026 : 0.22409 CHF / kWh
+- Tarif réseau heures pleines (HP) 2026 : 0.22409 CHF / kWh
 
-- Tarif réseau HC 2026 : 0.17007 CHF / kWh
+- Tarif réseau heures creuses (HC) 2026 : 0.17007 CHF / kWh
 
-Pour les doubles tarifs, le calendrier doit d'abord être créé au moyen d'actions [SI/ALORS](/konfiguration/wenndann-aktionen) ; ces actions peuvent ensuite être liées à la « Condition supplémentaire » (Zusätzliche Bedingung) afin de piloter la validité au cours de la semaine.
+Pour les tarifs doubles, le calendrier doit d'abord être créé au moyen d'actions [SI/ALORS](/konfiguration/wenndann-aktionen). Ces actions peuvent ensuite être liées via la « Condition supplémentaire » (Zusätzliche Bedingung) afin de piloter la validité au fil de la semaine.
 
 ![Définir les tarifs d'électricité – Figure 7](/img/konfiguration-billing-stromtarife-definieren/07.png)
 
@@ -166,9 +166,9 @@ Pour les doubles tarifs, le calendrier doit d'abord être créé au moyen d'acti
 **Créez maintenant le tarif solaire correspondant**
 
 **Remarque :**
-Il existe différents tarifs solaires et tarifs batterie avec des capacités et des prérequis différents.
+Il existe différents tarifs solaires et tarifs batterie, avec des capacités et des conditions préalables différentes.
 
-De manière générale, le **tarif solaire vRCP** (Solartarif vZEV) est le choix le meilleur et le plus universel.
+En général, le **tarif solaire vRCP** (Solartarif vZEV) est le choix le meilleur et le plus universel.
 
 Ce qu'il ne permet pas, c'est de définir des tarifs différents pour la batterie et l'énergie solaire. Pour cela, il faut utiliser le tarif alternatif.
 
@@ -184,7 +184,7 @@ Option la plus simple :
 
 - Champ « Compteur solaire » (Solarzähler) : sélectionnez tous les compteurs de production (solaire et batterie).
 
-- Champ « Compteur de bilan » (Bilanzzähler) : sélectionnez les compteurs de bilan (1 maison : compteur de raccordement de la maison ; site : compteur de site ou plusieurs compteurs de raccordement)
+- Champ « Compteur de bilan » (Bilanzzähler) : sélectionnez les compteurs de bilan (1 bâtiment : compteur de raccordement du bâtiment ; site : compteur du site ou plusieurs compteurs de raccordement de bâtiment)
 
 
 Option alternative : 
@@ -204,7 +204,7 @@ Option alternative :
 </div>
 <div className="col col--6">
 
-**Double tarif solaire**
+**Tarif solaire double**
 
 ![Définir les tarifs d'électricité – Figure 10](/img/konfiguration-billing-stromtarife-definieren/10.png)
 
@@ -215,13 +215,13 @@ Option alternative :
 
 ### Lancer le recalcul des tarifs d'électricité
 
-Si les tarifs virtuels sont utilisés, il faut cliquer sur « Recalculer » (Neu berechnen) à la fin de la configuration (ainsi que lors de modifications ultérieures de la configuration), idéalement à partir du 1.1.2018. Toutes les valeurs existantes sont alors recalculées.
+Si les tarifs virtuels sont utilisés, il faut cliquer sur « Recalculer » (Neu berechnen) à la fin de la configuration (ainsi que lors de modifications ultérieures de la configuration), idéalement à partir du 1.1.2018. Toutes les valeurs antérieures sont ainsi recalculées.
 
 Avant de pouvoir établir une facture, il faut attendre que la dernière valeur calculée indique « Aujourd'hui » (Heute) et qu'aucun message d'erreur n'apparaisse.
 
-Les messages d'erreur dus à un problème de configuration s'affichent généralement en l'espace d'une minute. Il vaut donc la peine de cliquer sur « Recalculer » (Neu berechnen) et d'attendre un instant pour voir si un message d'erreur apparaît ou non.
+Les messages d'erreur dus à un problème de configuration s'affichent en règle générale en moins d'une minute. Il vaut donc la peine de cliquer sur « Recalculer » (Neu berechnen) et d'attendre brièvement pour voir si un message d'erreur apparaît ou non.
 
-Astuce : en cas de modification des prix ou des locataires (adresses, date d'emménagement ou de déménagement), un recalcul n'est pas nécessaire ; dans tous les autres cas, un recalcul est toujours nécessaire.
+Conseil : en cas de modification de prix ou de locataires (adresses, date d'emménagement ou de déménagement), un recalcul n'est pas nécessaire ; dans tous les autres cas, un recalcul est toujours nécessaire.
 
 ![Définir les tarifs d'électricité – Figure 12](/img/konfiguration-billing-stromtarife-definieren/12.png)
 
@@ -229,29 +229,29 @@ Astuce : en cas de modification des prix ou des locataires (adresses, date d'emm
 
 ![Définir les tarifs d'électricité – Figure 13](/img/konfiguration-billing-stromtarife-definieren/13.png)
 
-Les tarifs de pointe permettent de couvrir des modèles d'électricité étendus ou nouveaux proposés par les fournisseurs d'énergie. 
+Les tarifs de puissance de pointe permettent de couvrir des modèles d'électricité étendus ou nouveaux des fournisseurs d'énergie. 
 
-Sur la grille tarifaire, il se reconnaît à son unité, généralement indiquée par exemple sous la forme 1.50.- / kW / mois.
+Sur la feuille tarifaire, on le reconnaît à son unité. Il est généralement indiqué p. ex. sous la forme 1.50.- / kW / mois
 
 Dans notre exemple, nous saisissons le prix calculé.
 
-Les coûts de puissance de pointe peuvent être saisis selon l'une des deux méthodes suivantes :
+Les coûts de puissance de pointe peuvent être saisis selon l'une de deux méthodes :
 
-- Mesure de la consommation : automatiquement, par votre propre mesure de bilan
+- Mesure de la consommation : automatiquement grâce à votre propre mesure de bilan
 
-- Saisie des coûts : saisie ultérieure des coûts par mois après réception de la facture
+- Saisie des coûts : saisie ultérieure des coûts par mois, après réception de la facture
 
 
 Durée de validité :
-La durée de validité d'un tarif de pointe est limitée à 1 an ; il peut être créé plusieurs fois pour plusieurs années.
+La durée de validité d'un tarif de puissance de pointe est limitée à 1 an ; il peut être créé plusieurs fois pour plusieurs années.
 
 Les tarifs de pointe se basent soit sur les coûts mensuels effectifs (facture du fournisseur d'énergie), soit dépendent du tarif enregistré et de la mesure active du point de mesure principal.
 
 ![Définir les tarifs d'électricité – Figure 14](/img/konfiguration-billing-stromtarife-definieren/14.png)
 
-### Saisie de la taxe de base à 80% (si la méthode à 80% avec taxe de base a été choisie)
+### Saisie de la taxe de base à 80% (si la méthode 80% avec taxe de base a été choisie)
 
-Dans cet exemple, nous utilisons la méthode à 80% avec taxe de base. Ces coûts doivent donc encore être saisis sous « Divers » (Sonstiges)
+Dans cet exemple, nous utilisons la méthode 80% avec taxe de base. Ces coûts doivent donc encore être saisis sous « Divers » (Sonstiges)
 
 ![Définir les tarifs d'électricité – Figure 15](/img/konfiguration-billing-stromtarife-definieren/15.png)
 
@@ -261,43 +261,43 @@ Les coûts de la taxe de base s'appliquent à toutes les unités de décompte ; 
 
 ## Tous les détails sur les tarifs et les fonctions
 
-À partir d'ici, la page sert d'ouvrage de référence : les sections sont repliables, afin que vous n'ouvriez que ce dont vous avez besoin.
+À partir d'ici, la page est un ouvrage de référence : les sections sont repliables, afin que vous n'ouvriez que ce dont vous avez besoin.
 
-### Configuration des tarifs virtuels (tarifs réseau, solaire, batterie)
+### Configuration des tarifs virtuels (tarifs réseau, solaires, batterie)
 
 Les tarifs virtuels permettent de définir vous-même un modèle tarifaire dynamique pour la facturation de l'énergie. Cela peut par exemple servir, dans un regroupement dans le cadre de la consommation propre (RCP ou électricité pour les locataires), à distinguer si un locataire soutire de l'électricité d'une installation solaire ou du réseau. 
 
-Veuillez noter que tous les tarifs d'électricité normaux doivent être supprimés.
+Veuillez noter que tous les tarifs électricité normaux doivent avoir été supprimés.
 
 Sous « Tarifs virtuels » (Virtuelle Tarife), vous voyez tous les tarifs virtuels déjà saisis. Cliquez sur « Ajouter » (Hinzufügen) et saisissez maintenant tous les tarifs virtuels.
 
-Nom : le nom du tarif est également affiché à l'utilisateur (locataire).
+Nom : le nom du tarif est aussi affiché à l'utilisateur (locataire).
 
-Type de tarif 
+Type de tarif (Tarif Type) 
 
 - Tarif solaire vRCP (nouveau) (Solartarif vZEV (neu)) :
-    Permet de créer un tarif solaire global dans un RCP ou un RCP virtuel (vRCP).
-    L'énergie solaire est répartie uniformément entre tous les consommateurs et se base sur la somme des bilans des maisons (RCP) et sur la somme des productions (compteurs solaires et/ou compteurs de batterie). Avec ce tarif, il n'est pas nécessaire de mesurer 100% des charges si un compteur de raccordement de la maison est physiquement présent. Les compteurs de somme virtuels ne sont plus nécessaires avec ce tarif.
+    Permet de créer un tarif solaire global dans un RCP ou un vRCP.
+    L'énergie solaire est répartie uniformément entre tous les consommateurs et se base sur la somme des bilans des bâtiments (RCP) et la somme des productions (compteurs solaires et/ou compteurs de batterie). Avec ce tarif, il n'est pas nécessaire de mesurer 100% des charges si un compteur de raccordement du bâtiment est physiquement présent. Les compteurs totalisateurs virtuels ne sont plus nécessaires avec ce tarif.
 
 - Tarif solaire (legacy) (Solartarif (legacy)) :
     Permet de facturer l'énergie d'une installation solaire au sein d'un RCP.
-    Il permet de réaliser des RCP avec ou sans compteur de bilan (GRD). Le tarif nécessite un compteur de somme virtuel de toutes les charges concernées (mesure à 100%).
+    Il permet de réaliser des RCP avec ou sans compteur de bilan (GRD). Le tarif nécessite un compteur totalisateur virtuel de toutes les charges pertinentes (mesure à 100%).
 
 - Tarif batterie (legacy) (Batterietarif (legacy)) :
-    Permet de répartir l'énergie d'une batterie couplée en AC au sein d'un RCP. Ce tarif n'est compatible qu'avec le tarif solaire (legacy). Le tarif nécessite un compteur de somme virtuel de toutes les charges concernées (mesure à 100%).
+    Permet de répartir l'énergie d'une batterie couplée en AC au sein d'un RCP. Ce tarif n'est compatible qu'avec le tarif solaire (legacy). Le tarif nécessite un compteur totalisateur virtuel de toutes les charges pertinentes (mesure à 100%).
 
 - Tarif réseau (tarif normal ou tarif dynamique) (Netztarif) :
-    Permet de facturer l'électricité du réseau. Si nécessaire, celle-ci peut en outre être répartie en heures pleines et heures creuses ou de manière dynamique.
+    Permet de facturer l'électricité du réseau. Si nécessaire, celle-ci peut en plus être répartie en heures pleines et heures creuses, ou de manière dynamique.
 
 - Condition supplémentaire (Zusätzliche Bedingung)
-    Une condition supplémentaire vous permet de définir quand ce tarif est valable. Il peut s'agir d'une période (p. ex. pour les heures pleines / heures creuses) ou de toute autre condition. La condition doit avoir été définie au préalable en tant qu'[action si/alors](/konfiguration/wenndann-aktionen).
+    Une condition supplémentaire vous permet de définir quand ce tarif est valable. Il peut s'agir d'une période (p. ex. pour les heures pleines/heures creuses) ou de toute autre condition. La condition doit avoir été définie au préalable comme [action si/alors](/konfiguration/wenndann-aktionen).
 
 
 Généralités sur les tarifs
 
-Pour chaque tarif, un prix par unité de consommation et une validité peuvent être enregistrés.
+Pour chaque tarif, un prix / unité de consommation et une validité peuvent être enregistrés.
 
-Prix / kWh : le prix de ce tarif
+Prix / kWh (Preis / kWh) : le prix de ce tarif
 
 Valable du (Gültig von) : la date à partir de laquelle ce tarif doit être valable. Voir la remarque.
 
@@ -305,11 +305,11 @@ Valable jusqu'au (Gültig bis) : la date jusqu'à laquelle ce tarif doit être v
 
 Remarques : 
 
-- Nous recommandons de définir la validité du 1.1.2000 au 31.12.2099. La condition est que les factures soient envoyées à la même périodicité que celles du fournisseur d'énergie local. Dans ce cas, le prix peut être fixé avant l'établissement de la facture. Si seul le prix est modifié dans smart-me Billing, il n'est pas nécessaire d'actionner le bouton « Recalculer » (neu rechnen). Pour toutes les autres modifications, le recalcul est en revanche nécessaire.
+- Nous recommandons de fixer la validité du 1.1.2000 au 31.12.2099. Cette façon de procéder suppose que les factures soient envoyées à la même périodicité que celles du fournisseur d'énergie local. Dans ce cas, le prix peut être fixé avant l'établissement de la facture. Si seul le prix est modifié dans smart-me Billing, il n'est pas nécessaire d'actionner le bouton « Recalculer » (neu rechnen). Pour toutes les autres modifications, le recalcul est toutefois nécessaire.
 
-- Lorsque vous avez défini tous les tarifs, vous devez cliquer sur « Recalculer » (Neu berechnen). Tous les tarifs virtuels sont alors calculés et activés. Cette opération peut prendre quelques heures.
+- Lorsque vous avez défini tous les tarifs, vous devez cliquer sur « Recalculer » (Neu berechnen). Tous les tarifs virtuels sont ainsi calculés et activés. Cette opération peut prendre quelques heures.
 
-- Si une ou plusieurs conditions sont enregistrées, l'ensemble des tarifs doit couvrir les 24 heures de la journée. Si un tarif normal sans condition est enregistré, il absorbe automatiquement toutes les quantités d'énergie non attribuables et couvre ainsi les 24 heures. Sinon, il faut veiller à ce que les horaires des conditions soient correctement configurés (voir l'exemple ci-dessus).
+- Si une ou plusieurs conditions sont enregistrées, l'ensemble des tarifs doit couvrir les 24 heures de la journée. Si un tarif normal sans condition est enregistré, il absorbe automatiquement toutes les quantités d'énergie non attribuables et couvre ainsi les 24 heures. Sinon, il faut veiller à ce que les plages horaires des conditions soient correctement configurées (voir l'exemple ci-dessus).
 
 
 ![Définir les tarifs d'électricité – Figure 17](/img/konfiguration-billing-stromtarife-definieren/17.png)
@@ -319,11 +319,11 @@ Remarques :
 <details id="netztarif">
 <summary>Tarif réseau</summary>
 
-Le tarif réseau peut être saisi sous les formes suivantes :
+Le tarif réseau peut être saisi sous les formes de tarif suivantes :
 
 - Tarif unique (statique ou dynamique)
 
-- Double tarif
+- Tarif double
 
 - Multitarif
 
@@ -336,31 +336,31 @@ Le tarif unique peut être créé soit de manière statique (tarif fixe), soit d
 
 Tarif fixe
 
-Le tarif fixe applique le prix défini par kWh d'électricité du réseau.
+Le tarif fixe applique le prix défini / kWh d'électricité du réseau.
 
 
 
 Tarif dynamique
 
-Le tarif dynamique, en revanche, recourt à une API externe et interroge le fournisseur disponible, pour chaque heure, sur le prix actuellement en vigueur.
+Le tarif dynamique, en revanche, utilise une API externe et interroge le fournisseur disponible, pour chaque heure, sur le prix actuellement en vigueur.
 
 Le prix est ensuite appliqué heure par heure.
 
 Veuillez noter que les prix dynamiques ne transmettent pas tous les coûts pertinents et que des saisies supplémentaires doivent être effectuées.
 
-- Taxes supplémentaires telles que les redevances de concession de la commune
+- Taxes supplémentaires comme les redevances de concession de la commune
     (à saisir comme prix fixe supplémentaire)
 
 - Taxes de raccordement mensuelles (section « Divers » (Sonstiges))
 
 
-Le calcul des factures avec un tarif dynamique prend sensiblement plus de temps qu'avec les autres méthodes (transfert de données et application)
+Le calcul des factures avec tarif dynamique dure sensiblement plus longtemps qu'avec les autres méthodes (transfert de données et application)
 
 
 
-Double tarif et multitarifs
+Tarif double et multitarifs
 
-Un tarif (tarif réseau) est créé pour chaque tarif différent. Ceux-ci sont ensuite couplés à un calendrier au moyen des conditions.
+Un tarif (tarif réseau) est créé pour chaque tarif différent. Ceux-ci sont ensuite couplés à un calendrier à l'aide des conditions.
 
 Le calendrier est défini via les actions [SI/ALORS](/konfiguration/wenndann-aktionen).
 
@@ -375,38 +375,38 @@ Le calendrier est défini via les actions [SI/ALORS](/konfiguration/wenndann-akt
 
 Le tarif solaire vRCP permet de mettre en œuvre des solutions RCP et vRCP. 
 
-La configuration du tarif solaire vRCP calcule l'excédent effectif d'un RCP virtuel et le soutirage effectif du réseau sur la base de plusieurs compteurs de production solaire et compteurs de raccordement des maisons. 
+La configuration du tarif solaire vRCP calcule l'excédent effectif d'un RCP virtuel et le soutirage effectif du réseau sur la base de plusieurs compteurs de production solaire et compteurs de raccordement de bâtiment. 
 
-Le calcul tient compte des excédents individuels d'une maison et, simultanément, de la demande d'autres maisons pour cet excédent.
+Le calcul tient compte des excédents individuels d'un bâtiment et, en même temps, de la demande d'autres bâtiments pour cet excédent.
 
-S'il existe un besoin, l'excédent est mis à disposition de la maison voisine. Si ce n'est pas le cas, l'excédent est identifié comme injection dans le réseau.
+S'il existe un besoin, l'excédent est mis à disposition du bâtiment voisin. S'il n'y en a pas, l'excédent est identifié comme injection dans le réseau.
 
 
 
-La solution prend en charge les mises en œuvre suivantes :
+La solution prend en charge les réalisations suivantes :
 
 - Réalisation d'un
     \- RCP avec compteur de bilan et solaire (bilan + production)
     \- RCP avec bilan et consommation totale (consommation + bilan)
     \- RCP avec solaire et consommation totale (production + consommation)
 
-- vRCP : plusieurs RCP smart-me avec compteurs de raccordement des maisons
+- vRCP : plusieurs RCP smart-me avec compteurs de raccordement de bâtiment
 
-- vRCP : combinaison de RCP smart-me avec des bâtiments ne comportant que des consommateurs
+- vRCP : combinaison de RCP smart-me avec des bâtiments comportant uniquement des consommateurs
 
-- vRCP : combinaison de RCP smart-me avec des maisons individuelles équipées d'installations solaires 
+- vRCP : combinaison de RCP smart-me avec des maisons individuelles dotées d'installations solaires 
 
 - vRCP : plusieurs RCP smart-me en combinaison avec d'anciens modèles pratiques GRD
 
 
 Remarque :
-Avec ce système tarifaire, la batterie ne peut pas faire l'objet d'une tarification distincte.
+La batterie ne peut pas être tarifée séparément avec ce système tarifaire.
 
 ![Définir les tarifs d'électricité – Figure 19](/img/konfiguration-billing-stromtarife-definieren/19.png)
 
 Tarifer un RCP
 
-- Compteur de raccordement de la maison 
+- Compteur de raccordement du bâtiment 
 
 - Mesure de la production (PV + batterie)
 
@@ -415,7 +415,7 @@ Tarifer un RCP
 
 Tarifer un RCP sans compteur de bilan
 
-- Mesure de la production (en tant que production et bilan)
+- Mesure de la production (comme production et bilan)
 
 - Tous les consommateurs (100%) 
 
@@ -424,7 +424,7 @@ Tarifer un RCP sans compteur de bilan
 
 Légende 
 
-Le point de couleur indique de quelle manière chaque compteur doit être enregistré dans le tarif
+Le point de couleur indique de quelle manière le compteur concerné doit être enregistré dans le tarif
 
 ![Définir les tarifs d'électricité – Figure 22](/img/konfiguration-billing-stromtarife-definieren/22.png)
 
@@ -450,46 +450,46 @@ L'utilisation de ce groupe de tarification permet ce qui suit :
 - Tarification différente pour la batterie et l'électricité solaire
 
 
-Prérequis pour l'utilisation :
+Conditions d'utilisation :
 
 - Application d'un schéma de mesure à 100% : l'ensemble des consommateurs mesurés doit correspondre à 100% de la charge.
 
-- Nécessite un compteur de somme virtuel de toutes les charges.
+- Nécessite un compteur totalisateur virtuel de toutes les charges.
 
 
 Compteur solaire ou compteur de batterie
 Pour le tarif solaire et le tarif batterie, vous devez indiquer le compteur qui mesure la batterie ou l'installation solaire. 
 
 Consommation totale
-Pour le tarif solaire et le tarif batterie, vous devez indiquer un compteur qui mesure tous les consommateurs entre lesquels cette énergie doit être répartie. Il s'agit généralement d'un compteur virtuel qui additionne tous les consommateurs (attention, les compteurs virtuels nécessitent alors une licence supplémentaire).
+Pour le tarif solaire et le tarif batterie, vous devez indiquer un compteur qui mesure tous les consommateurs entre lesquels cette énergie doit être répartie. Il s'agit le plus souvent d'un compteur virtuel qui additionne tous les consommateurs (attention, les compteurs virtuels nécessitent alors une licence supplémentaire).
 
 Compteur de bilan
-Pour le tarif solaire et le tarif batterie, un compteur de bilan peut être indiqué en option. Si le compteur de bilan est renseigné, l'énergie injectée dans le réseau est prise en compte lors du calcul du tarif solaire. Autrement dit, par tranche de 15 minutes, seule l'énergie solaire effectivement consommée dans le bâtiment est répartie (énergie disponible = production PV - injection dans le réseau).
+Pour le tarif solaire et le tarif batterie, un compteur de bilan peut être indiqué en option. Si le compteur de bilan est indiqué, l'énergie injectée dans le réseau est prise en compte lors du calcul du tarif solaire. Cela signifie que, par tranche de 15 minutes, seule l'énergie solaire effectivement consommée dans le bâtiment est répartie (énergie disponible = production PV - injection dans le réseau).
 
 Attention :
-En l'absence de compteur de bilan physique, des écarts de l'ordre de 10-15% dans l'attribution des tarifs ne sont pas inhabituels.
+En renonçant au compteur de bilan physique, des écarts de l'ordre de 10-15% dans l'attribution des tarifs ne sont pas inhabituels.
 
-Compteurs de somme virtuels
+Compteurs totalisateurs virtuels
 
-- Le compteur de somme virtuel (consommation totale) est nécessaire pour constituer la référence pour l'attribution des tarifs. Il est formé à partir de tous les compteurs de charge et est payant (1x licence Professional)
+- Le compteur totalisateur virtuel (consommation totale) est nécessaire pour constituer la référence pour l'attribution des tarifs. Il est formé à partir de tous les compteurs de charge et est payant (1x licence Professional)
 
-    La somme des compteurs doit correspondre exactement à 100% de la charge. Si vous avez des compteurs montés en série, seul le compteur le plus proche du tableau de distribution secondaire / du raccordement de la maison est pertinent.
-    Les compteurs solaires, les compteurs de batterie et les compteurs de raccordement de la maison doivent être exclus.
+    La somme des compteurs doit correspondre exactement à 100% de la charge. Si vous avez des compteurs montés en série, seul le compteur le plus proche du tableau divisionnaire / du raccordement du bâtiment est pertinent.
+    Les compteurs solaires, compteurs de batterie et compteurs de raccordement de bâtiment doivent être exclus.
 
-- Si le système comporte plusieurs installations solaires qui ne peuvent pas être mesurées ensemble, une licence supplémentaire est nécessaire pour la production totale.
+- S'il y a plusieurs installations solaires dans le système et qu'elles ne peuvent pas être mesurées ensemble, une licence supplémentaire est nécessaire pour la production totale.
 
     Plus d'informations : [Compteurs virtuels](/konfiguration/virtuelle-zaehler)
 
 
 ![Définir les tarifs d'électricité – Figure 25](/img/konfiguration-billing-stromtarife-definieren/17.png)
 
-Tarifer un RCP avec les tarifs legacy (1 maison)
+Tarifer un RCP avec les tarifs legacy (1 bâtiment)
 
 ![Définir les tarifs d'électricité – Figure 26](/img/konfiguration-billing-stromtarife-definieren/26.png)
 
 ![Définir les tarifs d'électricité – Figure 27](/img/konfiguration-billing-stromtarife-definieren/27.png)
 
-Tarifer un RCP avec les tarifs legacy (plusieurs maisons )
+Tarifer un RCP avec les tarifs legacy (plusieurs bâtiments )
 
 ![Définir les tarifs d'électricité – Figure 28](/img/konfiguration-billing-stromtarife-definieren/28.png)
 
@@ -497,21 +497,21 @@ Tarifer un RCP avec les tarifs legacy (plusieurs maisons )
 
 </details>
 
-### Tarifs de pointe
+### Tarifs de puissance de pointe
 
-Les tarifs de pointe permettent de couvrir des modèles d'électricité étendus ou nouveaux proposés par les fournisseurs d'énergie. 
+Les tarifs de puissance de pointe permettent de couvrir des modèles d'électricité étendus ou nouveaux des fournisseurs d'énergie. 
 
-- Double tarif pour la consommation de base + puissance de pointe
+- Tarif double pour la consommation de base + puissance de pointe
     (tarifs virtuels en combinaison avec le tarif Peak)
 
 - Tarif unique pour la consommation de base + puissance de pointe
     (tarifs virtuels en combinaison avec le tarif Peak)
 
-- Tarif de pointe uniquement, sans tarifs de base
+- Uniquement tarif de pointe, sans tarifs de base
 
 
 Durée de validité :
-La durée de validité d'un tarif de pointe est limitée à 1 an ; il peut être créé plusieurs fois pour plusieurs années.
+La durée de validité d'un tarif de puissance de pointe est limitée à 1 an ; il peut être créé plusieurs fois pour plusieurs années.
 
 Les tarifs de pointe se basent soit sur les coûts mensuels effectifs (facture du fournisseur d'énergie), soit dépendent du tarif enregistré et de la mesure active du point de mesure principal.
 
@@ -523,7 +523,7 @@ Fonctionnement général :
 
 Les coûts de tarif de pointe saisis, ou les coûts calculés automatiquement sur la base de la mesure et du tarif enregistré, sont répartis entre les consommateurs lors de l'établissement de la facture, selon l'intervalle de calcul choisi. 
 
-La base de calcul est la pointe de puissance causée (soutirage du réseau uniquement) par chaque consommateur individuel pendant la période de décompte et l'intervalle de calcul choisi.
+La base est la pointe de puissance causée (soutirage du réseau uniquement) par chaque consommateur individuel pendant la période de décompte et dans l'intervalle de calcul choisi.
 
 ![Définir les tarifs d'électricité – Figure 31](/img/konfiguration-billing-stromtarife-definieren/31.png)
 
@@ -554,7 +554,7 @@ Selon le modèle tarifaire de votre fournisseur d'énergie, la configuration se 
 <details id="einheitstarif-ohne-solar">
 <summary>Tarif unique sans solaire</summary>
 
-- Dans ce cas, nous recommandons de ne pas utiliser de tarifs virtuels. Les tarifs d'électricité (tous) sont plus efficaces dans ce cas. Il est possible à tout moment de passer des tarifs d'électricité aux tarifs virtuels.
+- Dans ce cas, nous recommandons de ne pas utiliser de tarifs virtuels. Les tarifs électricité (tous) sont plus efficaces dans ce cas. Il est possible à tout moment de passer des tarifs électricité aux tarifs virtuels.
 
 
 Logique : les relevés du compteur sont interrogés et utilisés pour le Billing. Aucun calcul n'est nécessaire.
@@ -564,78 +564,78 @@ Logique : les relevés du compteur sont interrogés et utilisés pour le Billing
 <details id="einheitstarif-mit-solar">
 <summary>Tarif unique avec solaire</summary>
 
-- Électricité solaire tarif unique : définir un tarif solaire sans action si
+- Électricité solaire tarif unique : définir un tarif solaire sans action Si
 
-- Électricité du réseau tarif unique : définir un tarif normal sans action si
+- Électricité du réseau tarif unique : définir un tarif normal sans action Si
 
 
-Logique : l'électricité solaire disponible est d'abord répartie. S'il n'y en a pas assez ou pas du tout, le tarif normal est utilisé.
+Logique : l'électricité solaire disponible est d'abord répartie. S'il y en a trop peu ou pas du tout, le tarif normal est utilisé.
 
 </details>
 
 <details id="hoch-und-niedertarif-netzstrom-einheitstarif-solar">
 <summary>Heures pleines et heures creuses pour l'électricité du réseau et tarif unique pour l'électricité solaire</summary>
 
-- Électricité solaire tarif unique : définir un tarif solaire sans action si
+- Électricité solaire tarif unique : définir un tarif solaire sans action Si
 
-- Électricité du réseau heures pleines : définir un tarif normal avec action si
+- Électricité du réseau heures pleines : définir un tarif normal avec action Si
 
-    - Exemple : lu au ve 7h00 à 22h00 ou sa 7h00 à 13h00 
+    - Exemple : lu à ve 7h00 à 22h00 ou sa 7h00 à 13h00 
 
-- Électricité du réseau heures creuses : définir un tarif normal sans action si
+- Électricité du réseau heures creuses : définir un tarif normal sans action Si
 
 
-Logique : l'électricité solaire disponible est d'abord répartie. S'il n'y en a pas assez ou pas du tout, le tarif normal qui remplit une condition est utilisé. Enfin, le tarif sans condition est appliqué au reste de l'électricité.
+Logique : l'électricité solaire disponible est d'abord répartie. S'il y en a trop peu ou pas du tout, le tarif normal qui remplit une condition est utilisé. Enfin, le tarif sans condition est appliqué au reste de l'électricité.
 
 </details>
 
 <details id="hoch-und-niedertarif-netz-und-solarstrom">
 <summary>Heures pleines et heures creuses pour l'électricité du réseau et l'électricité solaire</summary>
 
-- Électricité solaire heures pleines : définir un tarif solaire avec action si
+- Électricité solaire heures pleines : définir un tarif solaire avec action Si
 
-    - Exemple : lu au ve 7h00 à 22h00 ou sa 7h00 à 13h00 
+    - Exemple : lu à ve 7h00 à 22h00 ou sa 7h00 à 13h00 
 
-- Électricité solaire heures creuses : définir un tarif solaire avec action si
+- Électricité solaire heures creuses : définir un tarif solaire avec action Si
 
-    - Exemple : lu au ve 22h00 à 7h00 ou sa 13h00 à 7h00 ou di 0h00 à 0h00
+    - Exemple : lu à ve 22h00 à 7h00 ou sa 13h00 à 7h00 ou di 0h00 à 0h00
 
-- Électricité du réseau heures pleines : définir un tarif normal avec action si
+- Électricité du réseau heures pleines : définir un tarif normal avec action Si
 
-    - Utiliser la même action si que pour les heures pleines de l'électricité solaire 
+    - Utiliser la même action Si que pour l'électricité solaire heures pleines 
 
-- Électricité du réseau heures creuses : définir un tarif normal avec action si
+- Électricité du réseau heures creuses : définir un tarif normal avec action Si
 
-    - Utiliser la même action si que pour les heures creuses de l'électricité solaire 
+    - Utiliser la même action Si que pour l'électricité solaire heures creuses 
 
 
-Logique : l'électricité solaire disponible avec la condition valable est d'abord utilisée. S'il n'y en a pas assez ou pas du tout, le tarif normal avec la condition valable est utilisé. Dans ce cas d'application, il est important que les 24h/jour soient couvertes par une condition si.
+Logique : l'électricité solaire disponible avec la condition valable est d'abord utilisée. S'il y en a trop peu ou pas du tout, le tarif normal avec la condition valable est utilisé. Dans ce cas d'application, il est important que les 24h/jour soient couvertes par une condition Si.
 
 </details>
 
 <details id="sommer-winter-netzstrom-einheitstarif-solar">
 <summary>Été et hiver avec heures pleines et heures creuses pour l'électricité du réseau et tarif unique pour l'électricité solaire</summary>
 
-- Électricité solaire heures pleines : définir un tarif solaire sans action si
+- Électricité solaire heures pleines : définir un tarif solaire sans action Si
 
-- Électricité du réseau heures pleines été : définir un tarif normal avec action si
+- Électricité du réseau heures pleines été : définir un tarif normal avec action Si
 
-    - Exemple : période chaque jour : lu au di 7h00 à 22h00 et période chaque année du 1 / 04 / 00:00 au 1 / 10 / 00:00.
+    - Exemple : période chaque jour : lu à di 7h00 à 22h00 et période chaque année du 1 / 04 / 00:00 au 1 / 10 / 00:00.
 
-- Électricité du réseau heures creuses été : définir un tarif normal avec action si
+- Électricité du réseau heures creuses été : définir un tarif normal avec action Si
 
-    - Exemple : période chaque jour : lu au di 22h00 à 07h00 et période chaque année du 1 / 04 / 00:00 au 1 / 10 / 00:00.
+    - Exemple : période chaque jour : lu à di 22h00 à 07h00 et période chaque année du 1 / 04 / 00:00 au 1 / 10 / 00:00.
 
-- Électricité du réseau heures pleines hiver : définir un tarif normal avec action si
+- Électricité du réseau heures pleines hiver : définir un tarif normal avec action Si
 
-    - Exemple : période chaque jour : lu au di 7h00 à 22h00 et période chaque année du 1 / 10 / 00:00 au 1 / 4 / 00:00.
+    - Exemple : période chaque jour : lu à di 7h00 à 22h00 et période chaque année du 1 / 10 / 00:00 au 1 / 4 / 00:00.
 
-- Électricité du réseau heures creuses hiver : définir un tarif normal avec action si
+- Électricité du réseau heures creuses hiver : définir un tarif normal avec action Si
 
-    - Exemple : période chaque jour : lu au di 22h00 à 07h00 et période chaque année du 1 / 10 / 00:00 au 1 / 4 / 00:00.
+    - Exemple : période chaque jour : lu à di 22h00 à 07h00 et période chaque année du 1 / 10 / 00:00 au 1 / 4 / 00:00.
 
 
-Logique : l'électricité solaire disponible est d'abord utilisée. S'il n'y en a pas assez ou pas du tout, le tarif normal avec la condition valable est utilisé. Dans ce cas d'application, il est important que les 24h/jour soient couvertes par une condition si.
+Logique : l'électricité solaire disponible est d'abord utilisée. S'il y en a trop peu ou pas du tout, le tarif normal avec la condition valable est utilisé. Dans ce cas d'application, il est important que les 24h/jour soient couvertes par une condition Si.
 
 </details>
 
@@ -646,183 +646,183 @@ Exemple
 
 - Électricité du réseau et solaire heures creuses hiver 
 
-    - Exemple : HC hiver 22h00 à 07h00 entre le 1.10 et le 1.4.
+    - Exemple : hiver HC 22h00 à 07h00 entre le 1.10 et le 1.4.
 
     - Action si/alors avec liaison ET
 
-        - Période chaque jour : lu au di 22h00 à 07h00 
+        - Période chaque jour : lu à di 22h00 à 07h00 
 
         - Période chaque année du 1 / 10 / 00:00 au 1 / 04 / 00:00.
 
 - Électricité du réseau et solaire heures pleines hiver 
 
-    - Exemple : HP hiver 07h00 à 22h00 entre le 1.10 et le 1.4.
+    - Exemple : hiver HP 07h00 à 22h00 entre le 1.10 et le 1.4.
 
     - Action si/alors avec liaison ET
 
-        - Période chaque jour : lu au di 7h00 à 22h00 
+        - Période chaque jour : lu à di 7h00 à 22h00 
 
         - Période chaque année du 1 / 10 / 00:00 au 1 / 04 / 00:00.
 
 - Électricité du réseau et solaire heures creuses été
 
-    - Exemple : HC été 00h00 à 06h00 et 12h00 à 15h00 entre le 1.4 et le 1.10
+    - Exemple : été HC 00h00 à 06h00 et 12h00 à 15h00 entre le 1.4 et le 1.10
 
     - Action si/alors avec liaison ET
 
-        - Période chaque jour : lu au di 12h00 à 06h00 
+        - Période chaque jour : lu à di 12h00 à 06h00 
 
-        - Période chaque jour : lu au di 00h00 à 15h00 
+        - Période chaque jour : lu à di 00h00 à 15h00 
 
         - Période chaque année du 1 / 4 / 00:00 au 1 / 10 / 00:00.
 
 - Électricité du réseau et solaire heures pleines été 
 
-    - Exemple : HP été 06h00 à 12h00 et 15h00 à 00h00 entre le 1.4 et le 1.10
+    - Exemple : été HP 06h00 à 12h00 et 15h00 à 00h00 entre le 1.4 et le 1.10
 
     - Action si/alors avec liaison ET
 
-        - Période chaque jour : lu au di 06h00 à 00h00 
+        - Période chaque jour : lu à di 06h00 à 00h00 
 
-        - Période chaque jour : lu au di 15h00 à 12h00 
+        - Période chaque jour : lu à di 15h00 à 12h00 
 
         - Période chaque année du 1 / 4 / 00:00 au 1 / 10 / 00:00.
 
 
-Logique : l'électricité solaire disponible est d'abord utilisée. S'il n'y en a pas assez ou pas du tout, le tarif normal avec la condition valable est utilisé. Dans ce cas d'application, il est important que les 24h/jour soient couvertes par une condition si.
+Logique : l'électricité solaire disponible est d'abord utilisée. S'il y en a trop peu ou pas du tout, le tarif normal avec la condition valable est utilisé. Dans ce cas d'application, il est important que les 24h/jour soient couvertes par une condition Si.
 
 </details>
 
 <details id="sommer-winter-tagsueber-wechselnd-energie-uri">
-<summary>Été et hiver avec heures pleines et heures creuses pour l'électricité du réseau et l'électricité solaire, heures creuses en journée en été et heures pleines en journée en hiver (p. ex. Energie Uri dès le 1.10.2025)</summary>
+<summary>Été et hiver avec heures pleines et heures creuses pour l'électricité du réseau et l'électricité solaire, heures creuses en journée en été et heures pleines en hiver (p. ex. Energie Uri à partir du 1.10.2025)</summary>
 
-Description : ici, il faut procéder en deux étapes : 1x avec les actions si/alors et 1x avec les périodes dans les tarifs virtuels
+Description : ici, il faut travailler en deux étapes. 1x avec les actions si/alors et 1x avec les périodes dans les tarifs virtuels
 
-Il faut d'abord définir les actions si.
+Il faut d'abord définir les actions Si.
 
-- Électricité du réseau et solaire HC été
+- Électricité du réseau et solaire été HC
 
-    - Exemple : HC été lu au ve 06h00 à 22h00 du lu au ve, et sa et di en permanence
+    - Exemple : été HC lu à ve 06h00 à 22h00 lu à ve et sa et di en permanence
 
-    - Nom : Uri Sommer NT
+    - Nom : Uri été HC
 
     - Action si/alors avec liaison OU
 
-        - Période lu au ve : 6h00 à 22h00 
+        - Période lu à ve : 6h00 à 22h00 
 
         - Période sa et di : 00h00 à 00h00
 
 
 
 
-- Électricité du réseau et solaire HP été
+- Électricité du réseau et solaire été HP
 
-    - Exemple : HP été lu au ve 22h00 à 06h00
+    - Exemple : été HP lu à ve 22h00 à 06h00
 
-    - Nom : Uri Sommer HT
+    - Nom : Uri été HP
 
     - Action si/alors
 
-        - Période lu au ve : 22h00 à 06h00 
+        - Période lu à ve : 22h00 à 06h00 
 
 
 
 
-- Électricité du réseau et solaire HC hiver
+- Électricité du réseau et solaire hiver HC
 
-    - Exemple : HC hiver lu au ve 22h00 à 06h00 du lu au ve, et sa et di en permanence
+    - Exemple : hiver HC lu à ve 22h00 à 06h00 lu à ve et sa et di en permanence
 
-    - Nom : Uri Winter NT
+    - Nom : Uri hiver HC
 
     - Action si/alors avec liaison OU
 
-        - Période lu au ve : 22h00 à 06h00 
+        - Période lu à ve : 22h00 à 06h00 
 
         - Période sa et di : 00h00 à 00h00
 
 
 
 
-- Électricité du réseau et solaire HP hiver
+- Électricité du réseau et solaire hiver HP
 
-    - Exemple : HP hiver lu au ve 06h00 à 22h00
+    - Exemple : hiver HP lu à ve 06h00 à 22h00
 
-    - Nom : Uri Winter HT
+    - Nom : Uri hiver HP
 
     - Action si/alors avec liaison OU
 
-        - Période lu au ve : 06h00 à 22h00 
+        - Période lu à ve : 06h00 à 22h00 
 
 
-Il faut ensuite définir les prix par période.
+Ensuite, il faut définir les prix par période.
 
-Dans ce cas, les périodes ou durées doivent être enregistrées. Ce modèle tarifaire nécessite une combinaison d'actions si/alors et de périodes.
+Dans ce cas, les périodes ou durées doivent être enregistrées. Avec ce modèle tarifaire, une combinaison d'actions si/alors et de périodes est nécessaire.
 
-- Nom : Uri Sommer HT Netz
+- Nom : Uri été HP réseau
 
     - Type : tarif réseau
 
     - Durée : 1.4.2026 au 30.9.2026
 
-    - Condition supplémentaire : Uri Sommer HT
+    - Condition supplémentaire : Uri été HP
 
-- Nom : Uri Sommer HT Solar
+- Nom : Uri été HP solaire
 
 
 - Type : tarif solaire incl. vRCP 
 
 - Durée : 1.4.2026 au 30.9.2026
 
-- Condition supplémentaire : Uri Sommer HT
+- Condition supplémentaire : Uri été HP
 
 
-- Nom : Uri Sommer NT Netz
+- Nom : Uri été HC réseau
 
     - Type : tarif réseau
 
     - Durée : 1.4.2026 au 30.9.2026
 
-    - Condition supplémentaire : Uri Sommer NT
+    - Condition supplémentaire : Uri été HC
 
-- Nom : Uri Sommer NT Solar
+- Nom : Uri été HC solaire
 
     - Type : tarif solaire incl. vRCP (bilan/productions)
 
     - Durée : 1.4.2026 au 30.9.2026
 
-    - Condition supplémentaire : Uri Sommer NT
+    - Condition supplémentaire : Uri été HC
 
-- Nom : Uri Winter HT Netz
-
-    - Type : tarif réseau
-
-    - Durée : 1.10.2025 au 31.3.2026
-
-    - Condition supplémentaire : Uri Winter HT 
-
-- Nom : Uri Winter HT Solar
-
-    - Type : tarif solaire incl. vRCP (bilan/productions)
-
-    - Durée : 1.10.2025 au 31.3.2026
-
-    - Condition supplémentaire : Uri Winter HT
-
-- Nom : Uri Winter NT Netz
+- Nom : Uri hiver HP réseau
 
     - Type : tarif réseau
 
     - Durée : 1.10.2025 au 31.3.2026
 
-    - Condition supplémentaire : Uri Winter NT
+    - Condition supplémentaire : Uri hiver HP 
 
-- Nom : Uri Winter NT Solar
+- Nom : Uri hiver HP solaire
 
     - Type : tarif solaire incl. vRCP (bilan/productions)
 
     - Durée : 1.10.2025 au 31.3.2026
 
-    - Condition supplémentaire : Uri Winter NT 
+    - Condition supplémentaire : Uri hiver HP
+
+- Nom : Uri hiver HC réseau
+
+    - Type : tarif réseau
+
+    - Durée : 1.10.2025 au 31.3.2026
+
+    - Condition supplémentaire : Uri hiver HC
+
+- Nom : Uri hiver HC solaire
+
+    - Type : tarif solaire incl. vRCP (bilan/productions)
+
+    - Durée : 1.10.2025 au 31.3.2026
+
+    - Condition supplémentaire : Uri hiver HC 
 
 
 <Embed src="https://drive.google.com/file/d/1qFuisQkiLisSbWTh8Avhrf7gIXOfxjjn/preview" aspect="1.350" title="Drive, Wiki Tarife Enerige Uri Tarife 2026.mp4" />
@@ -831,12 +831,12 @@ Wiki Tarife Enerige Uri Tarife 2026.mp4
 
 </details>
 
-## Systèmes à tarifs réseau purs (solution avec signal externe)
+## Systèmes purement à tarif réseau (solution par signal externe)
 
-Tarifs d'électricité (pris en charge uniquement si la fonction DIFEE n'est pas utilisée)
+Tarifs électricité (uniquement pris en charge si la fonction DIFEE n'est pas utilisée)
 
-Pour accéder aux paramètres des tarifs d'électricité, cliquez à gauche sur l'immeuble et faites défiler jusqu'à la fenêtre verte « Tarifs électricité » (Tarife Elektrizität). Les deux tarifs T1 et T2 y sont affichés. Sélectionnez l'un des tarifs et cliquez sur « Modifier » (Editieren) pour modifier ses propriétés (p. ex. nom, prix, etc.)
+Pour accéder aux paramètres des tarifs électricité, cliquez à gauche sur l'immeuble et faites défiler jusqu'à la fenêtre verte « Tarifs électricité » (Tarife Elektrizität). Les deux tarifs T1 et T2 y sont affichés. Sélectionnez l'un des tarifs et cliquez sur « Modifier » (Editieren) pour modifier ses propriétés (p. ex. nom, prix, etc.)
 
-Pour pouvoir travailler avec les tarifs d'électricité, le signal tarifaire du fournisseur d'électricité doit être raccordé à l'entrée tarifaire des compteurs concernés.
+Pour pouvoir travailler avec les tarifs électricité, le signal tarifaire du fournisseur d'électricité doit être raccordé à l'entrée tarifaire des compteurs concernés.
 
 ![Définir les tarifs d'électricité – Figure 35](/img/konfiguration-billing-stromtarife-definieren/35.png)

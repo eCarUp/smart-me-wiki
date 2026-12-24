@@ -50,7 +50,7 @@ Definiert prozentual, wie viel vom Messwert im übergeordneten Ordner summiert w
 Zähler aktiv:
 Aktiviere oder deaktiviere einen Zähler, um Lizenzen zu sparen. Deaktivierte Zähler zeigen keine Daten mehr. Weitere Informationen zu deaktivierten Zählern findest du in unseren FAQ unter [Wie deaktiviere ich meinen Zähler?](/faq#wie-deaktiviere-ich-meinen-zähler)
 
-Um mehrere Zähler gleichzeitig zu aktivieren oder deaktivieren, kannst du diese in der Zähler- / Ordnerkonfiguration in einen Ordner schieben, diesen rechts-klicken und eine Massenaktion wählen. 
+Um mehrere Zähler gleichzeitig zu aktivieren oder deaktivieren, kannst du diese unter **Konfiguration → Zähler und Ordner** in einen Ordner schieben, diesen rechts-klicken und eine Massenaktion wählen. 
 
 ![Zähler deaktvieren](/img/konfiguration-ordnerkonfiguration/03.jpg)
 

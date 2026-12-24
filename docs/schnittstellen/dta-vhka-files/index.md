@@ -4,7 +4,7 @@ slug: '/schnittstellen/dta-vhka-files'
 description: 'Allgemeine Beschreibung der Schnittstelle'
 sidebar_label: 'DTA-VHKA Files'
 ---
-<Menueweg>Abrechnung → Neue Rechnung → Exportieren</Menueweg>
+<Menueweg>Abrechnung → Rechnungen → Exportieren</Menueweg>
 
 ## Allgemeine Beschreibung der Schnittstelle
 

@@ -1,476 +1,260 @@
 ---
 title: 'Configure multilevel load management'
 slug: '/konfiguration/multilevel-lastmanagement/mlm-konfigurieren'
-description: 'Configuring dynamic multilevel load management (MLM)'
+description: 'Set up multilevel load management (MLM) in six steps, activate it and configure load shedding.'
 sidebar_label: 'Configure multilevel load management'
 ---
 <Menueweg>Automation → Load management</Menueweg>
 
-## Configuring dynamic multilevel load management (MLM)
+These instructions show you how to set up multilevel load management (MLM) in six steps. To find out how MLM works, see the page [Multilevel load management: theory](/konfiguration/multilevel-lastmanagement).
 
-Multilevel load management is configured in the "Multilevel load management" ("Multilevel Lastmanagement") section of the main navigation.
+## Requirements
 
-The function enables:
+Check these points before you start. If one of them is not met, MLM cannot be activated or will not work correctly.
 
-- Dynamic control of several static Pico charging groups
+- Every Pico has firmware 0.0.25 or higher: [Firmware update](/konfiguration/firmware-update)
+- Every Pico belongs to a load group: [Create a load group](/konfiguration/inbetriebnahme/pico-konfiguration#static-load-management-station-group)
+- Every load group is set to "Max. current (per group)" (Max. Strom (pro Gruppe)) for connection loss. You will find this setting in the Pico configuration under "Load management (Level 1)" (Lastmanagement (Level 1)).
+- All if/then rules involving Picos have been deleted. Otherwise they send commands that conflict with MLM.
+- A [Telstar 80A](/produkte/telstar-80a), [Telstar CT](/produkte/telstar-ct) or [Nimbus 100A](/produkte/nimbus-100a) is installed as the reference meter.
+- All Picos and reference meters are online.
 
-- Limiting of charging power to reference points within the installation or the site
+![Load group of a Pico with the action "Max. current (per group)" (Max. Strom (pro Gruppe)) for connection loss](/img/konfiguration-multilevel-lastmanagement-mlm-konfigurieren/06.png)
 
-- Solar optimization
+Also have the fuse ratings in amperes per phase ready: for the building connection or site connection, for each outgoing circuit and for each load group.
 
-- Peak load reduction
+## Set up MLM
 
-- Prioritization of charging groups
+### Step 1: Open load management
 
-![Configure multilevel load management – Figure 1](/img/konfiguration-multilevel-lastmanagement-mlm-konfigurieren/01.png)
+In the portal, open "Automation" (Automation) and then "Load management" (Lastmanagement).
 
-### Definition of terms
+### Step 2: Set up the trunk
 
-Multilevel load management can be thought of as a tree, using the following terms:
+The trunk is the building connection or the site connection.
 
-- Trunk (main connection point of the installation)
+1. Select the trunk. The branch configuration opens.
+2. Enter a name. MLM cannot be saved without a name.
+3. Under "Set branch current limit" (Ast Stromlimit setzen), enter the fuse rating in amperes per phase.
+4. Use the table to decide whether to activate "Unmeasured loads present" (Nicht gemessene Lasten vorhanden).
+5. If you have activated the option, select the reference meter that measures at this point.
 
-- Branches (limiting points such as junctions, building connections, sub-distribution boards, sum feeders)
+| What is connected at this point? | Unmeasured loads |
+| --- | --- |
+| Apartments, heat pump, lighting, solar system or battery without a branch of its own | activate and select a reference meter |
+| only load groups or branches with their own reference meter | leave switched off |
 
-- Leaves (static Pico charging groups)
+![Branch configuration with name, current limit, solar power optimization and reference meter](/img/konfiguration-multilevel-lastmanagement-mlm-konfigurieren/16.png)
 
+### Step 3: Add branches
 
-The trunk and the branches can take on several functions:
+Create a branch for each outgoing circuit with its own fuse, for example for the e-mobility circuit. If the load groups are connected directly to the building connection, skip this step.
 
-- Current limiting (maximum fuse rating)
+1. Select the trunk or the branch from which the outgoing circuit branches off.
+2. Click "Add branch" (Ast hinzufügen).
+3. Set the name, current limit and "Unmeasured loads present" (Nicht gemessene Lasten vorhanden) as in step 2.
 
-- Solar optimization ON or OFF
+![Load management tree with the button for adding a branch](/img/konfiguration-multilevel-lastmanagement-mlm-konfigurieren/04.png)
 
-- Unmetered loads present (active or inactive)
+### Step 4: Assign load groups
 
+On the right, under "Unassigned groups" (Nicht zugewiesene Gruppen), you can see all load groups that are still available. Drag and drop each load group onto the branch to which it is connected.
 
-Unmetered loads:
+If a load group is missing from the list, check its setting for connection loss. It must be set to "Max. current (per group)" (Max. Strom (pro Gruppe)).
 
-An unmetered load is a producer or consumer that is not a Pico charging station group. To take this production or load into account dynamically, meter hardware must be provided as a reference. (Metered branch)
+![List of unassigned load groups](/img/konfiguration-multilevel-lastmanagement-mlm-konfigurieren/05.png)
 
-Suitable reference meters are the [Telstar 80A](/produkte/telstar-80a), [Telstar CT](/produkte/telstar-ct) and [Nimbus 100A](/produkte/nimbus-100a).
+### Step 5: Set the charging current and solar optimization
 
-The branch can also be limited statically without a reference meter, but must then be restricted to a functional maximum of the fuse rating that takes the base load into account.
+Select a load group. In the group configuration, under "Minimum charging current over time" (Zeitlicher Minimaler Ladestrom), you set the maximum current the load group draws from the grid for each hour.
 
-Typical branches with unmetered loads: 
+**Without solar optimization:** Set all hours to the fuse rating of the load group.
 
-- Building connections (apartments, solar systems, battery storage, outdoor lighting)
+**With solar optimization:**
 
-- Sub-distribution boards (interconnection of several building complexes, SDB East, SDB West,...)
+1. Activate "Solar power optimization" (Solarstrom Optimierung) on the trunk or on the building connections, but never on two levels one above the other. On the trunk, the entire site shares the surplus. On the building connections, it stays within the respective building.
+2. Lower the minimum charging current of the load groups for the hours with sunshine. If you leave it at the maximum, the stations charge with grid electricity and solar optimization has no effect.
 
-- E-mobility feeders (Pico standby consumption and garage lighting)
+At 0 A, the stations charge only with surplus solar power during that hour.
 
+![Group configuration with 15 A during the day and 63 A at night](/img/konfiguration-multilevel-lastmanagement-mlm-konfigurieren/08.png)
+
+### Step 6: Activate and save
+
+1. Click the gear icon at the top.
+2. Set the "Tree mode" (Baum-Modus) to active.
+3. Save the changes.
+
+Your changes are only saved once activation has succeeded. If tree mode is not active, the load groups only receive the current that is set for an internet outage.
+
+![Menu behind the gear icon with the tree mode](/img/konfiguration-multilevel-lastmanagement-mlm-konfigurieren/14.png)
+
+## Activation fails
+
+Check these points in order:
+
+1. Are all Picos and reference meters online?
+2. Is every load group set to "Max. current (per group)" (Max. Strom (pro Gruppe)) for connection loss?
+3. Does every Pico have firmware 0.0.25 or higher?
+4. Do the trunk and all branches have a name?
+
+The individual messages are explained on the page [Multilevel load management error message](/stoerungsbehebung/multilevel-lastmanagement-fehlermeldung).
+
+## Configuring load shedding
+
+You only need this part if your energy supplier specifies a signal for load shedding. MLM then reduces the charging power of all load groups.
+
+Note beforehand:
+
+- A Telstar 80A or Telstar CT is required near the signal. The Nimbus 100A has no digital input.
+- The function requires an internet connection. In the event of an outage, the value "Max. current (per group)" (Max. Strom (pro Gruppe)) applies.
+- MLM does not override signals that are wired directly to a Pico.
+
+### Set up load shedding
+
+1. Wire the signal to input E1 of the meter. If there are two signals, wire the second one to E1 of a second meter.
+2. In the meter settings, set E1 to "Digital input" (Digitaler Eingang): [Wiring and configuration of meter inputs](/schnittstellen/ein-und-ausgaenge)
+3. In MLM, click the gear icon and open load shedding.
+4. Activate load shedding and select one or two meters.
+5. Set the signal interpretation.
+6. Set the reduction in percent as specified by your energy supplier.
+7. Confirm the settings and save the MLM.
 
 <div className="row">
-<div className="col col--6 bild--mitte">
+<div className="col col--7 bild--mitte">
 
-![Configure multilevel load management – Figure 2](/img/konfiguration-multilevel-lastmanagement-mlm-konfigurieren/02.png)
-
-</div>
-<div className="col col--6 bild--mitte">
-
-![Configure multilevel load management – Figure 3](/img/konfiguration-multilevel-lastmanagement-mlm-konfigurieren/03.png)
-
-</div>
-</div>
-
-### Adding or deleting a branch
-
-Adding:
-
-Select the trunk or a branch and use "Add branch" ("Ast hinzufügen") to create an additional branch or junction.
-
-Deleting:
-
-Selecting the branch and using the "Delete" ("Löschen") function deletes the selected branch and all branches attached to it.
-
-To keep what follows, the branches and groups can first be attached to another branch or the trunk using drag & drop.
-
-
-![Configure multilevel load management – Figure 4](/img/konfiguration-multilevel-lastmanagement-mlm-konfigurieren/04.png)
-
-### Adding charging station groups to the tree
-
-<div className="row">
-<div className="col col--7">
-
-The charging station groups that are not yet assigned and are correctly configured for the MLM are located on the right-hand side.
-
-They can be attached to the branches using drag & drop and can also be moved within the configuration using drag & drop.
-
-Note:
-A prerequisite for use in the MLM is that the connection loss setting is configured to "Max. current (per group)" ("Max. Strom (pro Gruppe)").
-
-This can be changed on a Pico charging station under "Configuration" ("Konfiguration").
+![Menu behind the gear icon with the entry for load shedding](/img/konfiguration-multilevel-lastmanagement-mlm-konfigurieren/12.png)
 
 </div>
 <div className="col col--5 bild--mitte">
 
-![Configure multilevel load management – Figure 5](/img/konfiguration-multilevel-lastmanagement-mlm-konfigurieren/05.png)
-
-![Configure multilevel load management – Figure 6](/img/konfiguration-multilevel-lastmanagement-mlm-konfigurieren/06.png)
+![Load shedding settings with one meter input and 90 percent reduction](/img/konfiguration-multilevel-lastmanagement-mlm-konfigurieren/13.png)
 
 </div>
 </div>
 
-### Solar optimization and minimum current per charging group
+### Signal interpretation
+
+| During load shedding | Setting |
+| --- | --- |
+| The energy supplier removes the voltage (230 V → 0 V) | Active low (Low-Aktiv) |
+| The energy supplier applies voltage (0 V → 230 V) | Active high (High-Aktiv) |
+
+### Reduction levels
+
+With one signal, there are two states: no reduction or a reduction of 10 to 100 %.
+
+With two signals, there are up to four states. An example:
+
+| Active signal | Reduction |
+| --- | ---: |
+| none | 0 % |
+| meter 2 only | 10 % |
+| meter 1 only | 50 % |
+| both | 100 % |
+
+The two middle values can be freely selected. If you give both the same value, you get three levels.
+
+### Values for § 14a EnWG in Germany
+
+This reduction corresponds to the guaranteed minimum power of 4200 W per device:
+
+| Installation | Reduction |
+| --- | ---: |
+| 22 kW | 82 % |
+| 11 kW | 73 % |
+
+## Change, deactivate or delete MLM
+
+### Move or delete a branch
+
+You move branches and load groups by drag and drop. If you delete a branch, you also delete all branches below it. If you want to keep them, drag them to another branch first.
+
+### Remove a load group
+
+Always remove a load group from the MLM first and then delete it on the Picos. If you do it in the reverse order, the MLM becomes invalid and you have to configure it again.
+
+### Deactivate MLM
+
+Set the "Tree mode" (Baum-Modus) to inactive and save. MLM then no longer distributes any current. Each load group charges with the value that is set for an internet outage. You can reactivate MLM at any time.
+
+### Delete MLM
+
+Click the gear icon and select the entry for deleting the tree. This removes the entire tree and cannot be undone.
+
+![Menu behind the gear icon with the entry for deleting the tree](/img/konfiguration-multilevel-lastmanagement-mlm-konfigurieren/10.png)
+
+## Example: building with solar system and garage
+
+A building with a 100 A connection has a solar system and an e-mobility circuit with 63 A. The garage lighting is also connected to this circuit.
 
 <div className="row">
-<div className="col col--6">
+<div className="col col--3 bild--mitte">
 
-Branch configuration:
+![Tree with building connection, e-mobility circuit and one load group](/img/konfiguration-multilevel-lastmanagement-mlm-konfigurieren/17.png)
 
-Solar optimization is possible once on the trunk (site-optimized) or several times in parallel on branches with active unmetered loads, e.g. building connections.
+</div>
+<div className="col col--9">
 
-Depending on the choice, the solar surplus is optimized across all charging station groups or only across some of them.
+| | Trunk: building connection | Branch: e-mobility circuit |
+| --- | --- | --- |
+| Current limit | 100 A | 63 A |
+| Solar power optimization | on | off |
+| Unmeasured loads | on | on |
+| Reason | Apartments and solar system | Garage lighting |
+| Reference meter | Telstar 80A at the building connection | Telstar 80A at the outgoing circuit |
 
-Group configuration:
+</div>
+</div>
 
-For solar optimization to have the intended effect, the station groups to be optimized must be assigned a reduced minimum charging current at certain times.
-This minimum charging current is defined on the respective charging group (group configuration) and corresponds to the maximum possible grid consumption for the charging group during the defined hours.
+For solar optimization to take effect, the minimum charging current of the load group is reduced during the day:
 
-At the same time, setting the minimum charging current can also be used for peak shaving.
+| Time | Minimum charging current | Effect |
+| --- | ---: | --- |
+| 07:00 to 18:00 | 15 A | low grid consumption, plus surplus solar power |
+| 12:00 to 13:00 | 0 A | surplus solar power only, smooths the midday peak |
+| 18:00 to 22:00 | 30 A | around half power |
+| 22:00 to 07:00 | 63 A | full power, for example during the off-peak tariff |
 
-Each group can be configured differently.
+![Group configuration of the load group with the hourly values from the table](/img/konfiguration-multilevel-lastmanagement-mlm-konfigurieren/20.png)
 
-Groups with a higher minimum charging current are given priority when available grid current is distributed.
+## Example: site with three buildings
+
+A ZEV (association for own consumption) site has three buildings, each with an underground garage. Two buildings have a solar system. Solar optimization is set at site level so that the third building also receives solar power.
+
+![Tree with site connection, three building connections, three e-mobility circuits and seven load groups](/img/konfiguration-multilevel-lastmanagement-mlm-konfigurieren/21.png)
+
+| | Trunk: site | Branch: building connection HAK TG1 | Branch: e-mobility circuit TG1 |
+| --- | --- | --- | --- |
+| Current limit | 300 A | 180 A | 63 A |
+| Solar power optimization | on | off | off |
+| Unmeasured loads | off | on | on |
+| Reason | all buildings are measured | Apartments, heating, lighting, solar system | Garage lighting and ventilation |
+| Reference meter | none (virtual) | Meter at the building connection | Meter at the outgoing circuit |
+
+Buildings 2 and 3 are set up in the same way.
+
+In underground garage 1, there are two load groups with different priorities:
+
+| | Visitor parking spaces | Tenant parking spaces |
+| --- | --- | --- |
+| Fuse rating | 63 A | 32 A |
+| Goal | always plenty of current, high priority | mainly solar power during the day |
+| Minimum charging current during the day | 63 A | 16 A |
+| Minimum charging current 12:00 to 13:00 | 23 A | 0 A |
+| Minimum charging current at night | 63 A | 32 A |
+
+<div className="row">
+<div className="col col--6 bild--mitte">
+
+![Group configuration of the visitor parking spaces](/img/konfiguration-multilevel-lastmanagement-mlm-konfigurieren/29.png)
 
 </div>
 <div className="col col--6 bild--mitte">
 
-![Configure multilevel load management – Figure 7](/img/konfiguration-multilevel-lastmanagement-mlm-konfigurieren/07.png)
-
-![Configure multilevel load management – Figure 8](/img/konfiguration-multilevel-lastmanagement-mlm-konfigurieren/08.png)
+![Group configuration of the tenant parking spaces](/img/konfiguration-multilevel-lastmanagement-mlm-konfigurieren/31.png)
 
 </div>
 </div>
 
-### Saving and activating the configuration
-
-Changes to the configuration are only saved if the configuration is also activated.
-
-If activation cannot be carried out because of misconfigurations, this may be due to the following:
-
-- The charging group is not correctly configured for the MLM (internet loss setting is not set to Max. current per group)
-
-- Individual devices relevant to the MLM are not online at the time of saving. (bring them online)
-
-![Configure multilevel load management – Figure 9](/img/konfiguration-multilevel-lastmanagement-mlm-konfigurieren/09.png)
-
-### Deleting the MLM configuration
-
-The entire MLM configuration can be deleted at the push of a button in order to enter a new configuration.
-
-![Configure multilevel load management – Figure 10](/img/konfiguration-multilevel-lastmanagement-mlm-konfigurieren/10.png)
-
-### Configuring load shedding
-
-<div className="row">
-<div className="col col--7">
-
-The MLM has an integrated load shedding control.
-
-This control can be used instead of the hardware inputs on the back of the Pico charging stations. 
-
-Notes: 
-
-- Signals connected directly to Pico hardware cannot be overridden with this function. 
-
-- The function requires an active internet connection to work. If the internet connection is lost, the configured internet loss value of the Pico groups is used.
-
-The function makes it possible to interpret one or more digital signals from energy suppliers and to allocate a reduced charging power to all charging station groups of the MLM.
-
-The control signals are wired to one or two nearby meter inputs (E1).
-
-Only the Telstar 80A and Telstar CT are compatible for this. The Nimbus 100A has no digital input and can only be used in the MLM as a reference meter for current measurement.
-
-Note:
-For the inputs to be usable, they must be configured on the hardware side as "Digital input" ("Digitaler Eingang"). (Meter settings, E1 --> Digital input)
-
-Control configurations:
-
-With only one signal:
-
-- 1-stage: 0% reduction, variable reduction (10-100%)
-
-With two signals:
-
-- 4-stage: 0% reduction, variable reduction, variable reduction, 100% reduction
-
-- 3-stage: 0% reduction, variable reduction (both same level), 100% reduction
-
-Applying percentages to EnWG14a in Germany:
-
-- For 22kW installations, a reduction of 82% corresponds to the guarantee of 4200W minimum power per device in the installation.
-
-- For 11kW installations, a reduction of 73% corresponds to the guarantee of 4200W minimum power per device in the installation.
-
-Signal interpretation:
-
-The signal can be interpreted in different ways.
-
-If the energy supplier removes the signal in the event of load shedding (230V --> 0V), "Active low" ("Low-Aktiv") is the correct configuration.
-
-No signal (0) = 1 = available energy is reduced
-
-If the energy supplier applies the signal in the event of load shedding (0V --> 230V), select "Active high" ("High-Aktiv").
-
-Signal (1) = 1 = available energy is reduced.
-
-[Wiring and configuration of meter inputs](/schnittstellen/ein-und-ausgaenge)
-
-</div>
-<div className="col col--5 bild--mitte">
-
-![Configure multilevel load management – Figure 11](/img/konfiguration-multilevel-lastmanagement-mlm-konfigurieren/11.png)
-
-![Configure multilevel load management – Figure 12](/img/konfiguration-multilevel-lastmanagement-mlm-konfigurieren/12.png)
-
-![Configure multilevel load management – Figure 13](/img/konfiguration-multilevel-lastmanagement-mlm-konfigurieren/13.png)
-
-</div>
-</div>
-
-### Activating and deactivating the MLM processor
-
-The MLM configuration can be deactivated and reactivated at any time.
-
-- Stops the calculation process and the active allocation of values from reference points.
-
-- Makes the defined internet loss value freely available to all subordinate load groups.
-
-
-Set the value to active or inactive and then save the configuration to pass it on to the processor.
-
-![Configure multilevel load management – Figure 14](/img/konfiguration-multilevel-lastmanagement-mlm-konfigurieren/14.png)
-
-## Example configuration: house with e-mobility feeder + garage lighting, solar system and midday peak smoothing
-
-- Here the trunk corresponds to the building connection
-
-- The fuse rating of the connection is 100A per phase.
-
-- Solar optimization is on the building connection here.
-
-- Solar system production and the building's own consumption are measured and taken into account by the meter "Hausanschluss Telstar 80A".
-
-
-<div className="row">
-<div className="col col--4 bild--mitte">
-
-![Configure multilevel load management – Figure 15](/img/konfiguration-multilevel-lastmanagement-mlm-konfigurieren/15.png)
-
-</div>
-<div className="col col--8 bild--mitte">
-
-![Configure multilevel load management – Figure 16](/img/konfiguration-multilevel-lastmanagement-mlm-konfigurieren/16.png)
-
-</div>
-</div>
-
-The subordinate e-mobility feeder is actively metered here to take the garage lighting into account. This lets the charging groups react dynamically to the garage lighting.
-
-- The garage lighting is taken into account with the reference meter "E-Mobilitätsabgang 63A Telstar 80A".
-
-- The fuse rating of the feeder is 63A per phase.
-
-
-<div className="row">
-<div className="col col--4 bild--mitte">
-
-![Configure multilevel load management – Figure 17](/img/konfiguration-multilevel-lastmanagement-mlm-konfigurieren/17.png)
-
-</div>
-<div className="col col--8 bild--mitte">
-
-![Configure multilevel load management – Figure 18](/img/konfiguration-multilevel-lastmanagement-mlm-konfigurieren/18.png)
-
-</div>
-</div>
-
-For solar optimization to take effect, the minimum charging current is reduced during the day.
-
-- The minimum current corresponds to the maximum possible grid consumption at the defined hour.
-
-- As soon as the minimum current is 100% covered by the solar system, the stations additionally receive the extra surplus from the solar system.
-
-- Solar optimization for the whole week from 6:00 to 17:00 with a minimum charging current of 15A per phase
-
-- Peak smoothing at midday: charging from 12:00 to 13:00 is only possible with solar surplus; grid consumption remains at 0A
-
-- Night-time charging from 18:00 to 22:00 is possible at 50% capacity.
-
-- Night-time charging from 22:00 until 7:00 in the morning is possible at 100% capacity.
-    (e.g. making full use of the off-peak tariff)
-
-
-<div className="row">
-<div className="col col--4 bild--mitte">
-
-![Configure multilevel load management – Figure 19](/img/konfiguration-multilevel-lastmanagement-mlm-konfigurieren/19.png)
-
-</div>
-<div className="col col--8 bild--mitte">
-
-![Configure multilevel load management – Figure 20](/img/konfiguration-multilevel-lastmanagement-mlm-konfigurieren/20.png)
-
-</div>
-</div>
-
-## Example configuration: site with several houses, solar systems and e-mobility feeders
-
-- ZEV (association for own consumption) site with 3 houses
-
-- Each house has an underground car park
-
-- Several charging groups in underground car parks
-
-- TG1 has outdoor parking spaces for visitors as well as tenant parking spaces
-
-- Houses TG1 and TG2 have solar systems
-
-- Solar optimization on the site so that TG3 can also benefit from solar energy.
-
-- Site fuse rating 300A per phase
-
-- House fuse ratings 180A per phase
-
-- E-mobility feeders 63 A or 32A per phase
-
-
-![Configure multilevel load management – Figure 21](/img/konfiguration-multilevel-lastmanagement-mlm-konfigurieren/21.png)
-
-- The ampere value corresponds to the fuse rating of the supply line
-
-- The measuring point is fused but itself unmetered.
-    Since the subsequent branches are all metered and together account for 100% of the site's consumption, the trunk can be limited virtually.
-
-- Solar power optimization on the trunk (site) active. (Availability of solar power for all three houses)
-
-
-<div className="row">
-<div className="col col--4 bild--mitte">
-
-![Configure multilevel load management – Figure 22](/img/konfiguration-multilevel-lastmanagement-mlm-konfigurieren/22.png)
-
-</div>
-<div className="col col--8 bild--mitte">
-
-![Configure multilevel load management – Figure 23](/img/konfiguration-multilevel-lastmanagement-mlm-konfigurieren/23.png)
-
-</div>
-</div>
-
-HAK TG1: building connection of building 1 on the site
-
-- Fuse rating 180A per phase
-
-- Unmetered loads active: apartments, heating, lighting, general, solar
-
-- Dynamic consideration of the apartments and heat pumps
-
-
-<div className="row">
-<div className="col col--4 bild--mitte">
-
-![Configure multilevel load management – Figure 24](/img/konfiguration-multilevel-lastmanagement-mlm-konfigurieren/24.png)
-
-</div>
-<div className="col col--8 bild--mitte">
-
-![Configure multilevel load management – Figure 25](/img/konfiguration-multilevel-lastmanagement-mlm-konfigurieren/25.png)
-
-</div>
-</div>
-
-TG1 e-mobility feeder
-
-- Fuse rating 63A per phase
-
-- Unmetered loads active: garage lighting and ventilation in addition
-    to the EV charging stations
-
-- Dynamic consideration of the garage lighting and ventilation
-
-
-<div className="row">
-<div className="col col--4 bild--mitte">
-
-![Configure multilevel load management – Figure 26](/img/konfiguration-multilevel-lastmanagement-mlm-konfigurieren/26.png)
-
-</div>
-<div className="col col--8 bild--mitte">
-
-![Configure multilevel load management – Figure 27](/img/konfiguration-multilevel-lastmanagement-mlm-konfigurieren/27.png)
-
-</div>
-</div>
-
-Visitor parking spaces on the site (public charging stations)
-
-- High energy availability and prioritization at a higher selling price.
-    Published via the eCarUp backend. (Backend authentication)
-
-- Permanently 100% of the possible capacity from the grid + solar coverage.
-
-- Midday peak shaving from 12:00 to 13:00 only 23A per phase grid + solar surplus.
-
-- Cable fuse rating 63A per phase
-
-
-<div className="row">
-<div className="col col--4 bild--mitte">
-
-![Configure multilevel load management – Figure 28](/img/konfiguration-multilevel-lastmanagement-mlm-konfigurieren/28.png)
-
-</div>
-<div className="col col--8 bild--mitte">
-
-![Configure multilevel load management – Figure 29](/img/konfiguration-multilevel-lastmanagement-mlm-konfigurieren/29.png)
-
-</div>
-</div>
-
-Tenant parking spaces on the site
-
-- Medium energy availability and prioritization, focus on solar energy during the day.
-
-- Permanently 50% of the possible capacity from the grid.
-
-- Cable fuse rating 32A per phase.
-
-- Midday peak shaving 0A from 12:00 to 13:00.
-    Only solar charging possible if the production is not used for other purposes on the site.
-
-
-<div className="row">
-<div className="col col--4 bild--mitte">
-
-![Configure multilevel load management – Figure 30](/img/konfiguration-multilevel-lastmanagement-mlm-konfigurieren/30.png)
-
-</div>
-<div className="col col--8 bild--mitte">
-
-![Configure multilevel load management – Figure 31](/img/konfiguration-multilevel-lastmanagement-mlm-konfigurieren/31.png)
-
-</div>
-</div>
-
-<div className="row">
-<div className="col col--4">
-
-Parts of the installation not covered:
-
-- The building connections and e-mobility feeders of houses 2 and 3 are configured in the same way.
-
-- The 4 charging groups in underground car park 3 (TG3) are configured similarly to the tenant parking spaces in underground car park 1 (TG1)
-
-- Each charging group can have its own behavior and can also receive different emergency supply currents in the event of an internet outage.
-
-</div>
-<div className="col col--8 bild--mitte">
-
-![Configure multilevel load management – Figure 32](/img/konfiguration-multilevel-lastmanagement-mlm-konfigurieren/32.png)
-
-</div>
-</div>
+The four load groups in underground garage 3 are set up similarly to the tenant parking spaces. Each load group may have its own values, including for an internet outage.

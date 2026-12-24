@@ -1,214 +1,164 @@
 ---
-title: 'Multilevel load management'
+title: 'Multilevel load management: Theory'
 slug: '/konfiguration/multilevel-lastmanagement'
-description: 'Webinar multilevel load management (50 min)'
-sidebar_label: 'Multilevel load management'
+description: 'How multilevel load management (MLM) works: tree, reference meters, solar optimization, priority, internet outage, load shedding and limits.'
+sidebar_label: 'Multilevel load management: Theory'
 ---
-<Menueweg>Automation → Load management</Menueweg>
+
+This page explains how multilevel load management (MLM) works. Do you want to set up an MLM? Then go straight to the step-by-step guide: [Configure multilevel load management](/konfiguration/multilevel-lastmanagement/mlm-konfigurieren).
+
+## What the MLM does
+
+The MLM distributes the available current across several Pico load groups. It continuously measures how much current is still free at a connection and passes this free current on to the charging stations behind it. This way, no fuse is overloaded, even when cooking, heating and charging all take place in the building at the same time.
+
+The MLM can also:
+
+- distribute surplus solar power to the charging stations
+- reduce load peaks
+- give preference to individual load groups
+- reduce the charging power when the energy supplier sends a signal (load shedding)
+
+A single load group that does not need to take other consumers into account does not need an MLM. The static [Pico load management](/produkte/pico-ladestation/pico-lastmanagement) is sufficient for this.
+
+## Structure as a tree
+
+The MLM represents the electrical installation as a tree. The current flows from top to bottom.
+
+| Term | What it is in the installation | Examples |
+| --- | --- | --- |
+| Trunk | topmost connection point | building connection, site connection |
+| Branch | outgoing circuit with its own fuse | building connection within the site, sub-distribution board, garage circuit |
+| Leaf | Pico load group | charging stations on a flat ribbon cable |
+
+![Tree of an MLM with a site connection, three buildings and several load groups](/img/konfiguration-multilevel-lastmanagement/01.png)
+
+The trunk and the branches each have a current limit. It corresponds to the fuse rating of the supply line in amperes per phase and is the absolute upper limit. The MLM complies with the limit at every point of the tree.
+
+## Unmeasured loads and reference meters
+
+The MLM knows the consumption of the Pico charging stations. Everything else must be measured by a meter: apartments, heat pump, lighting, solar installation or battery storage. In the MLM, these consumers and producers are called "Unmeasured loads" (Nicht gemessene Lasten).
+
+This results in two types of branches.
+
+### Branch with reference meter
+
+In addition to the load groups, other consumers or producers are connected to the branch. A reference meter measures the total current at this point.
+
+Typical cases:
+
+- Building connection with apartments, solar installation, battery storage and outdoor lighting
+- Sub-distribution board that supplies several buildings
+- E-mobility circuit to which the garage lighting is also connected
+
+Suitable reference meters are [Telstar 80A](/produkte/telstar-80a), [Telstar CT](/produkte/telstar-ct) and [Nimbus 100A](/produkte/nimbus-100a).
+
+Without a reference meter, the MLM does not know these loads. You can then only limit the branch statically: set the current limit low enough that there is always room for the base load of the other consumers.
+
+### Virtual branch without meter
+
+Only load groups or branches that are themselves measured are connected to the branch. The MLM adds up these values and therefore knows the total current. A separate meter is not necessary.
+
+Typical cases:
+
+- Limiting a site when every building has a reference meter. The site meter is not needed.
+- Protecting several flat ribbon cables that branch off from a shared fused circuit.
+
+![Virtual branch (purple) above two load groups and one measured branch](/img/konfiguration-multilevel-lastmanagement/03.png)
+
+### Example of a housing development
+
+In this housing development, the four buildings and the e-mobility circuits each have a reference meter. The branches "Nord" and "Süd" as well as the trunk "Areal" are virtual and calculate with the sum of the buildings.
+
+![Housing development with virtual branches (purple) and branches with reference meters](/img/konfiguration-multilevel-lastmanagement/04.png)
+
+## Solar optimization
+
+With solar optimization, the load groups receive the surplus solar power that arises at a point of the tree. This requires at least one branch with a reference meter.
+
+From top to bottom, you activate solar optimization on one level only. Branches that lie side by side may have it active at the same time.
+
+| Active on | Effect |
+| --- | --- |
+| Site connection (trunk) | All buildings share the surplus. The charging stations in building A also charge with solar power from building B. |
+| Building connection (branches) | The surplus stays in the respective building. |
+
+![Two buildings, each with its own solar installation, its own meter and its own load groups](/img/konfiguration-multilevel-lastmanagement/05.png)
+
+## Minimum charging current
+
+For each load group, you define a minimum charging current for every hour of the day. It determines the maximum current the load group draws from the grid during this hour.
+
+If the solar installation supplies more than this value, the charging current rises with the surplus. The current limit of the branches applies in all cases and takes precedence over the minimum charging current.
+
+![Charging current over the day: grid share dark green, solar share light green](/img/konfiguration-multilevel-lastmanagement/06.png)
+
+This lets you solve three tasks:
+
+- **Charge more solar power:** low value during the day, high value at night
+- **Reduce load peaks:** low value at midday or during production hours
+- **Give preference to load groups:** higher value for the group that should charge first
+
+### Priority between load groups
+
+If there is not enough current for all of them, the MLM first supplies the load group with the higher minimum charging current.
+
+Example: 26 A per phase are available.
+
+| Load group | Minimum charging current | Receives |
+| --- | ---: | ---: |
+| B | 20 A | 20 A |
+| A | 10 A | 6 A |
+
+## Behavior during an internet outage
+
+The MLM performs its calculations in the cloud. If a load group loses its connection, it falls back to the value "Max. current (per group)" (Max. Strom (pro Gruppe)) that is set on the Picos. The stations divide this current among the active charging sessions.
+
+The MLM assumes that the load group draws this value in full and deducts it from the available current. All load groups with a connection continue to charge normally with the remainder.
+
+For this reason, the MLM only accepts load groups with the setting "Max. current (per group)" (Max. Strom (pro Gruppe)). The settings "No action" (Keine Aktion) and "Minimum current" (Minimal Strom) are only possible without an MLM.
+
+## Load shedding
+
+Energy suppliers send a signal when charging stations have to reduce their power (RSE signal). You can connect this signal in two ways.
+
+| | Input of the Pico | Input of a meter (via MLM) |
+| --- | --- | --- |
+| Acts on | one load group | all load groups in the MLM |
+| Wiring | at least one Pico per load group | one or two meters |
+| Amount of reduction | fixed | adjustable in the MLM |
+| During an internet outage | continues to work | load groups fall back to "Max. current (per group)" (Max. Strom (pro Gruppe)) |
+| Suitable devices | Pico | Telstar 80A, Telstar CT |
+
+The Nimbus 100A has no digital input. It is suitable as a reference meter, but not for load shedding.
+
+How to set up load shedding:
+
+- [Load shedding via the MLM](/konfiguration/multilevel-lastmanagement/mlm-konfigurieren#configuring-load-shedding)
+- [Load shedding via the inputs of the Pico](/produkte/pico-ladestation#load-shedding-external-inputs)
+
+## Limits
+
+| Element | Minimum | Maximum |
+| --- | ---: | ---: |
+| Picos and reference meters combined | | 1000 |
+| Reference points (with meter or virtual) | 1 | 50 |
+| Reference points in series | | 6 |
+| Load groups | | 60 |
+| Picos per load group | 1 | 200 |
+
+Sizing examples:
+
+- Smallest installation: 1 circuit with 1 to 200 charging stations and 1 reference point
+- Large housing development with ZEV: 60 circuits with 16 charging stations each and 8 reference points
+- Public parking lot: 6 circuits with 150 charging stations each and 50 reference points
+- Public parking lot: 4 circuits with 200 charging stations each and 50 reference points
+
+## Webinar
+
+The webinar presents multilevel load management in 50 minutes.
 
 <Video src="YiiACL00jko" title="YouTube video, webinar recording of the multilevel load management release" />
 
-Webinar multilevel load management (50 min)
+## Next step
 
-### Technical requirements for using multilevel load management
-
-- Pico firmware version 0.0.25 or higher --> [Perform a firmware upgrade](/konfiguration/firmware-update)
-
-- All if/then rules involving Pico have been deleted so that no commands contradicting the MLM are sent.
-
-- Suitable reference meters for current measurement are the [Telstar 80A](/produkte/telstar-80a), [Telstar CT](/produkte/telstar-ct) and [Nimbus 100A](/produkte/nimbus-100a).
-
-- Load shedding via the MLM only works with the Telstar 80A or Telstar CT, because the energy supplier's signal is applied to the meter's digital input (E1). The Nimbus 100A has no digital input. Alternatively, the signal can be wired directly to the Picos.
-
-
-## Dynamic multilevel load management
-
-Dynamic multilevel load management coordinates the limiting and dynamic capabilities of the individual load groups at building connection and site level.
-
-Its task is to make the remaining free current capacity at each reference point available to the subordinate load groups, thereby protecting the branch points from overload.
-
-Examples of important branch points:
-
-- Site connection
-
-- Building connection
-
-- Sub-distribution feeder
-
-- Garage feeder
-
-At the same time, multilevel load management enables solar optimization and offers functions for peak load smoothing.
-
-Limits of dynamic multilevel load management:
-
-- Max. 1000 devices (charging stations + reference meters)
-
-- Max. 50 branches (reference points)
-
-![Multilevel load management – figure 1](/img/konfiguration-multilevel-lastmanagement/01.png)
-
-### Overload protection of the branch points (site connection, sub-distributions, building connection)
-
-Maximum current values can be defined for all branches created in multilevel load management. These act as an absolute upper limit for current consumption and correspond to the fuse rating of the feeders.
-
-A branch can only exist according to the following scheme:
-
-- Branch with "unmeasured loads":
-    There are other consumers or producers behind this branch that are not exclusively Pico groups. A reference meter is required to determine them.
-
-- Branch without "unmeasured loads", virtual:
-    The downstream consumers consist exclusively of Pico load groups or of "branches with unmeasured loads" with a corresponding reference meter.
-    The total current can therefore be formed from the sum of these available measurements and corresponds to 100% of the current to be controlled.
-
-    Fields of application:
-    \- Limiting the total site current by means of measured sub-distributions (saving a site meter)
-    \- Protecting several branching flat cables from one fused feeder
-
-
-![Multilevel load management – figure 2](/img/konfiguration-multilevel-lastmanagement/02.png)
-
-![Multilevel load management – figure 3](/img/konfiguration-multilevel-lastmanagement/03.png)
-
-Virtual branch (purple) limits on the basis of a branch with unmeasured loads and Pico groups.
-
-### Example setup of a housing development with MLM
-
-![Multilevel load management – figure 4](/img/konfiguration-multilevel-lastmanagement/04.png)
-
-### Solar optimization
-
-Solar optimization enables efficient allocation of surplus electricity to the subordinate Pico charging groups. This requires at least one "branch with unmeasured loads" and a corresponding reference meter.
-
-The optimization can only take place once in series (tree from top to bottom) or several times in parallel branches.
-
-This means solar optimization can be implemented for the entire site or just for individual buildings.
-
-Example:
-
-- Site optimization: solar optimization active on the branch, referenced to the site meter or to a virtually created branch based on the measured sub-branches.
-
-- Building optimization: solar optimization active on several branches, referenced to the respective building meters.
-
-
-With solar optimization on the site connection, surplus produced in building B is also available to the charging infrastructure in building A.
-
-![Multilevel load management – figure 5](/img/konfiguration-multilevel-lastmanagement/05.png)
-
-### Minimum charging current: indirect prioritization and peak load smoothing
-
-<div className="row">
-<div className="col col--6">
-
-Each individual Pico load group can be assigned a time-dependent minimum charging current.
-
-The setting is made flexibly for each hour of the day.
-
-This function makes it possible to provide a minimum charging current independently of other parallel optimizations.
-
-Only an exceeded current limit of a branch would have the opposite effect on it.
-
-As long as the minimum charging current can be guaranteed, it limits direct grid consumption to the set level. 
-
-If solar optimization is present, however, the available charging current can rise above the set minimum and is increased accordingly.
-
-Example of use:
-
-Reduce the charging current during production times to reduce load peaks.
-
-Reduce the charging current at midday to reduce load peaks.
-
-Reduce the charging current during the day to achieve a higher prioritization of solar power.
-
-Giving preference to outdoor parking groups over underground car park spaces (group prioritization)
-
-Prioritization
-
-Setting the available minimum current of a group implies a certain priority over the other charging station groups. The charging station group with the higher available minimum current at the given time is always given preference by the algorithm.
-
-Example:
-
-26 A per phase are currently available for distribution in the MLM:
-Charging group A: minimum current = 10A
-Charging group B: minimum current = 20A
-
-Charging group B is supplied with 20A first and charging group A receives the rest.
-
-</div>
-<div className="col col--6 bild--mitte">
-
-![Multilevel load management – figure 6](/img/konfiguration-multilevel-lastmanagement/06.png)
-
-![Multilevel load management – figure 7](/img/konfiguration-multilevel-lastmanagement/07.png)
-
-</div>
-</div>
-
-### Behavior of multilevel load management during an internet outage
-
-All Pico charging stations must be set to the connection loss setting "Max. current (per group)" ("Max. Strom (pro Gruppe)"). The other two modes are only permitted for standalone operation.
-
-Function:
-Charging groups affected by internet loss are regulated back to the level defined for the group. The current is distributed automatically by the charging manager, taking the active charging sessions into account.
-Multilevel load management assumes that the lost branches draw the defined group current and deducts this from the available remaining current.
-
-The functioning part of the installation with an active internet connection continues to operate in normal mode with this defined restriction.
-
-![Multilevel load management – figure 8](/img/konfiguration-multilevel-lastmanagement/08.png)
-
-### Load shedding with MLM
-
-Load shedding can be implemented in various ways using the
-ripple control signal of the energy supplier.
-
-- Pico hardware inputs on the back for transmission to a Pico group.
-
-- Signal on the digital input (E1) of a Telstar 80A or Telstar CT and transmission via MLM to all load groups.
-
-
-More on this under 
-
-[Configuring load shedding with MLM](/konfiguration/multilevel-lastmanagement/mlm-konfigurieren#configuring-load-shedding)
-
-[Configuring load shedding via external inputs](/produkte/pico-ladestation#load-shedding-external-inputs)
-
-![Multilevel load management – figure 9](/img/konfiguration-multilevel-lastmanagement/09.png)
-
-Pico hardware inputs
-
-![Multilevel load management – figure 10](/img/konfiguration-multilevel-lastmanagement/10.png)
-
-Cloud-based load shedding (MLM)
-
-### Limits of multilevel load management
-
-Maximum number of Picos and reference meter points: 1000 units
-
-Maximum number of virtual and hardware reference points: 50 units, 6 units in series
-
-Maximum size of an individual charging station group: 200 charging stations
-
-Minimum number of Picos per charging station group: 1 unit
-
-Minimum number of reference points in the MLM: 1 unit (hardware or virtual)
-
-Maximum number of charging groups: 60 groups
-
-
-Examples of minimum designs:
-
-- 1 feeder with 1–200 charging stations incl. 1 reference point
-
-
-Examples of a typical maximum design:
-
-- 60 feeders with 16 charging stations each incl. 8 reference points can be created. (Large housing developments with ZEV (association for own consumption))
-
-
-- 6 feeders with 150 stations each incl. 50 reference points (public parking complexes)
-
-- 4 feeders with 200 stations each incl. 50 reference points (public parking complexes)
-
-
-## Configuring the MLM
-
-[Learn more](/konfiguration/multilevel-lastmanagement/mlm-konfigurieren)
+[Set up the MLM step by step](/konfiguration/multilevel-lastmanagement/mlm-konfigurieren)

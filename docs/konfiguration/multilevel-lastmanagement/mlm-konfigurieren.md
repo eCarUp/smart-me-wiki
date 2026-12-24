@@ -1,476 +1,260 @@
 ---
 title: 'Konfiguration Multilevel Lastmanagement'
 slug: '/konfiguration/multilevel-lastmanagement/mlm-konfigurieren'
-description: 'Konfigurieren eines dynamischen Multilevel-Lastmanagements (MLM)'
+description: 'Multilevel Lastmanagement (MLM) in sechs Schritten einrichten, aktivieren und den Lastabwurf konfigurieren.'
 sidebar_label: 'Konfiguration Multilevel Lastmanagement'
 ---
 <Menueweg>Automation → Lastmanagement</Menueweg>
 
-## Konfigurieren eines dynamischen Multilevel-Lastmanagements (MLM)
+Mit dieser Anleitung richtest du ein Multilevel Lastmanagement (MLM) in sechs Schritten ein. Wie das MLM arbeitet, liest du auf der Seite [Multilevel Lastmanagement: Theorie](/konfiguration/multilevel-lastmanagement).
 
-Die Konfiguration eines Multilevel Lastmanagements erfolgt im Bereich "Multilevel Lastmanagement" in der Hauptnavigation.
+## Voraussetzungen
 
-Die Funktion ermöglicht:
+Prüfe diese Punkte, bevor du beginnst. Fehlt einer davon, lässt sich das MLM nicht aktivieren oder arbeitet falsch.
 
-- Dynamische Steuerung mehrerer statischer Pico Ladegruppen
+- Jede Pico hat die Firmware 0.0.25 oder höher: [Firmware Update](/konfiguration/firmware-update)
+- Jede Pico gehört zu einer Lastgruppe: [Lastgruppe erstellen](/konfiguration/inbetriebnahme/pico-konfiguration#statisches-lastmanagement-stationsgruppe)
+- Jede Lastgruppe steht beim Verbindungsausfall auf "Max. Strom (pro Gruppe)". Du findest die Einstellung in der Konfiguration der Pico unter "Lastmanagement (Level 1)".
+- Alle Wenn/Dann-Regelungen mit Picos sind gelöscht. Sie senden sonst Befehle, die dem MLM widersprechen.
+- Als Referenzzähler ist ein [Telstar 80A](/produkte/telstar-80a), [Telstar CT](/produkte/telstar-ct) oder [Nimbus 100A](/produkte/nimbus-100a) eingebaut.
+- Alle Picos und Referenzzähler sind online.
 
-- Begrenzung der Ladeleistungen auf Referenzpunkte innerhalb der Installation oder des Areals
+![Lastgruppe einer Pico mit der Aktion "Max. Strom (pro Gruppe)" beim Verbindungsausfall](/img/konfiguration-multilevel-lastmanagement-mlm-konfigurieren/06.png)
 
-- Solaroptimierungen
+Halte zudem die Absicherung in Ampere pro Phase bereit: für den Hausanschluss oder Arealanschluss, für jeden Abgang und für jede Lastgruppe.
 
-- Lastspitzenreduktionen
+## MLM einrichten
 
-- Ladegruppenpriorisierungen
+### Schritt 1: Lastmanagement öffnen
 
-![Konfiguration Multilevel Lastmanagement – Abbildung 1](/img/konfiguration-multilevel-lastmanagement-mlm-konfigurieren/01.png)
+Öffne im Portal "Automation" und dann "Lastmanagement".
 
-### Begriffsdefinition
+### Schritt 2: Stamm einrichten
 
-Das Multilevel Lastmanagement kann als ein Baum angesehen werden, wobei es folgende Begrifflichkeiten und Verwendungen gibt:
+Der Stamm ist der Hausanschluss oder der Arealanschluss.
 
-- Stamm (Hauptanschlusspunkt der Installation)
+1. Wähle den Stamm aus. Es öffnet sich die Astkonfiguration.
+2. Gib einen Namen ein. Ohne Namen lässt sich das MLM nicht speichern.
+3. Trage unter "Ast Stromlimit setzen" die Absicherung in Ampere pro Phase ein.
+4. Entscheide anhand der Tabelle, ob du "Nicht gemessene Lasten vorhanden" aktivierst.
+5. Hast du die Option aktiviert, wähle den Referenz-Zähler, der an diesem Punkt misst.
 
-- Äste (Begrenzende Stellen wie Verzweigungen, Hausanschlüsse, Unterverteilungen, Summenabgänge)
+| Was hängt an diesem Punkt? | Nicht gemessene Lasten |
+| --- | --- |
+| Wohnungen, Wärmepumpe, Beleuchtung, Solaranlage oder Batterie ohne eigenen Ast | aktivieren und Referenz-Zähler wählen |
+| nur Lastgruppen oder Äste mit eigenem Referenz-Zähler | ausgeschaltet lassen |
 
-- Blätter (statische Pico Ladegruppen)
+![Astkonfiguration mit Name, Stromlimit, Solarstrom Optimierung und Referenz-Zähler](/img/konfiguration-multilevel-lastmanagement-mlm-konfigurieren/16.png)
 
+### Schritt 3: Äste hinzufügen
 
-Der Stamm sowie die Äste können mehrere Funktionen übernehmen:
+Lege für jeden Abgang mit eigener Absicherung einen Ast an, zum Beispiel für den E-Mobilitätsabgang. Hängen die Lastgruppen direkt am Hausanschluss, überspringst du diesen Schritt.
 
-- Strombegrenzung (maximale Absicherung)
+1. Wähle den Stamm oder den Ast, von dem der Abgang abzweigt.
+2. Klicke auf "Ast hinzufügen".
+3. Stelle Name, Stromlimit und "Nicht gemessene Lasten vorhanden" ein wie in Schritt 2.
 
-- Solaroptimierung AN oder AUS
+![Lastmanagement-Baum mit der Schaltfläche zum Hinzufügen eines Astes](/img/konfiguration-multilevel-lastmanagement-mlm-konfigurieren/04.png)
 
-- Nicht gemessene Lasten vorhanden (aktiv oder inaktiv)
+### Schritt 4: Lastgruppen zuweisen
 
+Rechts siehst du unter "Nicht zugewiesene Gruppen" alle Lastgruppen, die noch frei sind. Ziehe jede Lastgruppe per Drag & Drop auf den Ast, an dem sie angeschlossen ist.
 
-Nicht gemessene Lasten:
+Fehlt eine Lastgruppe in der Liste, prüfe ihre Einstellung beim Verbindungsausfall. Sie muss auf "Max. Strom (pro Gruppe)" stehen.
 
-Eine nicht gemessene Last entspricht einem Produzenten oder Verbraucher, welcher nicht einer Pico Ladestationsgruppe entspricht. Um diese Produktion oder Last dynamisch berücksichtigen zu können, muss eine Meterhardware als Referenz zur Verfügung gestellt werden. (Gemessener Ast)
+![Liste der nicht zugewiesenen Lastgruppen](/img/konfiguration-multilevel-lastmanagement-mlm-konfigurieren/05.png)
 
-Als Referenzzähler eignen sich [Telstar 80A](/produkte/telstar-80a), [Telstar CT](/produkte/telstar-ct) und [Nimbus 100A](/produkte/nimbus-100a).
+### Schritt 5: Ladestrom und Solaroptimierung einstellen
 
-Der Ast kann auch statisch begrenzt werden ohne einen Referenzmeter, muss aber auf ein funktionelles Maximum, unter Berücksichtigung der Grundlast, bei der Absicherung beschränkt werden.
+Wähle eine Lastgruppe aus. In der Gruppenkonfiguration stellst du unter "Zeitlicher Minimaler Ladestrom" für jede Stunde ein, wie viel Strom die Lastgruppe höchstens aus dem Netz bezieht.
 
-Typische Äste mit nicht gemessenen Lasten: 
+**Ohne Solaroptimierung:** Setze alle Stunden auf die Absicherung der Lastgruppe.
 
-- Hausanschlüsse (Wohnungen, Solaranlagen, Batteriespeicher, Aussenbeleuchtung)
+**Mit Solaroptimierung:**
 
-- Unterverteilungen (Vernetzung von mehreren Gebäudekomplexen, UV Ost, UV West,...)
+1. Aktiviere "Solarstrom Optimierung" auf dem Stamm oder auf den Hausanschlüssen, aber nie auf zwei Ebenen übereinander. Auf dem Stamm teilt das ganze Areal den Überschuss. Auf den Hausanschlüssen bleibt er im jeweiligen Haus.
+2. Senke den minimalen Ladestrom der Lastgruppen für die Stunden mit Sonne. Lässt du ihn auf dem Maximum, laden die Stationen mit Netzstrom und die Solaroptimierung bleibt ohne Wirkung.
 
-- E-Mobilitätsabgänge (Pico Standbyverbrauch und Garagenbeleuchtung)
+Mit 0 A laden die Stationen in dieser Stunde nur mit Solarüberschuss.
 
+![Gruppenkonfiguration mit 15 A am Tag und 63 A in der Nacht](/img/konfiguration-multilevel-lastmanagement-mlm-konfigurieren/08.png)
+
+### Schritt 6: Aktivieren und speichern
+
+1. Klicke oben auf das Zahnrad.
+2. Setze den "Baum-Modus" auf aktiv.
+3. Speichere die Änderungen.
+
+Deine Änderungen sind erst gespeichert, wenn die Aktivierung geklappt hat. Ist der Baum-Modus nicht aktiv, erhalten die Lastgruppen nur den Strom, der für den Internetausfall eingestellt ist.
+
+![Menü hinter dem Zahnrad mit dem Baum-Modus](/img/konfiguration-multilevel-lastmanagement-mlm-konfigurieren/14.png)
+
+## Aktivierung schlägt fehl
+
+Prüfe diese Punkte der Reihe nach:
+
+1. Sind alle Picos und Referenzzähler online?
+2. Steht jede Lastgruppe beim Verbindungsausfall auf "Max. Strom (pro Gruppe)"?
+3. Hat jede Pico die Firmware 0.0.25 oder höher?
+4. Haben der Stamm und alle Äste einen Namen?
+
+Die einzelnen Meldungen erklärt die Seite [Multilevel Lastmanagement Fehlermeldung](/stoerungsbehebung/multilevel-lastmanagement-fehlermeldung).
+
+## Konfiguration des Lastabwurfs
+
+Diesen Teil brauchst du nur, wenn dein Energieversorger ein Signal für den Lastabwurf vorgibt. Das MLM reduziert dann die Ladeleistung aller Lastgruppen.
+
+Beachte vorher:
+
+- Es braucht einen Telstar 80A oder Telstar CT in der Nähe des Signals. Der Nimbus 100A hat keinen digitalen Eingang.
+- Die Funktion braucht eine Internetverbindung. Bei einem Ausfall gilt der Wert "Max. Strom (pro Gruppe)".
+- Signale, die direkt an einer Pico verdrahtet sind, übersteuert das MLM nicht.
+
+### Lastabwurf einrichten
+
+1. Verdrahte das Signal auf den Eingang E1 des Zählers. Gibt es zwei Signale, verdrahte das zweite auf E1 eines zweiten Zählers.
+2. Stelle in den Zählereinstellungen E1 auf "Digitaler Eingang": [Beschaltung und Konfiguration Zählereingänge](/schnittstellen/ein-und-ausgaenge)
+3. Klicke im MLM auf das Zahnrad und öffne den Lastabwurf.
+4. Aktiviere den Lastabwurf und wähle einen oder zwei Zähler.
+5. Stelle die Signalinterpretation ein.
+6. Stelle die Reduktion in Prozent nach den Angaben deines Energieversorgers ein.
+7. Bestätige die Einstellungen und speichere das MLM.
 
 <div className="row">
-<div className="col col--6 bild--mitte">
+<div className="col col--7 bild--mitte">
 
-![Konfiguration Multilevel Lastmanagement – Abbildung 2](/img/konfiguration-multilevel-lastmanagement-mlm-konfigurieren/02.png)
-
-</div>
-<div className="col col--6 bild--mitte">
-
-![Konfiguration Multilevel Lastmanagement – Abbildung 3](/img/konfiguration-multilevel-lastmanagement-mlm-konfigurieren/03.png)
-
-</div>
-</div>
-
-### Ast hinzufügen oder löschen
-
-Hinzufügen:
-
-Wähle den Stamm oder Ast aus und erstelle mittels "Ast hinzufügen" einen zusätzlichen Ast oder Verzweigung.
-
-Löschen:
-
-Mit der Auswahl des entsprechenden Astes und der Funktion "Löschen" werden der gewählte Ast, sowie alle daran hängenden Äste gelöscht.
-
-Damit das Nachfolgende erhalten bleibt, können die Äste und Gruppen via Drag & Drop Funktion vorgängig an einen anderen Ast oder Stamm angegliedert werden.
-
-
-![Konfiguration Multilevel Lastmanagement – Abbildung 4](/img/konfiguration-multilevel-lastmanagement-mlm-konfigurieren/04.png)
-
-### Ladestationsgruppen dem Baum hinzufügen
-
-<div className="row">
-<div className="col col--7">
-
-Die noch nicht zugewiesenen und korrekt konfigurierten Ladestationsgruppen für das MLM befinden sich auf der rechten Seite.
-
-Diese können via Drag & Drop Funktion den Ästen angegliedert werden und auch innerhalb der Konfiguration per Drag & Drop verschoben werden.
-
-Hinweis:
-Voraussetzung für die Verwendung im MLM ist, dass die Verbindungsausfalleinstellung auf "Max. Strom (pro Gruppe)" konfiguriert ist.
-
-Diese kann auf einer Pico-Ladestation in der "Konfiguration" angepasst werden.
+![Menü hinter dem Zahnrad mit dem Eintrag für den Lastabwurf](/img/konfiguration-multilevel-lastmanagement-mlm-konfigurieren/12.png)
 
 </div>
 <div className="col col--5 bild--mitte">
 
-![Konfiguration Multilevel Lastmanagement – Abbildung 5](/img/konfiguration-multilevel-lastmanagement-mlm-konfigurieren/05.png)
-
-![Konfiguration Multilevel Lastmanagement – Abbildung 6](/img/konfiguration-multilevel-lastmanagement-mlm-konfigurieren/06.png)
+![Einstellungen des Lastabwurfs mit einem Zählereingang und 90 Prozent Reduktion](/img/konfiguration-multilevel-lastmanagement-mlm-konfigurieren/13.png)
 
 </div>
 </div>
 
-### Solaroptimierung und Minimalstrom pro Ladegruppe
+### Signalinterpretation
+
+| Bei Lastabwurf | Einstellung |
+| --- | --- |
+| Der Energieversorger entfernt die Spannung (230 V → 0 V) | Low-Aktiv |
+| Der Energieversorger legt Spannung an (0 V → 230 V) | High-Aktiv |
+
+### Stufen der Reduktion
+
+Mit einem Signal gibt es zwei Zustände: keine Reduktion oder eine Reduktion von 10 bis 100 %.
+
+Mit zwei Signalen gibt es bis zu vier Zustände. Ein Beispiel:
+
+| Aktives Signal | Reduktion |
+| --- | ---: |
+| keines | 0 % |
+| nur Zähler 2 | 10 % |
+| nur Zähler 1 | 50 % |
+| beide | 100 % |
+
+Die beiden mittleren Werte sind frei wählbar. Gibst du beiden denselben Wert, erhältst du drei Stufen.
+
+### Werte für § 14a EnWG in Deutschland
+
+Diese Reduktion entspricht der zugesicherten Minimalleistung von 4200 W pro Gerät:
+
+| Anlage | Reduktion |
+| --- | ---: |
+| 22 kW | 82 % |
+| 11 kW | 73 % |
+
+## MLM ändern, deaktivieren oder löschen
+
+### Ast verschieben oder löschen
+
+Äste und Lastgruppen verschiebst du per Drag & Drop. Löschst du einen Ast, löschst du auch alle Äste darunter. Willst du diese behalten, ziehe sie vorher an einen anderen Ast.
+
+### Lastgruppe entfernen
+
+Entferne eine Lastgruppe immer zuerst aus dem MLM und lösche sie danach auf den Picos. In der umgekehrten Reihenfolge wird das MLM ungültig und du musst es neu konfigurieren.
+
+### MLM deaktivieren
+
+Setze den "Baum-Modus" auf inaktiv und speichere. Das MLM verteilt dann keinen Strom mehr. Jede Lastgruppe lädt mit dem Wert, der für den Internetausfall eingestellt ist. Du aktivierst das MLM jederzeit wieder.
+
+### MLM löschen
+
+Klicke auf das Zahnrad und wähle den Eintrag zum Löschen des Baums. Das entfernt den ganzen Baum und lässt sich nicht rückgängig machen.
+
+![Menü hinter dem Zahnrad mit dem Eintrag zum Löschen des Baums](/img/konfiguration-multilevel-lastmanagement-mlm-konfigurieren/10.png)
+
+## Beispiel: Haus mit Solaranlage und Garage
+
+Ein Haus mit 100 A Anschluss hat eine Solaranlage und einen E-Mobilitätsabgang mit 63 A. Am Abgang hängt auch die Garagenbeleuchtung.
 
 <div className="row">
-<div className="col col--6">
+<div className="col col--3 bild--mitte">
 
-Astkonfiguration:
+![Baum mit Hausanschluss, E-Mobilitätsabgang und einer Lastgruppe](/img/konfiguration-multilevel-lastmanagement-mlm-konfigurieren/17.png)
 
-Die Solaroptimierung ist möglich 1x auf dem Stamm (Arealoptimiert) oder mehrfach parallel auf Äste mit aktiven ungemessenen Lasten z.B. Hausanschlüsse.
+</div>
+<div className="col col--9">
 
-Entsprechend der Wahl wird der Solarüberschuss auf alle Ladestationsgruppen oder nur auf einen Teil der Ladestationsgruppen optimiert.
+| | Stamm: Hausanschluss | Ast: E-Mobilitätsabgang |
+| --- | --- | --- |
+| Stromlimit | 100 A | 63 A |
+| Solarstrom Optimierung | an | aus |
+| Nicht gemessene Lasten | an | an |
+| Grund | Wohnungen und Solaranlage | Garagenbeleuchtung |
+| Referenz-Zähler | Telstar 80A am Hausanschluss | Telstar 80A am Abgang |
 
-Gruppenkonfiguration:
+</div>
+</div>
 
-Damit die Solaroptimierung auch die entsprechende Wirkung erhält, muss den zu optimierenden Stationsgruppen zeitweise ein verminderter Minimalladestrom zugewiesen werden.
-Dieser minimale Ladestrom wird auf der entsprechenden Ladegruppe (Gruppenkonfiguration) definiert und entspricht dem maximal möglichen Netzbezug für die Ladegruppe in den definierten Stunden.
+Damit die Solaroptimierung wirkt, ist der minimale Ladestrom der Lastgruppe am Tag reduziert:
 
-Gleichzeitig kann mit der Einstellung des Minimalladestroms auch Lastspitzenbrechung praktiziert werden.
+| Zeit | Minimaler Ladestrom | Wirkung |
+| --- | ---: | --- |
+| 07:00 bis 18:00 | 15 A | wenig Netzbezug, dazu Solarüberschuss |
+| 12:00 bis 13:00 | 0 A | nur Solarüberschuss, glättet die Mittagsspitze |
+| 18:00 bis 22:00 | 30 A | rund halbe Leistung |
+| 22:00 bis 07:00 | 63 A | volle Leistung, zum Beispiel im Niedertarif |
 
-Jede Gruppe kann auf unterschiedliche Weise konfiguriert werden.
+![Gruppenkonfiguration der Lastgruppe mit den Stundenwerten aus der Tabelle](/img/konfiguration-multilevel-lastmanagement-mlm-konfigurieren/20.png)
 
-Gruppen mit höherem Minimal Ladestrom werden priorisiert bei der Verteilung von verfügbarem Netzstrom behandelt.
+## Beispiel: Areal mit drei Häusern
+
+Ein ZEV-Areal hat drei Häuser mit je einer Tiefgarage. Zwei Häuser haben eine Solaranlage. Die Solaroptimierung liegt auf dem Areal, damit auch das dritte Haus Solarstrom erhält.
+
+![Baum mit Arealanschluss, drei Hausanschlüssen, drei E-Mobilitätsabgängen und sieben Lastgruppen](/img/konfiguration-multilevel-lastmanagement-mlm-konfigurieren/21.png)
+
+| | Stamm: Areal | Ast: Hausanschluss HAK TG1 | Ast: E-Mobilitätsabgang TG1 |
+| --- | --- | --- | --- |
+| Stromlimit | 300 A | 180 A | 63 A |
+| Solarstrom Optimierung | an | aus | aus |
+| Nicht gemessene Lasten | aus | an | an |
+| Grund | alle Häuser sind gemessen | Wohnungen, Heizung, Beleuchtung, Solaranlage | Garagenbeleuchtung und Lüftung |
+| Referenz-Zähler | keiner (virtuell) | Zähler am Hausanschluss | Zähler am Abgang |
+
+Die Häuser 2 und 3 sind gleich aufgebaut.
+
+In der Tiefgarage 1 gibt es zwei Lastgruppen mit unterschiedlicher Priorität:
+
+| | Besucherparkplätze | Mieterparkplätze |
+| --- | --- | --- |
+| Absicherung | 63 A | 32 A |
+| Ziel | immer viel Strom, hohe Priorität | am Tag vor allem Solarstrom |
+| Minimaler Ladestrom am Tag | 63 A | 16 A |
+| Minimaler Ladestrom 12:00 bis 13:00 | 23 A | 0 A |
+| Minimaler Ladestrom in der Nacht | 63 A | 32 A |
+
+<div className="row">
+<div className="col col--6 bild--mitte">
+
+![Gruppenkonfiguration der Besucherparkplätze](/img/konfiguration-multilevel-lastmanagement-mlm-konfigurieren/29.png)
 
 </div>
 <div className="col col--6 bild--mitte">
 
-![Konfiguration Multilevel Lastmanagement – Abbildung 7](/img/konfiguration-multilevel-lastmanagement-mlm-konfigurieren/07.png)
-
-![Konfiguration Multilevel Lastmanagement – Abbildung 8](/img/konfiguration-multilevel-lastmanagement-mlm-konfigurieren/08.png)
+![Gruppenkonfiguration der Mieterparkplätze](/img/konfiguration-multilevel-lastmanagement-mlm-konfigurieren/31.png)
 
 </div>
 </div>
 
-### Konfiguration speichern und aktivieren
-
-Die Änderungen in der Konfiguration werden nur gespeichert, wenn die Konfiguration auch aktiviert wird.
-
-Kann die Aktivierung aus Gründen von Fehlkonfigurationen nicht durchgeführt werden, kann dies an folgenden Punkten liegen:
-
-- Die Ladegruppe ist nicht korrekt für das MLM konfiguriert (Internetausfalleinstellung ist nicht auf Max. Strom pro Gruppe gesetzt)
-
-- Einzelne Geräte, welche relevant für das MLM sind, sind nicht online zum Zeitpunkt der Speicherung. (online bringen)
-
-![Konfiguration Multilevel Lastmanagement – Abbildung 9](/img/konfiguration-multilevel-lastmanagement-mlm-konfigurieren/09.png)
-
-### Konfiguration des MLM löschen
-
-Die Konfiguration eines MLM kann ganzheitlich per Knopfdruck gelöscht werden um eine neue Konfiguration zu erfassen.
-
-![Konfiguration Multilevel Lastmanagement – Abbildung 10](/img/konfiguration-multilevel-lastmanagement-mlm-konfigurieren/10.png)
-
-### Konfiguration des Lastabwurfs
-
-<div className="row">
-<div className="col col--7">
-
-Das MLM besitzt eine integrierte Lastabwurfsteuerung.
-
-Diese Steuerung kann anstelle der rückseitigen Hardwareeingänge der Pico Ladestationen verwendet werden. 
-
-Hinweise: 
-
-- Signale welche an Pico-Hardware direkt angebracht sind können mit dieser Funktion nicht übersteuert werden. 
-
-- Die Funktion benötigt eine aktive Internet Verbindung, um zu funktionieren. Bei Internetverlust wird der eingestellte Internetausfallwert der Picogruppen verwendet.
-
-Die Funktion ermöglicht, ein oder mehrere digitale Signale von Energieversorgern zu interpretieren und allen Ladestationsgruppen des MLM eine reduzierte Ladeleistung zuzuteilen.
-
-Die Steuersignale werden auf einen oder zwei in der Nähe befindlichen Zählereingänge (E1) verdrahtet.
-
-Kompatibel dafür sind nur Telstar 80A und Telstar CT. Der Nimbus 100A hat keinen digitalen Eingang und kann im MLM nur als Referenzzähler für die Strommessung verwendet werden.
-
-Hinweis:
-Damit die Eingänge verwendet werden können, müssen diese hardwareseitig auf "Digitaler Eingang" konfiguriert werden. (Zählereinstellungen, E1 --> Digitaler Eingang)
-
-Steuerungskonfigurationen:
-
-Mit nur einem Signal:
-
-- 1-stufig: 0% Reduktion, variable Reduktion (10-100%)
-
-Mit zwei Signalen:
-
-- 4-stufig: 0% Reduktion, variable Reduktion, variable Reduktion, 100% Reduktion
-
-- 3-stufig: 0% Reduktion, variable Reduktion (beide gleiches Level), 100% Reduktion
-
-Prozentzahlen anwenden auf EnWG14a in Deutschland:
-
-- Bei 22kW - Anlagen entspricht eine Reduktion um 82% dem Versprechen von 4200W Minimalleistung pro Gerät in der Installation.
-
-- Bei 11kW - Anlagen entspricht eine Reduktion um 73% dem Versprechen von 4200W Minimalleistung pro Gerät in der Installation.
-
-Signal Interpretation:
-
-Das Signal kann unterschiedlich interpretiert werden.
-
-Wird das Signal vom Energieversorger im Lastabwurffall entfernt (230V --> 0V) so ist "Low-Aktiv" die korrekte Konfiguration.
-
-Kein Signal (0) = 1 = Verfügbare Energie wird reduziert
-
-Wird das Signal des Energieversorgers im Lastabwurffall angelegt (0V --> 230V), so ist "High-Aktiv" zu wählen.
-
-Signal (1) = 1 = Verfügbare Energie wird reduziert.
-
-[Beschaltung und Konfiguration Zählereingänge](/schnittstellen/ein-und-ausgaenge)
-
-</div>
-<div className="col col--5 bild--mitte">
-
-![Konfiguration Multilevel Lastmanagement – Abbildung 11](/img/konfiguration-multilevel-lastmanagement-mlm-konfigurieren/11.png)
-
-![Konfiguration Multilevel Lastmanagement – Abbildung 12](/img/konfiguration-multilevel-lastmanagement-mlm-konfigurieren/12.png)
-
-![Konfiguration Multilevel Lastmanagement – Abbildung 13](/img/konfiguration-multilevel-lastmanagement-mlm-konfigurieren/13.png)
-
-</div>
-</div>
-
-### Aktivieren und deaktivieren des MLM Prozessors
-
-Die MLM-Konfiguration kann jederzeit deaktiviert und re-aktiviert werden.
-
-- Stoppt den Berechnungsprozess und die aktive Zuteilung von Werten aus Referenzpunkten.
-
-- Gibt allen untergeordneten Lastgruppen den definierten Internetausfallswert zur freien Verfügung.
-
-
-Setze den Wert auf aktiv oder inaktiv und speichere danach die Konfiguration, um sie dem Prozessor mitzuteilen.
-
-![Konfiguration Multilevel Lastmanagement – Abbildung 14](/img/konfiguration-multilevel-lastmanagement-mlm-konfigurieren/14.png)
-
-## Beispiel Konfiguration: Haus mit E-Mobilitätsabgang + Garagenbeleuchtung, Solaranlage und Mittagszeitlastspitzenglättung
-
-- Der Stamm entspricht hier dem Hausanschluss
-
-- Die Absicherung des Anschlusses entspricht 100A pro Phase.
-
-- Die Solaroptimierung liegt hier auf dem Hausanschluss.
-
-- Die Solaranlagenproduktion sowie der hauseigene Verbrauch wird mittels dem Zähler "Hausanschluss Telstar 80A" gemessen und berücksichtigt.
-
-
-<div className="row">
-<div className="col col--4 bild--mitte">
-
-![Konfiguration Multilevel Lastmanagement – Abbildung 15](/img/konfiguration-multilevel-lastmanagement-mlm-konfigurieren/15.png)
-
-</div>
-<div className="col col--8 bild--mitte">
-
-![Konfiguration Multilevel Lastmanagement – Abbildung 16](/img/konfiguration-multilevel-lastmanagement-mlm-konfigurieren/16.png)
-
-</div>
-</div>
-
-Der untergeordnete Emobilitätsabgang wird hier aktiv gemessen, um der Garagenbeleuchtung Rechnung zu tragen. Die Ladegruppen sollen so dynamisch auf die Garagenbeleuchtung reagieren.
-
-- Die Garagenbeleuchtung wird mit dem Referenzzähler "E-Mobilitätsabgang 63A Telstar 80A" berücksichtigt.
-
-- Die Absicherung des Abganges entspricht 63A pro Phase.
-
-
-<div className="row">
-<div className="col col--4 bild--mitte">
-
-![Konfiguration Multilevel Lastmanagement – Abbildung 17](/img/konfiguration-multilevel-lastmanagement-mlm-konfigurieren/17.png)
-
-</div>
-<div className="col col--8 bild--mitte">
-
-![Konfiguration Multilevel Lastmanagement – Abbildung 18](/img/konfiguration-multilevel-lastmanagement-mlm-konfigurieren/18.png)
-
-</div>
-</div>
-
-Damit die Solaroptimierung Wirkung zeigt, wird über den Tag die Minimalstrommenge des Ladestroms reduziert.
-
-- Die Minimalstrommenge entspricht dem maximal möglichen Netzbezug zur definierten Stunde.
-
-- Sobald von der Solaranlage die Minimalstrommenge zu 100% gedeckt wird, erhalten die Stationen zusätzlich den zusätzlichen Überschuss der Solaranlage.
-
-- Solaroptimierung für die ganze Woche von 6:00 bis 17:00 Uhr minimal Ladestrom von 15A pro Phase
-
-- Spitzenglättung zur Mittagszeit: Ladungen von 12:00 bis 13:00 Uhr sind nur bei Solarüberschuss möglich, der Netzbezug bleibt bei 0A
-
-- Nächtliches Laden ab 18:00 bis 22:00 Uhr ist mit 50% Kapazität möglich.
-
-- Nächtliches Laden ab 22:00 bis morgens um 7:00 Uhr ist mit 100% Kapazität möglich.
-    (z.B. Niedertarifausschöpfung)
-
-
-<div className="row">
-<div className="col col--4 bild--mitte">
-
-![Konfiguration Multilevel Lastmanagement – Abbildung 19](/img/konfiguration-multilevel-lastmanagement-mlm-konfigurieren/19.png)
-
-</div>
-<div className="col col--8 bild--mitte">
-
-![Konfiguration Multilevel Lastmanagement – Abbildung 20](/img/konfiguration-multilevel-lastmanagement-mlm-konfigurieren/20.png)
-
-</div>
-</div>
-
-## Beispiel Konfiguration: Areal mit mehreren Häusern, Solaranlagen und E-Mobilitätsabgängen
-
-- ZEV Areal mit 3 Häusern
-
-- Jedes Haus besitzt eine Tiefgarage
-
-- Mehrere Ladegruppen in Tiefgaragen
-
-- TG1 besitzt Aussenparkplätze für Besucher sowie Mieterparkplätze
-
-- Häuser TG1 und TG2 besitzen Solaranlagen
-
-- Solaroptimierung auf das Areal, damit TG3 auch von Solarenergie profitieren kann.
-
-- Arealabsicherung 300A pro Phase
-
-- Hausabsicherungen 180A pro Phase
-
-- E-Mobilitätsabgänge 63 A oder 32A pro Phase
-
-
-![Konfiguration Multilevel Lastmanagement – Abbildung 21](/img/konfiguration-multilevel-lastmanagement-mlm-konfigurieren/21.png)
-
-- Der Amperewert entspricht der Absicherung der Zuleitung
-
-- Messpunkt ist abgesichert aber selbst ungemessen.
-    Da die nachfolgenden Äste allesamt Messungen aufweisen und diese 100% des Verbrauches des Areals entsprechen, kann der Stamm virtuell begrenzt werden.
-
-- Solarstromoptimierung auf den Stamm (Areal) aktiv. (Verfügbarkeit von Solarstrom für alle drei Häuser)
-
-
-<div className="row">
-<div className="col col--4 bild--mitte">
-
-![Konfiguration Multilevel Lastmanagement – Abbildung 22](/img/konfiguration-multilevel-lastmanagement-mlm-konfigurieren/22.png)
-
-</div>
-<div className="col col--8 bild--mitte">
-
-![Konfiguration Multilevel Lastmanagement – Abbildung 23](/img/konfiguration-multilevel-lastmanagement-mlm-konfigurieren/23.png)
-
-</div>
-</div>
-
-HAK TG1: Hausanschluss des Gebäude 1 im Areal
-
-- Absicherung 180A pro Phase
-
-- Nicht gemessene Lasten aktiv: Wohnungen, Heizung, Beleuchtung, Allgemein, Solar
-
-- Dynamische Berücksichtigung der Wohnungen und Wärmepumpen
-
-
-<div className="row">
-<div className="col col--4 bild--mitte">
-
-![Konfiguration Multilevel Lastmanagement – Abbildung 24](/img/konfiguration-multilevel-lastmanagement-mlm-konfigurieren/24.png)
-
-</div>
-<div className="col col--8 bild--mitte">
-
-![Konfiguration Multilevel Lastmanagement – Abbildung 25](/img/konfiguration-multilevel-lastmanagement-mlm-konfigurieren/25.png)
-
-</div>
-</div>
-
-TG1 E-Mobilitätsabgang
-
-- Absicherung 63A pro Phase
-
-- Nicht gemessene Lasten aktiv: Garagenbeleuchtung und Lüftung zusätzlich
-    zu den E-Ladestationen
-
-- Dynamische Berücksichtigung der Garagenbeleuchtung und Lüftung
-
-
-<div className="row">
-<div className="col col--4 bild--mitte">
-
-![Konfiguration Multilevel Lastmanagement – Abbildung 26](/img/konfiguration-multilevel-lastmanagement-mlm-konfigurieren/26.png)
-
-</div>
-<div className="col col--8 bild--mitte">
-
-![Konfiguration Multilevel Lastmanagement – Abbildung 27](/img/konfiguration-multilevel-lastmanagement-mlm-konfigurieren/27.png)
-
-</div>
-</div>
-
-Besucherparkplätze des Areals (Öffentliche Ladestationen)
-
-- Hohe Energieverfügbarkeit und Priorisierung zu höherem Verkaufspreis.
-    Veröffentlicht via eCarUp Backend. (Backend Authentifizierung)
-
-- Dauerhaft 100% der möglichen Kapazität vom Netz + Solardeckung.
-
-- Lastspitzenbruch Mittagszeit von 12:00 bis 13:00 nur 23A pro Phase Netz + Solarüberschuss.
-
-- Kabelabsicherung 63A pro Phase
-
-
-<div className="row">
-<div className="col col--4 bild--mitte">
-
-![Konfiguration Multilevel Lastmanagement – Abbildung 28](/img/konfiguration-multilevel-lastmanagement-mlm-konfigurieren/28.png)
-
-</div>
-<div className="col col--8 bild--mitte">
-
-![Konfiguration Multilevel Lastmanagement – Abbildung 29](/img/konfiguration-multilevel-lastmanagement-mlm-konfigurieren/29.png)
-
-</div>
-</div>
-
-Mieterparkplätze des Areals
-
-- Mittlere Energieverfügbarkeit und Priorisierung, Fokus auf Solarenergie durch den Tag.
-
-- Dauerhaft 50% der möglichen Kapazität vom Netz.
-
-- Kabelabsicherung 32A pro Phase.
-
-- Lastspitzenbruch zur Mittagszeit 0A von 12:00 bis 13:00.
-    Nur Solarladen möglich, wenn Produktion nicht vom Areal für anderes verwendet wird.
-
-
-<div className="row">
-<div className="col col--4 bild--mitte">
-
-![Konfiguration Multilevel Lastmanagement – Abbildung 30](/img/konfiguration-multilevel-lastmanagement-mlm-konfigurieren/30.png)
-
-</div>
-<div className="col col--8 bild--mitte">
-
-![Konfiguration Multilevel Lastmanagement – Abbildung 31](/img/konfiguration-multilevel-lastmanagement-mlm-konfigurieren/31.png)
-
-</div>
-</div>
-
-<div className="row">
-<div className="col col--4">
-
-Unbehandelte Installationsteile:
-
-- Die Hausanschlüsse und E-Mobilitätsabgänge der Häuser 2 und 3 sind identisch in der Art der Konfiguration.
-
-- Die 4 Ladegruppen in der Tiefgarage 3 (TG3) sind ähnlich konfiguriert wie die Mieterparkplätze in der Tiefgarage 1 (TG1)
-
-- Jede Ladegruppe kann separate Verhaltensweisen ausbilden und auch unterschiedliche Notversorgungsströme bei Internetausfall erhalten.
-
-</div>
-<div className="col col--8 bild--mitte">
-
-![Konfiguration Multilevel Lastmanagement – Abbildung 32](/img/konfiguration-multilevel-lastmanagement-mlm-konfigurieren/32.png)
-
-</div>
-</div>
+Die vier Lastgruppen in der Tiefgarage 3 sind ähnlich eingestellt wie die Mieterparkplätze. Jede Lastgruppe darf eigene Werte haben, auch für den Internetausfall.

@@ -5,7 +5,7 @@ description: 'Ordnerstruktur für deutschen Mieterstrom nach Messkonzept MKD3, w
 sidebar_label: 'Mieterstrom mit nicht Teilnehmern'
 naechste_schritte: [konfiguration/wenndann-aktionen/alarme]
 ---
-<Menueweg>Zähler & Ordner Konfiguration</Menueweg>
+<Menueweg>Konfiguration → Zähler und Ordner</Menueweg>
 
 ### Einzelne Parteien nehmen nicht teil
 

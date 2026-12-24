@@ -5,7 +5,7 @@ description: 'Du brauchst ein smart-me Limited oder Professional Abo um diese Fu
 sidebar_label: 'Visualisierung und Public Links'
 naechste_schritte: [konfiguration/billing/index, konfiguration/billing-deutschland/index]
 ---
-<Menueweg>Zähler & Ordner Konfiguration → Knoten wählen → Visualisierung editieren</Menueweg>
+<Menueweg>Konfiguration → Zähler und Ordner → Knoten wählen → Visualisierung editieren</Menueweg>
 
 ### Voraussetzung
 

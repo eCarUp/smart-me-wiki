@@ -5,7 +5,7 @@ description: 'Nur Strom mit oder ohne E-Mobilität in Einzelgebäuden oder Über
 sidebar_label: 'Liegenschaft nur mit Strom'
 naechste_schritte: [konfiguration/wenndann-aktionen/alarme]
 ---
-<Menueweg>Zähler & Ordner Konfiguration</Menueweg>
+<Menueweg>Konfiguration → Zähler und Ordner</Menueweg>
 
 ### Nur Strom mit oder ohne E-Mobilität in Einzelgebäuden oder Überbauungen
 

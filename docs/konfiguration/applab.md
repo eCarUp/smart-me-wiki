@@ -4,7 +4,7 @@ slug: '/konfiguration/applab'
 description: 'In diesem Bereich findest du neue Versuchsapps welche wir evaluieren um später möglicherweise eine umfassendere Lösung anzubieten.'
 sidebar_label: 'AppLAB'
 ---
-<Menueweg>App-Labor</Menueweg>
+<Menueweg>Tools → AppLAB</Menueweg>
 
 In diesem Bereich findest du neue Versuchsapps welche wir evaluieren um später möglicherweise eine umfassendere Lösung anzubieten.
 

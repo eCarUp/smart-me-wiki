@@ -7,7 +7,7 @@ naechste_schritte: [konfiguration/billing/konfiguration-rechnungsstellung]
 vorheriger_schritt: konfiguration/billing/index
 ---
 
-<Menueweg>Rechnungserstellung → Einstellungen</Menueweg>
+<Menueweg>Abrechnung → Einstellungen</Menueweg>
 
 <div className="row">
 <div className="col col--7">

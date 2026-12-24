@@ -112,41 +112,53 @@ der ersten Nennung in einem Abschnitt eingeführt und danach verwendet.
 ### Beschriftungen in der smart-me Oberfläche
 
 Menüpunkte und Schaltflächen, wie sie im Portal tatsächlich heissen. Sie
-erscheinen im Text als Menüweg — `<Menueweg>Rechnungserstellung → Einstellungen</Menueweg>`
+erscheinen im Text als Menüweg — `<Menueweg>Abrechnung → Einstellungen</Menueweg>`
 — und müssen deshalb genau so übersetzt werden wie die Oberfläche selbst.
 Weicht eine Übersetzung hier ab, sucht der Leser im Portal nach einem Eintrag,
 den es dort nicht gibt.
 
 Die Tabelle bildet die Navigation des Portals vollständig ab, abgelesen am
-11. Oktober 2026. **Für Menüpunkte gilt sie vor jeder anderen Tabelle dieses
-Glossars** — auch dort, wo derselbe Begriff im Fliesstext anders übersetzt wird.
-Eingerückte Einträge stehen im Menü unter dem Punkt darüber.
+24. Dezember 2026 (deutsche Fassung). **Für Menüpunkte gilt sie vor jeder anderen
+Tabelle dieses Glossars** — auch dort, wo derselbe Begriff im Fliesstext anders
+übersetzt wird. Die Hauptgruppen sind fett gesetzt; ein Menüweg beginnt immer mit
+der Gruppe, weil sie im eingeklappten Menü der einzige sichtbare Eintrag ist:
+`<Menueweg>Abrechnung → Einstellungen</Menueweg>`. Eingerückte Einträge stehen
+im Menü unter der Gruppe darüber.
+
+> **TODO:** Englisch, Französisch und Italienisch nach dem neuen Menü
+> nachtragen. Bis dahin stehen dort die Begriffe des alten Menüs.
 
 | Deutsch | English | Français | Italiano |
 | --- | --- | --- | --- |
-| Dashboard | Dashboard | Dashboard | Pannello di controllo |
-| Meine Dashboards | My Dashboards | Mes tableaux de bord | I miei dashboard |
-| Zähler & Ordner Konfiguration | Meter & Folder Configuration | Configuration du compteur et du dossier | Configurazione di contatori e cartelle |
-| Benutzerkonfiguration | User Configuration | Configuration de l'utilisateur | Configurazione utente |
-| Wenn-Dann Aktionen | If-Then Actions | Actions si-alors | Azioni "se-quando |
-| Öffentliche Links | Public Links | Liens publics | Link pubblici |
-| Rechnungserstellung | Billing | Facturation | Fatturazione |
+| **Monitor** | Monitor | Monitor | Monitor |
+| → Dashboard | Dashboard | Dashboard | Pannello di controllo |
+| → Meine Dashboards | My Dashboards | Mes tableaux de bord | I miei dashboard |
+| **Konfiguration** | Configuration | Configuration | Configurazione |
+| → Zähler und Ordner | Meter & Folder Configuration | Configuration du compteur et du dossier | Configurazione di contatori e cartelle |
+| → Benutzer | User Configuration | Configuration de l'utilisateur | Configurazione utente |
+| → Virtuelle Zähler | Virtual Meters | Compteurs virtuels | Contatori virtuali |
+| **Automation** | Automation | Automatisation | Automazione |
+| → Wenn-dann Aktionen | If-Then Actions | Actions si-alors | Azioni "se-quando |
+| → Lastmanagement | Multilevel Load Management | Gestion de charge à plusieurs niveaux | Gestione del carico multilivello |
+| **Abrechnung** | Billing | Facturation | Fatturazione |
 | → Einstellungen | Settings | Paramètres | Impostazioni |
-| → Liegenschaften & Tarife | Properties & tariffs | Immeubles & tarifs | Immobili & tariffe |
-| → Rechnung erstellen | Create invoice | Établir une facture | Emettere una fattura |
+| → Liegenschaften und Tarife | Properties & tariffs | Immeubles & tarifs | Immobili & tariffe |
+| → Neue Rechnung | Create invoice | Établir une facture | Emettere una fattura |
 | → Rechnungen | Invoices | Factures | Fatture |
-| Virtuelle Zähler | Virtual Meters | Compteurs virtuels | Contatori virtuali |
-| Schnittstellen | Interfaces | Interfaces | Interfacce |
+| **Tools** | Tools | Outils | Strumenti |
+| → Technische Werkzeuge | Technical Tools | Aides techniques | Ausili tecnici |
+| → AppLAB | AppLAB | AppLAB | AppLAB |
+| → Einrichtungsassistent | Setup Wizard | Assistant de configuration | Assistente di configurazione |
+| **Schnittstellen** | Interfaces | Interfaces | Interfacce |
+| → API | API | API | API |
 | → Automatischer Export | Auto Export | Exportation automatique | Esportazione automatica |
-| → Swisseldex Import | Swisseldex Import | Importation Swisseldex | Importazione da Swisseldex |
+| → Öffentliche Links | Public Links | Liens publics | Link pubblici |
+| → Swisseldex-Import | Swisseldex Import | Importation Swisseldex | Importazione da Swisseldex |
 | → Drittanbieter-Import | 3rd Party Import | Importation de tiers | Importazione di terze parti |
-| → LoRa Gateway | LoRa Gateway | Passerelle LoRa | Gateway LoRa |
-| Multilevel Lastmanagement | Multilevel Load Management | Gestion de charge à plusieurs niveaux | Gestione del carico multilivello |
-| System | System | Système | Sistema |
-| → Systemgesundheit | System Health | Santé du système | Salute del sistema |
-| → Firmware Update | Firmware update | Mise à jour du firmware | Aggiornamento del firmware |
-| Technische Hilfsmittel | Technical Tools | Aides techniques | Ausili tecnici |
-| App-Labor | AppLAB | Laboratoire d'applications | Laboratorio delle app |
+| → LoRa-Gateway | LoRa Gateway | Passerelle LoRa | Gateway LoRa |
+| **System** | System | Système | Sistema |
+| → Status | System Health | Santé du système | Salute del sistema |
+| → Firmware | Firmware update | Mise à jour du firmware | Aggiornamento del firmware |
 | Neuigkeiten | News | Nouvelles | Ultime notizie |
 | Smart-Me Wiki | Smart-Me Wiki | Smart-Me Wiki | Wiki Smart-Me |
 | Funktioniert etwas nicht? | Something not working? | Quelque chose ne fonctionne pas ? | C'è qualcosa che non funziona? |

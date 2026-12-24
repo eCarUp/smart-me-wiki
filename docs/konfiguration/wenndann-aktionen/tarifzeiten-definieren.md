@@ -5,7 +5,7 @@ description: 'Aufbau der Wenn Aktion für virtuelle Tarife'
 sidebar_label: 'Tarifzeiten definieren'
 naechste_schritte: [konfiguration/billing/stromtarife-definieren/index]
 ---
-<Menueweg>Wenn-Dann Aktionen</Menueweg>
+<Menueweg>Automation → Wenn-dann Aktionen</Menueweg>
 
 ## Aufbau der Wenn Aktion für virtuelle Tarife
 

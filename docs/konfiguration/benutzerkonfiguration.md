@@ -6,7 +6,7 @@ sidebar_label: 'Benutzerkonfiguration'
 naechste_schritte: [konfiguration/visualisierung]
 vorheriger_schritt: [konfiguration/billing/rechnung-erstellen, konfiguration/billing-deutschland/rechnung-erstellen]
 ---
-<Menueweg>Benutzerkonfiguration</Menueweg>
+<Menueweg>Konfiguration → Benutzer</Menueweg>
 
 ### Voraussetzung
 

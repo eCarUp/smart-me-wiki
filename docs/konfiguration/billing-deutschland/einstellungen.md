@@ -6,7 +6,7 @@ sidebar_label: 'Einstellungen'
 naechste_schritte: [konfiguration/billing-deutschland/konfiguration-rechnungsstellung]
 vorheriger_schritt: konfiguration/billing-deutschland/index
 ---
-<Menueweg>Rechnungserstellung → Einstellungen</Menueweg>
+<Menueweg>Abrechnung → Einstellungen</Menueweg>
 
 ## Einstellungen allgemein
 

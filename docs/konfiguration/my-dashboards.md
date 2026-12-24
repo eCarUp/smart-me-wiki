@@ -4,7 +4,7 @@ slug: '/konfiguration/my-dashboards'
 description: 'Erzeuge eine personalisierte Energiekarte deines Gebäudes.'
 sidebar_label: 'My Dashboards'
 ---
-<Menueweg>Meine Dashboards</Menueweg>
+<Menueweg>Monitor → Meine Dashboards</Menueweg>
 
 ## Meine Energiekarte
 

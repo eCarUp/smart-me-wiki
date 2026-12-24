@@ -4,7 +4,7 @@ slug: '/schnittstellen/swisseldex-sdat-import'
 description: 'Messwerte des Netzbetreibers über Swisseldex (SDAT) für ZEV, vZEV und LEG in smart-me importieren.'
 sidebar_label: 'VZEV-Swisseldex (SDAT) Import'
 ---
-<Menueweg>Schnittstellen → Swisseldex Import</Menueweg>
+<Menueweg>Schnittstellen → Swisseldex-Import</Menueweg>
 
 Diese Schnittstelle gilt für die Schweiz. Der Netzbetreiber liefert die Messwerte seiner Zähler über Swisseldex an smart-me, und smart-me legt sie als Geräte in deinem Account an. So lassen sich ZEV, vZEV und LEG abbilden, ohne eigene Zähler zu installieren.
 

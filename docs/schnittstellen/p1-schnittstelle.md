@@ -4,7 +4,7 @@ slug: '/schnittstellen/p1-schnittstelle'
 description: 'Die P1 Schnittstelle erlaubt es Livedaten von unserer Meterhardware in Drittsysteme zu bringen.'
 sidebar_label: 'P1 Schnittstelle'
 ---
-<Menueweg>Dashboard → Gerät → Einstellungen (Zahnrad)</Menueweg>
+<Menueweg>Monitor → Dashboard → Gerät → Einstellungen (Zahnrad)</Menueweg>
 
 ## P1 Schnittstelle
 

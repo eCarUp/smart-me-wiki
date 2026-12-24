@@ -5,7 +5,7 @@ description: 'Ordnerstruktur für deutschen Mieterstrom, wenn alle Bezüger am M
 sidebar_label: 'Mieterstrom Standard'
 naechste_schritte: [konfiguration/wenndann-aktionen/alarme]
 ---
-<Menueweg>Zähler & Ordner Konfiguration</Menueweg>
+<Menueweg>Konfiguration → Zähler und Ordner</Menueweg>
 
 ### Alle Bezüger sind Mieterstromteilnehmer
 

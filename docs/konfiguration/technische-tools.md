@@ -4,7 +4,7 @@ slug: '/konfiguration/technische-tools'
 description: 'Prüfe die Installation schnell und einfach auf mögliche Fehler bei der physischen Verdrahtung'
 sidebar_label: 'Technische Tools'
 ---
-<Menueweg>Technische Hilfsmittel</Menueweg>
+<Menueweg>Tools → Technische Werkzeuge</Menueweg>
 
 ## Installationsprüfung
 

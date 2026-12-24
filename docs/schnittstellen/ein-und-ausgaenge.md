@@ -4,7 +4,7 @@ slug: '/schnittstellen/ein-und-ausgaenge'
 description: 'Ein- und Ausgänge konfigurieren'
 sidebar_label: 'Ein- und Ausgänge'
 ---
-<Menueweg>Dashboard → Gerät → Einstellungen (Zahnrad)</Menueweg>
+<Menueweg>Monitor → Dashboard → Gerät → Einstellungen (Zahnrad)</Menueweg>
 
 ## Ein- und Ausgänge konfigurieren
 

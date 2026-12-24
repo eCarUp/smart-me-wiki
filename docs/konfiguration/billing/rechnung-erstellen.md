@@ -6,7 +6,7 @@ sidebar_label: 'Rechnung erstellen'
 naechste_schritte: [konfiguration/benutzerkonfiguration]
 vorheriger_schritt: konfiguration/billing/vewa-abrechnung
 ---
-<Menueweg>Rechnungserstellung → Rechnung erstellen</Menueweg>
+<Menueweg>Abrechnung → Neue Rechnung</Menueweg>
 
 <div className="row">
 <div className="col col--5">

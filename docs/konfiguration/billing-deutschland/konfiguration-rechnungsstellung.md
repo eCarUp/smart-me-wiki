@@ -5,7 +5,7 @@ description: 'Liegenschaft konfigurieren, Reststromzusammensetzung hinterlegen u
 sidebar_label: 'Konfiguration Rechnungsstellung'
 naechste_schritte: [konfiguration/billing/zaehler-zuweisen]
 ---
-<Menueweg>Rechnungserstellung → Liegenschaften & Tarife</Menueweg>
+<Menueweg>Abrechnung → Liegenschaften und Tarife</Menueweg>
 
 ## Konfiguration der Liegenschaft
 

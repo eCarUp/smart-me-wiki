@@ -4,7 +4,7 @@ slug: '/konfiguration/wenndann-aktionen'
 description: 'Um Wenn/Dann-Aktionen nutzen zu können, musst du eine smart-me Limited- oder Professional-Lizenz haben.'
 sidebar_label: 'Wenn/Dann-Aktionen'
 ---
-<Menueweg>Wenn-Dann Aktionen</Menueweg>
+<Menueweg>Automation → Wenn-dann Aktionen</Menueweg>
 
 ## Voraussetzungen
 

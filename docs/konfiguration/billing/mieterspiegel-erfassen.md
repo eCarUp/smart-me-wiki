@@ -5,7 +5,7 @@ description: 'Für die Abrechnung nach VEWA müssen alle Mieterkontrakte und Lee
 sidebar_label: 'Mieterspiegel erfassen'
 naechste_schritte: [konfiguration/billing/stromtarife-definieren/index]
 ---
-<Menueweg>Rechnungserstellung → Liegenschaften & Tarife → Wohn-/ Gewerbeeinheit</Menueweg>
+<Menueweg>Abrechnung → Liegenschaften und Tarife → Wohn-/ Gewerbeeinheit</Menueweg>
 
 <div className="row">
 <div className="col col--7">

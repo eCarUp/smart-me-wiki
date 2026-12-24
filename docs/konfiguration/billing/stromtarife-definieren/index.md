@@ -7,7 +7,7 @@ naechste_schritte: [konfiguration/billing/sonstige-kosten]
 optionale_schritte: [konfiguration/wenndann-aktionen/tarifzeiten-definieren]
 vorheriger_schritt: konfiguration/billing/mieterspiegel-erfassen
 ---
-<Menueweg>Rechnungserstellung → Liegenschaften & Tarife</Menueweg>
+<Menueweg>Abrechnung → Liegenschaften und Tarife</Menueweg>
 
 ## Strompreis festlegen
 
@@ -103,7 +103,7 @@ Beim dynamischen Tarif: Wähle 80% Elcom Methode und suche im Rechner den H4 Tar
 
 Navigiere nun wieder in die Liegenschaftskonfiguration.
 
-<Menueweg>Rechnungserstellung → Liegenschaften & Tarife → Liegenschaft → Virtuelle Tarife</Menueweg>
+<Menueweg>Abrechnung → Liegenschaften und Tarife → Liegenschaft → Virtuelle Tarife</Menueweg>
 
 
 ![Stromtarife definieren – Abbildung 3](/img/konfiguration-billing-stromtarife-definieren/03.png)

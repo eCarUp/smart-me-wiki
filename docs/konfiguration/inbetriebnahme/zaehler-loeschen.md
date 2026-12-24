@@ -5,7 +5,7 @@ description: 'Hier wird beschrieben, wie ein Zähler gelöscht oder deaktiviert 
 sidebar_label: 'Zähler löschen / deaktivieren'
 displayed_sidebar: wikiSidebar
 ---
-<Menueweg>Dashboard → Gerät → Einstellungen (Zahnrad)</Menueweg>
+<Menueweg>Monitor → Dashboard → Gerät → Einstellungen (Zahnrad)</Menueweg>
 
 Hier wird beschrieben, wie ein Zähler gelöscht oder deaktiviert werden kann.
 

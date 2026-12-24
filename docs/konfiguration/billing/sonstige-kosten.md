@@ -15,7 +15,7 @@ Hinweis: Die Sonstiges Kosten sind nur mit der Elektrizitätsrechnung verfügbar
 <div className="col col--7">
 
 ## Auf der Ebene der Liegenschaft
-<Menueweg>Rechnungserstellung → Liegenschaften & Tarife</Menueweg>
+<Menueweg>Abrechnung → Liegenschaften und Tarife</Menueweg>
 
 Beispiel:
 80% Grundkostenanteils des Energieversorgers soll im Zusammenhang mit dem Solartarif an alle Teilnehmer gleichermassen verrechnet werden.
@@ -31,7 +31,7 @@ Beispiel:
 </div>
 
 ## Auf der Ebene der Abrechnungseinheit
-<Menueweg>Rechnungserstellung → Liegenschaften & Tarife → Abrechnungseinheit</Menueweg>
+<Menueweg>Abrechnung → Liegenschaften und Tarife → Abrechnungseinheit</Menueweg>
 
 Beispiel:
 Eine Ladestation wird vermietet und soll monatlich der Abrechnungseinheit in Rechnung gestellt werden.

@@ -5,7 +5,7 @@ description: 'Die Liegenschaft in der Rechnungsstellung anlegen, damit Ordner un
 sidebar_label: 'Konfiguration Rechnungsstellung'
 naechste_schritte: [konfiguration/billing/zaehler-zuweisen]
 ---
-<Menueweg>Rechnungserstellung → Liegenschaften & Tarife</Menueweg>
+<Menueweg>Abrechnung → Liegenschaften und Tarife</Menueweg>
 
 Hier konfigurierst du die Abrechnungen aus den Liegenschaften.
 

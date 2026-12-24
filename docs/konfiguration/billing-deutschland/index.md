@@ -6,7 +6,7 @@ sidebar_label: 'Rechnungsstellung Deutschland'
 naechste_schritte: [konfiguration/billing-deutschland/einstellungen]
 vorheriger_schritt: konfiguration/wenndann-aktionen/alarme
 ---
-<Menueweg>Rechnungserstellung</Menueweg>
+<Menueweg>Abrechnung</Menueweg>
 
 <Knopf href="/konfiguration/billing">Zur Abrechnung für die Schweiz</Knopf>
 

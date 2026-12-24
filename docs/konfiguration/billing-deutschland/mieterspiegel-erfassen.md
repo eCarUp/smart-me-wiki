@@ -7,7 +7,7 @@ naechste_schritte: [konfiguration/billing-deutschland/stromtarife-definieren]
 vorheriger_schritt: konfiguration/billing/zaehler-zuweisen
 ---
 
-<Menueweg>Rechnungserstellung → Liegenschaften & Tarife → Abrechnungseinheit</Menueweg>
+<Menueweg>Abrechnung → Liegenschaften und Tarife → Abrechnungseinheit</Menueweg>
 
 ## Konfiguration der Wohneinheiten
 

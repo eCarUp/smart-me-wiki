@@ -6,7 +6,7 @@ sidebar_label: 'Zahlungsdaten (QR)'
 naechste_schritte: [konfiguration/billing/mieterspiegel-erfassen]
 ---
 
-<Menueweg>Rechnungserstellung → Liegenschaften & Tarife</Menueweg>
+<Menueweg>Abrechnung → Liegenschaften und Tarife</Menueweg>
 
 <div className="row">
 <div className="col col--7">

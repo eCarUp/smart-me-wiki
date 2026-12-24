@@ -4,7 +4,7 @@ slug: '/stoerungsbehebung/systemgesundheit'
 description: 'Die Systemgesundheit benötigt eine Professonal Lizenz'
 sidebar_label: 'Systemgesundheit'
 ---
-<Menueweg>System → Systemgesundheit</Menueweg>
+<Menueweg>System → Status</Menueweg>
 
 Die Systemgesundheit benötigt eine Professonal Lizenz 
 

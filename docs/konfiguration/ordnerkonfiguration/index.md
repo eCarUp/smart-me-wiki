@@ -5,7 +5,7 @@ description: 'Video Anleitung Ordner erstellen und Zähler zuordnen'
 sidebar_label: 'Ordnerkonfiguration'
 naechste_schritte: [konfiguration/ordnerkonfiguration/nur-strom, konfiguration/ordnerkonfiguration/strom-und-eine-heizung, konfiguration/ordnerkonfiguration/strom-und-mehrere-heizungen, konfiguration/ordnerkonfiguration/mieterstrom-standard, konfiguration/ordnerkonfiguration/mieterstrom-nicht-teilnehmer]
 ---
-<Menueweg>Zähler & Ordner Konfiguration</Menueweg>
+<Menueweg>Konfiguration → Zähler und Ordner</Menueweg>
 
 <div className="row">
 <div className="col col--6">

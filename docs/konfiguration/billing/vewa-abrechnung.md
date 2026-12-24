@@ -7,7 +7,7 @@ naechste_schritte: [konfiguration/billing/rechnung-erstellen]
 vorheriger_schritt: konfiguration/billing/sonstige-kosten
 ---
 
-<Menueweg>Rechnungserstellung → Liegenschaften & Tarife → VEWA</Menueweg>
+<Menueweg>Abrechnung → Liegenschaften und Tarife → VEWA</Menueweg>
 
 ## Wärme und Wasser abrechnen — zwei Wege
 

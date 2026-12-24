@@ -4,7 +4,7 @@ slug: '/konfiguration/firmware-update'
 description: 'Firmware Update durchführen'
 sidebar_label: 'Firmware Update'
 ---
-<Menueweg>System → Firmware Update</Menueweg>
+<Menueweg>System → Firmware</Menueweg>
 
 ## Firmware Update durchführen
 

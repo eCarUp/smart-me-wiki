@@ -1,0 +1,17 @@
+# Wer bei einem Pull Request automatisch als Reviewer angefragt wird.
+#
+# main ist nicht geschützt, Änderungen gehen meist direkt dorthin. Diese Datei
+# blockiert also nichts. Sie wirkt, sobald ein Pull Request entsteht: etwa der
+# automatische der Firmware-Release-Pipeline (eCarUp/firmware-releases,
+# Schritt 5c) mit den Notes einer neuen Version.
+
+# Firmware Release Notes: Produkt und Support verantworten den Text, den
+# Kundinnen und Kunden lesen. Die Rohfassung kommt aus dem Release-Manifest der
+# Entwicklung. firmware-notes/ sind die Daten (ab dem Umbau auf eine Datei je
+# Version), die Seite selbst bleibt bis dahin die Quelle.
+/firmware-notes/ @PM-SmartMe @guybaehler-outremont
+/docs/news/firmware-release-notes.md @PM-SmartMe @guybaehler-outremont
+
+# Die JSON-Datei, die das smart-me Cloud Portal liest. Eine Änderung hier ist
+# eine Änderung an einer Schnittstelle.
+/plugins/firmware-notes/ @hoedtke

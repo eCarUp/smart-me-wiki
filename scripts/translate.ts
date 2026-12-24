@@ -164,11 +164,18 @@ export async function planJobs(opts: {
   locales: readonly Locale[];
   all: boolean;
   state: TranslationState;
+  /**
+   * Nur diese Seiten (docs/…, POSIX), dafür unabhängig vom Hash. Für den Fall,
+   * dass sich das Glossar geändert hat und nur wenige Seiten betroffen sind —
+   * `--all` übersetzte sonst das ganze Wiki neu.
+   */
+  seiten?: readonly string[];
 }): Promise<Job[]> {
   const sources = (await walk(DOCS_ROOT, '.md')).map(toPosix).sort();
   const jobs: Job[] = [];
 
   for (const source of sources) {
+    if (opts.seiten?.length && !opts.seiten.includes(source)) continue;
     const content = await readFile(source, 'utf8');
     if (nichtUebersetzen(content)) continue;
     const sourceHash = hashOf(content);
@@ -178,7 +185,7 @@ export async function planJobs(opts: {
       const target = `${docsRootFor(locale)}/${relativePath}`;
       const known = opts.state.docs[source]?.[locale]?.hash;
 
-      if (opts.all) {
+      if (opts.all || opts.seiten?.length) {
         jobs.push({source, locale, target, sourceHash, reason: 'erzwungen'});
       } else if (!existsSync(target)) {
         jobs.push({source, locale, target, sourceHash, reason: 'neu'});
@@ -574,6 +581,7 @@ type Options = {
   ui: boolean;
   limit: number;
   concurrency: number;
+  seiten: string[];
 };
 
 export function parseArgs(argv: string[]): Options {
@@ -585,6 +593,7 @@ export function parseArgs(argv: string[]): Options {
     ui: false,
     limit: Number.POSITIVE_INFINITY,
     concurrency: 4,
+    seiten: [],
   };
   for (let i = 0; i < argv.length; i += 1) {
     const arg = argv[i];
@@ -600,6 +609,12 @@ export function parseArgs(argv: string[]): Options {
         .filter((l): l is Locale => (TARGET_LOCALES as readonly string[]).includes(l));
       if (locales.length === 0) throw new Error(`Unbekannte Sprache: ${value}`);
       options.locales = locales;
+    } else if (arg === '--seite') {
+      // Mehrfach angebbar oder mit Komma; mit oder ohne führendes "docs/".
+      for (const teil of argv[++i].split(',')) {
+        const pfad = toPosix(teil.trim()).replace(/^\.\//, '');
+        if (pfad) options.seiten.push(pfad.startsWith(`${DOCS_ROOT}/`) ? pfad : `${DOCS_ROOT}/${pfad}`);
+      }
     } else if (arg === '--limit') options.limit = Number(argv[++i]);
     else if (arg === '--concurrency') {
       const value = Number(argv[++i]);
@@ -636,7 +651,7 @@ ${(err as Error).message}`);
     }
   }
 
-  const jobs = (await planJobs({locales: options.locales, all: options.all, state})).slice(
+  const jobs = (await planJobs({locales: options.locales, all: options.all, state, seiten: options.seiten})).slice(
     0,
     options.limit,
   );

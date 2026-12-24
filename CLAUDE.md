@@ -37,6 +37,7 @@ claude   # einmalig anmelden
 | `npm run translate` | nur geänderte und fehlende Seiten |
 | `npm run translate -- --all` | alles neu übersetzen (nach Glossar-Änderungen) |
 | `npm run translate -- --locale fr --limit 5` | gezielt einzelne Seiten |
+| `npm run translate -- --seite schnittstellen/api.md` | genau diese Seiten neu, auch wenn sich das Deutsch nicht geändert hat (nach Glossar-Änderungen, die nur wenige Seiten betreffen; mehrfach angebbar oder mit Komma) |
 | `npm run translate -- --list` | nur anzeigen, was zu tun wäre |
 | `npm run translate -- --adopt` | vorhandene Dateien als aktuell verbuchen |
 | `npm run translate -- --concurrency 6` | mehr Seiten gleichzeitig (Standard 4) |

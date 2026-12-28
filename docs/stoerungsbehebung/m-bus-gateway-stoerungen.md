@@ -128,6 +128,15 @@ Technische Erklärung
 
         - Lösung: Zählerverdrahtung kurz halten.
 
+
+
+
+- Es sind nur Zähler eines bestimmten Typs betroffen.
+
+    - Einzelne Zählertypen brauchen für die Auslesung eine andere M-Bus Einstellung. 
+
+        - Lösung: Suche deinen Zähler in der [Kompatibilitätsliste](/produkte/m-bus-gateway#kompatible-elektro--wärme--wasser--und-gaszähler) und übernimm die Einstellung aus der Spalte „Spezielle Bemerkungen" bei jedem betroffenen Zähler.
+
 </details>
 
 <details id="werte-stimmen-nicht">

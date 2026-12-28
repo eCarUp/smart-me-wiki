@@ -34,6 +34,8 @@ Massnahme:
 
 Wenn die Pico weniger Leistung abgibt, als diese sollte, könnte es sein, dass eine Phase nicht korrekt angeschlossen ist, oder eine Sicherung ausgelöst hat. Durch Klicken auf "Normal" können, ähnlich wie bei den Stromzählern, die Spannungen und Ströme angeschaut werden.
 
+Prüfe dort die Spannung der drei Phasen: Rund 230 V sind normal. Zeigt eine Phase 0 V, ist sie ohne Strom. Lass in diesem Fall die Sicherung und den Anschluss von einer Elektrofachperson prüfen.
+
 ### Schwarzer Bildschirm (Keine Anzeige)
 
 <div className="row">

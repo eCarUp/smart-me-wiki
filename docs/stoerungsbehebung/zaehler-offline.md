@@ -304,9 +304,9 @@ Zähler kann sich  nicht mit dem WLAN verbinden:
 <div className="row">
 <div className="col col--5">
 
-Ab FW-Version 0.0.18 wird die WLAN Empfangsqualität im smart-me Portal angezeigt. [Firmware Update](https://sites.google.com/u/0/d/1aCvQ4VBGjc0Zn6Acdv_my2AEp54cDrdX/revisionspreview?revision=415029&pageId=1nDT64kPszZGmBXffYtc_9fUGbxTlFM8J) 
+Ab FW-Version 0.0.18 wird die WLAN Empfangsqualität im smart-me Portal angezeigt. [Firmware Update](/konfiguration/firmware-update) 
 
-Diese Information kann von allen Accounts über die [API](https://sites.google.com/u/0/d/1aCvQ4VBGjc0Zn6Acdv_my2AEp54cDrdX/revisionspreview?revision=415029&pageId=1L6QLXZEHWjDfqgdtjRQyM9vH29YdMCAn) mit dem Befehl "GET /api/AdditionalDeviceInformation/&#123;id&#125;" abgerufen werden.
+Diese Information kann von allen Accounts über die [API](/schnittstellen/api) mit dem Befehl "GET /api/AdditionalDeviceInformation/&#123;id&#125;" abgerufen werden.
 
 - -   Pico: WiFi (0 = unknown, -1 bis -49 = excellent,  -50 bis  -59 = very good,  -60 bis -69 = good, -70 bis -99= low) (-99 Schlecht, -1 Gut)
 
@@ -343,7 +343,7 @@ Diese Information kann von allen Accounts über die [API](https://sites.google.c
 
     - Pico: Mobile (0 = unknown, 1 bis -74 = excellent, -75 bis -84 = good,  -85 bis -94 = low) (-99 Schlecht, -1 Gut)
 
-Diese Information kann von allen Accounts über die [API](https://sites.google.com/u/0/d/1aCvQ4VBGjc0Zn6Acdv_my2AEp54cDrdX/revisionspreview?revision=415029&pageId=1L6QLXZEHWjDfqgdtjRQyM9vH29YdMCAn) mit dem Befehl "GET /api/AdditionalDeviceInformation/&#123;id&#125;" abgerufen werden.
+Diese Information kann von allen Accounts über die [API](/schnittstellen/api) mit dem Befehl "GET /api/AdditionalDeviceInformation/&#123;id&#125;" abgerufen werden.
 
 </div>
 <div className="col col--5 bild--mitte">

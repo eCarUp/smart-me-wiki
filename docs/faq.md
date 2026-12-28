@@ -15,6 +15,25 @@ Falls du dein Passwort nicht mehr weisst, kann dies über die Passwort-vergessen
 
 </details>
 
+<details id="portal-bleibt-auf-dem-ladebildschirm-stehen">
+<summary>Das Portal bleibt auf dem Ladebildschirm stehen. Was kann ich tun?</summary>
+
+In Microsoft Edge ist die häufigste Ursache die Funktion **Erweiterte Sicherheit**. Sie schränkt WebAssembly ein, das unser Portal zum Laden braucht. Schalte sie nur für unser Portal aus, für alle anderen Webseiten bleibt der Schutz bestehen:
+
+1.  Öffne [portalweb.smart-me.com](https://portalweb.smart-me.com/Login) in Edge.
+
+2.  Klicke links in der Adressleiste auf das Schloss-Symbol.
+
+3.  Schalte **Erweiterte Sicherheit für diese Website** aus.
+
+4.  Lade die Seite neu.
+
+Je nach Edge-Version heissen die Einträge leicht anders. Ist die Einstellung gesperrt, verwaltet deine Firma den Browser. Bitte deine IT, `portalweb.smart-me.com` als Ausnahme einzutragen (Richtlinie `EnhanceSecurityModeBypassListDomains`).
+
+Hilft das nicht oder verwendest du einen anderen Browser, lösche den Browser-Cache und teste das Portal in einem privaten Fenster oder in einem anderen Browser.
+
+</details>
+
 <details id="wie-kann-ich-mein-abonnement-kündigen">
 <summary>Wie kann ich mein Abonnement kündigen?</summary>
 
@@ -79,5 +98,22 @@ Wenn das Konto im Limited oder Professional Lizenz-Modell ist.
 Alternativ kannst du die Zähler und alle in einen Ordner (z. B. "deaktivierte Zähler") ziehen und mit Rechtsklick auf den entsprechenden Ordner, Massenaktionen, Alle Zähler deaktivieren, alle Zähler gleichzeitig deaktivieren. 
 
 Hinweis zu deaktivierten Zählern: Ein deaktivierter Zähler kostet keine Lizenz mehr, du kannst aber auch nicht mehr auf die vergangenen Daten des Zählers zugreifen, solange er deaktiviert ist. Für die Zeit, in der der Zähler deaktiviert ist, werden zudem keine neuen Messdaten des Zählers in der Cloud gespeichert.  
+
+</details>
+
+<details id="funktionen-im-portal-nicht-mehr-sichtbar">
+<summary>Warum sehe ich gewisse Funktionen im Portal plötzlich nicht mehr?</summary>
+
+Fehlen zum Beispiel die Zähler- und Ordner-Konfiguration, die Wenn/Dann-Aktionen oder die Auswertungen, hat dein Konto meistens mehr Zähler als Lizenzen. Sobald ein einziger Zähler keine Lizenz hat, fällt das ganze Konto auf die tiefere Abo-Stufe zurück. Siehe [Cloud Lizenzen](/planung/cloud-lizenzen).
+
+So behebst du das:
+
+- Prüfe, ob ein neuer oder unbekannter Zähler im Konto aufgetaucht ist. Bei M-Bus Gateways kann das durch Störungen auf dem Bus passieren, siehe [M-Bus Gateway Störungen](/stoerungsbehebung/m-bus-gateway-stoerungen).
+
+- Deaktiviere Zähler, die du nicht mehr brauchst. Deaktivierte Zähler benötigen keine Lizenz.
+
+- Löse sonst die fehlenden Lizenzen.
+
+Stimmt die Anzahl Lizenzen wieder, erscheinen die Funktionen automatisch.
 
 </details>

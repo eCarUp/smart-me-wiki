@@ -44,7 +44,7 @@ Folgende Punkte müssen vor der Inbetriebnahme vorhanden sein
 
 - WiFi 802.11 b/g/n 2.4GHz (Kein 5GHz oder Kombi-Netz mit selber SSID)
 
-- Port 80 UDP und 53 UDP/TCP müssen nach aussen offen sein.
+- Port 80 UDP und 53 UDP/TCP müssen nach aussen offen sein. Port 80 ist in Firewalls oft nur für TCP freigegeben, die Geräte brauchen aber UDP.
 
 - Das Netzwerk benötigt eine Internetverbindung.
 

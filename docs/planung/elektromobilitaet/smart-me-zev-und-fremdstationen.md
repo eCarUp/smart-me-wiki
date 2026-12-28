@@ -30,7 +30,7 @@ Smart-me Messhardware als Informationsquelle für Drittanbietersoftware zur Steu
 
 ### Erweiterte Informationen zum Lastmanagement und ZEV / Mieterstrom
 
-[Stückliste der Beispielüberbauung](https://dok.smart-me.com/planung/überbauung)
+[Stückliste mit dem Projektkonfigurator erstellen](/planung/projektkonfigurator)
 
 [Kompatible Drittanbieter Lastmanagement Software](/drittsysteme)
 

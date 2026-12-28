@@ -173,6 +173,26 @@ Proc-Type: 4,ENCRYPTED,...
 
 </details>
 
+<details id="ftp-protocol-violation">
+<summary>FTP Upload Error: The underlying connection was closed: The server committed a protocol violation for Server: ....</summary>
+
+Problem:
+
+- Der FTP-Server lehnt die Verbindung ab. Eine mögliche Ursache ist ein falsches Passwort in einer Upload Art: Manche FTP-Server sperren die IP-Adresse von smart-me nach mehreren falschen Anmeldungen für einige Minuten. Dann schlagen auch Exporte mit dem richtigen Passwort fehl.
+
+- Ein Hinweis darauf ist, wenn der Status bei einigen Messpunkten OK ist und bei anderen dieser Fehler steht, obwohl alle den gleichen FTP-Server verwenden.
+
+
+Lösung:
+
+- Im Log des FTP-Servers prüfen, ob es fehlgeschlagene Anmeldungen gibt (Fehler 530) und ob eine IP-Adresse gesperrt wurde. Den Zugriff auf das Log hat der Betreiber des FTP-Servers.
+
+- Das Passwort in allen Upload Arten prüfen, die diesen FTP-Server verwenden. Senden mehrere Konten auf den gleichen FTP-Server, muss jedes Konto geprüft werden.
+
+- Für Goldpartner: Die Upload Art nur im Partner Account pflegen, damit das Passwort nur an einem Ort steht. So geht es: [Funktionen für Goldpartner](/schnittstellen/auto-export#funktionen-für-goldpartner)
+
+</details>
+
 <details id="ftp-upload-550">
 <summary>FTP upload Error: The remote server returned an error 550</summary>
 

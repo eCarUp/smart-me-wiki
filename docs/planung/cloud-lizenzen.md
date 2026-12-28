@@ -136,6 +136,12 @@ Diese können zu einem monatlichen Betrag eingekauft werden und decken zu jedem 
 
 Das monatliche Abo ist Inflations- und Deflationseffekten unterworfen.
 
+**Währung:** Das Land, das du beim Kauf angibst, bestimmt die Währung. Mit dem Land Schweiz wird das Abo in CHF verrechnet, mit allen anderen Ländern in EUR. Die Währung wird gespeichert und gilt danach für jede monatliche Zahlung.
+
+Ist die falsche Währung hinterlegt, kündige zuerst das bestehende Abo, damit du nicht doppelt bezahlst. Kaufe es danach neu und gib dabei das richtige Land an.
+
+**Kündigung:** [Wie kann ich mein Abonnement kündigen?](/faq#wie-kann-ich-mein-abonnement-kündigen)
+
 ### Mehrjahreslizenzmodell
 
 Die Installation erfordert total 18 Professional Lizenzen.

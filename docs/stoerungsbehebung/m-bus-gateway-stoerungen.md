@@ -21,6 +21,23 @@ Viele M-Bus Zähler beziehen ihren Strom vom Gateway. Unser Gateway unterstützt
 
 </details>
 
+<details id="nur-ordner-statt-zaehler">
+<summary>Im Portal erscheinen nur Ordner statt M-Bus Zähler</summary>
+
+Das Gateway findet die Zähler, im Portal erscheinen aber nur Ordner ohne Zählerwerte. Andere Zähler am gleichen Gateway funktionieren normal.
+
+Grund: Die Zähler wurden zu häufig abgefragt. Manche Zähler, zum Beispiel Wasserzähler von ista, erlauben nur eine begrenzte Anzahl Auslesungen und liefern danach keine Werte mehr.
+
+Lösung:
+
+1. Erhöhe den Ausleseintervall auf dem M-Bus Gateway auf 6 oder 12 Stunden, damit die Zähler danach nicht wieder zu oft abgefragt werden.
+
+2. Nimm die betroffenen Zähler vom Strom und frage sie 24 Stunden lang nicht ab.
+
+3. Schliesse die Zähler wieder an und starte einen neuen Suchdurchlauf.
+
+</details>
+
 <details id="zu-viele-zaehler-inbetriebnahme">
 <summary>Gateway findet mehr Zähler als verbaut wurden (Bei der Inbetriebnahme)</summary>
 

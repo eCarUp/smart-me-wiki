@@ -200,3 +200,33 @@ Bild aus MOVEit
 Bild von der Auto-Export Zuordnung
 
 </details>
+
+<details id="alte-exportdateien-erneut">
+<summary>Alte Exportdateien tauchen im Zielsystem erneut auf</summary>
+
+Problem:
+
+- Im Zielsystem kommen Exportdateien aus einem vergangenen Zeitraum nochmals an, obwohl kein Export gestartet wurde.
+
+
+So findest du heraus, woher die Dateien kommen (Beispiel IS-E):
+
+- Öffne eine der XML-Dateien mit einem Texteditor und suche `transactionDate`. Das ist das Datum, an dem smart-me die Datei erstellt hat.
+
+- Verlass dich nicht auf das Erstellungsdatum, das der FTP-Server anzeigt. Dieses kann sich ändern, wenn eine Datei kopiert wird.
+
+
+Fall 1: `transactionDate` ist alt
+
+- Die Datei wurde nicht neu von smart-me gesendet, sondern auf deinem FTP-Server in den Importordner zurückkopiert.
+
+- Lösung: Prüfe auf dem FTP-Server, wer oder welcher Prozess die Dateien kopiert hat.
+
+
+Fall 2: `transactionDate` ist aktuell
+
+- smart-me hat die Datei neu erstellt, zum Beispiel weil das Datum beim letzten Export zurückgesetzt wurde.
+
+- Lösung: Prüfe in der Zuordnung das Datum beim letzten Export. Mehr dazu: [Export nochmals anstossen](/schnittstellen/auto-export#massenmutation-export-nochmals-anstossen)
+
+</details>

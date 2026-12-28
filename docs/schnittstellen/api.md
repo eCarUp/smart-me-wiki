@@ -164,6 +164,33 @@ smart-me Endpoints
 
 \- Device Code: /api/oauth/device
 
+### Zugriff mit Client Credentials einrichten
+
+So greift eine Software ohne Benutzeranmeldung auf die Daten deines Kontos zu, zum Beispiel ein Gebäudeleitsystem:
+
+1. Füge im smart-me Portal unter API eine OAuth Applikation vom Typ "Gerät (Client Credentials)" hinzu und wähle die benötigten Berechtigungen aus.
+2. Gib die **Client ID** und das **Client secret** an die Person weiter, welche die Schnittstelle einrichtet. Benutzername und Passwort des smart-me Kontos werden bei OAuth nicht verwendet, sie gehören zu Basic Auth.
+3. Die Software holt damit einen Access Token bei `https://api.smart-me.com/oauth/token`. Dabei muss sie im Parameter `scope` die benötigten Berechtigungen angeben, zum Beispiel `device.read`, um Gerätedaten zu lesen.
+4. Jeder Aufruf der API enthält den Token im HTTP Header: Authorization: Bearer &lt;access token>
+
+Ein fertiges Beispiel in Python findest du unter [API Beispiele](#api-beispiele).
+
+Die Zugangsdaten lassen sich auch ohne eigene Software testen: Klicke auf der [Swagger Seite](https://api.smart-me.com/swagger/index.html) oben rechts auf "Authorize", trage unter "OAuth2 (OAuth2, clientCredentials)" die Client ID und das Client secret ein und wähle die Scopes aus. Dort siehst du auch alle verfügbaren Scopes.
+
+<details id="oauth-client-id-ungueltig">
+<summary>Warum erhalte ich die Meldung "The specified 'client_id' is invalid"?</summary>
+
+Die Client ID ist smart-me nicht bekannt. Prüfe, ob anstelle der Client ID der Benutzername des smart-me Kontos eingetragen ist.
+
+</details>
+
+<details id="oauth-token-ohne-geraetedaten">
+<summary>Warum erhalte ich einen Access Token, kann aber keine Gerätedaten lesen?</summary>
+
+Prüfe, ob beim Abholen des Tokens der passende `scope` angegeben wurde, zum Beispiel `device.read`. Die Berechtigung muss auch bei der OAuth Applikation im smart-me Portal ausgewählt sein.
+
+</details>
+
 ## Echtzeit-API (Webhook)
 
 Die smart-me Echtzeit-API (Webhooks) ermöglicht es dir, neue Daten eines Gerätes zu abonnieren. Du kannst dich für ein einzelnes Gerät oder für alle Geräte eines Benutzers anmelden. Wenn ein Gerät neue Daten an die Cloud sendet, sendet ein Webhook diese Daten als POST-Anfrage an eine neu konfigurierte URL. Weitere Informationen findest du [hier](https://www.smart-me.com/Description/api/realtimeapi.aspx).

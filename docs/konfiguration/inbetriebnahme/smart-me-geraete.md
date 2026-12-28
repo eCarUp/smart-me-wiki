@@ -667,9 +667,13 @@ Es gibt keine direkte Möglichkeit, die MAC\-Adresse herauszufinden. Wenn du üb
 <details id="kann-ich-ein-gerät-von-einem-smart-me-konto-zu-einem-anderen-schieben">
 <summary>Kann ich ein Gerät von einem smart-me Konto zu einem anderen schieben?</summary>
 
-- Die historischen Daten können nicht verschoben werden. 
+Ja, mit einer Neuinstallation. Das hilft auch, wenn ein Gerät versehentlich im falschen Konto installiert wurde.
 
-- Das Gerät kann jedoch mit einer Neuinstallation in einem anderen Konto installiert werden.
+- Melde dich in der Installer App mit dem richtigen Konto an und führe eine normale [Installation](#kurzanleitung) durch. Das geht nur vor Ort beim Gerät, nicht im Portal am PC.
+
+- Das Gerät muss vorher nicht gelöscht werden. Die letzte Installation bestimmt, in welches Konto das Gerät seine Daten sendet.
+
+- Die historischen Daten können nicht verschoben werden.
 
 </details>
 

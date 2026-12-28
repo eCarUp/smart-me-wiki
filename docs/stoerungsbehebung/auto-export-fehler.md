@@ -117,6 +117,20 @@ Lösung
 
 - Messpunkt bearbeiten und Letzter Export auf das nächste Datum setzen.
 
+
+Problem 3: Zähler war länger offline und ist wieder online
+
+- Der Zähler liefert die gespeicherten Werte nach. Solange nicht alle Werte in der Cloud sind, wartet der Auto-Export und die Meldung bleibt stehen, obwohl der Zähler bereits als online angezeigt wird.
+
+
+Lösung
+
+- Warten, bis alle Werte nachgeliefert sind. Das kann bis zu einem Tag dauern.
+
+- Beim Export von virtuellen Tarifen zusätzlich warten, bis die virtuellen Tarife fertig berechnet sind. Die Berechnung kann erst weiterlaufen, wenn die Werte aller beteiligten Zähler vorhanden sind.
+
+- Danach läuft der Auto-Export automatisch weiter. Der Zähler muss nicht ersetzt werden.
+
 </details>
 
 <details id="ftps-upload-150">

@@ -209,7 +209,7 @@ Der Ladestrom kann:
 
 Allgemeines zur Funktion:
 
-- Der Wechsel zwischen 1-phasig und 3-phasig sollte steuerungsseitig auf  1xalle 10 Minuten begrenzt werden.
+- Die Erhöhung von 1-phasig auf 3-phasig ist stationsseitig auf einmal alle 10 Minuten begrenzt. Alle übrigen Wechsel unterliegen dieser Sperre nicht und sind steuerungsseitig zu begrenzen.
 
 - Es kann auf eine vordefinierte Phase L1, L2, L3 umgeschaltet werden mittels Vorgabe der Strom Verfügbarkeit. (Grösste wird genommen)
 
@@ -218,8 +218,8 @@ Allgemeines zur Funktion:
 
 Wichtiger Hinweis zur externen Steuerung:
 
-Es gibt keine Begrenzung für den Wechsel zwischen einzelnen Phasen achten Sie darauf, dies durch den Steuerungsalgorithmus zu begrenzen.
-Gleiches gilt auch für den Wechsel von 1-Phasen zu 3-Phasen laden und umgekehrt.
+Begrenzt ist einzig die Erhöhung von 1-phasigem auf 3-phasiges Laden: Sie ist nur einmal alle 10 Minuten möglich.
+Für alle übrigen Wechsel gibt es keine Begrenzung, weder zwischen den einzelnen Phasen L1, L2 und L3 noch von 3-phasigem auf 1-phasiges Laden. Achten Sie darauf, diese durch den Steuerungsalgorithmus zu begrenzen.
 Die intensive Nutzung von Relaiskontakten kann zu einem vorzeitigen Ausfall der Relaisschalter führen. Es wird empfohlen, nicht zwischen einzelnen Phasen zu wechseln, wenn die Mehrleistung nicht verhältnismässig ist. Unbeständiges Wetter, andere Grossverbraucher und andere Gründe können zu unbeabsichtigten Umschaltungen führen. Am besten soll eine Zuweisung zu einer Phase nicht ändern, wenn nur kurzzeitig der Überschuss fehlt.
 Für den vorzeitigen Ausfall von Relais bei der Verwendung von Steuerungen von Drittanbietern übernimmt smart-me keinerlei Verantwortung.
 

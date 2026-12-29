@@ -8,7 +8,7 @@ Mobilità elettrica nel RCP (raggruppamento ai fini del consumo proprio) smart-m
 
 <div className="bild--voll">
 
-![RCP smart-me e stazioni di terzi – Figura 1](/img/planung-elektromobilitaet-smart-me-zev-und-fremdstationen/01_IT.png)
+![RCP smart-me e stazioni di terzi – figura 1](/img/planung-elektromobilitaet-smart-me-zev-und-fremdstationen/01_IT.png)
 
 </div>
 
@@ -17,9 +17,9 @@ Mobilità elettrica nel RCP (raggruppamento ai fini del consumo proprio) smart-m
 Se si utilizza hardware di terzi, smart-me non si occupa della gestione del carico.
 Il produttore dell'hardware di ricarica offre una propria soluzione di misura per il controllo.
 
-All'interno di un RCP smart-me / elettricità per gli inquilini occorre prevedere che, nei punti indicati dalle frecce rosse, oltre ai contatori smart-me per il calcolo del RCP / elettricità per gli inquilini debba essere installato anche hardware di misura aggiuntivo per il controllo.
+All'interno di un RCP smart-me / elettricità per gli inquilini bisogna prevedere che, nei punti indicati dalle frecce rosse, oltre ai contatori smart-me per il calcolo del RCP / elettricità per gli inquilini debba essere installato anche hardware di misura aggiuntivo per il controllo.
 
-Se invece la gestione del carico non viene effettuata tramite la soluzione del rispettivo produttore, ma tramite un software di terzi, i contatori smart-me possono fungere da riferimento e da fonte di informazioni anche per l'hardware di terzi.
+Se invece la gestione del carico non viene effettuata tramite la soluzione del rispettivo produttore, bensì tramite un software di terzi, i contatori smart-me possono servire da riferimento e fonte di informazioni anche per l'hardware di terzi.
 
 Hardware di misura smart-me come fonte di informazioni per software di terzi per il controllo di stazioni di ricarica di terzi:
 
@@ -30,7 +30,7 @@ Hardware di misura smart-me come fonte di informazioni per software di terzi per
 
 ### Informazioni approfondite sulla gestione del carico e sul RCP / elettricità per gli inquilini
 
-[Distinta dei componenti dell'edificio di esempio](https://dok.smart-me.com/planung/überbauung)
+[Creare la distinta dei materiali con il Projektkonfigurator](/planung/projektkonfigurator)
 
 [Software di gestione del carico di terzi compatibili](/drittsysteme)
 
@@ -38,10 +38,10 @@ Hardware di misura smart-me come fonte di informazioni per software di terzi per
 
 ### Conteggio della mobilità elettrica nel RCP / elettricità per gli inquilini
 
-Il conteggio può essere effettuato in diversi modi, ciascuno con i propri vantaggi e svantaggi:
+Il conteggio può avvenire in diversi modi, ciascuno con i propri vantaggi e svantaggi:
 
-- Conteggio con sistema a tariffa unica o multitariffa nel RCP con [smart-me Billing](https://web.smart-me.com/energiekostenabrechnung/), separato o insieme al consumo dell'appartamento (a seconda dell'hardware di terzi).
+- Conteggio con sistema a tariffa unica o multitariffa nel RCP con [smart-me Billing](https://web.smart-me.com/energiekostenabrechnung/), separato oppure insieme al consumo dell'appartamento (a seconda dell'hardware di terzi).
 
-- Conteggio con sistema a tariffa unica tramite il metodo di post-pagamento e il [backend eCarUp](https://web.ecarup.com/referenzen/).
+- Conteggio con sistema a tariffa unica mediante metodo post-payment e il [eCarUp Backend](https://web.ecarup.com/referenzen/).
 
-- Conteggio a tariffa unica tramite un conteggio con carta di credito altamente automatizzato e il [backend eCarUp](https://web.ecarup.com/referenzen/).
+- Conteggio a tariffa unica mediante conteggio altamente automatizzato con carta di credito e il [eCarUp Backend](https://web.ecarup.com/referenzen/).

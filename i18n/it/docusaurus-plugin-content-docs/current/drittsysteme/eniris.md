@@ -57,7 +57,7 @@ In SmartgridOne questi dispositivi sono disponibili alla voce **Devices** come i
 
 4.  Inserire l'indirizzo IP o il nome host e salvare.
 
-Per la Pico valgono delle limitazioni nella gestione del carico: tramite Modbus TCP è raggiungibile solo un dispositivo singolo o il master di un gruppo. I dettagli si trovano in [Aspetti specifici di Pico e Modbus TCP](/schnittstellen/modbus-tcp#aspetti-specifici-di-pico-e-modbus-tcp).
+Per la Pico valgono delle limitazioni nella gestione del carico: tramite Modbus TCP è raggiungibile solo un dispositivo singolo o il master di un gruppo. I dettagli si trovano in [Aspetti specifici di Pico e Modbus TCP](/schnittstellen/modbus-tcp).
 
 ## Contatto
 

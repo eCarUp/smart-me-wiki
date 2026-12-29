@@ -486,7 +486,7 @@ Lösung: Siehe EVT005
 
 ## Themen detaillierter erklärt:
 
-### Warum erzeugt der virtuelle Tarif eine Differenz, wenn der Zähler zum Zeitpunkt des Abrechnungsbeginn (Von) oder Abrechnungsende (Bis) keine Daten geliefert hat?
+Warum erzeugt der virtuelle Tarif eine Differenz, wenn der Zähler zum Zeitpunkt des Abrechnungsbeginn (Von) oder Abrechnungsende (Bis) keine Daten geliefert hat?
 
 Mögliche Gründe:
 

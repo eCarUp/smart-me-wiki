@@ -1,21 +1,21 @@
 ---
 title: 'Errori Pico'
 slug: '/stoerungsbehebung/pico-fehler'
-description: 'In questa pagina vengono spiegati gli errori noti della Pico.'
+description: 'In questa pagina vengono illustrati gli errori noti della Pico.'
 sidebar_label: 'Errori Pico'
 ---
-In questa pagina vengono spiegati gli errori noti della Pico.
+In questa pagina vengono illustrati gli errori noti della Pico.
 
-### L'RFID non viene riconosciuto.
+### La RFID non viene riconosciuta.
 
 Significato: 
 
-- Durante la scansione dell'RFID non vengono visualizzati né il codice QR né il logo RFID.
+- Durante la scansione della RFID non vengono visualizzati né il codice QR né il logo RFID.
 
 
 
 
-Possibili cause dell'errore:
+Possibili cause:
 
 - La carta RFID è difettosa
 
@@ -26,13 +26,15 @@ Possibili cause dell'errore:
 
 Misura:
 
-- Riavviare la Pico. Se il riavvio ha risolto il problema, Le saremmo grati se ci inviasse un'e-mail a [support@smart-me.com](mailto:support@smart-me.com). Indicare la data dell'evento e il numero di serie della Pico.
+- Riavviare la Pico. Se il riavvio ha risolto il problema, vi saremmo grati se inviaste un'e-mail a [support@smart-me.com](mailto:support@smart-me.com). Indicare la data dell'evento e il numero di serie della Pico.
 
 - Provare con una nuova carta RFID
 
 ### Potenza di ricarica ridotta
 
-Se la Pico eroga meno potenza di quanto dovrebbe, è possibile che una fase non sia collegata correttamente o che sia scattato un fusibile. Cliccando su "Normale" ("Normal") è possibile visualizzare le tensioni e le correnti, in modo simile a quanto avviene per i contatori elettrici.
+Se la Pico eroga meno potenza di quanto dovrebbe, è possibile che una fase non sia collegata correttamente o che sia scattato un fusibile. Facendo clic su "Normale" (Normal) è possibile visualizzare le tensioni e le correnti, in modo analogo ai contatori elettrici.
+
+Verificare lì la tensione delle tre fasi: circa 230 V sono normali. Se una fase indica 0 V, è priva di corrente. In questo caso far controllare il fusibile e il collegamento da un elettricista qualificato.
 
 ### Schermo nero (nessuna visualizzazione)
 
@@ -43,11 +45,11 @@ Significato:
 
 - Lo schermo della Pico non visualizza nulla. 
 
-Possibili cause dell'errore:
+Possibili cause:
 
 - La Pico non è alimentata
 
-- È scattato l'interruttore FI
+- L'interruttore differenziale (FI) è scattato
 
 - La Pico presenta un errore nel software locale
 
@@ -57,13 +59,13 @@ Misura:
 
     - Passo 1: togliere l'alimentazione e riaccendere.
 
-    - Passo 2: verificare se è installata l'Application Version 1.xx ([Verificare la versione hardware](https://webforms.smart-me.com/connect/deviceoverview.aspx)); in caso affermativo, [compilare l'RMA](/rma-antragsformular-schweiz) con la descrizione dell'errore: Schermo nero con Application Version 1.xx
+    - Passo 2: verificare se la Application Version è 1.xx ([verificare la versione hardware](https://webforms.smart-me.com/connect/deviceoverview.aspx)); in caso affermativo, [compilare l'RMA](/rma-antragsformular-schweiz) con la descrizione dell'errore: schermo nero con Application Version 1.xx
 
-    - Passo 3: se non è di aiuto, rivolgersi al supporto.
+    - Passo 3: se non è d'aiuto, contattare il supporto.
 
 - Se la Pico è online, può essere riavviata tramite il portale smart-me. (Selezionare la Pico / ruota dentata in alto a destra / Azioni avanzate (Erweiterte Aktionen) / Riavvio (Neustart))
 
-- Se scatta l'interruttore FI, può trattarsi di un caso isolato. Se dovesse verificarsi più spesso, La preghiamo di contattarci. Fanno eccezione la "IONIQ 5" e la "Zoé": con queste auto, in casi isolati, l'interruttore FI scatta alla fine della sessione di ricarica; come produttore di stazioni di ricarica non possiamo farci nulla.
+- Se l'interruttore differenziale (FI) scatta, può trattarsi di un caso isolato. Se dovesse accadere più spesso, contattateci. Fanno eccezione "IONIQ 5" e "Zoé": con queste auto, in singoli casi, l'interruttore differenziale (FI) scatta al termine della sessione di ricarica; come produttori di stazioni di ricarica non possiamo farci nulla.
 
 </div>
 <div className="col col--4 bild--voll">
@@ -83,21 +85,21 @@ Quando si collega un'auto, normalmente con
 
 - Authentication eCarUp Backend 
 
-    - dovrebbe comparire l'immagine con "Auth RFID App".
+    - dovrebbe apparire l'immagine con "Auth RFID App".
 
 
 Se ciò non avviene, procedere come segue
 
-- Sull'auto verificare che il cavo sia inserito correttamente.
+- Verificare sull'auto che il cavo sia inserito correttamente.
 
-- Sulla Pico assicurarsi che il cavo sia inserito fino in fondo.
+- Assicurarsi che il cavo sia inserito fino in fondo nella Pico.
 
 
 Se continua a non reagire, il gestore della stazione deve verificare se alla stazione è collegato un cavo fisso.
 
-- In caso affermativo, assicurarsi che nel portale smart-me sia attivata l'opzione "Cavo sempre bloccato in modo fisso" ("Kabel immer fest verriegelt"). 
+- In tal caso, assicurarsi che nel portale smart-me sia attivata l'opzione "Cavo sempre bloccato" (Kabel immer fest verriegelt). 
 
-- In caso contrario, effettuare questa operazione.
+- Se non è così, provvedere ad attivarla.
 
 ### Warn RDC
 
@@ -115,22 +117,22 @@ Significato:
 
 
 
-Possibili cause dell'errore:
+Possibili cause:
 
-- Un cavo di ricarica umido collegato in modo fisso.
+- Un cavo di ricarica umido, collegato in modo fisso.
 
-- Cavo di ricarica che durante la notte si è congelato e poi scongelato.
+- Un cavo di ricarica che è gelato durante la notte e si è poi scongelato.
 
-- Difetto del cavo o dell'auto. Ciò può essere verificato facendo ricaricare un'altra auto alla stazione oppure facendo ricaricare l'auto che causa l'errore a un'altra Pico.
+- Difetto del cavo o dell'auto. Per verificarlo, si può ricaricare un'altra auto alla stazione oppure ricaricare l'auto che causa l'errore a un'altra Pico.
 
-- Difetto dell'elettronica della Pico, ad es. danni causati dall'acqua.
+- Difetto dell'elettronica della Pico, ad es. danno causato dall'acqua.
 
 
 
 
 Misura:
 
-- Se l'errore è scattato, la stazione deve essere riavviata per resettare l'errore.
+- Se l'errore è scattato, la stazione deve essere riavviata per ripristinare l'errore.
 
 </div>
 <div className="col col--4 bild--voll">
@@ -147,24 +149,24 @@ Misura:
 
 Significato: 
 
-- Questo errore si verifica quando il cavo non può essere bloccato (ad es. se la spina non è inserita correttamente).
+- Questo errore appare quando il cavo non può essere bloccato (ad es. se il connettore non è inserito correttamente).
 
 
 Misura: 
 
-- Riavviare una volta la  Pico, tramite il cloud oppure localmente. In questo modo il sensore per il bloccaggio del cavo viene ricalibrato.
+- Riavviare una volta la Pico, tramite il cloud oppure localmente. In questo modo il sensore per il blocco del cavo viene ricalibrato.
 
 - Nella maggior parte dei casi è sufficiente anche inserire correttamente il cavo (con un po' di forza) e riprovare.
 
 
 Visualizzazione nel portale
 
-- Bloccaggio del cavo non riuscito (Kabelverriegelung fehlgeschlagen)
+- Blocco del cavo non riuscito (Kabelverriegelung fehlgeschlagen)
 
 </div>
 <div className="col col--4 bild--voll">
 
-![Errori Pico – Figura 3](/img/stoerungsbehebung-pico-fehler/03_EN.png)
+![Errori Pico – Figura 3](/img/stoerungsbehebung-pico-fehler/03.png)
 
 </div>
 </div>
@@ -257,7 +259,7 @@ Significato:
 
 Misura:
 
-- Vedere WARN RDC
+- Vedi WARN RDC
 
 </div>
 <div className="col col--4 bild--voll">
@@ -291,54 +293,54 @@ Significato:
 <div className="row">
 <div className="col col--8">
 
-Possibili cause dell'errore:
+Possibili cause:
 
 - Il cavo di ricarica è difettoso
 
 
 Misura:
 
-- Sostituire / verificare il cavo di ricarica
+- Sostituire / controllare il cavo di ricarica
 
-- Sulla Pico non è necessaria alcuna misura. Dopo 30 secondi può essere nuovamente utilizzata normalmente.
+- Sulla Pico non è necessaria alcuna misura. Dopo 30 secondi può essere riutilizzata normalmente.
 
 - Verificare che sulla Pico sia installata almeno la versione 0.0.42. [Aggiornamento del firmware](/konfiguration/firmware-update) 
 
 </div>
 <div className="col col--4 bild--voll">
 
-![Errori Pico – Figura 10](/img/stoerungsbehebung-pico-fehler/10_EN.png)
+![Errori Pico – Figura 10](/img/stoerungsbehebung-pico-fehler/10.png)
 
 </div>
 </div>
 
-### L'auto non si ricarica (la barra è larga solo un pixel ed è rossa)
+### L'auto non si ricarica (la barra è larga un solo pixel e rossa)
 
 <div className="row">
 <div className="col col--8">
 
 Visualizzazione:
 
-- La barra inferiore è larga solo un pixel ed è rossa
+- La barra inferiore è larga un solo pixel e rossa
 
 
 Significato: 
 
-- La stazione di ricarica non abilita la corrente.
+- La stazione di ricarica non eroga corrente.
 
 
-Possibili cause dell'errore:
+Possibili cause:
 
-- La gestione della ricarica non può abilitare corrente alla stazione perché una Pico è sovraccarica.
+- La gestione della ricarica non può assegnare corrente alla stazione perché una Pico è sovraccarica.
 
-- La Pico nel gruppo di ricarica non riesce a comunicare tramite la rete mesh con le altre Pico dello stesso gruppo di ricarica.
+- La Pico nel gruppo di ricarica non riesce a comunicare tramite la rete mesh con altre Pico dello stesso gruppo di ricarica.
 
 
 Misure:
 
 - Verificare che i nodi dispongano di corrente sufficiente.
 
-- Per un'analisi più approfondita, chiamare il supporto.
+- Per un'analisi più precisa, telefonare al supporto.
 
 </div>
 <div className="col col--4 bild--voll">
@@ -356,34 +358,34 @@ Temperatura elevata
 
 Significato: 
 
-- L'elevata temperatura interna della Pico fa sì che la potenza di ricarica massima venga ridotta.
+- L'elevata temperatura interna della Pico comporta una riduzione della potenza di ricarica massima.
 
 
 
 
-Possibili cause dell'errore:
+Possibili cause:
 
-- Irraggiamento solare diretto: l'apparecchio è probabilmente esposto all'irraggiamento solare diretto, il che provoca un eccessivo sviluppo di calore.
+- Irraggiamento solare diretto: l'apparecchio è probabilmente esposto alla luce solare diretta, il che provoca un eccessivo sviluppo di calore.
 
 
 
 
 Misura:
 
-- Eseguire un aggiornamento del firmware se la versione è inferiore a 0.0.29.
+- Eseguire l'aggiornamento del firmware se la versione è inferiore a 0.0.29.
 
-- La luminosità del display della Pico dovrebbe essere impostata al minimo. Questo ha l'effetto maggiore, poiché in tal modo viene generata meno energia direttamente all'interno dell'involucro.
+- La luminosità del display della Pico dovrebbe essere impostata al minimo. Questo ha l'effetto maggiore, poiché in tal modo viene generata meno energia direttamente nell'involucro.
 
 
-Problemi specifici dei veicoli
+Problemi specifici delle auto
 
-- Hyundai Ioniq 5: con questa auto, in casi isolati, l'interruttore FI scatta alla fine della sessione di ricarica; come produttore di stazioni di ricarica non possiamo farci nulla. L'interruttore FI scatta infatti indipendentemente dalla stazione di ricarica.
+- Hyundai Ioniq 5: con quest'auto, in singoli casi, l'interruttore differenziale (FI) scatta al termine della sessione di ricarica; come produttori di stazioni di ricarica non possiamo farci nulla, poiché l'interruttore differenziale (FI) scatta indipendentemente dalla stazione di ricarica.
 
-- Zoé: i modelli più vecchi devono essere configurati con una corrente di avvio di 10A, poiché con 6A non avviano la ricarica. Un test ha mostrato che con un cavo di ricarica monofase la ricarica si avvia anche quando sono disponibili solo 6A di corrente di avvio. Con questa auto, in casi isolati, l'interruttore FI scatta alla fine della sessione di ricarica; come produttore di stazioni di ricarica non possiamo farci nulla. L'interruttore FI scatta infatti indipendentemente dalla stazione di ricarica.
+- Zoé: i modelli più vecchi devono essere configurati con una corrente di avvio di 10A, poiché con 6A non avviano la ricarica. Un test ha dimostrato che con un cavo di ricarica monofase la ricarica si avvia anche quando sono disponibili solo 6A di corrente di avvio. Con quest'auto, in singoli casi, l'interruttore differenziale (FI) scatta al termine della sessione di ricarica; come produttori di stazioni di ricarica non possiamo farci nulla, poiché l'interruttore differenziale (FI) scatta indipendentemente dalla stazione di ricarica.
 
 - Renault Kangoo Electric: avvia la ricarica solo a partire da 8A
 
-- Skoda Enyaq: in alcuni casi possono essere necessari fino a 1min 30sec prima che la sessione di ricarica si avvii. In alternativa disattivare la Car-ID.
+- Skoda Enyaq: a volte possono trascorrere fino a 1min 30sec prima che la sessione di ricarica si avvii. In alternativa, disattivare la Car-ID.
 
 - Audi Q4: la ricarica non si avvia. 
 
@@ -393,9 +395,9 @@ Problemi specifici dei veicoli
 
 - Dacia Spring: la ricarica non si avvia. Soluzione: installare la versione 0.0.33 e disattivare la car-id sulla Pico.
 
-- Hyundai Ioniq: l'auto si avvia solo se prima viene avvicinata la carta RFID e poi viene avviata la ricarica. In alternativa è necessario disattivare la Car-ID.
+- Hyundai Ioniq: l'auto si avvia solo se prima si avvicina la carta RFID e poi si avvia la ricarica. In alternativa è necessario disattivare la Car-ID.
 
-- Leapmotor / T03: non gestisce correttamente la commutazione delle fasi. Se dopo un  minuto la ricarica viene interrotta dal lato dell'auto, è necessario aprire e richiudere più volte la portiera dell'auto.
+- Leapmotor / T03: non gestisce correttamente la commutazione di fase. Se dopo un minuto la ricarica viene interrotta dall'auto, è necessario aprire e richiudere più volte la portiera dell'auto.
 
 - Subaru Solterra: avvia la ricarica solo a partire da 8A e con la Car-ID disattivata
 
@@ -403,4 +405,4 @@ Problemi specifici dei veicoli
 
 - Honda E:ny1: avvia la ricarica solo a partire da 8A.
 
-- dongfeng box: non gestisce correttamente la commutazione delle fasi. Se dopo un minuto la ricarica viene interrotta dal lato dell'auto, dopo 7 minuti è necessario sbloccare la portiera, dopodiché l'auto riprende a ricaricare.
+- dongfeng box: non gestisce correttamente la commutazione di fase. Se dopo un minuto la ricarica viene interrotta dall'auto, dopo 7 minuti è necessario sbloccare la portiera dell'auto, dopodiché la ricarica riprende.

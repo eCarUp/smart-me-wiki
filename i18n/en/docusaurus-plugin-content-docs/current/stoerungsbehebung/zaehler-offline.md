@@ -8,7 +8,7 @@ This page explains the known steps for bringing an offline smart-me electricity 
 
 ## Good to know
 
-### How can I tell whether a meter is offline?
+### How do I recognise whether a meter is offline?
 
 <div className="row">
 <div className="col col--8">
@@ -29,44 +29,44 @@ In addition, **System → Status** provides an overview of all devices
 
 ### Firmware version (Telstar 80A and Telstar CT)
 
-Up to and including FW versions 1.16 and 1.17, various adjustments were made to the Telstar CT and Telstar 80A to improve the stability of the WiFi connection. For this reason, we always recommend briefly checking whether the latest version is installed on the meter and updating it if necessary. [Firmware update](/konfiguration/firmware-update) 
+Up to and including FW versions 1.16 and 1.17, various adjustments were made on the Telstar CT and Telstar 80A to improve the stability of the WiFi connection. For this reason, we always recommend briefly checking whether the latest version is on the meter and updating it if necessary. [Firmware update](/konfiguration/firmware-update) 
 
 If a meter with the latest firmware version is offline even though neighbouring meters are online, please report it to us.
 
 ### How do I save a new network on the smart-me device?
 
-See "Reinstalling the meter" below
+See Reinstalling the meter below
 
 ### Reinstalling the meter
 
-A reinstallation allows a new WiFi network to be saved on the meter. The installation must be carried out from the account in which the meter is offline. The smart-me Cloud recognises known devices and adds new data without changing the existing data.
+A reinstallation allows a new WiFi network to be saved on the meter. The installation must be carried out from the account in which the meter is offline. The smart-me cloud recognises known devices and adds new data without changing the existing data.
 
-The reinstallation follows the same procedure as described under [Commissioning](/konfiguration/inbetriebnahme). In the app, select the + at the top right and reinstall the device. The new SSID and password are automatically saved on the device. It is important to make sure that you are logged in with the correct account.
+The reinstallation follows the same procedure as described in [Commissioning](/konfiguration/inbetriebnahme). In the app, select the + at the top right and reinstall the device. The new SSID and password are automatically saved on the device in the process. It is important to make sure that you are logged in with the correct account.
 
 ### Narrowing down the problem
 
-It is important to first roughly determine where the connection problem lies. If several meters lose their connection (go offline) at almost the same time, this most likely indicates problems with the access point, the router or the internet connection.
+It is important to first find out roughly what is causing the connection problem. If several meters lose their connection (are offline) at almost the same time, this probably indicates problems with the access point, the router or the internet connection.
 
 Possible problems could be:
 
-- The access point or router has a problem. In such cases, it can help to restart the router or the access point. After the restart, our devices should normally reconnect to the smart-me Cloud within a few minutes.
+- The access point or router has a problem. In such cases, it can help to restart the router or the access point. After the restart, our devices should normally re-establish a connection to the smart-me cloud within a few minutes.
 
-- A new internet provider has been activated or a new SSID (name of the WiFi network) has been defined. In this case, you must save the new network on every smart-me device so that they can reconnect.
+- A new internet provider has been activated or a new SSID (name of the WLAN network) has been defined. In this case, you must save the new network on every smart-me device so that they can connect again.
 
-- With mobile internet connections, the subscription may not have been paid. Make sure that the payments for the mobile internet are in order.
+- With mobile internet connections, it is possible that the subscription has not been paid. Make sure that the payments for the mobile internet are in order.
 
 
-If only a single meter or a small group of meters has lost its connection, the problem usually lies with the affected smart-me meter.
+If only a single meter or a small group of meters has lost the connection, the problem usually lies with the affected smart-me meter.
 
-## Bringing a meter back online
+## Bringing the meter back online
 
-The following guide proposes a standard procedure for bringing a meter back online. 
+The following instructions suggest a standard procedure for bringing a meter back online. 
 
-Please note the following prerequisites:
+Please note the following requirements:
 
-- This procedure assumes that the internet is correctly configured and meets all necessary requirements.
+- This procedure assumes that the internet is configured correctly and meets all necessary requirements.
 
-- Make sure that another meter in the same account, which according to the planning should be connected to the same router or access point, is online. This ensures that neither the internet hardware nor its prerequisites are causing the problem.
+- Make sure that another meter in the same account, which according to the planning should be connected to the same router or access point, is online. This ensures that neither the internet hardware nor its requirements are causing the problem.
 
 
 ### Telstar 80A and Telstar CT
@@ -77,21 +77,21 @@ Please note the following prerequisites:
 
 #### 1\. Restarting the meter
 
-This is for information only on how it is done; further below you may be asked to restart the meter to bring it back online. 
+This is only for information on how it is done; you may be asked further below to restart the meter in order to bring it back online. 
 
 Forcing a restart: 
 
-- Press T1 and T2 for 10 seconds. The display briefly goes off during the restart.
+- Press T1 and T2 for 10 seconds. The display briefly goes out during the restart.
 
 How do I recognise the restart:
 
-- The meter goes dark briefly and nothing is shown on the display.
+- The meter briefly goes dark and nothing is shown on the display any more.
 
 Behaviour when the meter comes back online:
 
 - At the top right of the screen, the reception signal alternates between X and reception directly after the restart. 
 
-- The meter is online when, after approx. 1 minute, the reception signal at the top right of the display is permanently on and black.
+- The meter is online if, after approx. 1 minute, the reception signal at the top right of the display is permanently on and black.
 
 - Briefly check whether the meter is online in the cloud.
 
@@ -110,7 +110,7 @@ Behaviour when the meter does not come online:
 <div className="row">
 <div className="col col--7">
 
-The following points can be checked on arrival. If something has already been changed on the meter, it is important that no further changes are made to the meter for at least 5 minutes. It is also possible to ask the customer on site for a 30-second video of the meter to better assess the situation. 
+The following points can be checked on arrival. If something has already been changed on the meter, it is important that no further changes are made to the meter for at least 5 minutes. It is also possible to request a 30-second video of the meter from the customer on site in order to assess the situation better. 
 
 </div>
 <div className="col col--5 bild--mitte">
@@ -122,11 +122,11 @@ The following points can be checked on arrival. If something has already been ch
 
 #### 3\. Meter alternates between X and reception symbol:
 
-- Check whether pressing the T1 button for 10 seconds causes the reception symbol on the display to alternate between light and dark. If this is not the case, please call support.
+- Check whether pressing the T1 button for 10 seconds makes the reception symbol on the display alternate between light and dark. If this is not the case, please call support.
 
-- Solution 1: Press T1 and T2 simultaneously: the meter should go dark briefly. Wait 1 minute and check whether the meter is back online.
+- Solution 1: Press T1 and T2 at the same time: the meter should briefly go dark. Wait 1 minute and check whether the meter is online again.
 
-- Solution 2: Reinstall the meter. Please select the target account and under no circumstances delete the meter in the account.
+- Solution 2: Reinstall the meter. Please select the target account and do not under any circumstances delete the meter in the account.
 
 - Solution 3: Call support 
 
@@ -135,52 +135,52 @@ The following points can be checked on arrival. If something has already been ch
 
 - Solution 1: Check that at least phase 1 is connected
 
-- Solution 2: Check that the neutral conductor is correctly connected. 
+- Solution 2: Check that the neutral conductor is connected correctly. 
 
 - Solution 3: If it is possible without much effort, remove the fuse and reinsert it. 
 
-- Solution 4: If the display is still permanently black after solutions 1 and 2, the meter is defective. In this case, an [RMA application form](/rma-antragsformular-schweiz) can be filled in (error description: Display Dunkel Code:dd).
+- Solution 4: If the display is still permanently black after solutions 1 and 2, the meter is defective. In this case, an [RMA application form](/rma-antragsformular-schweiz) can be filled in (error description: Display dark Code:dd).
 
 
 #### 5\. Display repeatedly goes dark:
 
 - Description of the problem: The meter shows something. After a moment, it shows nothing for a few seconds. Then it comes back, etc...
 
-- Solution 1: Check whether the neutral conductor is correctly connected and wired. 
+- Solution 1: Check whether the neutral conductor is connected and wired correctly. 
 
 - Solution 2: Call support 
 
 
-#### 6\. Meter creates a local WiFi network for more than 5 minutes:
+#### 6\. Meter creates a local WLAN for more than 5 minutes:
 
-- How do I recognise this state: the reception signal at the top right of the display alternates between reception light and dark.
+- How do I recognise this state: The reception signal at the top right of the display alternates between reception light and dark.
 
-- In this case, this indicates a stuck T1 button.
+- In this case, this indicates a jammed T1 button.
 
-- Solution 1: Try to free the T1 button. 
+- Solution 1: Try to release the T1 button. 
 
-- Solution 2: Fill in an [RMA application form](/rma-antragsformular-schweiz) (error description: Taste T1 klemmt Code:tk).
+- Solution 2: Fill in an [RMA application form](/rma-antragsformular-schweiz) (error description: T1 button jammed Code:tk).
 
 
 #### 7\. Meter permanently shows an X at the top right:
 
-- Solution 1: Check whether the display repeatedly goes dark. If this is the case, please read the solution in the section above, "Display repeatedly goes dark".
+- Solution 1: Check whether the display repeatedly goes dark. If this is the case, please refer to the solution in the section "Display repeatedly goes dark" above.
 
 - Solution 2: Restart the meter (see description above)
 
 - Solution 3: If it is possible without much effort, remove the fuse and reinsert it. 
 
-- Solution 4: If an X is still permanently displayed after solutions 1 and 2, the meter is defective. In this case, an [RMA application form](/rma-antragsformular-schweiz) can be filled in (error description: X wird immer angezeigt Code:xx).
+- Solution 4: If an X is still permanently displayed after solutions 1 and 2, the meter is defective. In this case, an [RMA application form](/rma-antragsformular-schweiz) can be filled in (error description: X is always displayed Code:xx).
 
 
-#### 8\. Meter cannot connect to the WiFi network:
+#### 8\. Meter cannot connect to the WLAN:
 
 - The reception signal at the top right of the display alternates between reception and X.
 
 
 - Solution 1: Restart the meter (see description above)
 
-- Solution 2: This only needs to be applied if no other meter nearby is online. Use your smartphone to create a hotspot with the same SSID and password as the existing WiFi. Then restart the meter again and check whether it connects via the smartphone's hotspot. If the meter connects via the hotspot, this indicates a problem with the WiFi router or access point. Note that most smartphones allow a maximum of five devices to connect via the hotspot.
+- Solution 2: This only needs to be applied if no other meter nearby is online. Use the smartphone to create a hotspot with the same SSID and password as the existing WiFi. Then restart the meter again and check whether it connects via the smartphone's hotspot. If the meter connects via the hotspot, this indicates a problem with the WLAN router or access point. Please note that most smartphones allow a maximum of five devices to connect via the hotspot.
 
 - Solution 3: If it is possible without much effort, remove the fuse and reinsert it. 
 
@@ -195,7 +195,7 @@ The following points can be checked on arrival. If something has already been ch
 #### 1. Restarting the meter
 
 
-This is for information only on how it is done. Further below you may be asked to restart the meter to bring it back online. 
+This is only for information on how it is done. Further below, you may be asked to restart the meter in order to bring it back online. 
 
 Forcing a restart: 
 
@@ -211,7 +211,7 @@ Behaviour when the meter comes back online:
 
 - At the top left of the screen, the WiFi signal alternates between WiFi with and without an exclamation mark directly after the restart.
 
-- The meter is online when, after approx. 1 minute, the WiFi signal at the top left of the display is permanently shown without an exclamation mark.
+- The meter is online if, after approx. 1 minute, the WiFi signal at the top left of the display is permanently shown without an exclamation mark.
 
 - Briefly check whether the meter is online in the cloud.
 
@@ -230,7 +230,7 @@ Behaviour when the meter does not come online:
 <div className="row">
 <div className="col col--6">
 
-The following points can be checked on arrival. If something has already been changed on the meter, it is important that no further changes are made to the meter for at least 5 minutes. It is also possible to ask the customer on site for a 30-second video of the meter to better assess the situation. 
+The following points can be checked on arrival. If something has already been changed on the meter, it is important that no further changes are made to the meter for at least 5 minutes. It is also possible to request a 30-second video of the meter from the customer on site in order to assess the situation better. 
 
 </div>
 <div className="col col--6 bild--mitte">
@@ -242,7 +242,7 @@ The following points can be checked on arrival. If something has already been ch
 
 Meter is dark:
 
-- Solution 1: Check that at least phase 1 and the neutral conductor are correctly connected. 
+- Solution 1: Check that at least phase 1 and the neutral conductor are connected correctly. 
 
 - Solution 2: If it is possible without much effort, remove the fuse and reinsert it. 
 
@@ -258,25 +258,25 @@ Meter is dark:
 - Solution 3: If 888888 is still displayed after solutions 1 and 2, the meter is defective.
 
 
-Meter creates a local WiFi network for more than 5 minutes:
+Meter creates a local WLAN for more than 5 minutes:
 
-- How do I recognise this state: the WiFi signal at the top left of the display is shown alternately with and without an exclamation mark.
+- How do I recognise this state: The WiFi signal at the top left of the display is shown alternately with and without an exclamation mark.
 
-- In this case, this indicates a stuck T1 button.
+- In this case, this indicates a jammed T1 button.
 
-- Solution 1: Try to free the T1 button
+- Solution 1: Try to release the T1 button
 
-- Solution 2: If a local WiFi network is still created after solution 1, the meter is defective.
+- Solution 2: If a local WLAN is still being created after solution 1, the meter is defective.
 
 
-Meter cannot  connect to the WiFi network:
+Meter cannot connect to the WLAN:
 
-- How do I recognise this state: the WiFi signal at the top left of the display is shown with an exclamation mark.
+- How do I recognise this state: The WiFi signal at the top left of the display is shown with an exclamation mark.
 
 
 - Solution 1: Restart the meter (see description above)
 
-- Solution 2: Use your smartphone to create a hotspot with the same SSID and password as the existing WiFi. Then restart the meter again and check whether it connects via the smartphone's hotspot. If the meter connects via the hotspot, this indicates a problem with the WiFi router or access point. Note that most smartphones allow a maximum of five devices to connect via the hotspot.
+- Solution 2: Use the smartphone to create a hotspot with the same SSID and password as the existing WiFi. Then restart the meter again and check whether it connects via the smartphone's hotspot. If the meter connects via the hotspot, this indicates a problem with the WLAN router or access point. Please note that most smartphones allow a maximum of five devices to connect via the hotspot.
 
 - Solution 3: If it is possible without much effort, remove the fuse and reinsert it. 
 
@@ -287,26 +287,26 @@ Meter cannot  connect to the WiFi network:
 
 - The symbol in the smart-me portal is a petrol station symbol and not a lightning bolt
 
-- Serial number starts with 60\*: 3-phase meter 80A (old)
+- Serial number starts with 60\*: 3-Phase Meter 80A (old)
 
 - Serial number starts with 62\*: Telstar 80A (new)
 
 
 #### Check on arrival
 
-- -   Call support. Guide in progress.
+- -   Call support. Instructions in progress.
 
 
 ## Connection quality
 
-### Pico WiFi reception quality
+### Pico WLAN reception quality
 
 <div className="row">
 <div className="col col--5">
 
-From FW version 0.0.18, the WiFi reception quality is displayed in the smart-me portal. [Firmware update](https://sites.google.com/u/0/d/1aCvQ4VBGjc0Zn6Acdv_my2AEp54cDrdX/revisionspreview?revision=415029&pageId=1nDT64kPszZGmBXffYtc_9fUGbxTlFM8J) 
+From FW version 0.0.18, the WLAN reception quality is displayed in the smart-me portal. [Firmware update](/konfiguration/firmware-update) 
 
-This information can be retrieved by all accounts via the [API](https://sites.google.com/u/0/d/1aCvQ4VBGjc0Zn6Acdv_my2AEp54cDrdX/revisionspreview?revision=415029&pageId=1L6QLXZEHWjDfqgdtjRQyM9vH29YdMCAn) with the command "GET /api/AdditionalDeviceInformation/&#123;id&#125;".
+This information can be retrieved by all accounts via the [API](/schnittstellen/api) with the command "GET /api/AdditionalDeviceInformation/&#123;id&#125;".
 
 - -   Pico: WiFi (0 = unknown, -1 to -49 = excellent,  -50 to  -59 = very good,  -60 to -69 = good, -70 to -99= low) (-99 poor, -1 good)
 
@@ -331,7 +331,7 @@ This information can be retrieved by all accounts via the [API](https://sites.go
 
 - Partner (Partner)
 
-- Device management (Geräteverwaltung) (can take a while with many devices)
+- Device management (Geräteverwaltung) (may take a while with many devices)
 
 - A new column with the connection type is displayed
 
@@ -343,7 +343,7 @@ This information can be retrieved by all accounts via the [API](https://sites.go
 
     - Pico: Mobile (0 = unknown, 1 to -74 = excellent, -75 to -84 = good,  -85 to -94 = low) (-99 poor, -1 good)
 
-This information can be retrieved by all accounts via the [API](https://sites.google.com/u/0/d/1aCvQ4VBGjc0Zn6Acdv_my2AEp54cDrdX/revisionspreview?revision=415029&pageId=1L6QLXZEHWjDfqgdtjRQyM9vH29YdMCAn) with the command "GET /api/AdditionalDeviceInformation/&#123;id&#125;".
+This information can be retrieved by all accounts via the [API](/schnittstellen/api) with the command "GET /api/AdditionalDeviceInformation/&#123;id&#125;".
 
 </div>
 <div className="col col--5 bild--mitte">

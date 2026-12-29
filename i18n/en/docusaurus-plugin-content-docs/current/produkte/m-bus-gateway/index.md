@@ -147,7 +147,7 @@ These pages contain all the information you need to commission the M-Bus Gateway
 
 - [Commissioning](/konfiguration/inbetriebnahme)
 
-- [Numbering for combined meters](/konfiguration/inbetriebnahme/smart-me-geraete#numbering-for-combined-meters)
+- [Numbering for combined meters](/konfiguration/inbetriebnahme/smart-me-geraete)
 
 - [Searching for M-Bus Gateway devices](/konfiguration/inbetriebnahme/smart-me-geraete)
 

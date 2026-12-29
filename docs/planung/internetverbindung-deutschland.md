@@ -15,6 +15,8 @@ Der Internetzugang kann wie folgt gelöst werden:
 - Internet über Mobilfunk-SIM Karte und 2.4GHz WLAN Router erstellen. 
 
 
+Die Geräte einer Liegenschaft müssen nicht alle im selben WLAN sein: [Müssen alle Geräte einer Liegenschaft im selben WLAN sein?](/konfiguration/inbetriebnahme/smart-me-geraete#muessen-alle-geraete-im-selben-wlan-sein)
+
 Ausfallebenen
 
 - Mehrere Access-Points mit derselben SSID und Passwort bereitzustellen. Alle smart-me Produkte wählen automatisch einen Access-Point mit Internetverbindung aus.

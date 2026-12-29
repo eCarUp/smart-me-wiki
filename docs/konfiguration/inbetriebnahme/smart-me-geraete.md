@@ -600,10 +600,23 @@ M-Bus Gateway und 1 Phasen Zähler: Diese Geräte können nur mit einem Stromunt
 
 </details>
 
+<details id="muessen-alle-geraete-im-selben-wlan-sein">
+<summary>Müssen alle Geräte einer Liegenschaft im selben WLAN sein?</summary>
+
+Nein. Jedes Gerät verbindet sich selbst über das Internet mit der smart-me Cloud. Die Geräte einer Liegenschaft dürfen deshalb in verschiedenen WLANs mit unterschiedlichen SSIDs sein, zum Beispiel in einer Überbauung mit einem eigenen WLAN pro Haus.
+
+- Jedes WLAN muss die [WiFi Voraussetzungen](#wifi-voraussetzungen) erfüllen.
+
+- Verbinde das Smartphone bei der Installation jeweils mit dem WLAN, in das das Gerät soll.
+
+Auch die Picos einer Lastgruppe müssen nicht im selben WLAN sein. Sie müssen sich aber untereinander über das MESH erreichen: [Pico Lastmanagement](/produkte/pico-ladestation/pico-lastmanagement)
+
+</details>
+
 <details id="kann-ich-mein-gerät-mit-mehreren-wifi-netzwerken-nutzen">
 <summary>Kann ich mein Gerät mit mehreren WiFi-Netzwerken nutzen?</summary>
 
-Ja, das smart-me Gerät (ausser [Pico Ladestation](/produkte/pico-ladestation)) speichert bis zu 3 verschiedene WiFi Netzwerke. Du musst es nur einmal bei jedem Netzwerk installieren und danach wählt das Gerät automatisch immer jenes Netzwerk mit der besten Funkverbindung aus.
+Ja, das smart-me Gerät speichert bis zu 3 verschiedene WiFi Netzwerke. Ausnahme: Die [Pico Ladestation](/produkte/pico-ladestation) speichert nur 1 Netzwerk. Du musst es nur einmal bei jedem Netzwerk installieren und danach wählt das Gerät automatisch immer jenes Netzwerk mit der besten Funkverbindung aus.
 
 </details>
 

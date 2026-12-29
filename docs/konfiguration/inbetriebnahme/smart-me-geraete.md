@@ -628,6 +628,25 @@ Ja, das Gerät speichert alle Einstellungen und Werte bei einem Stromausfall. So
 
 </details>
 
+<details id="daten-vor-der-installation">
+<summary>Warum zeigt ein neuer Zähler Daten aus der Zeit vor der Installation an?</summary>
+
+Das ist kein Defekt. Die Werte wurden erst nach der Montage gemessen, aber mit einem falschen Datum gespeichert.
+
+Der Zähler hat keine Batterie, welche die Uhr ohne Strom weiterlaufen lässt. Nach der Produktion wird er stromlos gemacht, und seine Uhr bleibt zu diesem Zeitpunkt stehen. Sobald der Zähler wieder Strom hat, läuft sie von dort weiter. Das richtige Datum holt er sich über das Internet. Ohne Internetverbindung misst und speichert er deshalb mit dem alten Datum. Diese Werte liefert er nach, sobald er mit der smart-me Cloud verbunden ist.
+
+Beispiel:
+
+1. August: Der Zähler wird produziert und danach stromlos gemacht. Die Uhr bleibt stehen.
+
+1. September: Der Zähler wird montiert und hat Strom, aber noch kein WiFi. Er speichert die Werte ab dem 1. August.
+
+1. September: Der Zähler wird mit dem WiFi verbunden. Die Uhr stimmt ab jetzt, und die Werte der ersten fünf Tage erscheinen im Lastprofil Anfang August.
+
+So vermeidest du es: Verbinde den Zähler möglichst direkt nach der Montage mit dem WiFi. Werte mit falschem Datum lassen sich nachträglich weder korrigieren noch löschen, auch nicht durch den Support.
+
+</details>
+
 <details id="wie-kann-ich-eine-neues-wifi-hinterlegen-ohne-die-bestehenden-daten-zu-verlieren">
 <summary>Wie kann ich ein neues WiFi hinterlegen, ohne die bestehenden Daten zu verlieren?</summary>
 

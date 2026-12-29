@@ -1,0 +1,99 @@
+name: Google Chat benachrichtigen
+
+# Meldet im Google-Chat-Space, sobald eine Änderung an den deutschen
+# Masterseiten tatsächlich auf wiki.smart-me.com veröffentlicht ist. Der Lauf
+# hängt sich deshalb an den Deploy und nicht an den Push – was nicht online
+# ist, wird auch nicht gemeldet.
+#
+# Gemeldet werden nur Änderungen unter docs/. Übersetzungsläufe und Änderungen
+# an der Technik lösen keine Nachricht aus, sonst wird der Space zum Rauschen.
+#
+# Voraussetzung: das Repository-Secret GOOGLE_CHAT_WEBHOOK. Es entsteht im
+# Space unter «Apps und Integrationen» -> «Webhooks» -> «Webhook hinzufügen».
+# Die URL ist ein Zugangsschlüssel und gehört deshalb in ein Secret.
+
+on:
+  workflow_run:
+    workflows: ['Auf GitHub Pages veröffentlichen']
+    types: [completed]
+
+permissions:
+  contents: read
+
+jobs:
+  melden:
+    # Nur nach einem erfolgreichen Deploy, der von einem Push kam. Ein von Hand
+    # gestarteter Lauf hat keinen Commit, über den sich etwas melden liesse.
+    if: >-
+      github.event.workflow_run.conclusion == 'success' &&
+      github.event.workflow_run.event == 'push'
+    runs-on: ubuntu-24.04
+
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.workflow_run.head_sha }}
+          # Der Commit und sein erster Vorgänger genügen für den Vergleich.
+          fetch-depth: 2
+
+      - name: Nachricht zusammenstellen
+        id: nachricht
+        env:
+          SHA: ${{ github.event.workflow_run.head_sha }}
+          REPO_URL: ${{ github.server_url }}/${{ github.repository }}
+        run: |
+          set -euo pipefail
+
+          geaendert=$(git diff --name-only "$SHA^" "$SHA" -- docs/ || true)
+          if [ -z "$geaendert" ]; then
+            echo "Keine Änderung unter docs/ – keine Nachricht."
+            echo "senden=nein" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+
+          # Jede Seite trägt ihren Pfad im Frontmatter als slug. Daraus wird die
+          # Adresse auf dem Wiki. Teilstücke ohne Frontmatter fallen dabei
+          # heraus, gelöschte Seiten ebenfalls.
+          seiten=""
+          while IFS= read -r datei; do
+            [ -n "$datei" ] || continue
+            [ -f "$datei" ] || continue
+            slug=$(sed -n "s/^slug: *'\(.*\)'[[:space:]]*$/\1/p" "$datei" | head -1)
+            [ -n "$slug" ] || continue
+            titel=$(sed -n "s/^title: *'\(.*\)'[[:space:]]*$/\1/p" "$datei" | head -1)
+            [ -n "$titel" ] || titel="$slug"
+            # Verdoppelte Apostrophe sind eine Eigenheit des Frontmatters.
+            titel=${titel//\'\'/\'}
+            seiten="${seiten}• <https://wiki.smart-me.com${slug}|${titel}>"$'\n'
+          done <<< "$geaendert"
+
+          if [ -z "$seiten" ]; then
+            echo "Nur Teilstücke ohne eigene Seite – keine Nachricht."
+            echo "senden=nein" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+
+          autor=$(git log -1 --format=%an "$SHA")
+          betreff=$(git log -1 --format=%s "$SHA")
+
+          text=$(printf '*Wiki aktualisiert* – %s\n%s\n\n%s\n<%s/commit/%s|Änderung auf GitHub ansehen>' \
+            "$autor" "$betreff" "$seiten" "$REPO_URL" "$SHA")
+
+          jq -n --arg t "$text" '{text: $t}' > nachricht.json
+          echo "senden=ja" >> "$GITHUB_OUTPUT"
+
+      - name: An Google Chat schicken
+        if: steps.nachricht.outputs.senden == 'ja'
+        env:
+          WEBHOOK: ${{ secrets.GOOGLE_CHAT_WEBHOOK }}
+        run: |
+          set -euo pipefail
+          if [ -z "${WEBHOOK:-}" ]; then
+            echo "Das Secret GOOGLE_CHAT_WEBHOOK fehlt." >&2
+            exit 1
+          fi
+          curl -sS --fail-with-body -X POST \
+            -H 'Content-Type: application/json; charset=UTF-8' \
+            -d @nachricht.json \
+            "$WEBHOOK" > /dev/null
+          echo "Nachricht abgeschickt."

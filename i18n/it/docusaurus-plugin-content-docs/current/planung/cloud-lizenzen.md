@@ -162,7 +162,7 @@ Per il conteggio RCP è determinante quale sistema tariffario deve essere rappre
 
 <div className="bild--voll">
 
-![Licenze cloud – Figura 1](/img/planung-cloud-lizenzen/01.png)
+![Licenze cloud – Figura 1](/img/planung-cloud-lizenzen/01_IT.png)
 
 </div>
 
@@ -170,6 +170,6 @@ Per il conteggio RCP è determinante quale sistema tariffario deve essere rappre
 
 <div className="bild--voll">
 
-![Licenze cloud – Figura 2](/img/planung-cloud-lizenzen/02.png)
+![Licenze cloud – Figura 2](/img/planung-cloud-lizenzen/02_IT.png)
 
 </div>

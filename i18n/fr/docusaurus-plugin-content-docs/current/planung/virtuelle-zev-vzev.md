@@ -59,11 +59,11 @@ Celles-ci seront nécessaires plus tard pour l'autorisation de transmission des 
 
 Une fois tous les points ci-dessus remplis et après environ 3 mois, le vRCP peut commencer son exploitation.
 
-![RCP virtuel (vRCP) – Illustration 1](/img/planung-virtuelle-zev-vzev/01.png)
+![RCP virtuel (vRCP) – Illustration 1](/img/planung-virtuelle-zev-vzev/01_FR.png)
 
 ## Paysage des modèles existants
 
-![RCP virtuel (vRCP) – Illustration 2](/img/planung-virtuelle-zev-vzev/02.png)
+![RCP virtuel (vRCP) – Illustration 2](/img/planung-virtuelle-zev-vzev/02_FR.png)
 
 ## Modèles de vRCP
 
@@ -75,7 +75,7 @@ Le passage du modèle GRD au vRCP est simple.
 
 Le modèle GRD existant est ainsi en principe simplement géré de manière privée et décompté en tant que vRCP, et devient donc indépendant des prestations du GRD.
 
-![RCP virtuel (vRCP) – Illustration 3](/img/planung-virtuelle-zev-vzev/03.png)
+![RCP virtuel (vRCP) – Illustration 3](/img/planung-virtuelle-zev-vzev/03_FR.png)
 
 ### vRCP pour plusieurs bâtiments (vRCP étendu)
 
@@ -89,15 +89,15 @@ Mais pas à la maison individuelle, car celle-ci se trouve en dehors de la topol
 
 Les conditions de topologie donnant droit à la participation au vRCP sont définies plus en détail ci-dessous.
 
-![RCP virtuel (vRCP) – Illustration 4](/img/planung-virtuelle-zev-vzev/04.png)
+![RCP virtuel (vRCP) – Illustration 4](/img/planung-virtuelle-zev-vzev/04_FR.png)
 
 ### Topologies de réseau pour la création d'un vRCP étendu
 
-![RCP virtuel (vRCP) – Illustration 5](/img/planung-virtuelle-zev-vzev/05.png)
+![RCP virtuel (vRCP) – Illustration 5](/img/planung-virtuelle-zev-vzev/05_FR.png)
 
-![RCP virtuel (vRCP) – Illustration 6](/img/planung-virtuelle-zev-vzev/06.png)
+![RCP virtuel (vRCP) – Illustration 6](/img/planung-virtuelle-zev-vzev/06_FR.png)
 
-![RCP virtuel (vRCP) – Illustration 7](/img/planung-virtuelle-zev-vzev/07.png)
+![RCP virtuel (vRCP) – Illustration 7](/img/planung-virtuelle-zev-vzev/07_FR.png)
 
 ## Membres possibles d'un vRCP et technique de mesure
 
@@ -111,7 +111,7 @@ Dans un vRCP, différentes infrastructures du gestionnaire de réseau et du doma
 
 - Appartements et maisons individuels sans production solaire, avec mesures privées ou mesures du GRD.
 
-![RCP virtuel (vRCP) – Illustration 8](/img/planung-virtuelle-zev-vzev/08.png)
+![RCP virtuel (vRCP) – Illustration 8](/img/planung-virtuelle-zev-vzev/08_FR.png)
 
 ## Infrastructure de comptage pour le modèle de tarification vRCP
 
@@ -121,7 +121,7 @@ Pour que la tarification des différents modèles fonctionne ensemble, il faut d
 
 L'image suivante indique tous les points de mesure pertinents, nécessaires au bilan et à la tarification corrects pour chaque infrastructure.
 
-![RCP virtuel (vRCP) – Illustration 9](/img/planung-virtuelle-zev-vzev/09.png)
+![RCP virtuel (vRCP) – Illustration 9](/img/planung-virtuelle-zev-vzev/09_FR.png)
 
 ### Ancien modèle pratique (ancien modèle GRD privatisé en vRCP)
 
@@ -187,7 +187,7 @@ Caractéristiques des données des fournisseurs d'énergie :
 
 Vous trouverez ici un guide détaillé sur l'importation des données : [Détails sur l'importation Swisseldex](/schnittstellen/swisseldex-sdat-import)
 
-![RCP virtuel (vRCP) – Illustration 10](/img/planung-virtuelle-zev-vzev/10.png)
+![RCP virtuel (vRCP) – Illustration 10](/img/planung-virtuelle-zev-vzev/10_FR.png)
 
 ## FAQ
 

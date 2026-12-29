@@ -57,7 +57,7 @@ Questi dispositivi sono disponibili in Reduxi come integrazione standard tramite
 
 4.  Inserire l'indirizzo IP o il nome host e salvare.
 
-Per la Pico valgono alcune limitazioni nella gestione del carico: tramite Modbus TCP è raggiungibile solo un dispositivo singolo o il master di un gruppo. I dettagli sono riportati in [Particolarità di Pico e Modbus TCP](/schnittstellen/modbus-tcp#aspetti-specifici-di-pico-e-modbus-tcp).
+Per la Pico valgono alcune limitazioni nella gestione del carico: tramite Modbus TCP è raggiungibile solo un dispositivo singolo o il master di un gruppo. I dettagli sono riportati in [Particolarità di Pico e Modbus TCP](/schnittstellen/modbus-tcp).
 
 ## Contatto
 

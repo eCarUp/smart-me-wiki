@@ -22,6 +22,18 @@ Zur besseren Kennzeichnung sind die vererbten Einstellungen blau hinterlegt.
 
 ![Auto Export – Abbildung 2](/img/schnittstellen-auto-export/02.jpg)
 
+Wir empfehlen, nur die Einstellungen des Goldpartners zu verwenden. Ist in jedem Konto eine eigene "Upload Art" hinterlegt, muss zum Beispiel ein geändertes FTP-Passwort in jedem Konto einzeln angepasst werden.
+
+So stellst du bestehende Konten um:
+
+1.  Prüfe im Partner Account die "Upload Art" und gib ihr einen eindeutigen Namen, z. B. mit dem Zusatz "Goldpartner".
+
+2.  Wähle in den einzelnen Konten unter "Zuordnung" bei allen Messpunkten die blau hinterlegte "Upload Art" des Goldpartners.
+
+3.  Lösche danach die eigene "Upload Art" in diesen Konten.
+
+Für das "Export Format" kannst du gleich vorgehen.
+
 ## Massenmutation (Export nochmals anstossen)
 
 Über eine Massenmutation können fin smart-me für mehrere Geräte gleichzeitig neu angestossen werden.

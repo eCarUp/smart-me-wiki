@@ -9,13 +9,15 @@ displayed_sidebar: wikiSidebar
 
 Qui viene descritto come eliminare o disattivare un contatore.
 
-## In generale
+## Informazioni generali
 
-Se un contatore viene eliminato, anche i suoi dati vengono eliminati. Non sarà più possibile recuperarli.
+I dati di un contatore eliminato vengono cancellati in modo irrevocabile e non possono essere ripristinati.
 
-In linea di principio smart-me sconsiglia di eliminare i contatori. In generale raccomandiamo di disattivarli. I contatori disattivati non generano costi di licenza e i dati storici restano sempre consultabili.
+In linea di principio, smart-me sconsiglia di eliminare i contatori. In generale consigliamo di disattivarli. I contatori disattivati non generano costi di licenza ed è possibile accedere in qualsiasi momento ai dati storici.
 
-Eliminare un contatore M-Bus non serve. Alla lettura successiva, se è ancora online, il contatore ricompare nel portale. In questo caso l'unica soluzione è disattivarlo.
+Per i contatori M-Bus l'eliminazione non è efficace, poiché alla lettura successiva i contatori, se ancora online, ricompaiono nel portale; in questo caso la disattivazione è l'unica possibilità.
+
+Se un dispositivo è stato installato nell'account sbagliato, non devi eliminarlo. Installalo di nuovo nell'account corretto: [Posso spostare un dispositivo da un account smart-me a un altro?](/konfiguration/inbetriebnahme/smart-me-geraete#kann-ich-ein-gerät-von-einem-smart-me-konto-zu-einem-anderen-schieben)
 
 ## Disattivare un contatore
 
@@ -27,41 +29,41 @@ Eliminare un contatore M-Bus non serve. Alla lettura successiva, se è ancora on
 
 - Impostazioni avanzate (Erweiterte Einstellungen)
 
-- Impostare «Contatore attivo» (Zähler aktiv) su no
+- Impostare Contatore attivo (Zähler aktiv) su no (nein)
 
-- Salvare (Speichern)
+- Salva (Speichern)
 
-- Selezionare la freccia in alto a sinistra per tornare alla panoramica principale
+- Seleziona la freccia in alto a sinistra per tornare alla panoramica principale
 
-- Ora il contatore appare in grigio
+- Il contatore è ora grigio
 
 
-![Eliminare / disattivare un contatore – figura 1](/img/konfiguration-inbetriebnahme-zaehler-loeschen/01.png)
+![Eliminare / disattivare un contatore – Figura 1](/img/konfiguration-inbetriebnahme-zaehler-loeschen/01.png)
 
-## Disattivare una Pico
+## Disattivare Pico
 
 - Accedere al portale
 
-- Selezionare la configurazione dei contatori e delle cartelle (Zähler und Ordner Konfiguration)
+- Selezionare Configurazione di contatori e cartelle (Zähler und Ordner Konfiguration)
 
-- Selezionare la Pico nell'albero
+- Selezionare Pico nella struttura ad albero
 
-- Modificare il nodo (Knoten editieren)
+- Modifica nodo (Knoten editieren)
 
-- Deselezionare «Contatore attivo» (Zähler aktiv)
+- Deselezionare Contatore attivo (Zähler aktiv)
 
 - Sì (Ja)
 
-- Salvare (Speichern)
+- Salva (Speichern)
 
-- Ora la Pico appare in grigio
+- La stazione Pico è ora grigia
 
 
-![Eliminare / disattivare un contatore – figura 2](/img/konfiguration-inbetriebnahme-zaehler-loeschen/02.png)
+![Eliminare / disattivare un contatore – Figura 2](/img/konfiguration-inbetriebnahme-zaehler-loeschen/02.png)
 
 ## Eliminare un contatore
 
-- Un contatore eliminato non può essere ripristinato
+- L'eliminazione è irrevocabile
 
 - Accedere al portale
 
@@ -69,16 +71,16 @@ Eliminare un contatore M-Bus non serve. Alla lettura successiva, se è ancora on
 
 - Selezionare l'ingranaggio in alto a destra
 
-- Verificare che il numero di serie sia corretto. Il campo non può essere vuoto.
+- Verificare che il numero di serie sia corretto. Il campo non deve essere vuoto.
 
-- Eliminare il dispositivo (Gerät Löschen)
+- Elimina dispositivo (Gerät Löschen)
 
-- Verificare che il numero di serie sia corretto. Il campo non può essere vuoto.
+- Verificare che il numero di serie sia corretto. Il campo non deve essere vuoto.
 
 - Sì (Ja)
 
-- Selezionare la freccia in alto a sinistra per tornare alla panoramica principale.
+- Seleziona la freccia in alto a sinistra per tornare alla panoramica principale.
 
-- Ora il contatore è eliminato.
+- Il contatore è ora eliminato.
 
-![Eliminare / disattivare un contatore – figura 3](/img/konfiguration-inbetriebnahme-zaehler-loeschen/03.png)
+![Eliminare / disattivare un contatore – Figura 3](/img/konfiguration-inbetriebnahme-zaehler-loeschen/03.png)

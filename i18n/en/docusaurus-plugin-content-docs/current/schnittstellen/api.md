@@ -9,7 +9,7 @@ sidebar_label: 'API'
 ### Requirements
 
 The basic functions of the API are available in the Basic model for non-commercial use.
-For commercial use and a higher rate limit, the Professional license is required.
+The Professional license is required for commercial use and a higher rate limit.
 
 ## API description
 
@@ -17,7 +17,7 @@ The API interface provides simple and secure access to the data of smart-me devi
 
 <Kacheln min="22rem">
 
-<Kachel titel="smart-me Swagger page" href="https://api.smart-me.com/swagger/index.html">
+<Kachel titel="smart-me Swagger Seite" href="https://api.smart-me.com/swagger/index.html">
 
 All API calls are documented here and can be tried out directly.
 
@@ -27,11 +27,11 @@ All API calls are documented here and can be tried out directly.
 
 ### Obis codes
 
-Obis codes are standardized identifiers for measured values in energy meters. Each Obis code clearly describes which value is being measured (e.g. current power consumption, meter reading, voltage per phase).
+Obis codes are standardized identifiers for measured values in energy meters. Each Obis code uniquely describes which value is being measured (e.g. current power consumption, meter reading, voltage per phase).
 
 [Obis codes (Excel)](https://drive.google.com/open?id=1eTs4ZXD9AUagGxNEQSof0IWHkZg54nsK6SyHp4ygDSc&authuser=0)
 
-Tip for decoding: On this [website](https://www.kbr.de/de/obis-kennzeichen/obis-kennzeichen#obis-kennzeichensystem) you can read up on the coding system. If you click on a medium there, you can see what each digit of the code stands for. 
+Tip for decoding: On this [website](https://www.kbr.de/de/obis-kennzeichen/obis-kennzeichen#obis-kennzeichensystem) you can read up on how the coding system works. If you click on a medium there, you will see what each of the digits in the code stands for. 
 
 ### DeviceID
 
@@ -69,9 +69,9 @@ Keys can be created in the web portal under API, Api Keys:
 
 ### Claims
 
-Both ApiKeys and oAuth 2.0 support claims in order to grant only limited permissions.
+Both API keys and oAuth 2.0 support claims, so that only limited permissions are granted.
 
-You can find a list of the endpoint-to-claims mapping here: 
+You can find a list mapping the endpoints to claims here: 
 
 [](https://drive.google.com/open?id=1b2bYdjBi4iCf7fUxpEPO9e8DNuhtEvA4_wIDKAJsiq0 "Open Spreadsheet, Claims in new window")
 
@@ -81,7 +81,7 @@ Claims
 
 ## OAuth 2.0 (recommended)
 
-smart-me supports the OAuth 2.0 authorization framework. External applications can request access to an account without knowing the login credentials. You will find more information further below.
+smart-me supports the OAuth 2.0 authorization framework. External applications can request access to an account without knowing the login credentials. You can find more information below.
 
 ### OAuth information
 
@@ -89,40 +89,40 @@ smart-me supports the OAuth 2.0 authorization framework. External applications c
 
 ### Setting up OAuth in the smart-me portal
 
-To use oAuth, you need an account with the Professional [license model](/planung/cloud-lizenzen). If you do not yet have an account with the Professional license model, you must purchase 1 license.
+To use oAuth, you need an account with the Professional [license model](/planung/cloud-lizenzen). If you do not yet have an account with the Professional license model, you need to purchase 1 license.
 
 - [Log in to the smart-me portal](https://www.smart-me.com/Login.aspx)
 
-- On the left, click API
+- Click API on the left
 
 
 ![API – Figure 4](/img/schnittstellen-api/04.png)
 
-Add oAuth applications (oAuth Applikationen hinzufügen)
+Adding oAuth applications
 
-- Confidential (limited to 3 client IDs)
+- Confidential (Vertraulich) (limited to 3 client IDs)
 
     - Client ID and client secret are generated
 
     - For confidential applications that can store the password (secret) securely.
 
-    - We recommend using the "Authorization Code Flow with PKCE" and the "Device Code Flow".
+    - We recommend using the "Authorization Code Flow with PKCE" and "Device Code Flow".
 
-- Public (limited to 3 client IDs)
+- Public (Öffentlich) (limited to 3 client IDs)
 
     - Client ID is generated
 
     - For public applications that cannot keep the secret confidential, e.g. web or mobile apps.
 
-    - We recommend using the "Authorization Code Flow with PKCE" and the "Device Code Flow"
+    - We recommend using the "Authorization Code Flow with PKCE" and "Device Code Flow"
 
-- Device (limited to 50 client IDs)
+- Device (Gerät) (limited to 50 client IDs)
 
     - Client ID and client secret are generated
 
-    - Can be used as a replacement for Basic Authentication in embedded devices that have no graphical interface.
+    - Can be used as a replacement for Basic Authentication in embedded devices that do not have a graphical interface.
 
-    - Supports only the "client credentials" OAuth flow.
+    - Only supports the OAuth flow "client credentials".
 
 
 Required information:
@@ -138,7 +138,7 @@ Required information:
 
 ### Grants & Endpoints
 
-The implementation of OAuth is not described in our wiki. You will find the information needed to implement oAuth on this page: [https://oauth.net/2/](https://oauth.net/2/) 
+The implementation of OAuth is not described in our wiki. You can find the information you need to implement oAuth on this page: [https://oauth.net/2/](https://oauth.net/2/) 
 
 Supported Grants (Flows) for oAuth Confidential and Public Applications:
 
@@ -163,6 +163,33 @@ smart-me Endpoints
 \- Token: /api/oauth/token/
 
 \- Device Code: /api/oauth/device
+
+### Setting up access with client credentials
+
+This is how software accesses the data in your account without a user login, for example a building management system:
+
+1. In the smart-me portal, under API, add an OAuth application of the type "Device (Client Credentials)" (Gerät (Client Credentials)) and select the required permissions.
+2. Pass on the **Client ID** and the **Client secret** to the person setting up the interface. The user name and password of the smart-me account are not used with OAuth; they belong to Basic Auth.
+3. The software uses them to obtain an access token from `https://api.smart-me.com/oauth/token`. In doing so, it must specify the required permissions in the `scope` parameter, for example `device.read` to read device data.
+4. Every API call contains the token in the HTTP header: Authorization: Bearer &lt;access token>
+
+You can find a complete example in Python under [API examples](#api-examples).
+
+The credentials can also be tested without your own software: On the [Swagger page](https://api.smart-me.com/swagger/index.html), click "Authorize" in the top right, enter the client ID and the client secret under "OAuth2 (OAuth2, clientCredentials)" and select the scopes. You can also see all available scopes there.
+
+<details id="oauth-client-id-ungueltig">
+<summary>Why do I get the message "The specified 'client_id' is invalid"?</summary>
+
+The client ID is not known to smart-me. Check whether the user name of the smart-me account has been entered instead of the client ID.
+
+</details>
+
+<details id="oauth-token-ohne-geraetedaten">
+<summary>Why do I receive an access token but cannot read any device data?</summary>
+
+Check whether the appropriate `scope` was specified when obtaining the token, for example `device.read`. The permission must also be selected for the OAuth application in the smart-me portal.
+
+</details>
 
 ## Real-time API (webhook)
 
@@ -256,9 +283,9 @@ message DeviceValue {
 }
 ```
 
-## Gold partner API
+## Gold partner - API
 
-To use our gold partner API, you need the smart-me Goldpartner license model. Further information about this license model can be requested from our sales team.
+To be able to use our API - Gold partner, you must have the smart-me gold partner license model. Further information on this license model can be requested from Sales.
 
 ### Endpoints
 
@@ -400,7 +427,7 @@ PartnerVisualization
 
 ### REST API samples
 
-This lets you retrieve any data sets we make available. [https://api.smart-me.com/swagger/index.html](https://api.smart-me.com/swagger/index.html) 
+You can use this to retrieve any of the data records that we make available. [https://api.smart-me.com/swagger/index.html](https://api.smart-me.com/swagger/index.html) 
 
 Python (controlling inputs and outputs)
 
@@ -457,7 +484,7 @@ except requests.exceptions.RequestException as e:
 
 
 
-HTML / JavaScript (show all devices with meter reading and last connection)
+HTML / Javascript (displaying all devices with meter reading and last connection)
 
 ```
 <html>
@@ -572,13 +599,13 @@ print('OAuth:', oauth_response.status_code) #Returns 200 if successful
 
 
 
-API client library for .NET
+API client library for .Net
 
-To integrate the smart-me API functionality into your .NET application, you can use [this library](https://github.com/eCarUp/smartme-api-client-library-dotnet). It makes HTTP requests to the smart-me REST API. All HTTP request and response bodies are mapped to .NET classes.
+To integrate the smart-me API functionality into your .Net application, you can use [this library](https://github.com/eCarUp/smartme-api-client-library-dotnet). It makes HTTP requests to the smart-me REST API. All HTTP request and response bodies are mapped to .Net classes.
 
 ## Real-time API (webhook) examples
 
-The smart-me real-time API sends the data serialized with Google protobuffer
+The smart-me Realtime API sends the data serialized with google protobuffer
 
 Proto file
 

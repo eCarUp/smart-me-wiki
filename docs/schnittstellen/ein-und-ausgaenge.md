@@ -21,6 +21,24 @@ Die smart-me Meter verfügen über einen oder mehrere Ausgänge, welche als Impu
 </div>
 </div>
 
+### Was bedeutet potentialfrei?
+
+Potentialfrei heisst: Der Kontakt ist elektrisch vom Rest des Zählers getrennt und liefert selbst **keine Spannung**. Die Spannung muss immer von aussen kommen, bei den Ausgängen wie beim Eingang.
+
+- **Ausgänge (S0\_0 und S1):** Sie funktionieren wie ein Schalter. Sie öffnen oder schliessen einen Stromkreis, den du selbst mit Spannung versorgst.
+
+- **Eingang (E1):** Er erkennt, ob eine Spannung anliegt. Nur einen Schalter zwischen "+" und "-" anzuschliessen reicht deshalb nicht, es braucht zusätzlich eine Spannungsquelle.
+
+Entscheidend ist der Spannungsunterschied zwischen "+" und "-", nicht die Spannung an einem einzelnen Anschluss. Beispiel für einen Eingang, der 12 V Gleichspannung benötigt:
+
+| Anschluss "+" | Anschluss "-" | Unterschied | Signal wird erkannt |
+| --- | --- | --- | --- |
+| 12 V | 0 V | 12 V | Ja |
+| 112 V | 100 V | 12 V | Ja |
+| 12 V | nicht angeschlossen | keiner | Nein |
+
+Es müssen also immer beide Anschlüsse verdrahtet sein. Die Zeile mit 112 V dient nur der Erklärung. In der Praxis wird "-" bei Gleichspannung mit GND und bei 230 VAC mit dem Neutralleiter verbunden.
+
 ### Externe Beschaltung der Ein- und Ausgänge
 
 E1 mit Tarifsignal oder Lastabwurf ansteuern

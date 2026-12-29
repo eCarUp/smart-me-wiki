@@ -1,15 +1,17 @@
 ---
-title: 'Import 15 minutes pour bornes de recharge'
+title: 'Importation 15 minutes des bornes de recharge'
 slug: '/schnittstellen/ladestation-15-minuten-import'
-description: 'Vous avez besoin d''un abonnement eCarUp Premium par borne pour facturer les données importées ou les transférer vers d''autres systèmes.'
-sidebar_label: 'Import 15 minutes pour bornes de recharge'
+description: 'Il vous faut un abonnement eCarUp Premium par borne pour facturer les données importées ou les transférer vers d''autres systèmes.'
+sidebar_label: 'Importation 15 minutes des bornes de recharge'
 ---
-<Menueweg>Intégrations → Importation de tiers</Menueweg>
+<Menueweg>Intégrations → Importation de tiers (Schnittstellen → Drittanbieter-Import)</Menueweg>
 
-### Prérequis
+### Condition préalable
 
-Vous avez besoin d'un abonnement eCarUp Premium par borne pour facturer les données importées ou les transférer vers d'autres systèmes.
+Il vous faut un abonnement eCarUp Premium par borne pour facturer les données importées ou les transférer vers d'autres systèmes.
 
-Vous trouverez une vue d'ensemble détaillée sur la page du wiki eCarUp [Import de données 15 minutes](https://ecarupwiki.smart-me.com/funktionen/15-minuten-datenimport).
+L'importation nécessite un compte smart-me complet comme destination. Un accès locataire créé sous [Réglages → Utilisateurs (Konfiguration → Benutzer)](/konfiguration/benutzerkonfiguration) ne suffit pas.
 
-[Connexion à l'outil d'import](https://sm-3rdparty-import-web-prod.azurewebsites.net/)
+Vous trouverez un aperçu détaillé sur la page du wiki eCarUp [Importation de données 15 minutes](https://ecarupwiki.smart-me.com/funktionen/15-minuten-datenimport).
+
+[Connexion à l'outil d'importation](https://sm-3rdparty-import-web-prod.azurewebsites.net/)

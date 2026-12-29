@@ -11,19 +11,19 @@ symbol: 'gemeinschaft'
 
 A vZEV (virtual ZEV) is an association for own consumption that includes the grid. Unlike a conventional ZEV (association for own consumption), where all buildings must share one and the same grid connection, a vZEV makes it possible to combine several grid connections on one and the same low-voltage transformer (&lt; 1kV).
 
-Besides this basic requirement, further points need to be clarified as to whether a vZEV is possible in the neighbourhood and with whom.
+In addition to this basic requirement, further points must be clarified to determine whether and with whom in the neighbourhood a vZEV can be set up.
 
 These include:
 
-- the actual grid topology
+- actual grid topology
 
-- connection types (sleeve networks or distribution cabinets)
+- connection types (joint-based networks or distribution cabinets)
 
 <Video src="cTF9C7b3QwU" title="YouTube video, webinar recording «Implementing a virtual ZEV (vZEV) with smart-me»" />
 
 [0:00](https://www.youtube.com/watch?v=cTF9C7b3QwU&t=0s) Introduction to the vZEV webinar
 
-[03:47](https://www.youtube.com/watch?v=cTF9C7b3QwU&t=227s) Usable metering infrastructure for vZEV
+[03:47](https://www.youtube.com/watch?v=cTF9C7b3QwU&t=227s) Metering infrastructure that can be used for vZEV
 
 [16:00](https://www.youtube.com/watch?v=cTF9C7b3QwU&t=960s) Self-consumption models
 
@@ -33,29 +33,29 @@ These include:
 
 [35:18](https://www.youtube.com/watch?v=cTF9C7b3QwU&t=2118s) FAQ 
 
-### Step 1: Initial vZEV assessment
+### Step 1: Initial vZEV clarification
 
-This initial assessment of these topics is requested directly from the distribution system operator (DSO).
+This initial clarification of these topics is requested directly from the distribution grid operator.
 
-Afterwards it becomes clear whether a vZEV is possible and, if so, with which participants.
+It will then be clear whether a vZEV is possible and, if so, with which participants.
 
-The DSO must provide this information, with a positive or negative response and the reasons for it, within 14 days at the latest.
+The distribution grid operator must provide this information within 14 days at the latest, with a positive or negative response and the reasons for it.
 
 ### Step 2: Determine participants and apply for the vZEV
 
-In a second step, interest must be assessed. You notify the potential participants of the possibility of taking part in the vZEV.
-Both the information about this and the positive responses should be recorded in writing with signatures confirming participation.
-These will be needed later for the data transfer authorization, as well as an attachment to contracts and other documents.
+In a second step, the level of interest must be clarified. You notify the potential participants of the possibility of taking part in the vZEV.
+Both the information about this and the positive replies should be recorded in writing, with signatures confirming participation.
+These will be needed later for the data transmission approval, and also as an enclosure to contracts and other documents.
 
-At this point, an official vZEV registration including all interested parties must be submitted to the DSO. Within 3 months, further points regarding the vZEV are checked and completed.
+At this point, an official vZEV registration with all interested parties must be submitted to the distribution grid operator. Within 3 months, further points relating to the vZEV are checked and completed.
 
-- Production capacity must be at least 10% of the consumption capacity.
+- The production capacity must be at least 10% of the consumption capacity.
 
-- Are all participants behind the same connection point at low-voltage level?
+- Are all participants located behind the same connection point at low-voltage level?
 
 - Are smart meters already installed at all locations or not? (If not, they must be retrofitted)
 
-- Is further hardware available for reading the metering points locally and/or is there an application for SDTA transmission via Swisseldex?
+- Is further hardware available for local reading of the metering points and/or has an application for SDTA transmission via Swisseldex been made?
 
 Once all of the above points have been fulfilled and around 3 months have passed, the vZEV can start operating.
 
@@ -67,13 +67,13 @@ Once all of the above points have been fulfilled and around 3 months have passed
 
 ## vZEV models
 
-### vZEV single building (virtually balanced ZEV)
+### Single-building vZEV (virtually balanced ZEV)
 
-One building shares a common house connection.
+A building shares a common house connection.
 
-Switching from the DSO model to a vZEV is easy.
+Switching from the distribution grid operator model to a vZEV is easy.
 
-In principle, the previous DSO model is simply managed and billed privately as a vZEV and is thus detached from the DSO's services.
+In principle, the previous distribution grid operator model is then simply managed and billed privately as a vZEV and is therefore independent of the services of the distribution grid operator.
 
 ![Virtual ZEV (vZEV) – Figure 3](/img/planung-virtuelle-zev-vzev/03_EN.png)
 
@@ -81,13 +81,13 @@ In principle, the previous DSO model is simply managed and billed privately as a
 
 Several ZEVs or buildings with their own grid connection share the same low-voltage connection (&lt;1kV)
 
-These may now use the connecting lines between the buildings to transmit solar power.
+They may now use the connecting lines between the buildings to transmit solar power.
 
-This means that the energy produced in the buildings on the left is also made available to the apartment buildings on the right.
+This means that the energy produced in the buildings on the left is also made available to the multi-family houses on the right.
 
-But not to the single-family house, as it is located outside the approved topology of a vZEV.
+It is not, however, made available to the single-family house, as this is located outside the approved topology of a vZEV.
 
-The topology requirements for eligible participation in the vZEV are defined in more detail below.
+The topology requirements for eligibility to participate in the vZEV are defined in more detail below.
 
 ![Virtual ZEV (vZEV) – Figure 4](/img/planung-virtuelle-zev-vzev/04_EN.png)
 
@@ -101,69 +101,79 @@ The topology requirements for eligible participation in the vZEV are defined in 
 
 ## Possible members of a vZEV and metering technology
 
-In a vZEV, different infrastructures from the grid operator and from the private sphere can come together. The metering of the various buildings can be provided in different ways and is combined in the vZEV into a uniform tariff model.
+In a vZEV, different infrastructures from the grid operator and from the private sector can come together. The metering of the various buildings can be provided in different ways and is combined in the vZEV into a uniform tariff model.
 
-- Former practice model (DSO)
+- Former practice model (distribution grid operator)
 
-- ZEV with private metering (balancing meter from the DSO)
+- ZEV with private metering (balance meter from the distribution grid operator)
 
 - Single-family houses with solar production
 
-- Individual apartments and houses without solar production with private metering or DSO metering.
+- Individual apartments and houses without solar production, with private metering or distribution grid operator metering.
 
 ![Virtual ZEV (vZEV) – Figure 8](/img/planung-virtuelle-zev-vzev/08_EN.png)
 
 ## Meter infrastructure for the vZEV tariff model
 
-The tariffs of a vZEV are based on the equal treatment of the participants. All participants have an equal claim to the solar power currently being produced.
+The tariff structure of a vZEV is based on the equal treatment of participants. All participants are entitled to an equal share of the solar power currently being produced.
 
-For the tariffs of the various models to work together, selected meter units are required so that they can be stored as a reference in our tariff.
+For the tariffs of the different models to work together, selected meter units are required so that they can be stored as a reference in our tariff.
 
-The following figure shows all relevant metering points required for correct balancing and tariff calculation for each infrastructure.
+The following image shows all relevant metering points that are required for correct balancing and tariff calculation for each infrastructure.
 
 ![Virtual ZEV (vZEV) – Figure 9](/img/planung-virtuelle-zev-vzev/09_EN.png)
 
-### Ex-practice model (privatized former DSO model converted to a vZEV)
+### Former practice model (privatised former distribution grid operator model converted to a vZEV)
 
-In this model there is no metering point serving as a balancing meter, neither from the energy supplier nor private. This ZEV is therefore balanced virtually.
-This requires metering of all producers and all consumers. The model works as a single building, but also as part of an extended vZEV.
+In this model, there is no metering point acting as a balance meter, neither from the energy supplier nor private. This ZEV is therefore balanced virtually.
+This requires the metering of all producers and all consumers. The model works as a single building, but also as part of an extended vZEV.
 
-### Private ZEV (with balancing meter)
+### Private ZEV (with balance meter)
 
-In this model there is at least one metering point of the energy supplier at the main ZEV connection point. The data of this metering point can be imported into smart-me either via a private sub-metering or via the energy supplier's data hub.
+In this model, there is at least one metering point of the energy supplier at the main connection point of the ZEV. The data from this metering point can be imported into smart-me either via private sub-metering or via the energy supplier's data hub.
 
 Private sub-metering enables efficient real-time control of the ZEV, which is only possible to a limited extent with the energy supplier's meter.
+
+**Advantages of private sub-metering:**
+
+- **Optimise consumption:** Private smart-me meters deliver real-time data. This makes it possible, for example, to switch on boilers, heat pumps and charging stations when solar power is available. The energy supplier's data, by contrast, only arrives about every 24 hours as 15-minute values. That is sufficient for billing, but not for control.
+
+- **Live visualization:** [Visualizations](/konfiguration/visualisierung) with live values, for example for the participants, also need the real-time data from private smart-me meters. With the energy supplier's data, the display is only updated about once a day.
+
+- **Save on meter rental:** If the energy supplier meters each apartment individually, its meter rental is charged for each of these meters. With private metering, it only needs the meter at the house connection, so the rental is only charged once per house connection and is shared among all participants. This is offset by the costs of the private meters and their [licenses](/planung/cloud-lizenzen).
+
+Note: Whether you may charge the meter rental for the house connection separately depends on the selected [solar tariff calculation](/konfiguration/billing/stromtarife-definieren). With the flat-rate method (80%), it is already covered.
 
 [More about the metering concept of private ZEVs](/planung/zev-zusammenschluss-zum-eigenverbrauch)
 
 ### House with solar production (single-family house)
 
-In this model there is at least one metering point of the energy supplier at the main connection point and in some cases also a production meter.
-Tariff calculation for a terraced house is possible without a solar production meter. Ideally, however, the solar production of the terraced house is also metered, either by the DSO or privately.
+In this model, there is at least one metering point of the energy supplier at the main connection point and in some cases also production metering.
+Tariff calculation for a terraced house is possible without a solar production meter. Ideally, however, the solar production of the terraced house is also metered, either by the distribution grid operator or privately.
 This data can be collected by metering with a smart-me Telstar as private metering or as a data hub import via Swisseldex.
 
 ### House or apartment without solar production (single-family house)
 
-In this model there is at least one metering point of the energy supplier at the house connection. The data of these consumers can be collected as a data hub import via Swisseldex.
+In this model, there is at least one metering point of the energy supplier at the house connection. The data of these consumers can be collected as a data hub import via Swisseldex.
 
-An apartment building without a solar system but with private metering follows the metering infrastructure of a ZEV without production.
+A multi-family house without a solar system but with private metering follows the metering infrastructure of the ZEV without production.
 
 [Details on configuring vZEV tariffs](/konfiguration/billing/stromtarife-definieren)
 
 ## Plan your project now with our configurator
 
-Based on your input, the project configurator creates a bill of materials of all smart-me products, the number of metering points and a visual schematic for review.
+Based on your information, the project configurator creates the parts list of all smart-me products, the number of metering points and a visual diagram for checking.
 
-Ideal for planners and electricians.
+Ideal for planners and electrical professionals.
 
 [Projektkonfigurator](/planung/projektkonfigurator)
 
 ## Metering data import for the energy suppliers' metering points
 
 The metering data of the relevant metering points can be imported via the Swisseldex data hub.
-Smart-me is listed as a recipient of this data at Swisseldex. 
+Smart-me is listed with Swisseldex as a recipient of this data. 
 
-Upon request and authorization, the energy suppliers send the data via Swisseldex to the smart-me import data hub. The data can then be managed, visualized and billed in the respective smart-me account.
+Following a request and approval, the energy suppliers send the data via Swisseldex to the smart-me import data hub. The data can then be managed, visualised and billed in the respective smart-me account.
 
 Properties of the energy suppliers' data:
 
@@ -175,60 +185,60 @@ Properties of the energy suppliers' data:
 
 - Provided approx. every 30 days, verified
 
-You can find detailed instructions for the data import here: [Details on the Swisseldex import](/schnittstellen/swisseldex-sdat-import)
+Detailed instructions for the data import can be found here: [Details on the Swisseldex import](/schnittstellen/swisseldex-sdat-import)
 
 ![Virtual ZEV (vZEV) – Figure 10](/img/planung-virtuelle-zev-vzev/10_EN.png)
 
 ## FAQ
 
 <details id="kann-ein-vzev-in-einem-muffennetz-entstehen">
-<summary>Can a vZEV be created in a sleeve network?</summary>
+<summary>Can a vZEV be created in a joint-based network?</summary>
 
-Yes, it is possible, but the requirements for it are only very rarely met.
+Yes, it is possible, but the requirements for this are only very rarely met.
 
-For a vZEV to be created in a sleeve network, all buildings must share exactly the same sleeve. Otherwise the public grid between one sleeve and the next is included, which no longer complies with vZEV regulations.
+For a vZEV to be created in a joint-based network, all buildings must share exactly the same cable joint. Otherwise, the public grid between one joint and the next is included, which no longer complies with the vZEV regulations.
 
 </details>
 
 <details id="kann-ein-gebäude-ohne-solaranlage-einem-vzev-beitreten-und-die-vnb-zähler-durch-privatzähler-ersetzen">
-<summary>Can a building without a solar system join a vZEV and replace the DSO meters with private meters?</summary>
+<summary>Can a building without a solar system join a vZEV and replace the distribution grid operator's meters with private meters?</summary>
 
-Yes, for the in-house production and consumption metering.
+Yes, for the production and consumption metering inside the building.
 Within the established vZEV, the vZEV operator is independently responsible for metering and billing. This also implies that the vZEV operator can use the metering equipment of their choice for the entire vZEV.
 
-However, the distribution system operator naturally also needs metering points of its own for counter-metering and balancing the vZEV. It must set these accordingly.
+Naturally, the distribution grid operator also needs metering points of its own for cross-checking and balancing the vZEV. It must install these accordingly.
 
-If an apartment building without a solar system wants to join the vZEV, a private meter can be installed for each billing unit. The distribution system operator must then set a metering point at the house connection accordingly.
+If a multi-family house without a solar system now wants to join the vZEV, a private meter can be installed for each billing unit. However, the distribution grid operator must then install a metering point at the house connection accordingly.
 
 </details>
 
 <details id="ist-eine-verschachtelung-von-mehreren-zev-in-einer-vzev-möglich">
-<summary>Is it possible to nest several ZEVs within a vZEV?</summary>
+<summary>Is it possible to nest several ZEVs in one vZEV?</summary>
 
 Yes and no.
 
-It is possible to form a vZEV from two existing ZEVs on the same transformer connection.
-However, it is not possible for the two ZEVs to continue to exist individually in legal terms.
-From a legal point of view, these two ZEVs become a single (v)ZEV.
+It is possible to establish a vZEV from two existing ZEVs on the same transformer connection.
+However, it is not possible for the two ZEVs to continue to exist as separate legal entities.
+From a legal perspective, these two ZEVs become a single (v)ZEV.
 
 The two ZEVs are therefore legally dissolved and replaced by one (v)ZEV.
 
 </details>
 
 <details id="kann-die-interne-tarifierung-und-der-strompreis-des-zev-oder-vzevs-frei-gewählt-werden">
-<summary>Can the internal tariff structure and the electricity price of the ZEV or vZEV be chosen freely?</summary>
+<summary>Can the internal tariff structure and the electricity price of the ZEV or vZEV be freely chosen?</summary>
 
 Yes and no.
 
-It is regulated in exactly the same way as for the ZEV.
+The rules are exactly the same as for the ZEV.
 
-The tariff structure within a ZEV or a vZEV may be determined under private law and may differ from the distribution system operator's offering.
-However, the legal principles of the ZEV regarding pricing still apply.
+The tariff structure within a ZEV or a vZEV may be regulated independently under private law and may differ from what the distribution grid operator offers.
+However, the legal principles of the ZEV regarding pricing must still be applied.
 
 Example:
-If grid electricity is charged as a single tariff with a power tariff, it may also be decided within the ZEV or vZEV to offer only a single tariff or a dual tariff.
+If grid electricity is regulated as a single tariff with a capacity tariff, it may also be decided within the ZEV or vZEV to offer only a single tariff or a dual tariff.
 However, it must be ensured that, regardless of the chosen tariff structure, no more money is collected than the grid electricity actually cost.
 
-The internal solar power must also follow the rules and, depending on the rule applied, may not cost more than 80% to max. 100% of the equivalent grid electricity.
+Internal solar power must also follow the rules and, depending on the rule applied, may not cost more than 80% up to a maximum of 100% of the equivalent grid electricity.
 
 </details>

@@ -6,7 +6,7 @@ sidebar_label: 'Pico errors'
 ---
 This page explains the known Pico errors.
 
-### RFID is not detected.
+### RFID is not recognised.
 
 Meaning: 
 
@@ -32,7 +32,9 @@ Action:
 
 ### Reduced charging power
 
-If the Pico delivers less power than it should, a phase may not be connected correctly, or a fuse may have tripped. By clicking on "Normal" ("Normal"), you can view the voltages and currents, similar to the electricity meters.
+If the Pico delivers less power than it should, one phase may not be connected correctly or a fuse may have tripped. By clicking on "Normal", you can view the voltages and currents, similar to the electricity meters.
+
+Check the voltage of the three phases there: around 230 V is normal. If a phase shows 0 V, it has no power. In this case, have the fuse and the connection checked by a qualified electrician.
 
 ### Black screen (no display)
 
@@ -41,13 +43,13 @@ If the Pico delivers less power than it should, a phase may not be connected cor
 
 Meaning: 
 
-- Pico screen displays nothing. 
+- Pico screen shows nothing. 
 
 Possible causes:
 
 - Pico has no power
 
-- RCD has tripped
+- The RCD has tripped
 
 - Pico has an error in the local software
 
@@ -55,15 +57,15 @@ Action:
 
 - If the Pico is offline
 
-    - Step 1: disconnect the power and switch it back on.
+    - Step 1: Disconnect it from the power supply and switch it on again.
 
-    - Step 2: Check whether Application Version 1.xx is installed ([Check hardware version](https://webforms.smart-me.com/connect/deviceoverview.aspx)); if so, [fill in an RMA](/rma-antragsformular-schweiz) with the error description: Black screen with Application Version 1.xx
+    - Step 2: Check whether it has Application Version 1.xx ([check hardware version](https://webforms.smart-me.com/connect/deviceoverview.aspx)); if so, [fill in the RMA](/rma-antragsformular-schweiz) with the error description: Black screen with Application Version 1.xx
 
-    - Step 3: If this does not help, contact support.
+    - Step 3: If this does not help, contact Support.
 
 - If the Pico is online, it can be restarted via the smart-me portal. (Select Pico / gear icon at the top right / Advanced actions (Erweiterte Aktionen) / Restart (Neustart))
 
-- If the RCD trips, it may be an isolated case. If it happens more frequently, please contact us. Except for the "IONIQ 5" and "Zoé": in isolated cases, these cars trip the RCD at the end of the charging session; as a manufacturer of charging stations, there is nothing we can do about this.
+- If the RCD trips, it may be an isolated case. If it occurs more frequently, please contact us. The exceptions are the "IONIQ 5" and "Zoé": with these cars, the RCD trips in isolated cases at the end of the charging session, and as a manufacturer of charging stations we cannot change this.
 
 </div>
 <div className="col col--4 bild--voll">
@@ -79,23 +81,23 @@ When a car is plugged in, the following should normally happen with
 
 - Authentication None 
 
-    - The standby image disappears and a sequence with a charging start appears
+    - The standby image should disappear and a sequence with a charging start should appear
 
 - Authentication eCarUp Backend 
 
-    - the screen with "Auth RFID App" appears.
+    - the image with "Auth RFID App" should appear.
 
 
 If this is not the case, please proceed as follows
 
-- Check on the car that the cable is plugged in correctly.
+- Check on the car whether the cable is plugged in correctly.
 
-- On the Pico, make sure that the cable is fully inserted.
+- Make sure on the Pico that the cable is inserted as far as it will go.
 
 
 If it still does not respond, the station operator must check whether a cable is permanently attached to the station.
 
-- If this is the case, please make sure that the option "Cable always locked" ("Kabel immer fest verriegelt") is enabled in the smart-me portal. 
+- If this is the case, please make sure that the option "Cable always permanently locked" ("Kabel immer fest verriegelt") is activated in the smart-me portal. 
 
 - If this is not the case, please do so.
 
@@ -119,9 +121,9 @@ Possible causes:
 
 - A damp charging cable that is permanently connected.
 
-- Charging cable that froze overnight and thawed again.
+- A charging cable that froze overnight and has thawed again.
 
-- Defect in the cable or car. This can be tested by having another car charge at the station or by charging the car causing the error at another Pico.
+- Defect in the cable or car. This can be tested by charging another car at the station or by charging the car that causes the error at another Pico.
 
 - Defect in the Pico electronics, e.g. water damage.
 
@@ -130,7 +132,7 @@ Possible causes:
 
 Action:
 
-- Once the error has been triggered, the station must be restarted to reset the error.
+- If the error has been triggered, the station must be restarted to reset the error.
 
 </div>
 <div className="col col--4 bild--voll">
@@ -154,12 +156,12 @@ Action:
 
 - Restart the Pico once, either via the cloud or locally. This recalibrates the sensor for the cable lock.
 
-- In most cases, it is also sufficient to insert the cable properly (with some force) and try again.
+- In most cases, it is also sufficient to plug the cable in properly (with a little force) and try again.
 
 
 Display in the portal
 
-- Cable lock failed (Kabelverriegelung fehlgeschlagen)
+- Cable locking failed (Kabelverriegelung fehlgeschlagen)
 
 </div>
 <div className="col col--4 bild--voll">
@@ -185,7 +187,7 @@ Meaning:
 
 Action: 
 
-- If a restart does not have the desired effect, an RMA must be filled in. Error description: Error 1
+- If a restart does not bring the desired result, an RMA must be filled in. Error description: Error 1
 
 </div>
 <div className="col col--4 bild--voll">
@@ -209,7 +211,7 @@ Meaning:
 
 Action: 
 
-- If a restart does not have the desired effect, an RMA must be filled in. Error description: Error 2
+- If a restart does not bring the desired result, an RMA must be filled in. Error description: Error 2
 
 </div>
 <div className="col col--4 bild--voll">
@@ -226,14 +228,14 @@ Action:
 
 Meaning:  
 
-- An error with the MID energy measuring device
+- An error with the MID electricity meter
 
 
 
 
 Action: 
 
-- If a restart does not have the desired effect, an RMA must be filled in. Error description: Error 3
+- If a restart does not bring the desired result, an RMA must be filled in. Error description: Error 3
 
 </div>
 <div className="col col--4 bild--voll">
@@ -300,7 +302,7 @@ Action:
 
 - Replace / check the charging cable
 
-- No action is required on the Pico. It can be used normally again after 30 seconds.
+- No action is required on the Pico. It can be used again as normal after 30 seconds.
 
 - Check whether at least version 0.0.42 is installed on the Pico. [Firmware update](/konfiguration/firmware-update) 
 
@@ -338,7 +340,7 @@ Actions:
 
 - Check whether the nodes have sufficient current.
 
-- For a more detailed analysis, please call support.
+- For a more detailed analysis, please call Support.
 
 </div>
 <div className="col col--4 bild--voll">
@@ -348,9 +350,9 @@ Actions:
 </div>
 </div>
 
-### High temperature
+### Temperature high
 
-High temperature
+Temperature high
 
 
 
@@ -372,14 +374,14 @@ Action:
 
 - Carry out a firmware update if the version is lower than 0.0.29.
 
-- The display brightness of the Pico should be set to the minimum. This has the greatest effect, as less energy is then generated directly inside the housing.
+- The display brightness of the Pico should be set to the minimum. This has the greatest effect, as less energy is then generated directly in the housing.
 
 
 Car-specific problems
 
-- Hyundai Ioniq 5: In isolated cases, this car trips the RCD at the end of the charging session; as a manufacturer of charging stations, there is nothing we can do about this, since the RCD trips independently of the charging station.
+- Hyundai Ioniq 5: In isolated cases, this car trips the RCD at the end of the charging session, and as a manufacturer of charging stations we cannot change this, because the RCD is tripped regardless of the charging station.
 
-- Zoé: The older models must be configured with a start current of 10A, since they do not start charging with 6A. A test has shown that with a single-phase charging cable, charging also starts when only 6A start current is available. In isolated cases, this car trips the RCD at the end of the charging session; as a manufacturer of charging stations, there is nothing we can do about this, since the RCD trips independently of the charging station.
+- Zoé: The older models must be configured with a starting current of 10A, as they do not start charging at 6A. A test has shown that with a single-phase charging cable, charging starts even if only 6A starting current is available. In isolated cases, this car trips the RCD at the end of the charging session, and as a manufacturer of charging stations we cannot change this, because the RCD is tripped regardless of the charging station.
 
 - Renault Kangoo Electric: Only starts charging from 8A
 
@@ -389,18 +391,18 @@ Car-specific problems
 
     - Solution 1: According to initial experience on 23.01.2026, the problem could also be solved with the latest Audi software. 
 
-    - Solution 2: Install at least version 0.0.33 on the Pico and deactivate the car-id.
+    - Solution 2: Install at least version 0.0.33 on the Pico and deactivate car-id.
 
-- Dacia Spring: Charging does not start. Solution: Install version 0.0.33 and deactivate the car-id on the Pico.
+- Dacia Spring: Charging does not start. Solution: Install version 0.0.33 and deactivate car-id on the Pico.
 
-- Hyundai Ioniq: The car only starts if the RFID card is presented first and charging is then started. Alternatively, the Car-ID must be deactivated.
+- Hyundai Ioniq: The car only starts if the RFID card is held up first and charging is then started. Alternatively, the Car-ID must be deactivated.
 
-- Leapmotor / T03: Cannot cope with phase switching. When the car interrupts charging after one minute, the door must be opened and closed several times on the car.
+- Leapmotor / T03: Cannot cope with phase switching. If charging is interrupted by the car after one minute, the car door must be opened and closed again several times.
 
-- Subaru Solterra: Only starts charging from 8A and with the Car-ID deactivated
+- Subaru Solterra: Only starts charging from 8A and with Car-ID deactivated
 
 - Mazda MX-30: Only starts charging if the Car-ID is deactivated.
 
 - Honda E:ny1: Only starts charging from 8A.
 
-- dongfeng box: Cannot cope with phase switching. When the car interrupts charging after one minute, the door must be unlocked on the car after 7 minutes, and it then starts charging again.
+- dongfeng box: Cannot cope with phase switching. If charging is interrupted by the car after one minute, the car door must be unlocked after 7 minutes, and it then starts charging again.

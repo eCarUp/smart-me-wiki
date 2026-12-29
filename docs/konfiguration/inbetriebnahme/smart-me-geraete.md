@@ -600,10 +600,23 @@ M-Bus Gateway und 1 Phasen Zähler: Diese Geräte können nur mit einem Stromunt
 
 </details>
 
+<details id="muessen-alle-geraete-im-selben-wlan-sein">
+<summary>Müssen alle Geräte einer Liegenschaft im selben WLAN sein?</summary>
+
+Nein. Jedes Gerät verbindet sich selbst über das Internet mit der smart-me Cloud. Die Geräte einer Liegenschaft dürfen deshalb in verschiedenen WLANs mit unterschiedlichen SSIDs sein, zum Beispiel in einer Überbauung mit einem eigenen WLAN pro Haus.
+
+- Jedes WLAN muss die [WiFi Voraussetzungen](#wifi-voraussetzungen) erfüllen.
+
+- Verbinde das Smartphone bei der Installation jeweils mit dem WLAN, in das das Gerät soll.
+
+Auch die Picos einer Lastgruppe müssen nicht im selben WLAN sein. Sie müssen sich aber untereinander über das MESH erreichen: [Pico Lastmanagement](/produkte/pico-ladestation/pico-lastmanagement)
+
+</details>
+
 <details id="kann-ich-mein-gerät-mit-mehreren-wifi-netzwerken-nutzen">
 <summary>Kann ich mein Gerät mit mehreren WiFi-Netzwerken nutzen?</summary>
 
-Ja, das smart-me Gerät (ausser [Pico Ladestation](/produkte/pico-ladestation)) speichert bis zu 3 verschiedene WiFi Netzwerke. Du musst es nur einmal bei jedem Netzwerk installieren und danach wählt das Gerät automatisch immer jenes Netzwerk mit der besten Funkverbindung aus.
+Ja, das smart-me Gerät speichert bis zu 3 verschiedene WiFi Netzwerke. Ausnahme: Die [Pico Ladestation](/produkte/pico-ladestation) speichert nur 1 Netzwerk. Du musst es nur einmal bei jedem Netzwerk installieren und danach wählt das Gerät automatisch immer jenes Netzwerk mit der besten Funkverbindung aus.
 
 </details>
 
@@ -625,6 +638,25 @@ Das WiFi-Passwort wird ausschliesslich auf dem smart-me Gerät gespeichert und n
 <summary>Werden die Einstellungen und Zählerstände gespeichert, falls der Strom ausfällt?</summary>
 
 Ja, das Gerät speichert alle Einstellungen und Werte bei einem Stromausfall. Sobald die Stromversorgung wiederhergestellt ist, verbindet sich das Gerät automatisch mit dem WiFi und kehrt in den Zustand vor dem Ausfall zurück. 
+
+</details>
+
+<details id="daten-vor-der-installation">
+<summary>Warum zeigt ein neuer Zähler Daten aus der Zeit vor der Installation an?</summary>
+
+Das ist kein Defekt. Die Werte wurden erst nach der Montage gemessen, aber mit einem falschen Datum gespeichert.
+
+Der Zähler hat keine Batterie, welche die Uhr ohne Strom weiterlaufen lässt. Nach der Produktion wird er stromlos gemacht, und seine Uhr bleibt zu diesem Zeitpunkt stehen. Sobald der Zähler wieder Strom hat, läuft sie von dort weiter. Das richtige Datum holt er sich über das Internet. Ohne Internetverbindung misst und speichert er deshalb mit dem alten Datum. Diese Werte liefert er nach, sobald er mit der smart-me Cloud verbunden ist.
+
+Beispiel:
+
+1. August: Der Zähler wird produziert und danach stromlos gemacht. Die Uhr bleibt stehen.
+
+1. September: Der Zähler wird montiert und hat Strom, aber noch kein WiFi. Er speichert die Werte ab dem 1. August.
+
+1. September: Der Zähler wird mit dem WiFi verbunden. Die Uhr stimmt ab jetzt, und die Werte der ersten fünf Tage erscheinen im Lastprofil Anfang August.
+
+So vermeidest du es: Verbinde den Zähler möglichst direkt nach der Montage mit dem WiFi. Werte mit falschem Datum lassen sich nachträglich weder korrigieren noch löschen, auch nicht durch den Support.
 
 </details>
 
@@ -667,9 +699,13 @@ Es gibt keine direkte Möglichkeit, die MAC\-Adresse herauszufinden. Wenn du üb
 <details id="kann-ich-ein-gerät-von-einem-smart-me-konto-zu-einem-anderen-schieben">
 <summary>Kann ich ein Gerät von einem smart-me Konto zu einem anderen schieben?</summary>
 
-- Die historischen Daten können nicht verschoben werden. 
+Ja, mit einer Neuinstallation. Das hilft auch, wenn ein Gerät versehentlich im falschen Konto installiert wurde.
 
-- Das Gerät kann jedoch mit einer Neuinstallation in einem anderen Konto installiert werden.
+- Melde dich in der Installer App mit dem richtigen Konto an und führe eine normale [Installation](#kurzanleitung) durch. Das geht nur vor Ort beim Gerät, nicht im Portal am PC.
+
+- Das Gerät muss vorher nicht gelöscht werden. Die letzte Installation bestimmt, in welches Konto das Gerät seine Daten sendet.
+
+- Die historischen Daten können nicht verschoben werden.
 
 </details>
 

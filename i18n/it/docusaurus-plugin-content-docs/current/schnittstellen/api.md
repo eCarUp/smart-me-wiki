@@ -1,23 +1,23 @@
 ---
 title: 'API'
 slug: '/schnittstellen/api'
-description: 'Le funzioni di base dell''API sono disponibili nel modello Basic per l''uso non commerciale.'
+description: 'Le funzioni di base dell''API sono disponibili nel modello Basic per uso non commerciale.'
 sidebar_label: 'API'
 ---
 <Menueweg>Integrazioni → API</Menueweg>
 
 ### Requisiti
 
-Le funzioni di base dell'API sono disponibili nel modello Basic per l'uso non commerciale.
+Le funzioni di base dell'API sono disponibili nel modello Basic per uso non commerciale.
 Per l'uso commerciale e un rate limit più elevato è necessaria la licenza Professional.
 
 ## Descrizione dell'API
 
-L'interfaccia API consente un accesso semplice e sicuro ai dati dei dispositivi smart-me e della piattaforma. Tramite questa interfaccia è possibile richiamare in tempo reale dati di consumo, stato dei dispositivi, valori di misura e altre informazioni e integrarli in sistemi esterni.
+L'interfaccia API consente un accesso semplice e sicuro ai dati dei dispositivi smart-me e della piattaforma. Tramite questa interfaccia è possibile richiamare in tempo reale dati di consumo, stato dei dispositivi, valori misurati e altre informazioni e integrarli in sistemi esterni.
 
 <Kacheln min="22rem">
 
-<Kachel titel="Pagina Swagger di smart-me" href="https://api.smart-me.com/swagger/index.html">
+<Kachel titel="smart-me Swagger Seite" href="https://api.smart-me.com/swagger/index.html">
 
 Qui sono documentate tutte le chiamate API, che possono essere provate direttamente.
 
@@ -25,38 +25,38 @@ Qui sono documentate tutte le chiamate API, che possono essere provate direttame
 
 </Kacheln>
 
-### Codici OBIS
+### Codici Obis
 
-I codici OBIS sono identificativi standardizzati per i valori di misura nei contatori di energia. Ogni codice OBIS descrive in modo univoco quale valore viene misurato (ad es. consumo di corrente attuale, lettura del contatore, tensione per fase).
+I codici Obis sono identificatori standardizzati per i valori misurati nei contatori di energia. Ogni codice Obis descrive in modo univoco quale valore viene misurato (ad es. consumo di elettricità attuale, lettura del contatore, tensione per fase).
 
-[Codici OBIS (Excel)](https://drive.google.com/open?id=1eTs4ZXD9AUagGxNEQSof0IWHkZg54nsK6SyHp4ygDSc&authuser=0)
+[Codici Obis (Excel)](https://drive.google.com/open?id=1eTs4ZXD9AUagGxNEQSof0IWHkZg54nsK6SyHp4ygDSc&authuser=0)
 
-Suggerimento per la decodifica: su questo [sito web](https://www.kbr.de/de/obis-kennzeichen/obis-kennzeichen#obis-kennzeichensystem) puoi consultare la logica della codifica. Facendo clic su un mezzo, vedi il significato di ciascuna cifra del codice. 
+Suggerimento per la decodifica: su questo [sito web](https://www.kbr.de/de/obis-kennzeichen/obis-kennzeichen#obis-kennzeichensystem) puoi leggere come è strutturata la codifica. Se lì fai clic su un mezzo, vedi che cosa indicano le singole cifre del codice. 
 
 ### DeviceID
 
 Il DeviceID è un'assegnazione univoca a un punto di misura, indipendente dal nome.
-Viene indicato sia nell'API sia in [Sistema → Stato (System → Status)](/stoerungsbehebung/systemgesundheit) (funzione Professional)
+È indicato sia nell'API sia in [Sistema → Stato (System → Status)](/stoerungsbehebung/systemgesundheit) (funzione Professional)
 
 ![API – Figura 1](/img/schnittstellen-api/01.png)
 
 ## Autenticazione
 
-### Basic Auth (sconsigliata / obsoleta)
+### Basic Auth (non consigliata / obsoleta)
 
-Attualmente è possibile utilizzare Basic Auth come autenticazione. Questa opzione verrà però rimossa a medio termine per motivi di sicurezza insufficiente. In alternativa si possono usare le API key.
-Il client secret è username:password codificato in Base64.
+Attualmente è possibile utilizzare Basic Auth come autenticazione. A medio termine questa opzione verrà però rimossa a causa della sicurezza insufficiente. In alternativa sono disponibili le API Keys.
+Il Client secret è username:password codificato in Base64.
 
-Ogni chiamata all'API deve contenere l'autenticazione nell'header HTTP: Authorization: Basic &lt;client secret>
+Ogni chiamata dell'API deve contenere l'autenticazione nell'header HTTP: Authorization: Basic &lt;client secret>
 
 Esempio:
 curl -X "PUT" "https://api.smart-me.com/Devices/6a7fae30-c598-4778-8f1f-a14620550274" -H "accept: \*/\*" -H "Authorization: Basic d2VyX2Rhc19sZXNlbl9rYW5uOmhhdF96dXZpZWxfemVpdA=="
 
-### API key (consigliate)
+### API Keys (consigliate)
 
-Le API key consentono un'autenticazione simile a Basic Auth per un accesso semplice a un account. Si crea una key nel portale smart-me e le si assegnano determinate autorizzazioni (Claims (vedi sotto)). La key può poi essere aggiunta all'header HTTP in modo analogo al secret di Basic Auth. 
+Le API Keys consentono un'autenticazione simile a Basic Auth per un accesso semplice a un account. A tale scopo si crea una key nel portale smart-me e le si assegnano determinate autorizzazioni (Claims (vedi sotto)). La key può quindi essere aggiunta nell'header HTTP in modo analogo al secret di Basic Auth. 
 
-Ogni chiamata all'API deve contenere l'autenticazione nell'header HTTP: Authorization: ApiKey &lt;api key>
+Ogni chiamata dell'API deve contenere l'autenticazione nell'header HTTP: Authorization: ApiKey &lt;api key>
 
 Esempio:
 curl -X "PUT" "https://api.smart-me.com/Devices/6a7fae30-c598-4778-8f1f-a14620550274" -H "accept: \*/\*" -H "Authorization: ApiKey MTRH5eUjFXV8U4i1viZF2jHNoUNsnDTx"
@@ -69,7 +69,7 @@ Le key possono essere create nel portale web in API, Api Keys:
 
 ### Claims
 
-Sia le ApiKey sia oAuth 2.0 supportano i Claims, per concedere solo autorizzazioni limitate.
+Sia le ApiKeys sia oAuth 2.0 supportano i Claims, per concedere solo autorizzazioni limitate.
 
 Un elenco della corrispondenza tra endpoint e Claims è disponibile qui: 
 
@@ -81,15 +81,15 @@ Claims
 
 ## OAuth 2.0 (consigliato)
 
-smart-me supporta il framework di autorizzazione OAuth 2.0. Le applicazioni esterne possono richiedere l'accesso a un account senza conoscerne i dati di accesso. Ulteriori informazioni sono riportate più sotto.
+smart-me supporta il framework di autorizzazione OAuth 2.0. Le applicazioni esterne possono richiedere l'accesso a un account senza conoscere le credenziali di accesso. Ulteriori informazioni sono disponibili più avanti.
 
 ### Informazioni su OAuth
 
-smart-me supporta il framework di autorizzazione OAuth 2.0. Le applicazioni esterne possono richiedere l'accesso a un account senza conoscerne i dati di accesso.
+smart-me supporta il framework di autorizzazione OAuth 2.0. Le applicazioni esterne possono richiedere l'accesso a un account senza conoscere le credenziali di accesso.
 
 ### Configurazione di OAuth nel portale smart-me
 
-Il requisito per l'utilizzo di oAuth è un account con il [modello di licenza](/planung/cloud-lizenzen) Professional. Se non disponi ancora di un account con il modello di licenza Professional, devi acquistare 1 licenza.
+Per utilizzare oAuth è necessario un account con il [modello di licenza](/planung/cloud-lizenzen) Professional. Se non hai ancora un account con il modello di licenza Professional, devi acquistare 1 licenza.
 
 - [Login nel portale smart-me](https://www.smart-me.com/Login.aspx)
 
@@ -100,29 +100,29 @@ Il requisito per l'utilizzo di oAuth è un account con il [modello di licenza](/
 
 Aggiungere applicazioni oAuth
 
-- Riservata (limitata a 3 Client ID)
+- Riservata (Vertraulich) (limitata a 3 Client ID)
 
     - Vengono generati Client ID e Client secret
 
-    - Per applicazioni riservate, in grado di custodire in modo sicuro la password (secret).
+    - Per applicazioni riservate, in grado di custodire in modo sicuro la password (Secret).
 
-    - Consigliamo l'utilizzo di "Authorization Code Flow con PKCE" e "Device Code Flow".
+    - Consigliamo di utilizzare "Authorization Code Flow con PKCE" e "Device Code Flow".
 
-- Pubblica (limitata a 3 Client ID)
+- Pubblica (Öffentlich) (limitata a 3 Client ID)
 
     - Viene generato il Client ID
 
-    - Per applicazioni pubbliche, che non possono mantenere segreto il secret, ad es. app web o mobile.
+    - Per applicazioni pubbliche che non possono mantenere segreto il Secret, ad es. app web o mobili.
 
-    - Consigliamo l'utilizzo di "Authorization Code Flow con PKCE" e "Device Code Flow"
+    - Consigliamo di utilizzare "Authorization Code Flow con PKCE" e "Device Code Flow"
 
-- Dispositivo (limitato a 50 Client ID)
+- Dispositivo (Gerät) (limitata a 50 Client ID)
 
     - Vengono generati Client ID e Client secret
 
-    - Può essere utilizzato in sostituzione di Basic Authentication in dispositivi embedded privi di interfaccia grafica.
+    - Può essere utilizzata in sostituzione della Basic Authentication nei dispositivi embedded privi di interfaccia grafica.
 
-    - Supporta solo il flusso OAuth "client credentials".
+    - Supporta solo il flow OAuth "client credentials".
 
 
 Informazioni necessarie:
@@ -138,7 +138,7 @@ Informazioni necessarie:
 
 ### Grants & Endpoints
 
-L'implementazione di OAuth non è descritta nel nostro wiki. Su questa pagina trovi le informazioni necessarie per implementare oAuth: [https://oauth.net/2/](https://oauth.net/2/) 
+L'implementazione di OAuth non è descritta nel nostro wiki. In questa pagina trovi le informazioni necessarie per implementare oAuth: [https://oauth.net/2/](https://oauth.net/2/) 
 
 Supported Grants (Flows) for oAuth Confidential and Public Applications:
 
@@ -164,11 +164,38 @@ smart-me Endpoints
 
 \- Device Code: /api/oauth/device
 
+### Configurare l'accesso con Client Credentials
+
+Ecco come un software, ad esempio un sistema di gestione dell'edificio, accede ai dati del tuo account senza login dell'utente:
+
+1. Nel portale smart-me, in API, aggiungi un'applicazione OAuth di tipo "Dispositivo (Client Credentials)" (Gerät (Client Credentials)) e seleziona le autorizzazioni necessarie.
+2. Trasmetti il **Client ID** e il **Client secret** alla persona che configura l'interfaccia. Il nome utente e la password dell'account smart-me non vengono utilizzati con OAuth, ma appartengono a Basic Auth.
+3. Con questi dati il software richiede un Access Token a `https://api.smart-me.com/oauth/token`. Nel parametro `scope` deve indicare le autorizzazioni necessarie, ad esempio `device.read` per leggere i dati dei dispositivi.
+4. Ogni chiamata dell'API contiene il token nell'header HTTP: Authorization: Bearer &lt;access token>
+
+Un esempio pronto all'uso in Python è disponibile in [Esempi API](#esempi-api).
+
+Le credenziali di accesso possono essere testate anche senza un software proprio: nella [pagina Swagger](https://api.smart-me.com/swagger/index.html) fai clic in alto a destra su "Authorize", inserisci il Client ID e il Client secret in "OAuth2 (OAuth2, clientCredentials)" e seleziona gli scope. Lì vedi anche tutti gli scope disponibili.
+
+<details id="oauth-client-id-ungueltig">
+<summary>Perché ricevo il messaggio "The specified 'client_id' is invalid"?</summary>
+
+Il Client ID non è noto a smart-me. Verifica se al posto del Client ID è stato inserito il nome utente dell'account smart-me.
+
+</details>
+
+<details id="oauth-token-ohne-geraetedaten">
+<summary>Perché ricevo un Access Token ma non riesco a leggere i dati dei dispositivi?</summary>
+
+Verifica se nella richiesta del token è stato indicato lo `scope` corretto, ad esempio `device.read`. L'autorizzazione deve essere selezionata anche nell'applicazione OAuth nel portale smart-me.
+
+</details>
+
 ## API in tempo reale (Webhook)
 
-L'API in tempo reale di smart-me (Webhooks) ti consente di abbonarti ai nuovi dati di un dispositivo. Puoi registrarti per un singolo dispositivo o per tutti i dispositivi di un utente. Quando un dispositivo invia nuovi dati al cloud, un webhook invia questi dati come richiesta POST a un URL appositamente configurato. Ulteriori informazioni sono disponibili [qui](https://www.smart-me.com/Description/api/realtimeapi.aspx).
+L'API in tempo reale di smart-me (Webhooks) ti consente di abbonarti ai nuovi dati di un dispositivo. Puoi registrarti per un singolo dispositivo o per tutti i dispositivi di un utente. Quando un dispositivo invia nuovi dati al cloud, un webhook invia questi dati come richiesta POST a un URL appena configurato. Ulteriori informazioni sono disponibili [qui](https://www.smart-me.com/Description/api/realtimeapi.aspx).
 
-File proto
+File Proto
 
 ```
 syntax = "proto3";
@@ -191,7 +218,7 @@ message DeviceValue {
 }
 ```
 
-File proto senza BCL
+File Proto senza BCL
 
 ```
 syntax = "proto2";
@@ -258,7 +285,7 @@ message DeviceValue {
 
 ## Goldpartner - API
 
-Per poter utilizzare la nostra API Goldpartner, devi disporre del modello di licenza smart-me Goldpartner. Ulteriori informazioni su questo modello di licenza possono essere richieste all'ufficio vendite.
+Per poter utilizzare la nostra API - Goldpartner devi disporre del modello di licenza smart-me Goldpartner. Ulteriori informazioni su questo modello di licenza possono essere richieste al reparto vendite.
 
 ### Endpoints
 
@@ -398,9 +425,9 @@ PartnerVisualization
 
 ## Esempi API
 
-### Esempi REST API
+### REST API Samples
 
-Con questi esempi puoi recuperare qualsiasi set di dati che mettiamo a disposizione. [https://api.smart-me.com/swagger/index.html](https://api.smart-me.com/swagger/index.html) 
+In questo modo puoi richiamare qualsiasi set di dati che mettiamo a disposizione. [https://api.smart-me.com/swagger/index.html](https://api.smart-me.com/swagger/index.html) 
 
 Python (comandare ingressi e uscite)
 
@@ -574,13 +601,13 @@ print('OAuth:', oauth_response.status_code) #Returns 200 if successful
 
 Libreria client API per .Net
 
-Per integrare le funzionalità dell'API smart-me nella tua applicazione .Net, puoi utilizzare [questa libreria](https://github.com/eCarUp/smartme-api-client-library-dotnet). Effettua richieste HTTP alla REST API di smart-me. Tutti i corpi delle richieste e delle risposte HTTP vengono mappati su classi .Net.
+Per integrare le funzionalità dell'API smart-me nella tua applicazione .Net, puoi utilizzare [questa libreria](https://github.com/eCarUp/smartme-api-client-library-dotnet). Essa invia richieste HTTP alla REST API di smart-me. Tutti i corpi delle richieste e delle risposte HTTP vengono mappati su classi .Net.
 
-## Esempi API in tempo reale (Webhook)
+## Esempi di API in tempo reale (Webhook)
 
-L'API in tempo reale di smart-me invia i dati serializzati con Google Protocol Buffers
+La Realtime API di smart-me invia i dati serializzati con google protobuffer
 
-File proto
+File Proto
 
 ```
 package RealtimeApi.Containers;
@@ -600,7 +627,7 @@ message DeviceValue {
 }
 ```
 
-File proto senza BCL
+File Proto senza BCL
 
 ```
 syntax = "proto2";
@@ -675,7 +702,7 @@ Dati di esempio
 
 Device ID (UUID / GUID)
 
-Dati UUID: 0xE9, 0xFC, 0xD0, 0x3B, 0x8E, 0x9F, 0x83, 0x41, 0xB3, 0xD1, 0x0C, 0x16, 0x22, 0xA2, 0x2C, 0xA1
+UUID Data: 0xE9, 0xFC, 0xD0, 0x3B, 0x8E, 0x9F, 0x83, 0x41, 0xB3, 0xD1, 0x0C, 0x16, 0x22, 0xA2, 0x2C, 0xA1
 
 GUID:  3bd0fce9-9f8e-4183-b3d1-0c1622a22ca1
 
@@ -695,6 +722,6 @@ Device values
 
 Il campo 1 contiene il codice OBIS, il campo 2 contiene il valore.
 
-01-00-01-08-00-FF:  (1-0:1.8.0\*255): energia attiva importazione totale: 1879583.2 mWh = 1879.5832 Wh
+01-00-01-08-00-FF:  (1-0:1.8.0\*255):Energia attiva importazione totale: 1879583.2 mWh = 1879.5832 Wh
 
 ![API – Figura 10](/img/schnittstellen-api/10.png)

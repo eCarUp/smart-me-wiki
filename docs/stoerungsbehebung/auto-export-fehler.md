@@ -117,6 +117,20 @@ Lösung
 
 - Messpunkt bearbeiten und Letzter Export auf das nächste Datum setzen.
 
+
+Problem 3: Zähler war länger offline und ist wieder online
+
+- Der Zähler liefert die gespeicherten Werte nach. Solange nicht alle Werte in der Cloud sind, wartet der Auto-Export und die Meldung bleibt stehen, obwohl der Zähler bereits als online angezeigt wird.
+
+
+Lösung
+
+- Warten, bis alle Werte nachgeliefert sind. Das kann bis zu einem Tag dauern.
+
+- Beim Export von virtuellen Tarifen zusätzlich warten, bis die virtuellen Tarife fertig berechnet sind. Die Berechnung kann erst weiterlaufen, wenn die Werte aller beteiligten Zähler vorhanden sind.
+
+- Danach läuft der Auto-Export automatisch weiter. Der Zähler muss nicht ersetzt werden.
+
 </details>
 
 <details id="ftps-upload-150">
@@ -159,6 +173,26 @@ Proc-Type: 4,ENCRYPTED,...
 
 </details>
 
+<details id="ftp-protocol-violation">
+<summary>FTP Upload Error: The underlying connection was closed: The server committed a protocol violation for Server: ....</summary>
+
+Problem:
+
+- Der FTP-Server lehnt die Verbindung ab. Eine mögliche Ursache ist ein falsches Passwort in einer Upload Art: Manche FTP-Server sperren die IP-Adresse von smart-me nach mehreren falschen Anmeldungen für einige Minuten. Dann schlagen auch Exporte mit dem richtigen Passwort fehl.
+
+- Ein Hinweis darauf ist, wenn der Status bei einigen Messpunkten OK ist und bei anderen dieser Fehler steht, obwohl alle den gleichen FTP-Server verwenden.
+
+
+Lösung:
+
+- Im Log des FTP-Servers prüfen, ob es fehlgeschlagene Anmeldungen gibt (Fehler 530) und ob eine IP-Adresse gesperrt wurde. Den Zugriff auf das Log hat der Betreiber des FTP-Servers.
+
+- Das Passwort in allen Upload Arten prüfen, die diesen FTP-Server verwenden. Senden mehrere Konten auf den gleichen FTP-Server, muss jedes Konto geprüft werden.
+
+- Für Goldpartner: Die Upload Art nur im Partner Account pflegen, damit das Passwort nur an einem Ort steht. So geht es: [Funktionen für Goldpartner](/schnittstellen/auto-export#funktionen-für-goldpartner)
+
+</details>
+
 <details id="ftp-upload-550">
 <summary>FTP upload Error: The remote server returned an error 550</summary>
 
@@ -184,5 +218,35 @@ Bild aus MOVEit
 ![Auto Export Fehler – Abbildung 6](/img/stoerungsbehebung-auto-export-fehler/06.png)
 
 Bild von der Auto-Export Zuordnung
+
+</details>
+
+<details id="alte-exportdateien-erneut">
+<summary>Alte Exportdateien tauchen im Zielsystem erneut auf</summary>
+
+Problem:
+
+- Im Zielsystem kommen Exportdateien aus einem vergangenen Zeitraum nochmals an, obwohl kein Export gestartet wurde.
+
+
+So findest du heraus, woher die Dateien kommen (Beispiel IS-E):
+
+- Öffne eine der XML-Dateien mit einem Texteditor und suche `transactionDate`. Das ist das Datum, an dem smart-me die Datei erstellt hat.
+
+- Verlass dich nicht auf das Erstellungsdatum, das der FTP-Server anzeigt. Dieses kann sich ändern, wenn eine Datei kopiert wird.
+
+
+Fall 1: `transactionDate` ist alt
+
+- Die Datei wurde nicht neu von smart-me gesendet, sondern auf deinem FTP-Server in den Importordner zurückkopiert.
+
+- Lösung: Prüfe auf dem FTP-Server, wer oder welcher Prozess die Dateien kopiert hat.
+
+
+Fall 2: `transactionDate` ist aktuell
+
+- smart-me hat die Datei neu erstellt, zum Beispiel weil das Datum beim letzten Export zurückgesetzt wurde.
+
+- Lösung: Prüfe in der Zuordnung das Datum beim letzten Export. Mehr dazu: [Export nochmals anstossen](/schnittstellen/auto-export#massenmutation-export-nochmals-anstossen)
 
 </details>

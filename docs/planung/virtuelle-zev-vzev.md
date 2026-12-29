@@ -134,6 +134,16 @@ Bei diesem Modell besteht mindestens ein Messpunkt des Energieversorgers am ZEV 
 
 Die private Untermessung ermöglicht eine effiziente Echtzeitsteuerung des ZEVs, welche mit dem Zähler des Energieversorgers nur bedingt ermöglicht werden kann.
 
+**Vorteile der privaten Untermessung:**
+
+- **Verbrauch optimieren:** Private smart-me Zähler liefern Echtzeitdaten. Damit lassen sich zum Beispiel Boiler, Wärmepumpen und Ladestationen dann einschalten, wenn gerade Solarstrom vorhanden ist. Die Daten des Energieversorgers kommen dagegen nur etwa alle 24 Stunden als 15-Minuten-Werte. Das reicht für die Abrechnung, aber nicht für eine Steuerung.
+
+- **Live-Visualisierung:** Auch [Visualisierungen](/konfiguration/visualisierung) mit Live-Werten, zum Beispiel für die Teilnehmenden, brauchen die Echtzeitdaten privater smart-me Zähler. Mit den Daten des Energieversorgers wird die Anzeige nur etwa einmal pro Tag aktualisiert.
+
+- **Zählermiete sparen:** Misst der Energieversorger jede Wohnung einzeln, fällt seine Zählermiete für jeden dieser Zähler an. Bei privater Messung braucht er nur noch den Zähler am Hausanschluss, die Miete fällt also nur noch einmal pro Hausanschluss an und verteilt sich auf alle Teilnehmenden. Dem gegenüber stehen die Kosten für die privaten Zähler und deren [Lizenzen](/planung/cloud-lizenzen).
+
+Hinweis: Ob du die Zählermiete des Hausanschlusses separat verrechnen darfst, hängt von der gewählten [Solartarifberechnung](/konfiguration/billing/stromtarife-definieren) ab. Bei der Pauschalmethode (80%) ist sie bereits abgedeckt.
+
 [Mehr zum Messkonzept von privaten ZEV's](/planung/zev-zusammenschluss-zum-eigenverbrauch)
 
 ### Haus mit Solarproduktion (EFH)

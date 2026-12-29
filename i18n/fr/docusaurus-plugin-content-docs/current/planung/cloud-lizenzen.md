@@ -15,13 +15,13 @@ Notez que le statut Professional du compte n'est atteint que si chaque point de 
 
 Standard pour les compteurs API, OCPP et M-Bus :
 
-- [M-Bus Gateway](/produkte/m-bus-gateway)
+- [Passerelle M-Bus](/produkte/m-bus-gateway)
 
 **Étendue**
 
 - Rapports : export CSV manuel
-- 1 valeur mesurée toutes les 15 minutes (API)
-- API : uniquement usage privé et pilotage \*\*
+- 1 valeur de mesure toutes les 15 minutes (API)
+- API : usage privé et commande uniquement \*\*
 
 </Kachel>
 
@@ -42,8 +42,8 @@ Standard pour :
 - Profils de charge
 - Gestion avancée des dossiers et des compteurs
 - [Liens publics](/konfiguration/visualisierung)
-- 1 valeur mesurée par minute (API)
-- API : uniquement usage privé et pilotage \*\*
+- 1 valeur de mesure par minute (API)
+- API : usage privé et commande uniquement \*\*
 
 </Kachel>
 
@@ -51,9 +51,9 @@ Standard pour :
 
 Extension possible pour tous les points de mesure dans le cloud smart-me.
 
-**Étendue : tout ce qu'inclut Limited, plus**
+**Étendue : tout ce que comprend Limited, plus**
 
-- [Billing](/konfiguration/billing)
+- [Facturation](/konfiguration/billing)
 - [Compteurs virtuels](/konfiguration/virtuelle-zaehler)
 - [Auto Export](/schnittstellen/auto-export)
 - [Utilisateurs](/konfiguration/benutzerkonfiguration)
@@ -62,35 +62,35 @@ Extension possible pour tous les points de mesure dans le cloud smart-me.
 - oAuth
 - [Modbus TCP](/schnittstellen/modbus-tcp)
 - [État du système](/stoerungsbehebung/systemgesundheit)
-- 1 valeur mesurée par seconde (API)
-- API : pour usage privé **et commercial**
+- 1 valeur de mesure par seconde (API)
+- API : pour un usage privé **et commercial**
 
 </Kachel>
 
 </Kacheln>
 
-\*Le niveau d'abonnement correspondant n'est atteint que si chaque point de comptage du compte dispose du même niveau de licence.
+\*Le niveau d'abonnement concerné n'est atteint que si chaque point de comptage du compte possède le même niveau de licence.
 
-\*\* Une utilisation commerciale de l'API nécessite toujours le niveau d'abonnement Professional.
+\*\* Un usage commercial de l'API nécessite toujours le niveau d'abonnement Professional.
 
-Professional = tous les compteurs du compte disposent d'une licence Professional.
+Professional = tous les compteurs du compte possèdent une licence Professional.
 
 Le compteur ayant le niveau d'abonnement le plus bas du compte détermine le niveau d'abonnement global du compte.
 
 Les comptes mixtes ne sont pas possibles et restent au statut Basic ou Limited si le nombre de licences est insuffisant.
 
-## Calculer le nombre correct de licences Professional
+## Calculer le bon nombre de licences Professional
 
 Pour que votre compte passe au statut Professional, vous avez besoin d'au moins une licence Professional pour chaque compteur (y compris virtuel) du compte.
 
-Il n'est pas possible de mélanger des compteurs sous licence et des compteurs sans licence dans un même compte.
+Il n'est pas possible de mélanger des compteurs avec licence et des compteurs sans licence dans un même compte.
 
-Règle empirique pour les RCP (regroupement dans le cadre de la consommation propre) et les RCP virtuels (vRCP) avec un tarif solaire et / ou de batterie uniforme :
+Règle empirique pour les RCP et vRCP avec un tarif solaire et / ou de batterie unique :
 
 - RCP avec 1x installation PV : nombre de compteurs = nombre de licences
 - RCP avec \>1x installation PV (visualisations) : nombre de compteurs + 1 (virtuel)
 
-Règle empirique pour les systèmes RCP avec tarifs solaire et de batterie séparés (uniquement systèmes couplés AC) :
+Règle empirique pour les systèmes RCP avec tarif solaire et tarif de batterie séparés (uniquement systèmes couplés en AC) :
 
 - RCP avec 1x installation PV : nombre de compteurs + 1 (virtuel)
 - RCP avec >1x installation PV : nombre de compteurs + 2 (virtuels)
@@ -109,7 +109,7 @@ Total Professional tous types d'énergie : 5 pièces
 
 Licences Professional tous types d'énergie : 5 pièces
 
-1x M-Bus Gateway avec compteurs de chaleur / d'eau raccordés
+1x passerelle M-Bus avec compteurs de chaleur / d'eau raccordés
 
 - 3x chaleur
 - 3x froid
@@ -120,11 +120,11 @@ Licences Professional pour chaleur / eau / gaz : 12 pièces
 
 **Total licences Professional : 17 pièces**
 
-**Remarque :** le M-Bus Gateway lui-même ne nécessite pas de licence.
+**Remarque :** la passerelle M-Bus elle-même ne nécessite pas de licence.
 
-## Couverture des licences
+## Acquisition des licences
 
-L'installation décrite ci-dessus avec différents agents énergétiques peut être couverte par des licences de deux manières.
+L'installation décrite ci-dessus, avec différents agents énergétiques, peut être mise sous licence de deux manières.
 
 ### Abonnement mensuel
 
@@ -134,7 +134,13 @@ Celles-ci peuvent être achetées pour un montant mensuel et couvrent à tout mo
 
 - 18x licence Professional mensuelle tous types d'énergie
 
-L'abonnement mensuel est soumis aux effets d'inflation et de déflation.
+L'abonnement mensuel est soumis aux effets de l'inflation et de la déflation.
+
+**Monnaie :** le pays que vous indiquez lors de l'achat détermine la monnaie. Avec le pays Suisse, l'abonnement est facturé en CHF, avec tous les autres pays en EUR. La monnaie est enregistrée et s'applique ensuite à chaque paiement mensuel.
+
+Si la mauvaise monnaie est enregistrée, résiliez d'abord l'abonnement existant afin de ne pas payer deux fois. Achetez-le ensuite à nouveau en indiquant le bon pays.
+
+**Résiliation :** [Comment puis-je résilier mon abonnement ?](/faq#wie-kann-ich-mein-abonnement-kündigen)
 
 ### Modèle de licence pluriannuelle
 
@@ -148,11 +154,11 @@ Les licences pluriannuelles sont en moyenne plus avantageuses et ne sont soumise
 
 ## Êtes-vous un client « Professional » ?
 
-Les illustrations ci-dessous vous permettent de déterminer facilement si vous avez besoin de licences Professional dans votre compte. 
+Les illustrations ci-dessous vous permettent de déterminer facilement si vous avez besoin de licences Professional dans votre compte.
 
 ### Décompte RCP
 
-Pour le décompte RCP, il est déterminant de savoir quel système tarifaire doit être représenté et si le décompte doit être automatisé.
+Pour le décompte RCP, les éléments déterminants sont le système tarifaire à représenter et le fait que le décompte doive ou non être automatisé.
 
 <div className="bild--voll">
 
@@ -160,7 +166,7 @@ Pour le décompte RCP, il est déterminant de savoir quel système tarifaire doi
 
 </div>
 
-### Pilotage RCP
+### Commande RCP
 
 <div className="bild--voll">
 

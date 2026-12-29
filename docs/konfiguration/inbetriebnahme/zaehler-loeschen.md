@@ -17,6 +17,8 @@ Das Löschen von Zählern wird grundsätzlich von smart-me nicht empfohlen. Wir 
 
 Bei M-Bus-Zählern ist das Löschen nicht effektiv, da die Zähler bei der nächsten Ablesung, sofern immer noch online, wieder im Portal auftauchen, in diesem Fall ist die Deaktivierung die einzige Möglichkeit.
 
+Wurde ein Gerät im falschen Konto installiert, musst du es nicht löschen. Installiere es im richtigen Konto neu: [Kann ich ein Gerät von einem smart-me Konto zu einem anderen schieben?](/konfiguration/inbetriebnahme/smart-me-geraete#kann-ich-ein-gerät-von-einem-smart-me-konto-zu-einem-anderen-schieben)
+
 ## Zähler deaktivieren
 
 - Anmeldung im Portal

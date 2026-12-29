@@ -1,11 +1,11 @@
 ---
-title: 'Delete meter'
+title: 'Delete / Deactivate Meter'
 slug: '/konfiguration/inbetriebnahme/zaehler-loeschen'
 description: 'This page describes how to delete or deactivate a meter.'
 sidebar_label: 'Delete / deactivate meter'
 displayed_sidebar: wikiSidebar
 ---
-<Menueweg>Monitor → Dashboard → Device → Settings (gear)</Menueweg>
+<Menueweg>Monitor → Dashboard → Device → Settings (gear icon)</Menueweg>
 
 This page describes how to delete or deactivate a meter.
 
@@ -13,9 +13,11 @@ This page describes how to delete or deactivate a meter.
 
 The data of a deleted meter is permanently deleted and cannot be restored.
 
-smart-me generally does not recommend deleting meters. We recommend deactivating meters instead. Deactivated meters do not incur any license costs, and you can access the historical data at any time.
+As a rule, smart-me does not recommend deleting meters. We generally recommend deactivating them instead. Deactivated meters do not incur any licence costs, and you can access the historical data at any time.
 
-For M-Bus meters, deleting is not effective, because the meters reappear in the portal at the next reading if they are still online. In this case, deactivating is the only option.
+For M-Bus meters, deletion is not effective, because the meters reappear in the portal at the next reading if they are still online. In this case, deactivation is the only option.
+
+If a device was installed in the wrong account, you do not need to delete it. Reinstall it in the correct account: [Can I move a device from one smart-me account to another?](/konfiguration/inbetriebnahme/smart-me-geraete#kann-ich-ein-gerät-von-einem-smart-me-konto-zu-einem-anderen-schieben)
 
 ## Deactivate a meter
 
@@ -36,19 +38,19 @@ For M-Bus meters, deleting is not effective, because the meters reappear in the 
 - The meter is now grey
 
 
-![Delete meter – Figure 1](/img/konfiguration-inbetriebnahme-zaehler-loeschen/01.png)
+![Delete / Deactivate Meter – Figure 1](/img/konfiguration-inbetriebnahme-zaehler-loeschen/01.png)
 
 ## Deactivate a Pico
 
 - Log in to the portal
 
-- Select Meters and folders configuration (Zähler und Ordner Konfiguration)
+- Select Meter and folder configuration (Zähler und Ordner Konfiguration)
 
 - Select the Pico in the tree
 
 - Edit node (Knoten editieren)
 
-- Clear Meter active (Zähler aktiv)
+- Deselect Meter active (Zähler aktiv)
 
 - Yes (Ja)
 
@@ -57,11 +59,11 @@ For M-Bus meters, deleting is not effective, because the meters reappear in the 
 - The Pico is now grey
 
 
-![Delete meter – Figure 2](/img/konfiguration-inbetriebnahme-zaehler-loeschen/02.png)
+![Delete / Deactivate Meter – Figure 2](/img/konfiguration-inbetriebnahme-zaehler-loeschen/02.png)
 
 ## Delete a meter
 
-- Deleting cannot be undone
+- Deletion is irreversible
 
 - Log in to the portal
 
@@ -81,4 +83,4 @@ For M-Bus meters, deleting is not effective, because the meters reappear in the 
 
 - The meter is now deleted.
 
-![Delete meter – Figure 3](/img/konfiguration-inbetriebnahme-zaehler-loeschen/03.png)
+![Delete / Deactivate Meter – Figure 3](/img/konfiguration-inbetriebnahme-zaehler-loeschen/03.png)

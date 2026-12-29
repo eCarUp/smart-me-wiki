@@ -47,7 +47,9 @@ Bitte beachten Sie, dass Sie zuerst [Ordner erstellen](/konfiguration/ordnerkonf
 <div className="row">
 <div className="col col--4">
 
-Benutzer sind immer nur Lesezugänge.
+Benutzer sind immer nur Lesezugänge. Sie haben keinen Zugriff auf die API und eignen sich deshalb nicht als Zielaccount für den [Ladestation 15-Minuten Import](/schnittstellen/ladestation-15-minuten-import). Dafür brauchst du einen vollständigen smart-me Account.
+
+Goldpartner erstellen vollständige Accounts unter **Konfiguration → Partner → Benutzerverwaltung**.
 
 Es kann entweder nur der explizite Knoten oder inkl. alle Unterknoten freigegeben werden.
 

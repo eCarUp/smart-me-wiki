@@ -13,14 +13,14 @@ Tieni presente che lo stato Professional dell'account viene raggiunto solo se og
 
 <Kachel titel="Basic">
 
-Standard per contatori API, OCPP e M-Bus:
+Standard per API, OCPP e contatori M-Bus:
 
 - [M-Bus Gateway](/produkte/m-bus-gateway)
 
-**Funzioni incluse**
+**Funzionalità incluse**
 
 - Report: esportazione CSV manuale
-- 1 valore di misura ogni 15 minuti (API)
+- 1 valore misurato ogni 15 minuti (API)
 - API: solo uso privato e controllo \*\*
 
 </Kachel>
@@ -35,14 +35,14 @@ Standard per:
 - [Modulo Kamstrup](/produkte/kamstrup-modul) (fuori produzione)
 - [Stazione di ricarica Pico](/produkte/pico-ladestation)
 
-**Funzioni incluse**
+**Funzionalità incluse**
 
 - [Azioni se/allora](/konfiguration/wenndann-aktionen) (senza regolazione Pico)
 - Report
 - Profili di carico
 - Gestione avanzata di cartelle e contatori
 - [Link pubblici](/konfiguration/visualisierung)
-- 1 valore di misura al minuto (API)
+- 1 valore misurato al minuto (API)
 - API: solo uso privato e controllo \*\*
 
 </Kachel>
@@ -51,7 +51,7 @@ Standard per:
 
 Estensione possibile per tutti i punti di misura nel cloud smart-me.
 
-**Funzioni incluse: tutto quanto previsto da Limited, inoltre**
+**Funzionalità incluse: tutto ciò che è compreso in Limited, più**
 
 - [Billing](/konfiguration/billing)
 - [Contatori virtuali](/konfiguration/virtuelle-zaehler)
@@ -62,47 +62,47 @@ Estensione possibile per tutti i punti di misura nel cloud smart-me.
 - oAuth
 - [Modbus TCP](/schnittstellen/modbus-tcp)
 - [Stato del sistema](/stoerungsbehebung/systemgesundheit)
-- 1 valore di misura al secondo (API)
+- 1 valore misurato al secondo (API)
 - API: per uso privato **e commerciale**
 
 </Kachel>
 
 </Kacheln>
 
-\*Il rispettivo livello di abbonamento viene raggiunto solo se ogni punto contatore nell'account ha lo stesso livello di licenza.
+\*Il rispettivo livello di abbonamento viene raggiunto solo se ogni punto di misura nell'account ha lo stesso livello di licenza.
 
-\*\* Un uso commerciale dell'API richiede sempre il livello di abbonamento Professional.
+\*\* L'uso commerciale dell'API richiede sempre il livello di abbonamento Professional.
 
 Professional = tutti i contatori dell'account hanno una licenza Professional.
 
 Il contatore con il livello di abbonamento più basso nell'account determina il livello di abbonamento complessivo dell'account.
 
-Gli account misti non sono possibili e restano nello stato Basic o Limited se il numero di licenze non è sufficiente.
+Gli account misti non sono possibili e rimangono nello stato Basic o Limited se il numero di licenze non è sufficiente.
 
-## Calcolo del numero corretto di licenze Professional
+## Calcolare il numero corretto di licenze Professional
 
 Affinché il tuo account raggiunga lo stato Professional, ti serve almeno una licenza Professional per ogni contatore (anche virtuale) presente nell'account.
 
 Non è possibile combinare in un account contatori con licenza e contatori senza licenza.
 
-Regola pratica per RCP (raggruppamento ai fini del consumo proprio) e RCP virtuale (vRCP) con tariffa solare e/o batteria unica:
+Regola pratica per RCP e vRCP con tariffa solare e / o tariffa batteria unitaria:
 
-- RCP con 1 impianto fotovoltaico: numero di contatori = numero di licenze
-- RCP con \>1 impianto fotovoltaico (visualizzazioni): numero di contatori + 1 (virtuale)
+- RCP con 1x impianto FV: numero di contatori = numero di licenze
+- RCP con \>1x impianto FV (visualizzazioni): numero di contatori + 1 (virtuale)
 
 Regola pratica per sistemi RCP con tariffa solare e tariffa batteria separate (solo sistemi con accoppiamento AC):
 
-- RCP con 1 impianto fotovoltaico: numero di contatori + 1 (virtuale)
-- RCP con >1 impianto fotovoltaico: numero di contatori + 2 (virtuali)
+- RCP con 1x impianto FV: numero di contatori + 1 (virtuale)
+- RCP con >1x impianto FV: numero di contatori + 2 (virtuali)
 
-### Esempio elettricità con contatori smart-me (1 impianto FV)
+### Esempio elettricità con contatori smart-me (1x FV)
 
 - 3x Telstar 80A
 - 2x Telstar CT
 
 Totale Professional tutti i tipi di energia: 5 pezzi
 
-### Esempio elettricità con contatori smart-me + calore / acqua con M-Bus (1 impianto FV)
+### Esempio elettricità con contatori smart-me + calore / acqua con M-Bus (1x FV)
 
 - 3x Telstar 80A
 - 2x Telstar CT
@@ -124,17 +124,23 @@ Licenze Professional per calore / acqua / gas: 12 pezzi
 
 ## Copertura delle licenze
 
-L'installazione descritta sopra con diversi vettori energetici può essere coperta da licenze in due modi.
+L'installazione descritta sopra, con diversi vettori energetici, può ora essere dotata di licenze in due modi.
 
 ### Abbonamento mensile
 
 L'installazione richiede 18 licenze Professional.
 
-Queste possono essere acquistate a un importo mensile e coprono in qualsiasi momento tutti i tipi di energia.
+Queste possono essere acquistate a un importo mensile e coprono in ogni momento tutti i tipi di energia.
 
 - 18x licenza Professional mensile tutti i tipi di energia
 
 L'abbonamento mensile è soggetto agli effetti dell'inflazione e della deflazione.
+
+**Valuta:** il Paese che indichi al momento dell'acquisto determina la valuta. Con il Paese Svizzera l'abbonamento viene fatturato in CHF, con tutti gli altri Paesi in EUR. La valuta viene salvata e vale in seguito per ogni pagamento mensile.
+
+Se è registrata la valuta sbagliata, disdici prima l'abbonamento esistente, in modo da non pagare due volte. Acquistalo poi di nuovo indicando il Paese corretto.
+
+**Disdetta:** [Come posso disdire il mio abbonamento?](/faq#wie-kann-ich-mein-abonnement-kündigen)
 
 ### Modello di licenza pluriennale
 
@@ -144,19 +150,19 @@ L'installazione richiede in totale 18 licenze Professional.
 - 12x licenza Professional calore / acqua / gas, 10 anni
 
 
-Le licenze pluriennali sono in media più convenienti e non sono soggette agli effetti dell'inflazione o della deflazione durante il periodo di utilizzo.
+Le licenze pluriennali sono in media più convenienti e non sono soggette ad alcun effetto di inflazione o deflazione durante il periodo di utilizzo.
 
 ## Sei un cliente "Professional"?
 
-Con le illustrazioni seguenti puoi scoprire facilmente se hai bisogno di licenze Professional nel tuo account. 
+Con le figure seguenti puoi scoprire facilmente se hai bisogno di licenze Professional nel tuo account. 
 
 ### Conteggio RCP
 
-Per il conteggio RCP (raggruppamento ai fini del consumo proprio) è determinante quale sistema tariffario deve essere rappresentato e se il conteggio deve avvenire in modo automatizzato.
+Per il conteggio RCP è determinante quale sistema tariffario deve essere rappresentato e se il conteggio deve avvenire in modo automatizzato.
 
 <div className="bild--voll">
 
-![Licenze cloud – figura 1](/img/planung-cloud-lizenzen/01_IT.png)
+![Licenze cloud – Figura 1](/img/planung-cloud-lizenzen/01_IT.png)
 
 </div>
 
@@ -164,6 +170,6 @@ Per il conteggio RCP (raggruppamento ai fini del consumo proprio) è determinant
 
 <div className="bild--voll">
 
-![Licenze cloud – figura 2](/img/planung-cloud-lizenzen/02_IT.png)
+![Licenze cloud – Figura 2](/img/planung-cloud-lizenzen/02_IT.png)
 
 </div>

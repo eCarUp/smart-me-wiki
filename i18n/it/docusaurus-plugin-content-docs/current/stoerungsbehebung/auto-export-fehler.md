@@ -1,18 +1,18 @@
 ---
 title: 'Errori Auto Export'
 slug: '/stoerungsbehebung/auto-export-fehler'
-description: 'In questa sezione sono descritti i messaggi di errore noti relativi ad Auto Export e le possibili soluzioni.'
+description: 'In questa sezione vengono descritti i messaggi di errore noti relativi all''Auto Export e le possibili soluzioni.'
 sidebar_label: 'Errori Auto Export'
 ---
-In questa sezione sono descritti i messaggi di errore noti relativi ad Auto Export e le possibili soluzioni.
+In questa sezione vengono descritti i messaggi di errore noti relativi all'Auto Export e le possibili soluzioni.
 
-## In generale
+## Informazioni generali
 
-Qui è descritta la configurazione di Auto Export: [Auto Export](/schnittstellen/auto-export) 
+Qui viene descritta la configurazione dell'Auto Export: [Auto Export](/schnittstellen/auto-export) 
 
-Se Auto Export è andato a buon fine, in Configurazione (Konfiguration) --> Auto Export (Auto-Export) --> Assegnazione (Zuordnung) è possibile verificare lo stato di ogni punto di misura (sul lato destro).
+Se l'Auto Export è riuscito, in Setup --> Auto Export --> Assegnazione (Konfiguration --> Auto-Export --> Zuordnung) è possibile verificare lo stato di ogni punto di misura (sul lato destro).
 
-Per aggiornare la visualizzazione dello stato dell'esportazione, occorre cliccare sul lato sinistro sul menu Auto Export.
+Per aggiornare la visualizzazione dello stato dell'esportazione, occorre fare clic sul menu Auto Export sul lato sinistro.
 
 Il nostro sistema verifica ogni 10 minuti se un job è in ritardo.
 
@@ -20,7 +20,7 @@ Il nostro sistema verifica ogni 10 minuti se un job è in ritardo.
 
 ## Stato
 
-Lo stato fornisce di volta in volta informazioni sullo stato dell'esportazione
+Lo stato fornisce informazioni sullo stato dell'esportazione
 
 - OK: ultima esportazione riuscita
 
@@ -42,12 +42,12 @@ Soluzione:
 
 Problema 2: attesa
 
-- Dalla creazione / dall'ultima modifica dell'assegnazione il sistema non ha ancora eseguito un'esportazione riuscita.
+- Dalla creazione / ultima modifica dell'assegnazione, il sistema non ha ancora eseguito alcuna esportazione riuscita.
 
 
 Soluzione:
 
-- Attendere 15 minuti. In seguito viene visualizzato OK oppure un messaggio di errore.
+- Attendere 15 minuti. Successivamente viene visualizzato OK oppure un messaggio di errore.
 
 </details>
 
@@ -61,33 +61,33 @@ Problema:
 
 Soluzione:
 
-- Nel menu Interfacce / Esportazione automatica (Schnittstellen / Automatische Export)
+- Nel menu Integrazioni / Esportazione automatica (Schnittstellen / Automatische Export)
 
-- Annotarsi la data dell'ultima esportazione.
+- Annotare la data dell'ultima esportazione (Letzter Export).
 
-- Nel menu Pannello di controllo (Dashboard)
+- Nel menu Dashboard
 
 - Selezionare la stazione
 
 - Report
 
-- Impostare la data «da» su «Ultima esportazione» (Letzen Export) di AutoExport
+- Impostare la data «da» (Datum von) su "Ultima esportazione" (Letzten Export) dell'Auto Export
 
-- Impostare la data «a» su «Ultima esportazione» (Letzen Export) di AutoExport
+- Impostare la data «a» (Datum bis) su "Ultima esportazione" (Letzten Export) dell'Auto Export
 
-- Annotarsi la data più vecchia in Elettricità Periodo (Elektrizität Zeitspanne).
+- Annotare la data più vecchia in Elettricità Intervallo di tempo (Elektrizität Zeitspanne).
 
-- Nel menu Interfacce / Esportazione automatica (Schnittstellen / Automatische Export)
+- Nel menu Integrazioni / Esportazione automatica (Schnittstellen / Automatische Export)
 
 - Selezionare la stazione 
 
-- Modificare (Editieren)
+- Modificare
 
-- Impostare Ultima esportazione (Letzer Export) su «data più vecchia in Elettricità Periodo» +1. 
+- Impostare Ultima esportazione (Letzter Export) su "data più vecchia in Elettricità Intervallo di tempo" +1. 
 
 - È importante impostare la data + 1, poiché possiamo esportare solo giorni interi.
 
-- Attendere fino a 45 minuti finché l'esportazione aggiorna lo stato.
+- Attendere fino a 45 minuti, finché l'esportazione non aggiorna lo stato.
 
 </details>
 
@@ -103,19 +103,33 @@ Soluzione
 
 - Il punto di misura deve essere riportato online.
 
-- In seguito Auto Export viene riavviato automaticamente.
+- Successivamente l'Auto Export viene riavviato automaticamente.
 
 
 Problema 2: mancano i dati di un giorno intero
 
-- Il punto di misura non dispone di tutti i dati per il periodo tra l'ultima e la prossima esportazione. Ad es. se il punto di misura è stato installato il 2.3.2024 alle 12h37, non è possibile eseguire un'esportazione per il 2.3.2024, poiché questo giorno è incompleto.
+- Il punto di misura non dispone di tutti i dati per il periodo compreso tra l'ultima esportazione e la prossima esportazione. Ad es., se il punto di misura è stato installato il 2.3.2024 alle 12h37, non è possibile eseguire alcuna esportazione per il 2.3.2024, poiché questo giorno è incompleto.
 
 
 Soluzione
 
-- (opzionale) Lettura manuale nel sistema a valle, ad es. EDM, affinché il giorno sia registrato completamente. (La lettura può essere effettuata ad es. con un report nella panoramica principale di smart-me).
+- (facoltativo) Lettura manuale nel sistema a valle, ad es. EDM, affinché il giorno venga registrato completamente. (La lettura può essere effettuata ad es. con un report nella panoramica principale di smart-me).
 
 - Modificare il punto di misura e impostare Ultima esportazione (Letzter Export) sulla data successiva.
+
+
+Problema 3: il contatore è rimasto offline a lungo ed è di nuovo online
+
+- Il contatore trasmette a posteriori i valori memorizzati. Finché non tutti i valori sono nel cloud, l'Auto Export attende e il messaggio rimane visualizzato, anche se il contatore risulta già online.
+
+
+Soluzione
+
+- Attendere che tutti i valori siano stati trasmessi. Può richiedere fino a un giorno.
+
+- In caso di esportazione di tariffe virtuali, attendere inoltre che il calcolo delle tariffe virtuali sia terminato. Il calcolo può proseguire solo quando sono disponibili i valori di tutti i contatori coinvolti.
+
+- Successivamente l'Auto Export prosegue automaticamente. Il contatore non deve essere sostituito.
 
 </details>
 
@@ -124,7 +138,7 @@ Soluzione
 
 Problema:
 
-- L'ID del punto di misura contiene a sinistra uno o più spazi
+- L'ID del punto di misura presenta uno o più spazi a sinistra
 
 
 Soluzione:
@@ -139,16 +153,16 @@ Soluzione:
 <details id="sftp-key-file">
 <summary>SFTP upload: issue with key file: Invalide private key file.</summary>
 
-Problema 1: il key file non è registrato.
+Problema 1: il Key File non è registrato.
 
-- Il key file non è corretto
+- Il Key File non è corretto
 
 
 Soluzione 1
 
-- Assicurarsi che il key file sia configurato correttamente secondo [Auto Export](/schnittstellen/auto-export) --> Tipo di upload (Upload Art).
+- Assicurarsi che il Key File sia configurato correttamente secondo [Auto Export](/schnittstellen/auto-export) --> Tipo di upload (Upload Art).
 
-- Verificare che il key file generato inizi come segue:
+- Verificare che il Key File generato inizi come segue:
 
 
 \-----BEGIN RSA PRIVATE KEY-----
@@ -159,18 +173,38 @@ Proc-Type: 4,ENCRYPTED,...
 
 </details>
 
+<details id="ftp-protocol-violation">
+<summary>FTP Upload Error: The underlying connection was closed: The server committed a protocol violation for Server: ....</summary>
+
+Problema:
+
+- Il server FTP rifiuta la connessione. Una possibile causa è una password errata in un tipo di upload (Upload Art): alcuni server FTP bloccano per alcuni minuti l'indirizzo IP di smart-me dopo diversi accessi errati. In tal caso falliscono anche le esportazioni con la password corretta.
+
+- Un indizio in tal senso è che lo stato di alcuni punti di misura sia OK mentre per altri compaia questo errore, sebbene tutti utilizzino lo stesso server FTP.
+
+
+Soluzione:
+
+- Verificare nel log del server FTP se ci sono accessi non riusciti (errore 530) e se un indirizzo IP è stato bloccato. L'accesso al log è riservato al gestore del server FTP.
+
+- Verificare la password in tutti i tipi di upload (Upload Arten) che utilizzano questo server FTP. Se più account inviano dati allo stesso server FTP, occorre verificare ogni account.
+
+- Per i Goldpartner: gestire il tipo di upload (Upload Art) solo nell'account partner, in modo che la password si trovi in un unico posto. Ecco come procedere: [Funzioni per Goldpartner](/schnittstellen/auto-export#funzioni-per-i-partner-gold)
+
+</details>
+
 <details id="ftp-upload-550">
 <summary>FTP upload Error: The remote server returned an error 550</summary>
 
-Problema: smart-me non ha l'autorizzazione a scrivere nel percorso indicato.
+Problema: smart-me non dispone dell'autorizzazione di scrittura nel percorso indicato.
 
 Soluzione: concedere le autorizzazioni.
 
-Problema 2: caso particolare con l'utilizzo di MOVEit (stato al 8.7.2024: #32171)
+Problema 2: caso particolare in caso di utilizzo di MOVEit (stato 8.7.2024: #32171)
 
 - Utilizzare il "key file" creato con i due comandi openssl. [Auto Export](/schnittstellen/auto-export) -->  Tipo di upload (Upload Art)
 
-- Stabilire una prima connessione, che fallisce (restituzione di un errore di certificato non valido).
+- Stabilire una prima connessione, che non riesce (viene restituito un errore di certificato non valido).
 
 - Nel mio software "MOVEit" ricevo un messaggio (in verde nell'immagine). Devo quindi riattivare l'utente (in blu) e accettare il certificato (in rosso).
 
@@ -183,6 +217,36 @@ Immagine da MOVEit
 
 ![Errori Auto Export – Figura 6](/img/stoerungsbehebung-auto-export-fehler/06.png)
 
-Immagine dell'assegnazione di Auto Export
+Immagine dell'assegnazione dell'Auto Export
+
+</details>
+
+<details id="alte-exportdateien-erneut">
+<summary>Vecchi file di esportazione ricompaiono nel sistema di destinazione</summary>
+
+Problema:
+
+- Nel sistema di destinazione arrivano nuovamente file di esportazione relativi a un periodo passato, sebbene non sia stata avviata alcuna esportazione.
+
+
+Come scoprire da dove provengono i file (esempio IS-E):
+
+- Aprire uno dei file XML con un editor di testo e cercare `transactionDate`. È la data in cui smart-me ha creato il file.
+
+- Non fare affidamento sulla data di creazione visualizzata dal server FTP. Questa può cambiare quando un file viene copiato.
+
+
+Caso 1: `transactionDate` è una data vecchia
+
+- Il file non è stato inviato nuovamente da smart-me, ma è stato ricopiato nella cartella di importazione sul proprio server FTP.
+
+- Soluzione: verificare sul server FTP chi o quale processo ha copiato i file.
+
+
+Caso 2: `transactionDate` è una data attuale
+
+- smart-me ha creato nuovamente il file, ad esempio perché la data dell'ultima esportazione è stata reimpostata su una data precedente.
+
+- Soluzione: verificare nell'assegnazione la data dell'ultima esportazione. Maggiori informazioni: [Avviare nuovamente l'esportazione](/schnittstellen/auto-export#modifica-in-blocco-riavviare-lesportazione)
 
 </details>

@@ -452,9 +452,10 @@ Firmware-Updates anzeigt.
 
 Die Entwicklung schreibt die Notes beim Release ins Release-Manifest
 (eCarUp/firmware-releases, Schritt 5c). Die Release-Pipeline öffnet damit hier
-einen Pull Request mit der neuen Datei. Produkt und Support werden über
-`.github/CODEOWNERS` als Reviewer angefragt: Sie passen den Text im Pull
-Request an und führen ihn zusammen. Erst dann ist er online.
+einen Pull Request mit der neuen Datei. Ein Review durch Produkt oder Support
+braucht es nicht: Ist der Check `Pull Request prüfen` grün, führt der System
+Lead den Pull Request zusammen, und die Note ist online. Der Text wird also im
+Manifest fertig geschrieben, nicht erst hier.
 
 ### Eine Note korrigieren
 

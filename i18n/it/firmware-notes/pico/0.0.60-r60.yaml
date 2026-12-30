@@ -1,0 +1,10 @@
+new:
+  - "Gli aggiornamenti del firmware sono molto più veloci: circa 8 minuti invece di 23 tramite WiFi, 10 invece di 58 tramite mesh e 23 invece di 79 tramite LTE. L'aggiornamento alla versione 0.0.60 stessa richiede ancora lo stesso tempo di prima."
+  - La ricarica automatica monofase può essere attivata e disattivata nel portale.
+  - Quando la stazione si surriscalda, la corrente viene ora ridotta gradualmente.
+fixed:
+  - "Gestione del carico: solo una stazione di un gruppo riceveva corrente."
+  - "Gestione del carico: la ricarica si interrompeva dopo la perdita della connessione mesh."
+  - "Ricarica offline: la ricarica ha ora l'ID di transazione corretto della carta RFID o dell'ID del veicolo per la fatturazione."
+  - "Mesh: la rete mesh resta attiva quando la stazione principale perde il suo router."
+  - "LTE: il tipo di connessione viene nuovamente visualizzato e il modem si ripristina da solo dopo un blocco."

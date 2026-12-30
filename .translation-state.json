@@ -3334,6 +3334,20 @@
         "origin": "translated"
       }
     },
+    "firmware-notes/pico/0.0.60-r60.yaml": {
+      "fr": {
+        "hash": "7430b06d3bf9feb5",
+        "origin": "translated"
+      },
+      "it": {
+        "hash": "7430b06d3bf9feb5",
+        "origin": "translated"
+      },
+      "de": {
+        "hash": "7430b06d3bf9feb5",
+        "origin": "translated"
+      }
+    },
     "firmware-notes/telstar/version-4.yaml": {
       "fr": {
         "hash": "8428503eda82f6bf",

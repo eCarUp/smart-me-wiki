@@ -23,7 +23,7 @@ Das Template bietet eine Möglichkeit, Zählerdaten von unserer Cloud zu lesen u
 
 Hinweis: Basic Auth wird abgeschaltet, um die wachsenden Security-Anforderungen zu erfüllen.
 
-Nur noch bis November 2026 möglich (bis v.1.0.2)
+**Workaround:** Das Template mit Basic Auth (bis v.1.0.2) lässt sich weiterhin verwenden, wenn du anstelle des Passworts einen API Key einträgst. Die Schritte dazu stehen am Ende dieses Abschnitts.
 
 - [Loxone Library](https://library.loxone.com/vendor/smart-me-1505)
 
@@ -32,11 +32,18 @@ Nur noch bis November 2026 möglich (bis v.1.0.2)
 
 Im Template muss vor dem URL des API Calls der Benutzername und das Passwort des Kontos stehen. Der Benutzername muss je nach dem von smart-me gesetzt werden.
 
+So stellst du eine bestehende Installation auf einen API Key um, ohne das Template zu wechseln:
+
+1. Erstelle einen API Key, wie unter [Im Smart-me Portal einen API Key erstellen](#1-im-smart-me-portal-einen-api-key-erstellen) beschrieben.
+2. Ersetze in der URL das Passwort durch den API Key. Der Benutzername bleibt gleich: `https://Benutzername:API-Key@smart-me.com`. Ist der Benutzername eine E-Mail-Adresse, schreibe das @ darin als `%40`.
+
+Mehr dazu: [API Key mit Basic Auth verwenden](/schnittstellen/api#api-key-mit-basic-auth-verwenden)
+
 ## Einbindung über API - API-Keys (Empfohlen)
 
 Das Template bietet eine Möglichkeit, Zählerdaten von unserer Cloud zu lesen und digitale Ausgänge zu steuern.
 
-Hinweis: Loxone bietet keine einfachere Möglichkeit mit API-Keys umzugehen. Die unten beschriebene Prozedur wurde zusammen mit Loxone erarbeitet. API-Keys wurden eingeführt, um die wachsenden Security-Anforderungen zu erfüllen.
+Hinweis: Loxone bietet keine einfachere Möglichkeit, den API-Key im HTTP Header mitzugeben. Die unten beschriebene Prozedur wurde zusammen mit Loxone erarbeitet. API-Keys wurden eingeführt, um die wachsenden Security-Anforderungen zu erfüllen.
 
 ab Version 1.0.3
 
@@ -114,7 +121,7 @@ curl -X "GET" "https://api.smart-me.com/Devices" -H "accept: \*/\*" -H "Authoriz
 - Unter "Vordefinierte HTTP-Geräte" den smart-me meter laden.
 - Ein neuer virtueller Eingang erscheint
 - Auf den Eingang "smart-me meter" klicken.
-- Beim Feld "URL" müssen folgende Fehler angepasst werden.
+- Beim Feld "URL" müssen folgende Felder angepasst werden.
     - Zugangsdaten des Loxone Miniservers
     - Hostname oder IP vom Loxone Mini Server
     - Name des HTML Files hinterlegt. Dabei ist für denselben Befehl derselbe Name wie oben notwendig. z.B. bilanz.html. 

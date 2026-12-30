@@ -14,11 +14,13 @@ Du benötigst für die realen Zähler, aus welchen du den virtuellen Zähler ers
 
 ## Verwendungszweck
 
-Virtuelle Zähler werden im [Billing](/konfiguration/billing) verwendet, um den Solartarif zu verrechnen.
+Für den Solartarif vZEV im [Billing](/konfiguration/billing) brauchst du keinen virtuellen Gesamtverbrauchszähler. Bilanz- und Produktionszähler genügen.
 
-- Die Summe aller Verbraucher wird hiermit berechnet (Gesamtverbrauch im Solartarif).
+Einen virtuellen Zähler brauchst du im Billing in diesen Fällen:
 
-- Die Summe aller Solaranlagen kann gebildet werden, sofern diese in einer Liegenschaft separat gemessen werden.
+- Mehrere Solaranlagen oder mehrere Hausanschlüsse einer Liegenschaft werden separat gemessen: Bilde die Summe.
+
+- Du verwendest den Solartarif (legacy) oder den Batterietarif (legacy): Bilde die Summe aller Verbraucher (Gesamtverbrauch).
 
 
 Visualisierungen
@@ -91,6 +93,8 @@ Die Funktion Summiere alle Stromzähler ist hilfreich, wenn eine Umgebung mit vi
 ![Virtuelle Zähler – Abbildung 2](/img/konfiguration-virtuelle-zaehler/02.png)
 
 ### Die korrekten Zähler dem virtuellen Gesamtverbrauch hinzufügen
+
+Das betrifft nur den Solartarif (legacy) und den Batterietarif (legacy).
 
 - Es muss darauf geachtet werden, dass die Summe der Zähler genau 100% der bezogenen Leistungen abdeckt.
 

@@ -4,15 +4,15 @@ slug: '/produkte/1-phasen-zaehler-80a'
 description: 'The smart-me Single Phase Meter 80A is an energy meter with an integrated WiFi interface for transmitting real-time data.'
 sidebar_label: 'Single Phase Meter'
 ---
-The smart-me Single Phase Meter 80A is an energy meter with an integrated WiFi interface for transmitting real-time data. The meter synchronises the measured values automatically and in encrypted form to the smart-me Cloud. The data can be exported and further processed in the smart-me portal or via our open interface in third-party systems. The meter has a digital output for controlling potential-free devices.
+The smart-me Single Phase Meter 80A is an energy meter with an integrated WiFi interface for transmitting real-time data. The meter synchronizes the measured values to the smart-me Cloud automatically and in encrypted form. The data can be exported to third-party systems and processed further in the smart-me portal or via our open interface. The meter has a digital output for controlling potential-free devices.
 
 ![Single Phase Meter 80A – Figure 1](/img/produkte-1-phasen-zaehler-80a/01.jpg)
 
-## Features
+## Functions
 
-- [Installation](/konfiguration/inbetriebnahme) with the free smart-me app.
+- [Installation](/konfiguration/inbetriebnahme) with the free smart-me App.
 
-- Control with [if/then\-actions](/konfiguration/wenndann-aktionen) or [event actions](/konfiguration/wenndann-aktionen/ereignisaktionen)
+- Control with [if/then actions](/konfiguration/wenndann-aktionen) or [event actions](/konfiguration/wenndann-aktionen/ereignisaktionen)
 
 - [Visualizations](/konfiguration/visualisierung)
 
@@ -20,7 +20,7 @@ The smart-me Single Phase Meter 80A is an energy meter with an integrated WiFi i
 
 - Potential-free contact input for tariff signal or [digital input](/schnittstellen/ein-und-ausgaenge)
 
-- [Interfaces](/) via API, CSV, MSCONS and IS-E
+- [Interfaces](/schnittstellen/api) via API, CSV, MSCONS and IS-E
 
 - Encrypted real-time data connection to the smart-me Cloud 
 
@@ -30,11 +30,11 @@ The smart-me Single Phase Meter 80A is an energy meter with an integrated WiFi i
 | --- | --- |
 | Product certification | CE |
 | Accuracy class | Class 1 according to EN 50470-1 (IEC62053-21), 1% over the entire measuring range |
-| Direction | +A (consumption), -A (delivery) |
+| Direction | +A (consumption), -A (supply) |
 | Mains voltage | 85-253 VAC 50/60 Hz |
 | Maximum current Imax | 80 A |
 | Temperature range | -40°C to +70°C |
-| Rel. humidity | Annual average 75%, non-condensing<br />short-term 95%, non-condensing |
+| Rel. humidity | Annual average 75%, non-condensing<br />briefly 95%, non-condensing |
 | Measured values | Active energy (kWh), active power (kW)<br />Current (A), voltage (V), power factor (cosφ) |
 | Self-consumption | < 0.8 W |
 | Tariffs | Two via digital tariff input E1, unlimited virtual tariffs in the smart-me Cloud |
@@ -47,9 +47,9 @@ The smart-me Single Phase Meter 80A is an energy meter with an integrated WiFi i
 | WLAN security standard | WEP, WPA-PSK/WPA2-PSK |
 | Data storage | 2 months |
 | Firmware update | Possible online |
-| EMC immunity | EN 61000-6-2 (industrial environment) |
-| EMC emission | EN 61000-6-3 (residential environment) |
-| Degree of protection housing/connections, use | IP20 / IP51 (installed in control cabinet), indoor |
+| EMC immunity | EN 61000-6-2 (industrial environments) |
+| EMC emissions | EN 61000-6-3 (residential environments) |
+| Protection rating housing/connections, use | IP20 / IP51 (installed in control cabinet), indoor |
 | Mounting | DIN rail |
 | Dimensions | 2 modules, L:90mm W:36mm H:65.7mm |
 | Server location | Switzerland |
@@ -58,7 +58,7 @@ The smart-me Single Phase Meter 80A is an energy meter with an integrated WiFi i
 
 ## Display
 
-The meter alternately displays various values.
+The meter alternates between displaying different values.
 
 - "So XXXX" is the installed software version.
 
@@ -76,7 +76,7 @@ The meter alternately displays various values.
 
 ![Single Phase Meter 80A – Figure 2](/img/produkte-1-phasen-zaehler-80a/02.png)
 
-### Wiring diagram
+### Connection diagram
 
 ![Single Phase Meter 80A – Figure 3](/img/produkte-1-phasen-zaehler-80a/03.png)
 
@@ -88,7 +88,7 @@ Pressing the T(4) button for 10 seconds creates a local WiFi for the installatio
 
 ## Configuring inputs and outputs
 
-The Single Phase Meter 80A has a digital output and a digital input, which can be used as pulse inputs and outputs or as a switchable potential-free contact. You can find details on the wiki page [Input and Output Configuration](/schnittstellen/ein-und-ausgaenge) 
+The Single Phase Meter 80A has one digital output and one digital input, which can be used as pulse inputs and outputs or as a switchable potential-free contact. You can find details on the wiki page [Inputs and outputs](/schnittstellen/ein-und-ausgaenge) 
 
 ## Shipping information
 
@@ -107,7 +107,7 @@ Weight including packaging: 130g
 
 [CE declaration of conformity](https://drive.google.com/uc?export=download&id=10y8f8oD-F35VTPD9ygTtsLqXAIbuyc3S)
 
-[Wiring diagram ZIP files](https://drive.google.com/uc?export=download&id=1aY9_dMdLi2RjgHjk9y89Ibd_AIGwMUZW) (\*.DXF and \*.DWG data can be found in the ZIP archive)
+[Connection diagram ZIP files](https://drive.google.com/uc?export=download&id=1aY9_dMdLi2RjgHjk9y89Ibd_AIGwMUZW) (\*.DXF and \*.DWG data can be found in the ZIP archive)
 
 [Quick Starter](https://drive.google.com/uc?export=download&id=1CESFSxgh5MDDTbntfmQhcREc5zzwludl)
 
@@ -116,9 +116,9 @@ Weight including packaging: 130g
 <details id="in-welchem-intervall-senden-die-zähler-daten">
 <summary>At what interval do the meters send data?</summary>
 
-- With Basic or Limited licences: max. once per minute.
+- With Basic or Limited licenses: max. 1x per minute.
 
-- With Pro licensing: max. once per second
+- With Pro licensing: max. 1x per second
 
 </details>
 

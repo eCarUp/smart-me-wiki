@@ -30,7 +30,7 @@ smart-me Startseite → Konfiguration → Benutzer
 <div className="row">
 <div className="col col--5">
 
-smart-me Startseite -> Rechnungsstellung
+smart-me Startseite → **Abrechnung**
 
 </div>
 <div className="col col--7 bild--mitte">
@@ -57,7 +57,7 @@ Hinweis: Partner sind die erste Ansprechperson für Verwaltungen, sofern die Ver
 
 ### Globale Einstellungen
 
-1.  Rechnungsstellung
+1.  Abrechnung
 
 2.  Einstellungen wählen
 
@@ -95,7 +95,7 @@ Mieter erstellen
     (Tipp: Accounts fiktiv gestalten, wie im Beispiel rechts)
 
 5.  Berechtigungsstufe
-    (Tipp: für Mieter reicht “Leserechte: Ausgewühlte Ordner und alle Unterordner und Zähler")
+    (Tipp: für Mieter reicht “Leserechte: Ausgewählte Ordner und alle Unterordner und Zähler")
 
 6.  Gültigkeit des Zugangs
     (Tipp: Zugriff von = Einzugsdatum / Zugriff bis. 31.12.2099)
@@ -124,9 +124,9 @@ Wenn ein neuer Mieter einzieht, kann verhindert werden, dass er auf die alten Da
 
 Abrechnungseinheit
 
-1.  Rechnungsstellung
+1.  Abrechnung
 
-2.  Konfiguration
+2.  Liegenschaften und Tarife
 
 3.  Abrechnungseinheit wählen
 
@@ -166,7 +166,7 @@ Das Auszahlungskonto kann im smart-me Billing an zwei Orten gepflegt werden.
 
 In der Fusszeile
 
-- Rechnungsstellung 
+- Abrechnung
 
 - Einstellungen
 
@@ -179,9 +179,9 @@ In der Fusszeile
 
 Als QR-Rechnung
 
-- Rechnungsstellung 
+- Abrechnung
 
-- Konfiguration
+- Liegenschaften und Tarife
 
 - Abschnitt: QR-Rechnung
 
@@ -192,9 +192,9 @@ Als QR-Rechnung
 
 Stromtarife Netz
 
-1.  Rechnungsstellung
+1.  Abrechnung
 
-2.  Konfiguration
+2.  Liegenschaften und Tarife
 
 3.  Liegenschaft auswählen & Virtuellen Tarif auswählen
 
@@ -253,9 +253,9 @@ Tarife für Heizung und Warmwasser bestimmen
 
 Bsp. 01.10.2024 bis 04.11.2024 kann nun abgerechnet werden.
 
-1.  Rechnungsstellung
+1.  Abrechnung
 
-2.  Rechnungen auswählen
+2.  Neue Rechnung wählen
 
 3.  Liegenschaft oder Abrechnungseinheit auswählen
 
@@ -319,7 +319,7 @@ Um die QR Code Rechnung korrekt im Hochformat ausdrucken zu können, müssen fol
 
 ## E-Mail Adresse ändern (Konto)
 
-Hinweis: Es darf nicht bereits ein Konto mit der neuen E-Mail existieren.
+Hinweis: Es darf nicht bereits ein Konto mit der neuen E-Mail existieren. Hast du mit der neuen Adresse bereits ein leeres Konto erstellt, lösche dieses zuerst. Achtung: Lösche nur ein Konto ohne Geräte und Daten.
 
 1.  Auf die Rakete klicken. 
 
@@ -340,7 +340,7 @@ Wichtig: Wenn dieser auf einem anderen Gerät geöffnet wird, muss sich nochmals
 
 ## Konto Übertragen
 
-Hinweis: Es darf nicht bereits ein Konto mit der neuen E-Mail existieren.
+Hinweis: Es darf nicht bereits ein Konto mit der neuen E-Mail existieren. Hast du mit der neuen Adresse bereits ein leeres Konto erstellt, lösche dieses zuerst. Achtung: Lösche nur ein Konto ohne Geräte und Daten.
 
 1.  Auf die Rakete klicken. 
 

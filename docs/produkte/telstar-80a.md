@@ -22,7 +22,7 @@ Der smart-me Telstar 80A ist ein MID-zertifizierter Energiezähler mit integrier
 
 - Potentialfreier Kontakteingang für Tarifsignal oder [digitalen Eingang](/schnittstellen/ein-und-ausgaenge)
 
-- [Schnittstellen](/) via API, CSV, MSCONS und IS-E
+- [Schnittstellen](/schnittstellen/api) via API, CSV, MSCONS und IS-E
 
 - Verschlüsselte Echtzeit-Datenverbindung in die smart-me Cloud 
 
@@ -94,8 +94,8 @@ Der Zähler hat ein rollendes Display. Die unten beschriebenen Punkte werden na
 
 - 1.8.1 (A+) Wirkenergie Bezug Tarif 1
 - 1.8.2 (A+) Wirkenergie Bezug Tarif 2
-- 2.8.1 (A+) Wirkenergie Lieferung Tarif 1
-- 2.8.2 (A+) Wirkenergie Lieferung Tarif 2
+- 2.8.1 (A-) Wirkenergie Lieferung Tarif 1
+- 2.8.2 (A-) Wirkenergie Lieferung Tarif 2
 - 5.8.0 (Q1) Induktive Blindenergie Bezug total
 - 6.8.0 (Q2) Kapazitive Blindenergie Bezug total
 - 7.8.0 (Q3) Induktive Blindenergie Lieferung total

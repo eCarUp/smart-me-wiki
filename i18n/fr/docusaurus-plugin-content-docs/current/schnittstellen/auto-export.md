@@ -12,55 +12,55 @@ smart-me offre la possibilité d'exporter automatiquement des données de mesure
 
 Pour pouvoir utiliser Auto Export, vous devez disposer d'une licence smart-me Professional.
 
-![Auto Export – Figure 1](/img/schnittstellen-auto-export/01.png)
+![Auto Export – Illustration 1](/img/schnittstellen-auto-export/01.png)
 
 ## Fonctions pour les partenaires Gold
 
-Si un compte est attribué à un partenaire Gold, l'utilisateur voit, en plus de ses propres « Types d'upload » (Upload Arten) et « Formats d'export » (Export Formate), les « Types d'upload » (Upload Arten) et « Formats d'export » (Export Formate) déjà définis par le partenaire Gold. Ainsi, les paramètres FTP, par exemple, ne doivent être saisis que dans le compte partenaire et ne sont ni visibles ni modifiables pour l'utilisateur normal.
+Si un compte est rattaché à un partenaire Gold, l'utilisateur voit, en plus de ses propres « Types d'upload » (Upload Arten) et « Formats d'export » (Export Formate), les « Types d'upload » (Upload Arten) et « Formats d'export » (Export Formate) déjà définis par le partenaire Gold. Ainsi, les paramètres FTP, par exemple, ne doivent être saisis que dans le compte partenaire et ne sont ni visibles ni modifiables pour l'utilisateur normal.
 
 Pour une meilleure identification, les paramètres hérités sont affichés sur fond bleu.
 
-![Auto Export – Figure 2](/img/schnittstellen-auto-export/02.jpg)
+![Auto Export – Illustration 2](/img/schnittstellen-auto-export/02.jpg)
 
 Nous recommandons d'utiliser uniquement les paramètres du partenaire Gold. Si un « Type d'upload » (Upload Art) propre est enregistré dans chaque compte, un mot de passe FTP modifié, par exemple, doit être adapté individuellement dans chaque compte.
 
-Voici comment convertir des comptes existants :
+Pour convertir des comptes existants, procédez comme suit :
 
-1.  Vérifiez le « Type d'upload » (Upload Art) dans le compte partenaire et donnez-lui un nom univoque, p. ex. avec la mention « Goldpartner ».
+1.  Dans le compte partenaire, vérifiez le « Type d'upload » (Upload Art) et donnez-lui un nom univoque, p. ex. avec la mention « Partenaire Gold ».
 
-2.  Dans chacun des comptes, sélectionnez sous « Attribution » (Zuordnung), pour tous les points de mesure, le « Type d'upload » (Upload Art) du partenaire Gold affiché sur fond bleu.
+2.  Dans chacun des comptes, sous « Attribution » (Zuordnung), sélectionnez pour tous les points de mesure le « Type d'upload » (Upload Art) du partenaire Gold affiché sur fond bleu.
 
 3.  Supprimez ensuite le « Type d'upload » (Upload Art) propre à ces comptes.
 
 Pour le « Format d'export » (Export Format), vous pouvez procéder de la même manière.
 
-## Modification en masse (relancer l'export)
+## Mutation en masse (relancer l'export)
 
-Une modification en masse permet de relancer les exports dans smart-me pour plusieurs appareils simultanément.
+Une mutation en masse vous permet de relancer des exports pour plusieurs appareils simultanément.
 
-Voici comment fonctionne la saisie de la date :
+Fonctionnement de la saisie de la date :
 
-Lors de la modification, il faut saisir la date du dernier export réussi. À partir de là, le système calcule automatiquement la période suivante.
+Lors de la mutation, il faut saisir la date du dernier export réussi. À partir de celle-ci, le système calcule automatiquement la période suivante.
 
 Exemple (export quotidien) :
 
 - Vous saisissez la date 03.02.2026.
 
-- Le système part du principe suivant : l'export du 03.02.2026 était correct.
+- Le système part du principe que l'export du 03.02.2026 était correct.
 
 - Le système lance alors l'export pour le 04.02.2026 (contenu : données du 03.02.2026 de 00:00 à 23:59).
 
-Tenir compte de la durée de traitement : la nouvelle création de fichiers d'export prend du temps. Comptez à titre indicatif env. 45 minutes par fichier.
+Tenez compte de la durée du traitement : la régénération des fichiers d'export prend du temps. Comptez à titre indicatif env. 45 minutes par fichier.
 
 - Export quotidien : un mois entier (30 jours = 30 fichiers) dure environ 22 heures.
 
 - Export hebdomadaire : un mois entier (4 semaines = 4 fichiers) dure environ 3 heures.
 
-![Auto Export – Figure 3](/img/schnittstellen-auto-export/03.png)
+![Auto Export – Illustration 3](/img/schnittstellen-auto-export/03.png)
 
-## Modification en masse (remplacer l'ID du point de mesure)
+## Mutation en masse (remplacer l'ID du point de mesure)
 
-La modification en masse permet de remplacer rapidement et sans erreur des ID de points de mesure existants par de nouveaux.
+La mutation en masse permet de remplacer rapidement et sans erreur des ID de points de mesure existants par de nouveaux.
 
 Procédure :
 
@@ -68,14 +68,14 @@ Procédure :
 
 - Chaque ligne correspond à un point de mesure.
 
-- Le fichier doit contenir l'ancien et le nouveau nom de l'ID du point de mesure, séparés par un point-virgule (;). Exemple : Alte\_ID\_123;Neue\_ID\_456
+- Le fichier doit contenir l'ancien et le nouveau nom de l'ID du point de mesure, séparés par un point-virgule (;). Exemple : Ancien\_ID\_123;Nouveau\_ID\_456
 
 - Téléversez le fichier CSV. Les ID sont directement écrasés dans le système.
 
 
 Remarque : si un point de mesure ne figure pas dans le fichier CSV, il n'est pas modifié. Il est ainsi possible sans problème de n'effectuer qu'un remplacement partiel (p. ex. seulement 5 points de mesure sur 50 dans un compte).
 
-![Auto Export – Figure 4](/img/schnittstellen-auto-export/04.png)
+![Auto Export – Illustration 4](/img/schnittstellen-auto-export/04.png)
 
 ## Type d'upload (Upload Art)
 
@@ -88,7 +88,7 @@ FTP : upload FTP (non chiffré)
 
 FTPs : upload FTP chiffré
 
-- Le port peut être indiqué explicitement avec un : . P. ex. ftp.smart-com:990
+- Le port peut être indiqué explicitement avec un : p. ex. ftp.example.com:990
 
 sFTP (with username and password) : upload FTP chiffré.
 
@@ -109,7 +109,7 @@ Remarque : le mot de passe ne doit pas contenir les caractères suivants (&lt;, 
 </div>
 <div className="col col--7 bild--mitte">
 
-![Auto Export – Figure 5](/img/schnittstellen-auto-export/05.jpg)
+![Auto Export – Illustration 5](/img/schnittstellen-auto-export/05.jpg)
 
 </div>
 </div>
@@ -120,13 +120,13 @@ Le format d'export définit le format de fichier utilisé pour l'export. Les for
 
 CSV : le format est défini (CSV), mais le contenu n'est pas normalisé.
 
-- Export rudimentaire au format CSV. L'export des valeurs de compteur est défini au moyen de codes OBIS. Pour plus de détails, voir la section ci-dessous.
+- Export rudimentaire au format CSV. L'export des valeurs de compteur est défini au moyen de codes Obis. Pour les détails, voir la section ci-dessous.
 
 IS-E : export vers un système innosolv-Energie d'Innosolv AG
 
 - Relevé du compteur
 
-- Relevé du compteur virtuel (si calculé dans smart-me et si le dossier est sélectionné)
+- Relevé de compteur virtuel (si calculé dans smart-me et si le dossier est sélectionné)
 
 IS-E Vorschub / IS-E feed : export vers un système innosolv-Energie d'Innosolv AG
 
@@ -138,7 +138,7 @@ IS-E peak export
 
 - Indique la puissance de pointe.
 
-- Remarque : 1) lors de l'attribution, sélectionner un dossier avec des tarifs virtuels, 2) lors de l'attribution, sélectionner « Tarifs virtuels (uniquement IS-E) » (Virtuelle Tarife (nur IS-E)) sous Valeurs de mesure à exporter (Zu exportierende Messwerte) et 3) pour le format d'export, indiquer les numéros de tarifs virtuels (Export Tariffs (peak)) qui existent dans smart-me Billing.
+- Remarque : 1) Lors de l'attribution, sélectionner un dossier avec des tarifs virtuels et 2) lors de l'attribution, sous Valeurs de mesure à exporter (Zu exportierende Messwerte), sélectionner « Tarifs virtuels (IS-E uniquement) » (Virtuelle Tarife (nur IS-E)) 3) Dans le format d'export, indiquer les numéros des tarifs virtuels (Export Tariffs (peak)) qui existent dans smart-me Billing.
 
 IS-E Zeitreihen / IS-E Load profile : export vers un système innosolv-Energie d'Innosolv AG
 
@@ -154,7 +154,7 @@ IS-E Zeitreihen / IS-E Load profile : export vers un système innosolv-Energie d
 
 mscons 2.2e : mscons (Metered Services Consumption report message) dans la version 2.2e.
 
-Remarque : veuillez utiliser ce format avec encontrol.
+Remarque : veuillez utiliser ce format pour encontrol.
 
 - Consommation
 
@@ -162,7 +162,7 @@ mscons 2.4a : mscons (Metered Services Consumption report message) dans la versi
 
 - Consommation
 
-![Auto Export – Figure 6](/img/schnittstellen-auto-export/06.jpg)
+![Auto Export – Illustration 6](/img/schnittstellen-auto-export/06.jpg)
 
 ### Énergie réactive avec is-e load profile
 
@@ -174,7 +174,7 @@ Régler « Only basic data » sur 0 pour exporter l'énergie réactive
 </div>
 <div className="col col--8 bild--mitte">
 
-![Auto Export – Figure 7](/img/schnittstellen-auto-export/07.jpg)
+![Auto Export – Illustration 7](/img/schnittstellen-auto-export/07.jpg)
 
 </div>
 </div>
@@ -187,13 +187,13 @@ ID du point de mesure (Messpunkt ID) : définit l'ID à attribuer à ce point de
 
 Compteur ou dossier (Zähler oder Ordner) : le compteur ou le dossier à exporter.
 
-Format d'export (Export Format) : définit le format qui peut être utilisé pour l'export. Le format d'export est défini sous le point de menu « Format d'export » (Export Format).
+Format d'export (Export Format) : définit le format qui peut être utilisé pour l'export. Le format d'export est défini sous l'option de menu « Format d'export » (Export Format).
 
-Type d'upload (Upload Art) : indique la manière dont les données doivent être chargées dans le système externe. Le type d'upload est défini sous le point de menu « Type d'upload » (Upload Art).
+Type d'upload (Upload Art) : indique comment les données doivent être chargées dans le système externe. Le type d'upload est défini sous l'option de menu « Type d'upload » (Upload Art).
 
-Intervalle d'export (Export Intervall) : indique l'intervalle auquel les données doivent être exportées.
+Intervalle d'export (Export Intervall) : indique à quel intervalle les données doivent être exportées.
 
-Déclencheur d'export (Export Auslöser) : définit le déclencheur de l'export.
+Déclencheur de l'export (Export Auslöser) : définit le déclencheur de l'export.
 
 - « Lorsque toutes les DONNÉES DE MESURE sont disponibles » (Wenn alle MESSDATEN vorhanden sind) se déclenche dès que toutes les données sont disponibles. Si celles-ci ne sont jamais complètes (p. ex. parce que la valeur de départ est antérieure à l'installation), l'export ne se déclenchera jamais.
 
@@ -202,11 +202,15 @@ Déclencheur d'export (Export Auslöser) : définit le déclencheur de l'export.
 - Remarque : Auto Export démarre entre 0:00 et 1:00 et peut durer jusqu'à 3 h.
 
 
-Date de début du prochain export (Start Datum nächster Export) : la date de début du prochain export des données. Si la date se situe dans le passé, toutes les données sont exportées jusqu'à la date actuelle.
+Date de début du prochain export (Start Datum nächster Export) : la date de début du prochain export des données. Si la date se situe dans le passé, toutes les données jusqu'à la date actuelle sont exportées.
+
+Pour renvoyer certains jours, placez cette date dans le passé. Pour un grand nombre d'appareils simultanément, utilisez la [mutation en masse](#mutation-en-masse-relancer-lexport). Vous y saisissez en revanche la date du dernier export réussi.
+
+Un envoi par e-mail n'est pas possible. Pour des évaluations ponctuelles, créez un rapport au format CSV.
 
 Valeurs de mesure à exporter (Zu exportierende Messwerte) : si vous sélectionnez un dossier avec des tarifs virtuels, vous pouvez choisir d'exporter les valeurs de mesure normales ou les tarifs virtuels.
 
-![Auto Export – Figure 8](/img/schnittstellen-auto-export/08.png)
+![Auto Export – Illustration 8](/img/schnittstellen-auto-export/08.png)
 
 ### Exporter des tarifs virtuels
 
@@ -214,12 +218,12 @@ Si vous avez configuré des tarifs virtuels dans smart-me Billing, vous pouvez l
 
 Configuration
 
-1.  Créez les tarifs virtuels dans smart-me Billing. Veillez à définir correctement le numéro de tarif du tarif virtuel. Lors de l'export, celui-ci est codé comme « tarif » dans le code OBIS. Exemple : le numéro de tarif 3 donne OBIS : (IS-E relevés du compteur) 1-5:1.8.3 (1-5:1.8.&lt;numéro de tarif>), (IS-E Vorschub) 1-5:1.9.3 (1-5:1.9.&lt;numéro de tarif>)
+1.  Créez les tarifs virtuels dans smart-me Billing. Veillez à définir correctement le numéro de tarif du tarif virtuel. Lors de l'export, celui-ci est codé comme « tarif » dans le code Obis. Exemple : le numéro de tarif 3 donne Obis : (IS-E relevés de compteur) 1-5:1.8.3 (1-5:1.8.&lt;numéro de tarif>), (IS-E Vorschub) 1-5:1.9.3 (1-5:1.9.&lt;numéro de tarif>)
 
-2.  Dans « Auto Export », sélectionnez sous « Attribution » (Zuordnung) le dossier contenant les tarifs virtuels, puis sélectionnez « Tarifs virtuels » (Virtuelle Tarife) sous « Valeurs de mesure à exporter » (Zu exportierende Messwerte).
+2.  Dans « Auto Export », sous « Attribution » (Zuordnung), sélectionnez le dossier contenant les tarifs virtuels, puis, sous « Valeurs de mesure à exporter » (Zu exportierende Messwerte), sélectionnez « Tarifs virtuels » (Virtuelle Tarife).
 
 
-![Auto Export – Figure 9](/img/schnittstellen-auto-export/09.png)
+![Auto Export – Illustration 9](/img/schnittstellen-auto-export/09.png)
 
 ## Fichiers de test
 
@@ -229,30 +233,30 @@ Configuration
 
 - [ISE-Load profile](https://drive.google.com/file/d/1CeIbKSYTFt6OgOmuujFGEvP1s68OjA5h/view?usp=sharing)
 
-- [csv](https://drive.google.com/file/d/1sPDUHu82A8agZ1vW9XXP7htphXfELqXb/view?usp=sharing) : le fichier CSV peut être configuré individuellement. Le fichier de test a été généré avec la configuration «1-0:1.8.0\*255;1-0:1.8.1\*255;1-0:1.8.2\*255;1-0:2.8.0\*255;1-0:2.8.1\*255;1-0:2.8.2\*255;».
+- [csv](https://drive.google.com/file/d/1sPDUHu82A8agZ1vW9XXP7htphXfELqXb/view?usp=sharing) : le fichier CSV peut être configuré individuellement. Le fichier de test a été généré avec la configuration « 1-0:1.8.0\*255;1-0:1.8.1\*255;1-0:1.8.2\*255;1-0:2.8.0\*255;1-0:2.8.1\*255;1-0:2.8.2\*255; ».
 
 - [IS-E Peak export](https://drive.google.com/file/d/1isUBF_2xUpr6h8AeRtkupJvFkuMMSJM4/view?usp=sharing)
 
 
-Codes OBIS
+Codes Obis
 
 Les codes OBIS sont utilisés pour décrire une valeur (de compteur).
 
-[Codes OBIS (Excel)](https://drive.google.com/open?id=1eTs4ZXD9AUagGxNEQSof0IWHkZg54nsK6SyHp4ygDSc&authuser=0)
+[Codes Obis (Excel)](https://drive.google.com/open?id=1eTs4ZXD9AUagGxNEQSof0IWHkZg54nsK6SyHp4ygDSc&authuser=0)
 
-Conseil pour le décodage : sur ce [site web](https://www.kbr.de/de/obis-kennzeichen/obis-kennzeichen#obis-kennzeichensystem), vous pouvez consulter la logique du codage. En y cliquant sur un fluide, vous voyez à quoi correspondent les différents chiffres du code.
+Conseil pour le déchiffrage : sur ce [site web](https://www.kbr.de/de/obis-kennzeichen/obis-kennzeichen#obis-kennzeichensystem), vous pouvez consulter la systématique du codage. En y cliquant sur un fluide, vous voyez à quoi correspond chacun des chiffres du code.
 
-![Auto Export – Figure 10](/img/schnittstellen-auto-export/10.png)
+![Auto Export – Illustration 10](/img/schnittstellen-auto-export/10.png)
 
 Le fichier de test csv a été exporté avec la configuration ci-dessus.
 
-## Codes OBIS pris en charge
+## Codes Obis pris en charge
 
-Les codes OBIS sont utilisés pour décrire une valeur (de compteur) : [Codes OBIS (Excel)](https://drive.google.com/open?id=1eTs4ZXD9AUagGxNEQSof0IWHkZg54nsK6SyHp4ygDSc&authuser=0)
+Les codes OBIS sont utilisés pour décrire une valeur (de compteur) : [Codes Obis (Excel)](https://drive.google.com/open?id=1eTs4ZXD9AUagGxNEQSof0IWHkZg54nsK6SyHp4ygDSc&authuser=0)
 
-Conseil pour le décodage : sur ce [site web](https://www.kbr.de/de/obis-kennzeichen/obis-kennzeichen#obis-kennzeichensystem), vous pouvez consulter la logique du codage. En y cliquant sur un fluide, vous voyez à quoi correspondent les différents chiffres du code.
+Conseil pour le déchiffrage : sur ce [site web](https://www.kbr.de/de/obis-kennzeichen/obis-kennzeichen#obis-kennzeichensystem), vous pouvez consulter la systématique du codage. En y cliquant sur un fluide, vous voyez à quoi correspond chacun des chiffres du code.
 
-### Code OBIS IS-E
+### Code Obis IS-E
 
 1-1:1.8.0: Active Energy Total Import
 
@@ -282,7 +286,7 @@ Conseil pour le décodage : sur ce [site web](https://www.kbr.de/de/obis-kennzei
 
 9-1:1.0.0: Hot water (m3)
 
-### Code OBIS mscons
+### Code Obis mscons
 
 1-1:1.29.0\*255: Active Energy Total Import (load profile)
 
@@ -304,7 +308,7 @@ Conseil pour le décodage : sur ce [site web](https://www.kbr.de/de/obis-kennzei
 
 9-1:1.29.0\*255: Hot water (load profile)
 
-### Code OBIS CSV
+### Code Obis CSV
 
 1-0:1.8.0\*255: Active Energy Total Import
 

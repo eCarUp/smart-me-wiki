@@ -107,3 +107,19 @@ Die virtuellen Tarife eines ZEV oder vZEV werden automatisch berechnet, sobald f
 Um fehlerhafte Daten zu ersetzen, lädt der Energieversorger das Importfile über Swisseldex erneut hoch. smart-me importiert die Daten automatisch und überschreibt die alten Werte.
 
 Berechne danach die virtuellen Tarife ab dem Ersatzdatum neu.
+
+## Häufige Fragen
+
+<details id="messpunkt-already-exists">
+<summary>Der Messpunkt lässt sich nicht verbinden («already exists»)</summary>
+
+Er ist noch mit einem anderen Konto verbunden. Lösche die Verbindung zuerst dort.
+
+</details>
+
+<details id="importierter-zaehler-offline">
+<summary>Warum wird der importierte Zähler als offline angezeigt?</summary>
+
+Das ist normal. Der Energieversorger sendet die Daten nur einmal täglich, der letzte Wert stammt meist vom Vortag.
+
+</details>

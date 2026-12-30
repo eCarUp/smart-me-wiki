@@ -184,8 +184,6 @@ Achtung: bereits bestehende Ordner werden durch das Verwenden dieser Funktion ge
 
 Folgende Spalten (Reihenfolge nicht ändern) sind in einer Konfigurations-CSV-Datei enthalten:
 
-[](https://drive.google.com/open?id=1Ft_fg6mxKZCpPND-i5ZoWN6kAKacnDXD8rJGeOB40KM "Open Spreadsheet, wiki 2.0 Tabellen in new window")
-
 <Embed src="https://docs.google.com/spreadsheets/d/1Ft_fg6mxKZCpPND-i5ZoWN6kAKacnDXD8rJGeOB40KM/htmlembed?gid=0" height="252px" title="Spreadsheet, wiki 2.0 Tabellen" />
 
 wiki 2.0 Tabellen
@@ -227,13 +225,11 @@ Der empfohlene Arbeitsablauf sieht dabei wie folgt aus:
 
 1.  Logge dich auf der [smart-me Webseite](https://web.smart-me.com/login/) ein.
 
-2.  Klicke oben rechts auf Konfiguration
+2.  Öffne **Konfiguration → Zähler und Ordner**
 
-3.  Klicke auf Zähler / Ordner Konfiguration
+3.  Klicke auf Knoten Konfiguration über CSV
 
-4.  Klicke auf Knoten Konfiguration über CSV
-
-5.  Klicke auf Download Knoten Konfiguration, um die aktuelle Konfiguration als CSV-Datei runterzuladen
+4.  Klicke auf Download Knoten Konfiguration, um die aktuelle Konfiguration als CSV-Datei runterzuladen
 
 6.  Bearbeite die Konfiguration
 

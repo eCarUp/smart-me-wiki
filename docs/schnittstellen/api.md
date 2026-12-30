@@ -44,7 +44,7 @@ Sie wird sowohl in der API angegeben, wie auch  unter [System → Status](/stoe
 
 ### Basic Auth (nicht empfohlen / veraltet)
 
-Aktuell ist Basic Auth als Authentifizierung möglich. Diese Option wird aber mittelfristig aufgrund mangelnder Sicherheit entfernt. Als Alternative bieten sich API Keys an.
+Aktuell ist Basic Auth als Authentifizierung möglich. Diese Option wird aber mittelfristig aufgrund mangelnder Sicherheit entfernt. Als Alternative bieten sich API Keys an. Unterstützt deine Software nur Basic Auth, kannst du den [API Key als Passwort](#api-key-mit-basic-auth-verwenden) eintragen.
 Das Client secret ist username:password im Base64 encodiert.
 
 Jeder Aufruf der API muss die Authentifizierung im HTTP Header enthalten: Authorization: Basic &lt;client secret>
@@ -67,13 +67,32 @@ Keys können im Web Portal unter API, Api Keys erstellt werden:
 
 ![API – Abbildung 3](/img/schnittstellen-api/03.png)
 
+### API Key mit Basic Auth verwenden
+
+Manche Integrationen unterstützen nur Basic Auth, also die Anmeldung mit Benutzername und Passwort. Auch dort kannst du einen API Key verwenden:
+
+- Benutzername: Benutzername deines smart-me Kontos
+- Passwort: der API Key
+
+So steht das Passwort deines smart-me Kontos nicht in der Integration, und der Zugriff ist auf die Berechtigungen des API Keys beschränkt.
+
+Wird die Anmeldung direkt in die URL geschrieben, steht der API Key an der Stelle des Passworts: `https://Benutzername:API-Key@api.smart-me.com/Devices`. Ist der Benutzername eine E-Mail-Adresse, muss das @ darin als `%40` geschrieben werden.
+
+Beispiel:
+
+```
+curl -X "GET" "https://api.smart-me.com/Devices" -H "accept: */*" -u "max.muster@example.com:MTRH5eUjFXV8U4i1viZF2jHNoUNsnDTx"
+```
+
+Unterstützt deine Software einen eigenen HTTP Header, verwende den API Key wie oben beschrieben mit "Authorization: ApiKey".
+
 ### Claims
 
 Sowohl ApiKeys wie auch oAuth 2.0 unterstützen Claims, um nur limitierte Berechtigungen freizugeben.
 
 Eine Liste der Endpunkte zu Claims mapping finden Sie hier: 
 
-[](https://drive.google.com/open?id=1b2bYdjBi4iCf7fUxpEPO9e8DNuhtEvA4_wIDKAJsiq0 "Open Spreadsheet, Claims in new window")
+[Liste der Claims öffnen](https://drive.google.com/open?id=1b2bYdjBi4iCf7fUxpEPO9e8DNuhtEvA4_wIDKAJsiq0)
 
 <Embed src="https://docs.google.com/spreadsheets/d/1b2bYdjBi4iCf7fUxpEPO9e8DNuhtEvA4_wIDKAJsiq0/htmlembed" height="720px" title="Spreadsheet, Claims" />
 
@@ -89,9 +108,9 @@ smart-me unterstützt das Autorisierungsframework OAuth 2.0. Externe Anwendungen
 
 ### Einrichtung OAuth im smart-me Portal
 
-Voraussetzung für die Nutzung von oAuth ist ein Konto mit dem [Lizenzmodell](/planung/cloud-lizenzen) professional. Solltest du noch kein Konto mit dem Lizenzmodell Professional haben, musst du 1 Lizenz erwerben.
+Voraussetzung für die Nutzung von oAuth ist ein Konto mit dem [Lizenzmodell](/planung/cloud-lizenzen) professional. Dafür brauchst du für jeden Messpunkt im Konto eine Professional Lizenz.
 
-- [Login im smart-me Portal](https://www.smart-me.com/Login.aspx)
+- [Login im smart-me Portal](https://web.smart-me.com/login/)
 
 - Links auf API
 
@@ -572,6 +591,13 @@ api_key = 'secretapikey1234567890'
 apikey_headers = {'Authorization': f'ApiKey {api_key}'}
 apikey_response = requests.get(endpoint_url, headers=apikey_headers)
 print('API Key:', apikey_response.status_code) #Returns 200 if successful
+
+# --- API Key as Basic Auth password ---
+apikey_basic_response = requests.get(
+    endpoint_url,
+    auth=HTTPBasicAuth(basicAuth_user, api_key)
+)
+print('API Key (Basic Auth):', apikey_basic_response.status_code) #Returns 200 if successful
 
 # --- OAuth 2.0: Get Token with Client ID and Secret ---
 token_url = 'https://api.smart-me.com/oauth/token'

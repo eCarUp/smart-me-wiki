@@ -376,7 +376,7 @@ Der Bereich Warmwasser zeigt die Gesamtkosten für die Kostenstelle Warmwasser u
 
 - Verbrauchskostenanteil in % (hier 70%)
 
-- Total Verbrauch Liegenschaft in m3 (hier 5 m2)
+- Total Verbrauch Liegenschaft in m3 (hier 5 m3)
 
 - Total Wohnfläche in m2 der Liegenschaft (hier 300 m2) 
 
@@ -401,9 +401,9 @@ Der Bereich Kaltwasser zeigt die Gesamtkosten für die Kostenstelle Kaltwasser u
 
 - Grundkostenanteil in % (hier 20%)
 
-- Verbrauchskostenanteil in % (hier 70%)
+- Verbrauchskostenanteil in % (hier 80%)
 
-- Total Verbrauch Liegenschaft in m3 (hier 13 m2)
+- Total Verbrauch Liegenschaft in m3 (hier 13 m3)
 
 - Total Wohnfläche in m2 der Liegenschaft (hier 300 m2) 
 

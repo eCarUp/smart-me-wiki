@@ -48,11 +48,9 @@ Die Wenn /Dann-Aktionen werden in der Cloud gespeichert und funktionieren deshal
 
 1.  Logge dich auf unserer [Website](https://web.smart-me.com/login/) mit deinem Benutzernamen und Passwort ein
 
-2.  Klicke auf Konfiguration
+2.  Öffne **Automation → Wenn-dann Aktionen**
 
-3.  Klicke auf die Kachel Wenn /Dann-Aktionen
-
-4.  Klicke auf das +-Symbol, um eine neue Aktion zu erstellen oder klicke auf eine bestehende, um diese zu bearbeiten.
+3.  Klicke auf das +-Symbol, um eine neue Aktion zu erstellen oder klicke auf eine bestehende, um diese zu bearbeiten.
 
 
 ## Voraussetzungen für funktionierende Wenn/Dann-Aktionen:
@@ -308,67 +306,6 @@ Aktion 3: 1\_Stufe 2 --> 3 ON
 2\_Stufe 1 --> 0 OFF
 
 ![Wenn/Dann-Aktionen – Abbildung 22](/img/konfiguration-wenndann-aktionen/22.png)
-
-### ZEV Wärmepumpe mit SG-Ready Steuerung auf Bilanzmesswert
-
-Die Konfiguration erörtert den strukturellen Aufbau einer Wärmepumpensteuerung in Abhängigkeit zur Bilanzmessung mit SG-Ready Funktion.
-
-Ziel: Die Wärmepumpe soll über zwei elektrische Kontakte (Zähler Telstar S0\_0 und S1) in vier Leistungsstufen ansteuerbar sein.
-
-SG-Ready oder Smartgrid-Ready ist eine Steuerungslogik welche mit zwei Signalen 4 Zustände abbildet nach folgendem Schema:
-
-Betriebszustand 1: S0\_0 AUS und S1 AUS --> Wärmepumpe AUS (0W)
-Betriebszustand 2: S0\_0 AUS und S1 EIN --> Wärmepumpe Leistungsstufe 1 (800W)
-Betriebszustand 3: S0\_0 EIN und S1 AUS --> Wärmepumpe Leistungsstufe 2 (2800W)
-Betriebszustand 4: S0\_0 EIN und S1 EIN --> Wärmepumpe Leistungsstufe 3 (5800W)
-
-Um eine solche Konfiguration erfolgreich durchzuführen, bedarf es einer sogenannten Statemachine (Zustandsmaschiene).
-Für 4 Leistungsstufen müssen wir also jeweils eine Aktion haben, um von der einen in die nächste Stufe zu wechseln und wieder zurückzukehren.
-
-Das Umschalten erfolgt in den Leistungsstufen:
-
-Stufe 0--> 1: Überschuss von >800W
-Stufe 1--> 2: Überschuss von >2000W
-Stufe 2--> 3: Überschuss von >3000W
-
-Stufe 3 -->2: Bezug von >500W
-Stufe 2 -->1: Bezug von >500W
-Stufe 1-->0: Bezug von >200W
-
-Bei jeder Stufe wird in der Wenn Anweisung geprüft in welcher Stufe wir uns befinden und überprüfen dann gleichzeitig noch den Bilanz Wert.
-In der Dann Aktion geben wir dann vor in welche Stufe gewechselt werden muss, falls die Wenn-Aktionen alle zutreffen.
-
-Wichtig: Die Umschaltung darf nicht sofort erfolgen und sollte mittels der Messwert Mindestzeit auf ca. 5 Minuten gesetzt werden bei jeder Stufe.
-
-![Wenn/Dann-Aktionen – Abbildung 23](/img/konfiguration-wenndann-aktionen/14.png)
-
-![Wenn/Dann-Aktionen – Abbildung 24](/img/konfiguration-wenndann-aktionen/15.png)
-
-![Wenn/Dann-Aktionen – Abbildung 25](/img/konfiguration-wenndann-aktionen/16.png)
-
-Aktion 1: 1\_Stufe 0 --> 1 ON
-
-![Wenn/Dann-Aktionen – Abbildung 26](/img/konfiguration-wenndann-aktionen/17.png)
-
-Aktion 2: 1\_Stufe 1 --> 2 ON
-
-![Wenn/Dann-Aktionen – Abbildung 27](/img/konfiguration-wenndann-aktionen/18.png)
-
-Aktion 3: 1\_Stufe 2 --> 3 ON
-
-![Wenn/Dann-Aktionen – Abbildung 28](/img/konfiguration-wenndann-aktionen/19.png)
-
-2\_Stufe 3 --> 2 OFF
-
-![Wenn/Dann-Aktionen – Abbildung 29](/img/konfiguration-wenndann-aktionen/20.png)
-
-2\_Stufe 2--> 1 OFF
-
-![Wenn/Dann-Aktionen – Abbildung 30](/img/konfiguration-wenndann-aktionen/21.png)
-
-2\_Stufe 1 --> 0 OFF
-
-![Wenn/Dann-Aktionen – Abbildung 31](/img/konfiguration-wenndann-aktionen/22.png)
 
 [Tarifzeiten definieren](/konfiguration/wenndann-aktionen/tarifzeiten-definieren)
 

@@ -30,7 +30,7 @@ sidebar_label: '3-Phasen Zähler Nimbus 100A'
 
 - [Visualisierungen](/konfiguration/visualisierung)
 
-- [Schnittstellen](/) aus dem System via API, CSV, MSCONS und IS-E
+- [Schnittstellen](/schnittstellen/api) aus dem System via API, CSV, MSCONS und IS-E
 
 - Verschlüsselte Echtzeit-Datenverbindung in die smart-me Cloud 
 
@@ -126,7 +126,7 @@ Damit bietet der Nimbus eine hardwarebasierte Sicherheitsgarantie, die reinen So
 **Zählerstand (OBIS Code gefolgt von Zählerstand)**
 
 - 1.8.0 (A+) Wirkenergie Bezug Total
-- 2.8.0 (A+) Wirkenergie Lieferung Total
+- 2.8.0 (A-) Wirkenergie Lieferung Total
 - 5.8.0 (Q1) Induktive Blindenergie Bezug total
 - 6.8.0 (Q2) Kapazitive Blindenergie Bezug total
 - 7.8.0 (Q3) Induktive Blindenergie Lieferung total
@@ -309,7 +309,7 @@ Anschlussschema mit Erregerneutralleiter
 
 Taste 1 (T1)
 
-Um den Zähler mit einem smart-me Account zu verbinden, wird während der Inbetriebnahme mit der smart-me App die Taste 1 für 10 Sekunden gedrückt. Danach wird ein gerätespezifisches Wifi erstellt mit welchem sich das Mobiltelefon verbinden kann, um die Wifi-Zugangsdaten darauf zu hinterlegen.
+Um den Zähler mit einem smart-me Account zu verbinden, wird während der Inbetriebnahme mit der smart-me Installer App die Taste 1 für 10 Sekunden gedrückt. Danach wird ein gerätespezifisches Wifi erstellt mit welchem sich das Mobiltelefon verbinden kann, um die Wifi-Zugangsdaten darauf zu hinterlegen.
 
 Taste 2 (T2)
 

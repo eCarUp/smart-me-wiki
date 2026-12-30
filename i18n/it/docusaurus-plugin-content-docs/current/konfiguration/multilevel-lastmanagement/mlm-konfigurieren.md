@@ -13,7 +13,7 @@ Con questa guida configuri una gestione del carico multilivello (MLM) in sei pas
 Verifica questi punti prima di iniziare. Se ne manca uno, l'MLM non può essere attivato o non funziona correttamente.
 
 - Ogni Pico ha il firmware 0.0.25 o superiore: [Aggiornamento del firmware](/konfiguration/firmware-update)
-- Ogni Pico appartiene a un gruppo di carico: [Creare un gruppo di carico](/konfiguration/inbetriebnahme/pico-konfiguration#gestione-del-carico-statica-gruppo-di-stazioni)
+- Ogni Pico appartiene a un gruppo di carico: [Creare un gruppo di carico](/konfiguration/inbetriebnahme/pico-konfiguration)
 - Per ogni gruppo di carico, in caso di interruzione della connessione è impostato "Corrente max. (per gruppo)" (Max. Strom (pro Gruppe)). Trovi l'impostazione nella configurazione della Pico alla voce "Gestione del carico (Level 1)" (Lastmanagement (Level 1)).
 - Tutte le regolazioni se/allora con Pico sono state eliminate. Altrimenti inviano comandi in contrasto con l'MLM.
 - Come contatore di riferimento è installato un [Telstar 80A](/produkte/telstar-80a), un [Telstar CT](/produkte/telstar-ct) o un [Nimbus 100A](/produkte/nimbus-100a).

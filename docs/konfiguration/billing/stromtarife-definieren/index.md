@@ -1,7 +1,7 @@
 ---
 title: 'Stromtarife definieren'
 slug: '/konfiguration/billing/stromtarife-definieren'
-description: 'Im Video Rechts werden dir von Guy die Grundlagen erklärt wie die Strompreise Generell zusammengesetzt sind.'
+description: 'Im Video rechts werden dir von Guy die Grundlagen erklärt wie die Strompreise Generell zusammengesetzt sind.'
 sidebar_label: 'Stromtarife definieren'
 naechste_schritte: [konfiguration/billing/sonstige-kosten]
 optionale_schritte: [konfiguration/wenndann-aktionen/tarifzeiten-definieren]
@@ -11,7 +11,7 @@ vorheriger_schritt: konfiguration/billing/mieterspiegel-erfassen
 
 ## Strompreis festlegen
 
-Im Video Rechts werden dir von Guy die Grundlagen erklärt wie die Strompreise Generell zusammengesetzt sind. 
+Im Video rechts werden dir von Guy die Grundlagen erklärt wie die Strompreise Generell zusammengesetzt sind. 
 
 
 
@@ -525,6 +525,8 @@ Die erfassten Spitzentarifskosten oder die automatisch berechneten Kosten aufgru
 
 Als Basis dient die jeweilige verursachte Stromspitze (nur Netzbezug) jedes individuellen Verbrauchers in der Abrechnungsperiode und dem jeweils gewählten Berechnungsintervall.
 
+Die Spitzen der Verbraucher müssen nicht gleichzeitig auftreten. Beispiel: Wohnung A hat eine Spitze von 6 kW, Wohnung B eine von 4 kW. A trägt 60% der Kosten, B 40%.
+
 ![Stromtarife definieren – Abbildung 31](/img/konfiguration-billing-stromtarife-definieren/31.png)
 
 <details id="spitzentarife-ohne-aktive-hauptmessung">
@@ -616,7 +618,7 @@ Logik: Zuerst wird der verfügbare Solarstrom mit der gültigen Bedingung verwen
 <details id="sommer-winter-netzstrom-einheitstarif-solar">
 <summary>Sommer und Winter mit Hoch- und Niedertarif für Netzstrom und Einheitstarif bei Solarstrom</summary>
 
-- Solarstrom Hochtarif: Solartarif definieren ohne Wenn Aktion
+- Solarstrom Einheitstarif: Solartarif definieren ohne Wenn Aktion
 
 - Netzstrom Hochtarif Sommer: Normaler Tarif definieren mit Wenn Aktion
 
@@ -640,7 +642,7 @@ Logik: Zuerst wird der verfügbare Solarstrom verwendet. Wenn zu wenig oder kein
 </details>
 
 <details id="sommer-winter-mit-mittagsniedertarif-im-winter">
-<summary>Sommer und Winter mit Hoch- und Niedertarif für Netzstrom und Einheitstarif bei Solarstrom und Niedertarif über den Mittag nur im Winter (z.B. EWS/EBS)</summary>
+<summary>Sommer und Winter mit Hoch- und Niedertarif für Netzstrom und Einheitstarif bei Solarstrom und Niedertarif über den Mittag nur im Sommer (z.B. EWS/EBS)</summary>
 
 Beispiel
 

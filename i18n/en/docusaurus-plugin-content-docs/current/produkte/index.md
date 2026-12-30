@@ -19,4 +19,4 @@ sidebar_label: 'Products'
 
 </Kacheln>
 
-Devices that are no longer sold can be found under [Discontinued products](/produkte/eingestellte-produkte). Support and cloud support continue for these devices.
+Devices that are no longer sold can be found under [Discontinued products](/produkte/eingestellte-produkte). That page also states how long support is guaranteed.

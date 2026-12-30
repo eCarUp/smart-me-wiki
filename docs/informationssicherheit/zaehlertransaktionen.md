@@ -71,7 +71,7 @@ Die OCMF Nachricht kann mit der Transparenz Software validiert werden:
 
 - Zählerstand 1: Wirkenergie Bezug (1-b:1.8.0)
 
-- Zählerstand 2: Wirkenergie Lieferung (1-b:1.8.0)
+- Zählerstand 2: Wirkenergie Lieferung (1-b:2.8.0)
 
 
 
@@ -100,11 +100,13 @@ Die OCMF Nachricht kann mit der Transparenz Software validiert werden.
 
 ### MID Mode der Pico aktivieren (Anzeige relevanter Daten)
 
-Möchte der Benutzer die Anzeige der MID relevanten Daten (Zählerstände, Versionen, Checksummen) auslösen, stehen zwei Möglichkeiten zur Verfügung:
+Möchte der Benutzer die Anzeige der MID relevanten Daten (Zählerstände, Versionen, Checksummen) auslösen, stehen drei Möglichkeiten zur Verfügung:
 
 - Start, bzw. Neustart der Station 
 
 - Über den Helligkeitssensor
+
+- Im Portal mit der erweiterten Aktion «Zählerstand auf Display anzeigen»
 
 
 Relevante Daten über Helligkeitssensor anzeigen

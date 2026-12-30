@@ -9,13 +9,17 @@ This page covers the most common errors relating to the M-Bus gateway
 <details id="nicht-alle-zaehler-gefunden">
 <summary>Gateway does not find all meters</summary>
 
-Many M-Bus meters draw their power from the gateway. Our gateway supports 50 standard loads. 
+Many M-Bus meters draw their power from the gateway. The M-Bus gateway supports 50 standard loads, the Sirius 250.
 
-- Run the search another 1-2 times. A meter may not always respond during the first search.
+The gateway may also display this message: “Too many readout errors. Possibly too many devices or M-BUS loads” («Zu viele Auslesefehler. Möglicherweise zu viele Geräte oder M-BUS Lasten»). 
 
-- Check that the sum of the loads does not exceed 50.
+- Start the search run another 1-2 times. The meter may not always respond during the first search run.
 
-- Cables that are too long, or meters that are too thin, lead to losses on the cables.
+- Check that the sum of the loads does not exceed the value of your gateway.
+
+- Check the wiring and connections. Cables that are too long or too thin lead to losses.
+
+- Only one master may be connected to the same bus. Disconnect any second readout device.
 
 - Not every M-Bus meter is compatible with our gateway. You can find the list of compatible meters on the [M-Bus gateway product page](/produkte/m-bus-gateway)
 
@@ -26,7 +30,7 @@ Many M-Bus meters draw their power from the gateway. Our gateway supports 50 sta
 
 The gateway finds the meters, but only folders without meter values appear in the portal. Other meters on the same gateway work normally.
 
-Reason: The meters were queried too frequently. Some meters, for example water meters from ista, only allow a limited number of readouts and no longer deliver any values after that.
+Reason: The meters were queried too frequently. Some meters, for example water meters from ista, only allow a limited number of readouts and stop delivering values after that.
 
 Solution:
 
@@ -34,20 +38,20 @@ Solution:
 
 2. Disconnect the affected meters from the power supply and do not query them for 24 hours.
 
-3. Reconnect the meters and start a new search.
+3. Reconnect the meters and start a new search run.
 
 </details>
 
 <details id="zu-viele-zaehler-inbetriebnahme">
 <summary>Gateway finds more meters than were installed (during commissioning)</summary>
 
-Reason: Numbering of combination meters
+Reason: Numbering of combined meters
 
-The M-Bus gateway only ever recognises one meter based on the secondary address, which is generally also listed on the acceptance report.
+The M-Bus gateway only ever recognises one meter based on the secondary address, which is usually also listed on the acceptance report.
 
-The combination meters are then displayed separately on the portal. smart-me uses its own numbering logic for this application.
+The combined meters are then displayed separately on the portal. For this application, smart-me uses its own numbering logic.
 
-All meters that are not relevant for billing can be [deactivated](/konfiguration/inbetriebnahme/zaehler-loeschen) to save licence costs. Deleting them does not help, as the meter will keep reappearing.
+All meters that are not relevant for billing can be [deactivated](/konfiguration/inbetriebnahme/zaehler-loeschen) to save licence costs. Deleting them does not help, as the meter keeps reappearing.
 
 If a meter contains more than 1 meter, these are numbered as follows:
 
@@ -106,12 +110,12 @@ When is this option recommended?
 
 In which cases can this happen?
 
-- In the event of errors in data transmission. This occurs more frequently if the M-Bus cable is too long and the quality of the data transmission drops as a result, or if the cable is too poorly shielded or exposed to external interference.
+- In the event of data transmission errors. This occurs more frequently if the M-Bus cable is too long, which reduces the quality of the data transmission, or if the cable is too poorly shielded or exposed to external interference.
 
 
 Technical explanation
 
-- The standardised M-Bus protocol only has 1 byte for the checksum. The checksum is intended to detect certain errors in data transmission. Unfortunately, 1 byte is not much and can repeatedly lead to a faulty data packet being regarded as correct and good. In some installations where M-Bus gateways are used, this repeatedly leads to corrupt packets being classified as correct and good, and these are then recognised as a new M-Bus device in our cloud and added. The account then drops from Professional to Basic, as the licence coverage is no longer guaranteed.
+- The standardised M-Bus protocol only has 1 byte for the checksum. The checksum is intended to detect certain errors in the data transmission. Unfortunately, 1 byte is not much and can repeatedly lead to a faulty data packet being regarded as correct and good. In some installations where M-Bus gateways are used, this repeatedly leads to corrupt packets being classified as correct and good, and these are then detected as a new M-Bus device in our cloud and added. The account then drops from Professional to Basic, as the licence coverage is no longer guaranteed.
 
 
 ![M-Bus gateway failures – Figure 3](/img/stoerungsbehebung-m-bus-gateway-stoerungen/03.png)
@@ -132,7 +136,7 @@ Technical explanation
 
 - Meters always lose the connection at the same time of day (hour and minute). 
 
-    - In this case, the meters may be battery-powered and only allow a certain number of readouts per day to conserve the battery. 
+    - In this case, the meters may be battery-powered and only allow a certain number of readouts per day in order to preserve the battery. 
 
         - Solution: The readout interval can be increased to 6 or 12 hours here.
 
@@ -152,14 +156,14 @@ Technical explanation
 
     - Some meter types need a different M-Bus setting for the readout. 
 
-        - Solution: Look for your meter in the [compatibility list](/produkte/m-bus-gateway#compatible-electricity-heat-water-and-gas-meters) and apply the setting from the "Special remarks" (Spezielle Bemerkungen) column to each affected meter.
+        - Solution: Look for your meter in the [compatibility list](/produkte/m-bus-gateway#compatible-electricity-heat-water-and-gas-meters) and apply the setting from the “Special remarks” column to each affected meter.
 
 </details>
 
 <details id="werte-stimmen-nicht">
 <summary>Meter values do not match the physical meter</summary>
 
-- Check the settings under **Setup → Meters and folders (Konfiguration → Zähler und Ordner)**.
+- Check the settings under **Setup → Meters and folders** (Konfiguration → Zähler und Ordner).
 
 - Check the wiring between the meter and the gateway.
 

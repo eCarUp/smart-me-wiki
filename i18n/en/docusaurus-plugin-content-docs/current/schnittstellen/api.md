@@ -9,7 +9,7 @@ sidebar_label: 'API'
 ### Requirements
 
 The basic functions of the API are available in the Basic model for non-commercial use.
-The Professional license is required for commercial use and a higher rate limit.
+The Professional licence is required for commercial use and a higher rate limit.
 
 ## API description
 
@@ -27,15 +27,15 @@ All API calls are documented here and can be tried out directly.
 
 ### Obis codes
 
-Obis codes are standardized identifiers for measured values in energy meters. Each Obis code uniquely describes which value is being measured (e.g. current power consumption, meter reading, voltage per phase).
+Obis codes are standardised identifiers for measured values in energy meters. Each Obis code uniquely describes which value is being measured (e.g. current power consumption, meter reading, voltage per phase).
 
 [Obis codes (Excel)](https://drive.google.com/open?id=1eTs4ZXD9AUagGxNEQSof0IWHkZg54nsK6SyHp4ygDSc&authuser=0)
 
-Tip for decoding: On this [website](https://www.kbr.de/de/obis-kennzeichen/obis-kennzeichen#obis-kennzeichensystem) you can read up on how the coding system works. If you click on a medium there, you will see what each of the digits in the code stands for. 
+Tip for decoding: You can read about how the coding system works on this [website](https://www.kbr.de/de/obis-kennzeichen/obis-kennzeichen#obis-kennzeichensystem). If you click on a medium there, you will see what each of the digits in the code stands for. 
 
 ### DeviceID
 
-The DeviceID is a unique, name-independent assignment to a metering point.
+The DeviceID is a unique, name-independent assignment to a measuring point.
 It is shown both in the API and under [System → Status](/stoerungsbehebung/systemgesundheit) (Professional feature)
 
 ![API – Figure 1](/img/schnittstellen-api/01.png)
@@ -44,7 +44,7 @@ It is shown both in the API and under [System → Status](/stoerungsbehebung/sys
 
 ### Basic Auth (not recommended / deprecated)
 
-Basic Auth is currently available as an authentication method. However, this option will be removed in the medium term due to insufficient security. API keys are available as an alternative.
+Basic Auth is currently available as an authentication method. However, this option will be removed in the medium term due to insufficient security. API keys are available as an alternative. If your software only supports Basic Auth, you can enter the [API key as the password](#using-an-api-key-with-basic-auth).
 The client secret is username:password encoded in Base64.
 
 Every API call must contain the authentication in the HTTP header: Authorization: Basic &lt;client secret>
@@ -67,13 +67,32 @@ Keys can be created in the web portal under API, Api Keys:
 
 ![API – Figure 3](/img/schnittstellen-api/03.png)
 
+### Using an API key with Basic Auth
+
+Some integrations only support Basic Auth, i.e. logging in with a username and password. You can use an API key there as well:
+
+- Username: the username of your smart-me account
+- Password: the API key
+
+This way, the password of your smart-me account is not stored in the integration, and access is limited to the permissions of the API key.
+
+If the login details are written directly into the URL, the API key takes the place of the password: `https://Benutzername:API-Key@api.smart-me.com/Devices`. If the username is an email address, the @ in it must be written as `%40`.
+
+Example:
+
+```
+curl -X "GET" "https://api.smart-me.com/Devices" -H "accept: */*" -u "max.muster@example.com:MTRH5eUjFXV8U4i1viZF2jHNoUNsnDTx"
+```
+
+If your software supports a custom HTTP header, use the API key as described above with "Authorization: ApiKey".
+
 ### Claims
 
-Both API keys and oAuth 2.0 support claims, so that only limited permissions are granted.
+Both ApiKeys and oAuth 2.0 support claims in order to grant only limited permissions.
 
-You can find a list mapping the endpoints to claims here: 
+You can find a list of the mapping of endpoints to claims here: 
 
-[](https://drive.google.com/open?id=1b2bYdjBi4iCf7fUxpEPO9e8DNuhtEvA4_wIDKAJsiq0 "Open Spreadsheet, Claims in new window")
+[Open the list of claims](https://drive.google.com/open?id=1b2bYdjBi4iCf7fUxpEPO9e8DNuhtEvA4_wIDKAJsiq0)
 
 <Embed src="https://docs.google.com/spreadsheets/d/1b2bYdjBi4iCf7fUxpEPO9e8DNuhtEvA4_wIDKAJsiq0/htmlembed" height="720px" title="Spreadsheet, Claims" />
 
@@ -81,24 +100,24 @@ Claims
 
 ## OAuth 2.0 (recommended)
 
-smart-me supports the OAuth 2.0 authorization framework. External applications can request access to an account without knowing the login credentials. You can find more information below.
+smart-me supports the OAuth 2.0 authorisation framework. External applications can request access to an account without knowing the login details. You can find more information below.
 
 ### OAuth information
 
-smart-me supports the OAuth 2.0 authorization framework. External applications can request access to an account without knowing the login credentials.
+smart-me supports the OAuth 2.0 authorisation framework. External applications can request access to an account without knowing the login details.
 
 ### Setting up OAuth in the smart-me portal
 
-To use oAuth, you need an account with the Professional [license model](/planung/cloud-lizenzen). If you do not yet have an account with the Professional license model, you need to purchase 1 license.
+To use oAuth, you need an account with the professional [licence model](/planung/cloud-lizenzen). This requires a Professional licence for every measuring point in the account.
 
-- [Log in to the smart-me portal](https://www.smart-me.com/Login.aspx)
+- [Log in to the smart-me portal](https://web.smart-me.com/login/)
 
-- Click API on the left
+- On the left, click API
 
 
 ![API – Figure 4](/img/schnittstellen-api/04.png)
 
-Adding oAuth applications
+Add oAuth applications
 
 - Confidential (Vertraulich) (limited to 3 client IDs)
 
@@ -120,7 +139,7 @@ Adding oAuth applications
 
     - Client ID and client secret are generated
 
-    - Can be used as a replacement for Basic Authentication in embedded devices that do not have a graphical interface.
+    - Can be used as a replacement for Basic Authentication in embedded devices that have no graphical interface.
 
     - Only supports the OAuth flow "client credentials".
 
@@ -166,21 +185,21 @@ smart-me Endpoints
 
 ### Setting up access with client credentials
 
-This is how software accesses the data in your account without a user login, for example a building management system:
+This is how software accesses the data of your account without a user login, for example a building management system:
 
 1. In the smart-me portal, under API, add an OAuth application of the type "Device (Client Credentials)" (Gerät (Client Credentials)) and select the required permissions.
-2. Pass on the **Client ID** and the **Client secret** to the person setting up the interface. The user name and password of the smart-me account are not used with OAuth; they belong to Basic Auth.
-3. The software uses them to obtain an access token from `https://api.smart-me.com/oauth/token`. In doing so, it must specify the required permissions in the `scope` parameter, for example `device.read` to read device data.
+2. Pass the **Client ID** and the **Client secret** on to the person setting up the interface. The username and password of the smart-me account are not used with OAuth; they belong to Basic Auth.
+3. The software uses them to obtain an access token from `https://api.smart-me.com/oauth/token`. It must specify the required permissions in the `scope` parameter, for example `device.read` to read device data.
 4. Every API call contains the token in the HTTP header: Authorization: Bearer &lt;access token>
 
-You can find a complete example in Python under [API examples](#api-examples).
+You can find a ready-made example in Python under [API examples](#api-examples).
 
-The credentials can also be tested without your own software: On the [Swagger page](https://api.smart-me.com/swagger/index.html), click "Authorize" in the top right, enter the client ID and the client secret under "OAuth2 (OAuth2, clientCredentials)" and select the scopes. You can also see all available scopes there.
+The credentials can also be tested without your own software: On the [Swagger page](https://api.smart-me.com/swagger/index.html), click "Authorize" at the top right, enter the client ID and the client secret under "OAuth2 (OAuth2, clientCredentials)" and select the scopes. You can also see all available scopes there.
 
 <details id="oauth-client-id-ungueltig">
 <summary>Why do I get the message "The specified 'client_id' is invalid"?</summary>
 
-The client ID is not known to smart-me. Check whether the user name of the smart-me account has been entered instead of the client ID.
+The client ID is not known to smart-me. Check whether the username of the smart-me account has been entered instead of the client ID.
 
 </details>
 
@@ -285,7 +304,7 @@ message DeviceValue {
 
 ## Gold partner - API
 
-To be able to use our API - Gold partner, you must have the smart-me gold partner license model. Further information on this license model can be requested from Sales.
+To use our API - Gold partner, you must have the smart-me Gold partner licence model. Further information on this licence model can be requested from our sales team.
 
 ### Endpoints
 
@@ -425,9 +444,9 @@ PartnerVisualization
 
 ## API examples
 
-### REST API samples
+### REST API Samples
 
-You can use this to retrieve any of the data records that we make available. [https://api.smart-me.com/swagger/index.html](https://api.smart-me.com/swagger/index.html) 
+This allows you to retrieve any of the data records we provide. [https://api.smart-me.com/swagger/index.html](https://api.smart-me.com/swagger/index.html) 
 
 Python (controlling inputs and outputs)
 
@@ -484,7 +503,7 @@ except requests.exceptions.RequestException as e:
 
 
 
-HTML / Javascript (displaying all devices with meter reading and last connection)
+HTML / Javascript (display all devices with meter reading and last connection)
 
 ```
 <html>
@@ -549,7 +568,7 @@ HTML / Javascript (displaying all devices with meter reading and last connection
 </html>
 ```
 
-Python (authorization examples)
+Python (authorisation examples)
 
 ```
 import requests
@@ -572,6 +591,13 @@ api_key = 'secretapikey1234567890'
 apikey_headers = {'Authorization': f'ApiKey {api_key}'}
 apikey_response = requests.get(endpoint_url, headers=apikey_headers)
 print('API Key:', apikey_response.status_code) #Returns 200 if successful
+
+# --- API Key as Basic Auth password ---
+apikey_basic_response = requests.get(
+    endpoint_url,
+    auth=HTTPBasicAuth(basicAuth_user, api_key)
+)
+print('API Key (Basic Auth):', apikey_basic_response.status_code) #Returns 200 if successful
 
 # --- OAuth 2.0: Get Token with Client ID and Secret ---
 token_url = 'https://api.smart-me.com/oauth/token'
@@ -605,7 +631,7 @@ To integrate the smart-me API functionality into your .Net application, you can 
 
 ## Real-time API (webhook) examples
 
-The smart-me Realtime API sends the data serialized with google protobuffer
+The smart-me Realtime API sends the data serialised with google protobuffer
 
 Proto file
 

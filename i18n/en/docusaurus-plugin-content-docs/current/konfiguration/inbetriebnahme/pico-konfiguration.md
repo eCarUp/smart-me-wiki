@@ -5,7 +5,7 @@ description: 'On this page you will find the most important configurations relat
 sidebar_label: 'Pico Configuration'
 displayed_sidebar: wikiSidebar
 ---
-On this page you will find the most important configurations relating to the Pico hardware. The first step in configuring the Pico charging station is always carried out via the smart-me platform. Afterwards, the authentication method can be enabled via a backend system (eCarUp).
+On this page you will find the most important configurations relating to the Pico hardware. The first step in configuring the Pico charging station is always carried out via the smart-me platform. The authentication method can then be enabled via a backend system (eCarUp).
 
 ![Pico Configuration – Figure 1](/img/konfiguration-inbetriebnahme-pico-konfiguration/01.png)
 
@@ -25,9 +25,9 @@ No authentication required for charging. (charges as soon as plugged in)
 
 
 
-### Configuration with eCarUp backend:
+### Configuration with eCarUp Backend:
 
-To operate a Pico publicly / semi-publicly or to use any kind of activation function, the station must be operated in backend mode via eCarUp.
+To operate a Pico publicly / semi-publicly or to use any kind of activation function, the station must be operated in backend mode using eCarUp.
 
 Activation functions:
 
@@ -60,7 +60,7 @@ To integrate the Pico into a third-party backend, you only need to enter the thi
 This should not be used if the station is connected via eCarUp.
 
 Note:
-The URL starts with ws:// or wss://
+The URL begins with ws:// or wss://
 
 Pico setting in the smart-me portal:
 
@@ -76,7 +76,7 @@ Enter the third-party backend URL:
 
 ### Configuration for private use with RFID authentication
 
-1.  Navigate to Stations → Management (Stationen → Verwaltung) in the eCarUp portal
+1.  Navigate to Stations → Administration (Stationen → Verwaltung) in the eCarUp portal
 
 2.  Edit → Edit connector (Bearbeiten → Anschluss bearbeiten)
 
@@ -91,7 +91,7 @@ Prices (Preise) = 0 CHF, Access: Private (Zugriff: Privat)
 
 ### Configuration for limited use with RFID authentication (tenants with special prices)
 
-1.  Navigate to Stations → Management (Stationen → Verwaltung) in the eCarUp portal
+1.  Navigate to Stations → Administration (Stationen → Verwaltung) in the eCarUp portal
 
 2.  Edit → Edit connector (Bearbeiten → Anschluss bearbeiten)
 
@@ -104,13 +104,13 @@ Prices (Preise) = 0 CHF, Access: Private (Zugriff: Privat)
 
 4\. Define special users and their prices
 
-The drivers create their own eCarUp account and give the account name to the station owner.
+The drivers create their own account with eCarUp and tell the station owner their account name.
 
 ![Pico Configuration – Figure 10](/img/konfiguration-inbetriebnahme-pico-konfiguration/10.png)
 
 ## Personalizing the Pico display
 
-We advise against using a black background image, as it is then unclear whether the Pico is running or not. Especially when it is offline, it is difficult to tell from a distance whether the station is defective or not connected. For this reason, we recommend that energy-conscious people add this 4-pixel image, so that it is always possible to see whether the station is still running locally or not. [Pixel Status.gif](https://drive.google.com/uc?export=download&id=1iaQ6ZVWwL5f6gTqEcRyhkmrbaiKq3CNC)
+We advise against using a black background image, as it is then unclear whether the Pico is running or not. Especially when it is offline, it is difficult to judge from a distance whether the station is defective or not connected. For this reason, we recommend that energy-conscious people add this 4-pixel image, so that it is always possible to tell whether the station is still running locally or not. [Pixel Status.gif](https://drive.google.com/uc?export=download&id=1iaQ6ZVWwL5f6gTqEcRyhkmrbaiKq3CNC)
 
 The name of the station and the display when not in use can be freely chosen and personalized.
 
@@ -126,7 +126,7 @@ In addition to the emoticons already available, you can also upload your own GIF
 
 - Animations (GIF) have 10 frames/s (100ms per frame)
 
-Note: You get the best image result if, when creating and editing, you make sure that the image is uploaded with 32x32 pixels in GIF format.
+Note: You will get the best image result if, when creating and editing, you make sure that the image is uploaded with 32x32 pixels in GIF format.
 
 \-> Create your own GIFs with [piskelapp](/drittsysteme/piskelapp) 
 
@@ -140,13 +140,13 @@ The Pico charging station can be standardized during installation.
 
 This setting is taken into account by the automatic load management and is never overwritten.
 
-The maximum charging current setting can be used to set a fixed limit on the maximum power of the station. The limit is set in 1-ampere steps.
+With the maximum charging current setting, the maximum power of the station can be permanently limited. The limit is set in 1-ampere steps.
 
 32A = 22kW maximum power
 
 16A = 11kW maximum power
 
-The minimum current setting is used to prevent charging or to set suitable minimum currents for a car to start charging.
+With the minimum current setting, charging sessions are prevented or suitable minimum currents are set for a car to start charging.
 
 Note:
 There are vehicles that cannot be charged with a starting current of 6A due to the technology installed in the vehicle. In this case, the minimum current can be set higher.
@@ -155,12 +155,12 @@ There are vehicles that cannot be charged with a starting current of 6A due to t
 
 ### Static load management (station group)
 
-Static load management controls stations within the same load management group. The function prevents the maximum current on the supply line, e.g. ribbon cable, from being exceeded and controls the distribution of the available current to the stations. 
+Static load management controls stations within the same load management group. The function prevents the maximum current on the supply line, e.g. flat ribbon cable, from being exceeded and controls the distribution of the available current to the stations. 
 
 The size of the charging groups is limited to 200 charging stations.
 
 Function in detail:
-The charging stations regulate themselves based on the defined maximum current. The 3-phase charging power is distributed to all active stations until the minimum set power can no longer be provided in 3-phase mode to all charging cars. The power is then switched to 1-phase. All cars continue charging in 1-phase mode with the maximum possible current per phase (phase switching). A further charging session only becomes impossible once all cars already charging have reached the 1-phase minimum. As soon as one of the charged vehicles leaves the station, the reserved charge is released for another one.
+The charging stations regulate themselves based on the defined maximum current. The 3-phase charging power is distributed to all active stations until the minimum set 3-phase power can no longer be provided to all charging cars. The power is then switched to single-phase. All cars continue to charge on a single phase with the maximum possible current per phase (phase switching). A further charging session only becomes impossible when all cars already charging have reached the single-phase minimum. As soon as one of the charged vehicles leaves the station, the reserved charge is released for another one.
 
 Configuration:
 
@@ -184,7 +184,7 @@ More details: [Pico load management](/produkte/pico-ladestation/pico-lastmanagem
 
 Dynamic load management makes it possible to take a reference point into account and to control the maximum currents at this reference point. In e-mobility, either the building connection point or the distribution point is chosen for this.
 
-[Load management planning](/planung/elektromobilitaet) 
+[Planning load management](/planung/elektromobilitaet) 
 
 The following products are suitable as hardware for the reference measurement:
 
@@ -195,11 +195,11 @@ The following products are suitable as hardware for the reference measurement:
 - [Nimbus 100A](/produkte/nimbus-100a)
 
 
-Dynamic load management is configured via the smart-me multilevel load management.
+Dynamic load management is configured via the multilevel load management from smart-me.
 
 Details and examples can be found here: [Multilevel load management](/konfiguration/multilevel-lastmanagement)
 
-You can thus influence the maximum currents of the station groups, taking into account the present current flowing at this reference point.
+Taking into account the actual current at this reference point, you can continuously influence the maximum currents of the station groups accordingly.
 
 ![Pico Configuration – Figure 15](/img/konfiguration-inbetriebnahme-pico-konfiguration/15.png)
 
@@ -207,21 +207,19 @@ You can thus influence the maximum currents of the station groups, taking into a
 
 Hardware load shedding (external inputs of the Pico)
 
-[](https://drive.google.com/open?id=1CnvydIjsXnRTXNFNnteObEg5VLJM9RqU5_PA78Gd_kY "Open Spreadsheet, Pico load shedding in new window")
-
 <Embed src="https://docs.google.com/spreadsheets/d/1CnvydIjsXnRTXNFNnteObEg5VLJM9RqU5_PA78Gd_kY/htmlembed" height="245px" title="Spreadsheet, Pico load shedding" />
 
 Pico load shedding
 
-Load shedding can also be implemented using only one available signal. 
+Load shedding can also be implemented with only one available signal. 
 
-For the configuration from no charging to maximum charging power, the signal is wired to IN1 and IN2 as well as COM. For the configuration from 6A minimum power to maximum charging power, the signal only needs to be wired to IN2 as well as COM.
+For the configuration from no charging to maximum charging power, the signal is wired to IN1 and IN2 as well as COM. For the configuration from 6A minimum power to maximum charging power, the signal only needs to be wired to IN2 and COM.
 
 COM is the neutral conductor; IN1 and IN2 must be supplied with a voltage when the signal is ON. IN1 and IN2 do not generate any voltage; this must be provided externally.
 
-Caution:
-Load shedding can be wired either on all Picos or on at least one from each static load group.
-This function is also guaranteed without internet!
+Attention:
+Load shedding can be wired either to all Picos or, as a minimum, to one from each static load group.
+This function is guaranteed even without internet!
 
 Cloud-based load shedding via MLM
 
@@ -229,7 +227,7 @@ Load shedding can also be implemented via multilevel load management. The advant
 
 The disadvantage, however, is that the function is not executed if there is no internet connection.
 
-More details on the setup: [Load shedding with multilevel load management](/konfiguration/multilevel-lastmanagement/mlm-konfigurieren#configuring-load-shedding)
+More details on setup: [Load shedding with multilevel load management](/konfiguration/multilevel-lastmanagement/mlm-konfigurieren#konfiguration-des-lastabwurfs)
 
 ![Pico Configuration – Figure 16](/img/konfiguration-inbetriebnahme-pico-konfiguration/16.png)
 
@@ -238,7 +236,7 @@ More details on the setup: [Load shedding with multilevel load management](/konf
 <div className="row">
 <div className="col col--6">
 
-Here, as the station owner, you can unlock the cable, restart the station or show the meter reading on the display for verification.
+Here, as the station owner, you can unlock the cable, restart the station or show the meter reading on the display for checking.
 
 </div>
 <div className="col col--6 bild--mitte">
@@ -260,7 +258,7 @@ Modbus TCP:
 Activates the Modbus TCP interface of the Pico
 
 Delete station (Station löschen):
-Deletes the station and all data in the cloud
+Deletes the station and all data on the cloud
 
 </div>
 <div className="col col--6 bild--mitte">
@@ -270,19 +268,19 @@ Deletes the station and all data in the cloud
 </div>
 </div>
 
-### Always lock cable firmly
+### Always lock the cable firmly
 
 Charging cables can be locked to the Pico charging station.
 
 Procedure:
-Plug in the cable --> Log in to the smart-me portal --> Select the Pico --> Select the gear icon at the top right --> Advanced settings (erweiterte Einstellungen) --> Always lock cable firmly (Kabel immer fest verriegeln). 
+Plug in the cable --> Log in to the smart-me portal --> Select the Pico --> Select the gear icon at the top right --> Advanced settings (erweiterte Einstellungen) --> Always lock the cable firmly (Kabel immer fest verriegeln). 
 
 Note: 
 
-- The car must not be plugged in when the cable is being locked in place.
+- The car must not be plugged in when the cable is being fixed in place.
 
-- If the power supply is interrupted or the Pico is restarted, the cable is briefly unlocked and locked again on startup.
+- If the power supply is interrupted or the Pico is restarted, the cable is briefly unlocked and locked again on start-up.
 
 Prerequisite: The Pico must have at least communication version 0.0.7 for this. Picos manufactured before 31.12.2022 may be affected.
 
-![Always lock cable firmly](/img/konfiguration-inbetriebnahme-pico-konfiguration/19.png)
+![Always lock the cable firmly](/img/konfiguration-inbetriebnahme-pico-konfiguration/19.png)

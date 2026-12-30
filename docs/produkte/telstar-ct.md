@@ -14,9 +14,9 @@ Der smart-me Telstar CT ist ein MID-zertifizierter Energiezähler mit integriert
 
 ## Funktionen
 
-- [Installation](/konfiguration/inbetriebnahme) mit der kostenlosen smart-me App.
+- [Installation](/konfiguration/inbetriebnahme) mit der kostenlosen smart-me Installer App.
 
-- Wandleranschluss für [externe Wandler](/) mit Ausgangsströmen von 0.01A bis 6A
+- Wandleranschluss für [externe Wandler](/drittprodukte/stromwandler) mit Ausgangsströmen von 0.01A bis 6A
 
 - Rechnungsstellung mit dem [smart-me Billing Tool](/konfiguration/billing)
 
@@ -28,7 +28,7 @@ Der smart-me Telstar CT ist ein MID-zertifizierter Energiezähler mit integriert
 
 - Potentialfreier Kontakteingang für Tarifsignal oder [digitalen Eingang](/schnittstellen/ein-und-ausgaenge)
 
-- [Schnittstellen](/) via API, CSV, MSCONS und IS-E
+- [Schnittstellen](/schnittstellen/api) via API, CSV, MSCONS und IS-E
 
 - Verschlüsselte Echtzeit-Datenverbindung in die smart-me Cloud
 
@@ -68,7 +68,7 @@ Der smart-me Telstar CT ist ein MID-zertifizierter Energiezähler mit integriert
 
 Beim Telstar CT können verschiedenste Stromwandler zum Einsatz kommen. Die Grundanforderungen sind folgende:
 
-- Stromwandlerverhältnis: 1:1 bis 20'000:1 bis 5:5 bis 20'000:5
+- Stromwandlerverhältnis: 1:1 bis 20'000:1 oder 5:5 bis 20'000:5
     Die sekundäre Zahl kann eine beliebige Ganzzahl zwischen 1 und 5 sein.
     Die primäre Zahl eine beliebige Ganzzahl zwischen 1 und 20'000.
 
@@ -121,8 +121,8 @@ Der Zähler hat ein rollendes Display. Die unten beschriebenen Punkte werden na
 
 - 1.8.1 (A+) Wirkenergie Bezug Tarif 1
 - 1.8.2 (A+) Wirkenergie Bezug Tarif 2
-- 2.8.1 (A+) Wirkenergie Lieferung Tarif 1
-- 2.8.2 (A+) Wirkenergie Lieferung Tarif 2
+- 2.8.1 (A-) Wirkenergie Lieferung Tarif 1
+- 2.8.2 (A-) Wirkenergie Lieferung Tarif 2
 - 1.8.0:5A (A+) Wirkenergie Total Bezug 5A Basis
 - 2.8.0:5A (A-) Wirkenergie Total Lieferung 5A Basis
 - 5.8.0 (Q1) Induktive Blindenergie Bezug total

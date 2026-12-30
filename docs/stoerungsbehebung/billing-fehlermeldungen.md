@@ -21,7 +21,7 @@ Berechnung der virtuellen Tarifen
 
 Wo finde ich die Fehlermeldungen bei der Berechnung der virtuellen Tarife.
 Login im Portal :
-Rechnungsstellung --> Konfiguration --> Liegenschaft editieren --> Virtuelle Tarife --> Blauer Kasten
+Abrechnung --> Liegenschaften und Tarife --> Liegenschaft --> Virtuelle Tarife --> Blauer Kasten
 
 ![Billing Problembehebung – Abbildung 1](/img/stoerungsbehebung-billing-fehlermeldungen/01.png)
 
@@ -29,7 +29,7 @@ Erstellte Rechnungen
 
 Wo finde ich die Fehlermeldungen und Warnungen beim Erstellen von Rechnungen.
 Login im Portal :
-Rechnungsstellung  --> Konfiguration --> Liegenschaft editieren --> Rechnungen --> Rechnungen --> Oranges Feld mit Warnungen
+Abrechnung --> Liegenschaften und Tarife --> Liegenschaft --> Rechnungen --> Rechnungen --> Oranges Feld mit Warnungen
 (Erscheint nur, wenn ein Fehler vorliegt)
 
 ![Billing Problembehebung – Abbildung 2](/img/stoerungsbehebung-billing-fehlermeldungen/02.png)
@@ -102,11 +102,11 @@ Diese Meldung wird angezeigt, wenn nicht für den ganzen Abrechnungszeitraum min
 
 - Lösung 1: Tarife definieren für den ersten übermittelten Wert. Z.B. ab 5.8.2022 oder früher 1.1.2000, dann auf  "neu rechnen" drücken.
 
-- Lösung 2: Tarife für das laufende Jahr definieren (z.B. bis 31.12.2024), dann auf  "neu rechnen" drücken.
+- Lösung 2: Tarife für das laufende Jahr definieren (z.B. bis 31.12.2027), dann auf  "neu rechnen" drücken.
 
-- Lösung 3: Wenn Hoch/Nieder-Tarif: Prüfen, ob diese 24h abdecken. [Wenn/Dann Aktionen](/konfiguration/billing/stromtarife-definieren)
+- Lösung 3: Wenn Hoch/Nieder-Tarif: Prüfen, ob diese 24h abdecken. [Tarifzeiten definieren](/konfiguration/wenndann-aktionen/tarifzeiten-definieren)
 
-- Lösung 3: "neu rechnen" drücken und erst das Datum eingeben, ab dem ein gültiger Tarif konfiguriert ist.
+- Lösung 4: "neu rechnen" drücken und erst das Datum eingeben, ab dem ein gültiger Tarif konfiguriert ist.
 
 </details>
 
@@ -150,7 +150,7 @@ Diese Fehlermeldung taucht auf, wenn keine Abrechnungseinheit gefunden wurde.
 
 - Ursache: Die zweistufige Ordnerstruktur fehlt. Links unter der Liegenschaft ist nur ein Ordner für die Liegenschaft und keine untergeordnete Abrechnungseinheit 
 
-- Lösung 1:  Ordnerstruktur prüfen. [Infos](/konfiguration/billing)
+- Lösung 1:  Ordnerstruktur prüfen. [Zähler- und Ordnerkonfiguration](/konfiguration/ordnerkonfiguration)
 
 - Lösung 2: Die Liegenschaft nochmals erstellen. Dafür im Billing unter Konfiguration nochmals auf Liegenschaft hinzufügen klicken und den gleichen Knoten anwählen. Dabei gehen keine Daten verloren.
 
@@ -199,7 +199,7 @@ Diese Meldung taucht auf, wenn nicht alle nötigen Lastgangdaten vorhanden sind,
 
 - Alle Zähler müssen online sein. [Zähler offline](/stoerungsbehebung/zaehler-offline)
 
-- Ausgebaute Zähler müssen [deaktiviert oder gelöscht](/konfiguration/inbetriebnahme/zaehler-loeschen) sein.
+- Ausgebaute Zähler müssen [deaktiviert](/konfiguration/inbetriebnahme/zaehler-loeschen) sein. Lösche sie nicht, sonst gehen die Daten verloren.
 
 - Bei vZEVs werden die Daten nur täglich gesendet. Dadurch wird diese Meldung immer bis zum nächsten Versand angezeigt. Ist das Datum von heute, kann dies ignoriert werden.
 
@@ -279,7 +279,13 @@ Die Konfiguration hat sich geändert (Ordnerstruktur, Zählerzuweisung, Tarif-St
 
 - Ursache: Es wurde nicht neu gerechnet
 
-- Lösung: Es muss neu gerechnet werden.
+- Lösung: Es muss neu gerechnet werden. Werden geänderte Tarife trotzdem nicht übernommen, öffne jeden Tarif mit "Bearbeiten", speichere ihn und rechne nochmals neu.
+
+Ein Zähler war offline und hat seine Werte nachgeliefert
+
+- Ursache: Die virtuellen Tarife wurden vor der Nachlieferung berechnet. Die Rechnung ist leer oder zu tief.
+
+- Lösung: Ab dem Beginn der Lücke neu rechnen. Warte, bis die Berechnung abgeschlossen ist, und erstelle dann die Rechnung.
 
 
 Ein Zähler wird mehr oder weniger als 100% verrechnet.
@@ -325,7 +331,7 @@ Mögliche Ursachen:
 
 - Der Abrechnungseinheit wurden keine Zähler zum Abrechnen zugewiesen. 
 
-- Die Ordnerstruktur ist falsch (Siehe [2\. Ordnerstruktur erstellen und Zähler zuweisen](/konfiguration/billing))
+- Die Ordnerstruktur ist falsch (Siehe [2\. Ordnerstruktur erstellen und Zähler zuweisen](/konfiguration/ordnerkonfiguration))
 
 - Bei virtuellen Tarifen: Die Tarife sind im gewünschten Rechnungszeitraum nicht gültig (Zeitraum der Tarife ggf. anpassen).
 
@@ -372,7 +378,7 @@ Dies kann nicht umgangen werden. Die Rechnung wird trotzdem erstellt (Ohne QR Co
 
 Problem Lösen: 
 
-- smart-me Billing --> Konfiguration --> Spitzenverbrauch Tarife --> Editieren --> Bilanzzähler hinzufügen --> Speichern.
+- Abrechnung --> Liegenschaften und Tarife --> Spitzenverbrauch Tarife --> Editieren --> Bilanzzähler hinzufügen --> Speichern.
 
 </details>
 
@@ -381,7 +387,7 @@ Problem Lösen: 
 
 Im smart-me Billing wurden die Kosten des Spitzentarifs nicht hinterlegt.
 
-Lösung: smart-me Billing --> Konfiguration --> Spitzenverbrauch Tarife --> Kosten hinzufügen --> Preis / kW hinzufügen --> Speichern.
+Lösung: Abrechnung --> Liegenschaften und Tarife --> Spitzenverbrauch Tarife --> Kosten hinzufügen --> Preis / kW hinzufügen --> Speichern.
 
 </details>
 

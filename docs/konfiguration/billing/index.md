@@ -16,6 +16,8 @@ Du brauchst ein smart-me Professional Abo, um Energiekostenabrechnungen erstelle
 
 ## Schritt für Schritt die Abrechnung konfigurieren
 
+**Tipp:** Der Einrichtungsassistent führt dich durch die Konfiguration. Du findest ihn im [AppLAB](/konfiguration/applab) unter «Billing-Konfiguration».
+
 Mit dieser Schritt-für-Schritt-Anleitung möchten wir dich bei der Konfiguration deines Billings unterstützen. Bitte beachte, dass dies nur ein Beispiel ist, an dem du dich orientieren kannst. Je nach Aufbau deiner Liegenschaft wird es Unterschiede zu unserem Beispiel geben. 
 
 Jeder Schritt hat seine eigene Seite. Du kannst sie der Reihe nach durchgehen — am Fuss jeder Seite steht, wie es weitergeht — oder hier direkt dorthin springen, wo du gerade stehst.
@@ -91,9 +93,11 @@ In der Standardansicht des Ordners der Abrechnungseinheit (z. B. eine Wohnung) w
 
 ### Wie wird der Solarstrom aufgeteilt
 
-Die smart-me-Plattform verwendet den Produktionszähler (PV-Zähler) zur Ermittlung der erzeugten Strommenge und den virtuellen Gesamtverbrauchszähler zur Ermittlung der verbrauchten Strommenge. Daraus wird ein prozentualer Anteil des Solarstroms berechnet. 
+Beim Solartarif vZEV verwendet die smart-me-Plattform den Produktionszähler (PV-Zähler) und den Bilanzzähler am Hausanschluss. Daraus berechnet sie den Verbrauch und den prozentualen Anteil des Solarstroms.
 
-Jeder Stromzähler (Mieter) hat somit Anspruch auf den gleichen Anteil an Solarstrom pro 15 Minuten, z.B. 40% seines Verbrauchs in kWh.
+Einen virtuellen Gesamtverbrauchszähler brauchst du nur noch für den Solartarif (legacy) und den Batterietarif (legacy).
+
+Jeder Stromzähler (Mieter) hat somit Anspruch auf den gleichen Anteil an Solarstrom pro 15 Minuten, z.B. 40% seines Verbrauchs in kWh. Ein Vorrang für einzelne Teilnehmer, z.B. für das Haus mit der Solaranlage, ist nicht möglich.
 
 Beispiel für die Zuteilung von Solarstrom
 

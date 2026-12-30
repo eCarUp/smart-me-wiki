@@ -347,7 +347,7 @@ Erscheint die Warnung wegen des 5-GHz-Netzwerks, muss zusätzlich ein 2,4-GHz-Ne
 
 - Wandlerverhältnis eingeben 
 
-- Das Wandler-Verhältnis kann gesperrt werden. Dies dient als Schutz vor ungewollten Änderungen von unbefugten Personen. Damit das Wandlerverhältnis entsperrt werden kann,  muss das Gerät nochmals mit der smart-me App installiert werden.
+- Das Wandler-Verhältnis kann gesperrt werden. Dies dient als Schutz vor ungewollten Änderungen von unbefugten Personen. Damit das Wandlerverhältnis entsperrt werden kann,  muss das Gerät nochmals mit der smart-me Installer App installiert werden.
 
 </div>
 <div className="col col--4 bild--mitte">
@@ -650,11 +650,11 @@ Der Zähler hat keine Batterie, welche die Uhr ohne Strom weiterlaufen lässt. N
 
 Beispiel:
 
-1. August: Der Zähler wird produziert und danach stromlos gemacht. Die Uhr bleibt stehen.
+- 1\. August: Der Zähler wird produziert und danach stromlos gemacht. Die Uhr bleibt stehen.
 
-1. September: Der Zähler wird montiert und hat Strom, aber noch kein WiFi. Er speichert die Werte ab dem 1. August.
+- 1\. September: Der Zähler wird montiert und hat Strom, aber noch kein WiFi. Er speichert die Werte ab dem 1. August.
 
-1. September: Der Zähler wird mit dem WiFi verbunden. Die Uhr stimmt ab jetzt, und die Werte der ersten fünf Tage erscheinen im Lastprofil Anfang August.
+- 6\. September: Der Zähler wird mit dem WiFi verbunden. Die Uhr stimmt ab jetzt, und die Werte der ersten fünf Tage erscheinen im Lastprofil Anfang August.
 
 So vermeidest du es: Verbinde den Zähler möglichst direkt nach der Montage mit dem WiFi. Werte mit falschem Datum lassen sich nachträglich weder korrigieren noch löschen, auch nicht durch den Support.
 
@@ -663,7 +663,7 @@ So vermeidest du es: Verbinde den Zähler möglichst direkt nach der Montage mit
 <details id="wie-kann-ich-eine-neues-wifi-hinterlegen-ohne-die-bestehenden-daten-zu-verlieren">
 <summary>Wie kann ich ein neues WiFi hinterlegen, ohne die bestehenden Daten zu verlieren?</summary>
 
-Um ein weiteres Netzwerk hinzuzufügen, muss das Gerät ordnungsgemäss mit der smart-me App installiert werden. Wird es zuvor nicht aus der Cloud gelöscht, bleiben Energiedaten und Konfigurationseinstellungen erhalten.
+Um ein weiteres Netzwerk hinzuzufügen, muss das Gerät ordnungsgemäss mit der smart-me Installer App installiert werden. Wird es zuvor nicht aus der Cloud gelöscht, bleiben Energiedaten und Konfigurationseinstellungen erhalten.
 
 </details>
 

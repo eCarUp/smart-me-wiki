@@ -55,7 +55,7 @@ An diesem Punkt muss dem VNB eine offizielle vZEV Anmeldung mit allen Interessen
 
 - Sind an allen Standorten bereits smart-Meter installiert oder nicht? (Müssen dann nachgerüstet werden)
 
-- Weitere Hardware vorhanden zur lokalen Auslesung der Zählerpunkte und oder Antrag für SDTA Übertragung via Swisseldex vorhanden?
+- Weitere Hardware vorhanden zur lokalen Auslesung der Zählerpunkte und oder Antrag für SDAT Übertragung via Swisseldex vorhanden?
 
 Nach Erfüllung aller obiger Punkte und rund 3 Monaten kann die vZEV seinen Betrieb aufnehmen.
 
@@ -156,7 +156,7 @@ Diese Daten können durch Messung mittels einem smart-me Telstar als Privatmessu
 
 Bei diesem Modell besteht mindestens ein Messpunkt des Energieversorgers am Hausanschluss. Die Daten dieser Verbraucher können als Datenhubimport via Swisseldex erhoben werden.
 
-Ein Mehrfamilienhaus ohne Solaranlage aber Privatmessungen folgt es der Messinfrastruktur des ZEV ohne Produktion.
+Ein Mehrfamilienhaus ohne Solaranlage, aber mit Privatmessungen, folgt der Messinfrastruktur des ZEV ohne Produktion.
 
 [Details zur Konfiguration von vZEV Tarifen](/konfiguration/billing/stromtarife-definieren)
 
@@ -186,6 +186,8 @@ Eigenschaften der Daten der Energieversorger:
 - Bereitstellung ca. alle 30 Tage verifiziert
 
 Hier findest du eine detaillierte Anleitung zum Datenimport: [Details zum Swisseldex Import](/schnittstellen/swisseldex-sdat-import)
+
+Du kannst einen vZEV auch ganz ohne eigene Zähler abrechnen. Du brauchst eine Professional Lizenz pro Messpunkt. smart-me verlangt für die Aufschaltung keine Gebühr. Frage deinen Energieversorger, ob er für die Datenlieferung etwas verrechnet.
 
 ![Virtuelle ZEV (vZEV) – Abbildung 10](/img/planung-virtuelle-zev-vzev/10.png)
 

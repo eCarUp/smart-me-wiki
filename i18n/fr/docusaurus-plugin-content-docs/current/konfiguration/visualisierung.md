@@ -1,11 +1,11 @@
 ---
-title: 'Visualisation et liens publics'
+title: 'Visualisation et Public Links'
 slug: '/konfiguration/visualisierung'
 description: 'Vous avez besoin d''un abonnement smart-me Limited ou Professional pour utiliser cette fonction.'
-sidebar_label: 'Visualisation et liens publics'
+sidebar_label: 'Visualisation et Public Links'
 naechste_schritte: [konfiguration/billing/index, konfiguration/billing-deutschland/index]
 ---
-<Menueweg>Réglages → Compteurs et dossiers → Sélectionner le nœud → Modifier la visualisation</Menueweg>
+<Menueweg>Réglages → Compteurs et dossiers → Sélectionner un nœud → Éditer la visualisation (Konfiguration → Zähler und Ordner → Knoten wählen → Visualisierung editieren)</Menueweg>
 
 ### Prérequis
 
@@ -13,7 +13,7 @@ Vous avez besoin d'un abonnement smart-me Limited ou Professional pour utiliser 
 
 ## Configurer des visualisations
 
-Une visualisation est créée sur un dossier. Lorsque vous cliquez sur le dossier dans l'application ou sur le web, la visualisation correspondante s'affiche. 
+Une visualisation est créée sur un dossier. Lorsque vous cliquez sur le dossier dans l'app ou sur le web, la visualisation correspondante s'affiche.
 
 
 ### Créer des visualisations
@@ -22,26 +22,26 @@ Procédez comme suit pour créer une visualisation :
 
 1.  Connectez-vous sur le [site web smart-me](https://web.smart-me.com/).
 
-2.  Cliquez sur Configuration compteurs / dossiers (Zähler / Ordner Konfiguration).
+2.  Ouvrez **Réglages → Compteurs et dossiers (Konfiguration → Zähler und Ordner)**.
 
 3.  Sélectionnez le dossier sur lequel la visualisation doit être créée.
 
-4.  À côté de Visualisation (Visualisierung), cliquez sur modifier (editieren). 
+4.  Cliquez sur éditer (editieren) à côté de Visualisation (Visualisierung).
 
-5.  Sélectionnez la visualisation souhaitée et ajoutez les compteurs correspondants. 
+5.  Sélectionnez la visualisation souhaitée et ajoutez les compteurs correspondants.
 
 
-![Visualisation et liens publics – Figure 2](/img/konfiguration-visualisierung/02.png)
+![Visualisation et Public Links – Illustration 2](/img/konfiguration-visualisierung/02.png)
 
-![Visualisation et liens publics – Figure 3](/img/konfiguration-visualisierung/03.png)
+![Visualisation et Public Links – Illustration 3](/img/konfiguration-visualisierung/03.png)
 
 ## Vue pour les locataires
 
-Pour les tarifs virtuels, une vue spéciale est disponible pour les locataires. Elle affiche la consommation d'énergie actuelle (électricité) et sa provenance (solaire ou réseau). En outre, la barre indique la source d'approvisionnement en électricité au cours du temps écoulé.
+Une vue spéciale pour les locataires est disponible pour les tarifs virtuels. Elle affiche la consommation d'énergie actuelle (électricité) et sa provenance (solaire ou réseau). En outre, la barre indique la source de soutirage d'électricité actuelle dans le passé.
 
-Cette vue doit être configurée en plus pour chaque nœud d'appartement.
+Celle-ci doit être configurée en plus pour chaque nœud d'appartement.
 
-La visualisation s'appelle : « Tarifs virtuels simples appartement » ("Einfache virtuelle Tarife Wohnung")
+La visualisation s'appelle : « Tarifs virtuels simples appartement » (Einfache virtuelle Tarife Wohnung)
 
 Attention : il faut sélectionner ici le dossier concerné de l'appartement, et non les compteurs qu'il contient !
 
@@ -50,14 +50,14 @@ Attention : il faut sélectionner ici le dossier concerné de l'appartement, et 
 Facultatif :
 Flux d'énergie du bâtiment
 
-Le flux d'énergie du bâtiment peut être visualisé en option. 
+Le flux d'énergie du bâtiment peut être visualisé en option.
 
-- Pour cela, le locataire doit en plus obtenir l'accès aux points de mesure bilan, production et batterie. Le choix des compteurs de référence est automatique et basé sur les noms.
+- Pour cela, il faut en plus donner au locataire l'accès aux points de comptage Bilan, Production et Batterie. Le choix des compteurs de référence est automatique et basé sur les noms.
 
-    Ajoutez par exemple le compte utilisateur au dossier des compteurs techniques qui contient les points de mesure mentionnés.
+    Ajoutez le compte utilisateur p. ex. au dossier Compteurs techniques, qui contient les points de mesure mentionnés.
 
 
-![Visualisation et liens publics – Figure 4](/img/konfiguration-visualisierung/04.png)
+![Visualisation et Public Links – Illustration 4](/img/konfiguration-visualisierung/04.png)
 
 Détails de la reconnaissance automatique des noms
 
@@ -108,23 +108,23 @@ Bateri… (Baterija) · Akumul… (Akumulator) · Skladište / Skladiste · Powe
 
 ## Différentes visualisations pour l'ensemble de l'immeuble
 
-Voici un aperçu de différentes visualisations possibles. La liste n'est pas exhaustive.
+Ceci est un extrait des différentes visualisations possibles. La liste n'est pas exhaustive.
 
 Il est possible de créer des nœuds vides afin de créer autant de visualisations que souhaité.
 
 ## Visualisations pour RCP
 
-![Visualisation et liens publics – Figure 5](/img/konfiguration-visualisierung/05.png)
+![Visualisation et Public Links – Illustration 5](/img/konfiguration-visualisierung/05.png)
 
-![Visualisation et liens publics – Figure 6](/img/konfiguration-visualisierung/06.png)
+![Visualisation et Public Links – Illustration 6](/img/konfiguration-visualisierung/06.png)
 
-![Visualisation et liens publics – Figure 7](/img/konfiguration-visualisierung/07.png)
+![Visualisation et Public Links – Illustration 7](/img/konfiguration-visualisierung/07.png)
 
-![Visualisation et liens publics – Figure 8](/img/konfiguration-visualisierung/08.png)
+![Visualisation et Public Links – Illustration 8](/img/konfiguration-visualisierung/08.png)
 
 ### Aperçu des performances du RCP
 
-Toutes les données pertinentes de votre RCP (regroupement dans le cadre de la consommation propre) en un coup d'œil :
+Toutes les données pertinentes de votre RCP en un coup d'œil :
 
 - Aperçu de la production et du rendement
 
@@ -132,45 +132,45 @@ Toutes les données pertinentes de votre RCP (regroupement dans le cadre de la c
 
 - Batterie
 
-- Graphiques de flux d'énergie
+- Graphiques des flux d'énergie
 
-- Carte thermique solaire
+- Heat-map solaire
 
 
-![Visualisation et liens publics – Figure 9](/img/konfiguration-visualisierung/09.png)
+![Visualisation et Public Links – Illustration 9](/img/konfiguration-visualisierung/09.png)
 
 ### Flux d'énergie simple
 
 Affiche le flux d'énergie pour une installation solaire, le soutirage du réseau et la consommation de la maison.
 
-Deux de ces trois compteurs doivent être indiqués, le troisième est calculé automatiquement. Si les trois compteurs sont indiqués, des affichages erronés peuvent survenir. Nous recommandons toujours, dans la mesure du possible, d'indiquer des mesures directes et non des compteurs virtuels.
+Deux de ces trois compteurs doivent être indiqués, le troisième est calculé automatiquement. Si les trois compteurs sont indiqués, l'affichage peut être erroné. Nous recommandons de toujours indiquer, si possible, des mesures directes et non des compteurs virtuels.
 
-![Visualisation et liens publics – Figure 10](/img/konfiguration-visualisierung/10.png)
+![Visualisation et Public Links – Illustration 10](/img/konfiguration-visualisierung/10.png)
 
 ### Maison avec plusieurs consommateurs et producteurs
 
 Jusqu'à dix consommateurs ou producteurs peuvent être visualisés pour une maison.
 
-Au choix, les puissances (instantanées) ou les valeurs de consommation des 30 ou 365 derniers jours peuvent être affichées.
+Il est possible d'afficher au choix les puissances (maintenant) ou les valeurs de consommation des 30 ou 365 derniers jours.
 
 ## Visualisations pour RCP et vRCP
 
-![Visualisation et liens publics – Figure 11](/img/konfiguration-visualisierung/11.png)
+![Visualisation et Public Links – Illustration 11](/img/konfiguration-visualisierung/11.png)
 
 ### Monitoring de la consommation et de la production
 
-Indique où l'énergie produite est consommée 
+Montre où l'énergie produite est consommée
 
-RCP : 
+RCP :
 
-- Consommation locale dans la maison 
+- Consommation locale dans la maison
 
 - Injectée dans le réseau
 
 
 Pour cela, l'installation de production et le compteur de raccordement de la maison (physique) doivent être définis.
 
-RCP virtuel (vRCP) : 
+vRCP :
 
 - Consommation locale
 
@@ -179,59 +179,59 @@ RCP virtuel (vRCP) :
 - injectée dans le réseau
 
 
-Pour cela, les installations de production du vRCP et les compteurs de raccordement (physiques) des participants au vRCP doivent être définis.
+Pour cela, les installations de production du vRCP et les compteurs de raccordement de la maison (physiques) des participants au vRCP doivent être définis.
 
-![Visualisation et liens publics – Figure 12](/img/konfiguration-visualisierung/12.png)
+![Visualisation et Public Links – Illustration 12](/img/konfiguration-visualisierung/12.png)
 
-### Taux d'autoconsommation et taux d'autarcie
+### Taux d'autoconsommation et d'autarcie
 
 Le taux d'autoconsommation et le taux d'autarcie d'un bâtiment sont représentés. Les valeurs sont calculées à partir des compteurs PV et du ou des compteurs de bilan.
 
-Taux d'autoconsommation : quelle part de l'énergie solaire est consommée directement dans la maison.
+Taux d'autoconsommation : part de l'énergie solaire consommée directement dans la maison.
 
-Taux d'autarcie : quelle part de la consommation totale est produite par l'installation solaire.
+Taux d'autarcie : part de la consommation totale produite par l'installation solaire.
 
 Attention : le compteur principal ne doit pas être un compteur virtuel !
 
-![Visualisation et liens publics – Figure 13](/img/konfiguration-visualisierung/13.png)
+![Visualisation et Public Links – Illustration 13](/img/konfiguration-visualisierung/13.png)
 
-### Monitoring des groupes Pico
+### Monitoring de groupes Pico
 
 Toutes les données pertinentes de vos bornes de recharge en un coup d'œil :
 
-- Occupée / En charge / Libre
+- Occupation / En charge / Libre
 
-- Gestion de la charge et courants libérés
+- Gestion de la charge et courants autorisés
 
-- État en ligne
+- Statut en ligne
 
 - Activité de délestage
 
 
 ## Visualisations spéciales
 
-![Visualisation et liens publics – Figure 14](/img/konfiguration-visualisierung/14.jpg)
+![Visualisation et Public Links – Illustration 14](/img/konfiguration-visualisierung/14.jpg)
 
-### Consommation d'un appartement comparée à un appartement de référence
+### Consommation d'un appartement avec comparaison à un appartement de référence
 
 Les puissances actuelles d'un appartement (électricité, chaleur et eau) sont affichées.
 
-Pour les valeurs de consommation historiques, une comparaison avec un appartement de référence est en outre affichée (p. ex. « 10% d'électricité consommée en moins que la moyenne »).
+Pour les valeurs de consommation historiques, une comparaison avec un appartement de référence est également affichée (p. ex. « 10% d'électricité consommée en moins que la moyenne »).
 
 ## Possibilités supplémentaires (facultatif)
 
-Pour terminer, vous pouvez encore activer des interfaces ou mettre en place des commandes.
+Pour terminer, vous pouvez encore activer des interfaces ou mettre en œuvre des commandes.
 
-Pour cela, naviguez dans le menu principal du wiki (en haut) sous :
+Vous trouverez les instructions dans la navigation à gauche sous :
 
 Configuration ou Interfaces.
 
-## Liens publics
+## Public Links
 
-Avec l'abonnement Limited ou Professional de smart-me, vous pouvez, au moyen d'un lien public (Public Link), afficher en temps réel sur la page d'accueil de votre choix la puissance et/ou le relevé du compteur de n'importe quel point de mesure ou dossier de votre infrastructure de mesure smart-me.
+Avec l'abonnement Limited ou Professional de smart-me, vous pouvez, au moyen d'un Public Link, afficher en temps réel la puissance et/ou le relevé du compteur de n'importe quel point de mesure ou dossier de votre infrastructure de mesure smart-me sur une page d'accueil de votre choix.
 
-Pour cela, cliquez en haut à droite dans le portail smart-me sur Réglages (Konfiguration), puis sélectionnez la tuile Liens publics (Public Links).
+Pour cela, cliquez en haut à droite du portail smart-me sur Réglages (Konfiguration), puis sélectionnez la tuile Liens publics (Public Links).
 
-Dans l'interface qui s'affiche alors, vous pouvez, via le bouton Ajouter (Hinzufügen), définir le nom de votre lien public et sélectionner le point de mesure souhaité ainsi que la forme de représentation. Le code HTML destiné à l'intégration sur la page d'accueil de votre choix est ensuite généré. Insérez-le par copier-coller.
+Sur l'interface qui s'affiche alors, vous pouvez, via le bouton Ajouter (Hinzufügen), définir le nom de votre Public Link et sélectionner le point de mesure souhaité ainsi que la forme de représentation. Le code HTML pour l'intégration sur la page d'accueil de votre choix est ensuite généré. Insérez-le par copier-coller.
 
-![Visualisation et liens publics – Figure 15](/img/konfiguration-visualisierung/15.png)
+![Visualisation et Public Links – Illustration 15](/img/konfiguration-visualisierung/15.png)

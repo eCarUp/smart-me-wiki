@@ -9,19 +9,19 @@ vorheriger_schritt: konfiguration/billing/sonstige-kosten
 
 <Menueweg>Billing → Properties and tariffs → VEWA</Menueweg>
 
-## Billing heat and water — two approaches
+## Billing heat and water — two ways
 
-When setting up tariffs and billing for multiple energy types, there are two basic configuration options:
+There are essentially two configuration options for the tariffing and billing of multiple energy types:
 
 **Billing without the VEWA function**
 
-- Billing using an externally calculated energy tariff per energy type. This is entered as a price in CHF/m3 or CHF/kWh in the property, below the virtual tariffs.
+- Billing by means of an externally calculated energy tariff per energy type. It is managed with a price per CHF/m3 or CHF/kWh in the property under the virtual tariffs.
 
 **Billing with the VEWA function (recommended)**
 
-- Heat and water costs that accrue over the year can be recorded. The tariff is then calculated over the period and distributed to the billing units using allocation keys.
+- Costs for heat / water accruing over the year can be recorded. The tariff is then calculated over the period and distributed to the billing units using distribution keys.
 
-This page describes the recommended approach using the VEWA function.
+This page describes the recommended way using the VEWA function.
 
 ## VEWA webinar
 
@@ -36,9 +36,9 @@ This page describes the recommended approach using the VEWA function.
 - [Questions](https://youtu.be/nrziX2lLI0s?si=sr3GAi-mrt6gyLyQ&t=2432) from 40min 32sec 
 
 
-## About VEWA
+## General information about VEWA
 
-VEWA (consumption-based energy and water cost billing) provides a guideline for the fair allocation of all types of energy costs and covers:
+VEWA stands for consumption-based energy and water cost billing (Verbrauchsabhängige Energie- und Wasserkosten Abrechnung). It provides a guideline for the fair billing of all types of energy costs and covers:
 
 - Heat
 
@@ -53,31 +53,31 @@ VEWA (consumption-based energy and water cost billing) provides a guideline for 
 
 VEWA is the successor to the well-known VHKA billing and supports additional energy sources and simplified procedures.
 
-VEWA handles cost allocation for separate or combined heating systems based on meter readings and distributes the costs as fairly as possible.
+VEWA handles the cost distribution for separate or combined heating systems based on meter readings and distributes the costs as fairly as possible.
 
-For heat, cooling and domestic hot water, special procedures are applied to compensate for differences in apartment location, losses in pipes and other differences between consumers.
+For heat, cooling and domestic hot water, special procedures are applied to compensate for inequalities in apartment location, losses in pipes or other differences between consumers.
 
-The following forms of cost allocation are available:
+The following forms of cost allocation exist:
 
-Separate cost centers
+Separate cost centres
 
-- Each energy type comes from a different source
+- Each type of energy comes from a different source
 
 
 <div className="bild--voll">
 
-![VEWA - Billing – Figure 2](/img/konfiguration-billing-vewa-abrechnung/02_EN.png)
+![VEWA - Billing – Figure 2](/img/konfiguration-billing-vewa-abrechnung/02.png)
 
 </div>
 
 Combined heat and domestic hot water
 
-- Any type of heating with a connected hot water tank
+- Heating of any kind with a connected domestic hot water tank
 
 
 <div className="bild--voll">
 
-![VEWA - Billing – Figure 3](/img/konfiguration-billing-vewa-abrechnung/03_EN.png)
+![VEWA - Billing – Figure 3](/img/konfiguration-billing-vewa-abrechnung/03.png)
 
 </div>
 
@@ -88,7 +88,7 @@ Combined heat + cooling and domestic hot water
 
 <div className="bild--voll">
 
-![VEWA - Billing – Figure 4](/img/konfiguration-billing-vewa-abrechnung/04_EN.png)
+![VEWA - Billing – Figure 4](/img/konfiguration-billing-vewa-abrechnung/04.png)
 
 </div>
 
@@ -103,7 +103,7 @@ Combined heat + cooling and domestic hot water
 - combined heating, domestic hot water and cooling systems (heat + cooling + domestic hot water, cold water)
 
 
-A prerequisite for successfully billing an energy type is that consumption meters for each energy type are installed in the units.
+The prerequisite for successfully billing an energy type is that consumption meters are available in the units for each energy type.
 
 Note: 
 
@@ -114,15 +114,15 @@ Note:
 
 <div className="bild--voll">
 
-![VEWA - Billing – Figure 5](/img/konfiguration-billing-vewa-abrechnung/05_EN.png)
+![VEWA - Billing – Figure 5](/img/konfiguration-billing-vewa-abrechnung/05.png)
 
 </div>
 
 Common areas:
 
-Meter collections in folders can later (in Billing) be distributed to billing units as percentages.
+It is possible to distribute collections of meters in folders to billing units as percentages at a later stage (Billing).
 
-This is supported for both system variants above.
+This is supported for both of the above system variants.
 
 ### How many systems can be configured in one account?
 
@@ -130,83 +130,83 @@ One VEWA system can be billed per property. If there are several heating systems
 
 These can then be billed individually with different billing periods.
 
-### General workflow with smart-me VEWA
+### General way of working with smart-me VEWA
 
-- VEWA can be applied to any property. Make sure that all consumption meters of the same heating system are in the same property.
+- VEWA can be applied to any property. Make sure that all consumption meters of the same heating system are located in the same property.
     If several buildings share the same heating system, the buildings must be merged into one.
 
-- When using VEWA, all tenancy agreements and vacancies must be recorded correctly in the tenant list. Either in smart-me Billing or in the external property management software when using DTA-VKA files.
+- When using VEWA, all tenancy agreements and also vacancies must be recorded correctly in the tenant list. Either in smart-me Billing or in the external real estate software when using DTA-VKA files.
 
 
 ## Configuring VEWA
 
-### 1. Activate VEWA and configure cost allocation.
+### 1. Activate VEWA and configure cost allocations.
 
 
 Select the heating system:
 
-- Heat, cooling and domestic hot water combined (Wärme, Kälte und Warmwasser kombiniert)
+- Heat, cooling and domestic hot water combined
 
-- Heat, domestic hot water combined (Wärme, Warmwasser kombiniert)
+- Heat, domestic hot water combined
 
-- Separate systems (Separierte Systeme)
+- Separate systems
 
 
-Whether the system is combined or not depends on how the heat is generated. If, for example, a heat pump is used for heating, cooling and domestic hot water preparation, combined billing is appropriate, since the input for all three energy types is the same, namely electricity.
+Whether combined or not depends on how the heat is generated. If, for example, a heat pump is used for heating, cooling and domestic hot water production, combined billing is the obvious choice, as the input for all three energies is the same, namely electricity.
 
-If, however, heating is provided by an oil heating system while domestic hot water is prepared purely electrically without support from the oil heating, non-combined billing is the right choice.
+However, if heating is provided by an oil heating system but the domestic hot water is produced purely electrically without support from the oil heating system, non-combined billing is the right choice.
 
 Cost allocation
 
-Cost allocation splits the total costs into fixed costs (base costs) and variable costs (consumption-based costs).
+The cost allocation divides the total costs into fixed costs (basic costs) and variable costs (consumption-based costs).
 
-Base costs
+Basic costs
 
-Base costs take into account any pipe losses, circulation losses, the advantageous location of an apartment with more sunshine, etc., and distribute a share of the costs to all tenants according to their share of the floor area of the entire property.
+The basic costs take into account any pipe losses, circulation losses, the preferential location of an apartment with more sunshine, etc. and distribute a share of the costs to all tenants according to their share of the total floor area of the property.
 
 Variable costs
 
-Variable costs are applied directly to the recorded energy quantities consumed. They correspond to each tenant's individual consumption.
+The variable costs are applied directly to the recorded amounts of energy consumed. They correspond to the individual consumption of each tenant.
 
-Domestic hot water preparation
+Domestic hot water production
 
-So that the energy used for domestic hot water preparation can be estimated from m3 values, the following standard formula is applied:
+So that the energy used for domestic hot water production can be estimated on the basis of m3 values, the following standard formula is applied:
 
 Domestic hot water energy in kWh =
-Total domestic hot water consumption \[m3\] \* 1.163 \* temperature difference \[K\] \* 1,25
+Total domestic hot water consumption values \[m3\] \* 1.163 \* Temperature difference \[K\] \* 1,25
 
-The temperature difference can be selected and refers to the difference between the temperature of the cold water entering the building (usually +10°C) and the average boiler temperature it is heated to (usually +52°C).
+The temperature difference can be selected and refers to the temperature difference of the cold water from when it enters the building (usually +10°C) until it has been heated to the average temperature of the boiler (usually +52°C).
 
-In this example, the difference is: 
+According to this example, the difference is: 
 
 Temperature difference = target temperature - inlet temperature = 52°C - 10°C = 42 K
 
 ![VEWA - Billing – Figure 6](/img/konfiguration-billing-vewa-abrechnung/06.png)
 
-Guide values for configuring base costs and variable costs:
+Guide values for configuring basic costs and variable costs:
 
-New buildings (everything from 2018): 
+New buildings (everything from 2018 onwards): 
 
-- Base costs 30%, variable costs 70%
-
-
-Renovated old buildings (insulation upgraded to new-build standard):
-
-- Base costs 40%, variable costs 60%
+- Basic costs 30%, variable costs 70%
 
 
-Unrenovated old buildings (before 2018):
+Renovated older buildings (insulation improved to new-build standard):
 
-- Base costs from 40%\-50%, variable costs from 50-60%
-
-- In addition, a location adjustment must be calculated for each apartment. Either the reading of the apartment meter is reduced or the allocation percentages of the total meter are weighted. 
-    (Details in chapter 10 of the VEWA document under further reading)
+- Basic costs 40%, variable costs 60%
 
 
-The apartment meter readings can be adjusted here to apply the location adjustment: [Meter/folder configuration](/konfiguration/ordnerkonfiguration)  
+Non-renovated older buildings (before 2018):
 
-- If a meter needs to reduce its reading by 20%: 
-    Set the value correction (Wertkorrektur) from 100% to 80%.
+- Basic costs of 40%\-50%, variable costs of 50-60%
+
+- In addition, a location adjustment must be calculated for each apartment. Either the measured value of the apartment meter is reduced or the distribution percentages of the total meter are weighted. 
+    (Details in chapter 10 of the VEWA document under further literature)
+
+
+The measured values of the apartment meters can be adjusted here to carry out the location adjustment: [Meter/folder configuration](/konfiguration/ordnerkonfiguration)  
+
+- If a meter has to reduce its measured value by 20%: 
+    Value correction (Wertkorrektur) is changed from 100% to 80%.
 
 
 ### 2\. Recording a billing period
@@ -225,7 +225,7 @@ For combined systems, the individual costs of the individual energy sources are 
 
 2.  Activate or deactivate content
 
-If electricity and heating and ancillary costs are billed at different intervals, several periods are recorded.
+If electricity and the heating and ancillary costs are billed at different intervals, several periods are recorded.
 
 e.g.:
 
@@ -237,7 +237,7 @@ e.g.:
 
 - Electricity period Q4 2024 (electricity and other only)
 
-- Heat/water period 2024 (heat, cooling, domestic hot water and cold water only)
+- Heat and water period 2024 (heat, cooling, domestic hot water and cold water only)
 
 </div>
 <div className="col col--8 bild--mitte">
@@ -249,10 +249,10 @@ e.g.:
 
 ### 4\. Recording the costs of the billing period
 
-Note on exporting to property management software with DTA-VHKA files:
-If you want to use VEWA but export the data to another system as per mille shares or consumption values, you do not need to record any costs. However, the billing period must be created beforehand.
+Note on exporting to real estate software with DTA-VHKA files:
+If you want to use VEWA but export the data to another system in per mille or consumption values, you do not need to record any costs. However, the billing period must be created beforehand.
 
-The costs that may be recorded fall roughly into the following categories:
+The costs that may be recorded are roughly divided into the following costs:
 
 Energy costs
 
@@ -265,54 +265,54 @@ Costs for the purchased energy source, e.g.:
 - 10 m3 of cold water for 50 CHF
 
 
-Energy ancillary costs
+Ancillary energy costs
 
 Costs for operation and maintenance
 
 - Costs of the periodic servicing of the heating system
 
-- Costs for the meter reading service (e.g. amortization of smart-me license costs for the devices)
+- Costs for the meter reading service (e.g. amortization of the smart-me licence costs for the devices)
 
-- Administrative work related to the heating system
+- Administrative work in connection with the heating system
 
 - Chimney sweep costs
 
-- Waste disposal, if the heating system incurs such costs.
+- Waste disposal, if the heating system gives rise to such costs.
 
 
-What is not part of the energy ancillary costs
+What is not part of the ancillary energy costs
 
-- Metering infrastructure (this is covered by a rent increase)
+- Metering infrastructure (this is handled via a rent increase)
 
 
-Note on domestic hot water costs:
+Note on the domestic hot water costs:
 
-The domestic hot water costs only include the costs of heating the water. The quantity of cold water used for domestic hot water preparation is automatically transferred to the cold water section. 
+The costs for domestic hot water only include the costs of heating the domestic hot water. The amount of cold water used for domestic hot water production is automatically transferred to the cold water part. 
 
-- If a total cold water meter is split between several apartments by percentage, the entire cold water quantity is calculated from this shared meter.
+- If a total cold water meter is divided among several apartments as percentages, the entire amount of cold water is calculated from this shared meter.
 
-- If there are cold and domestic hot water meters in the apartments, applied at 100% of consumption, the total for cold water is the sum of all domestic hot water and cold water meters.
+- If there are cold water and domestic hot water meters in the apartments and they are applied with 100% of the consumption, the total for cold water is the sum of all domestic hot water and cold water meters.
 
 
 These can be entered per energy type and are added up.
 
 ![VEWA - Billing – Figure 9](/img/konfiguration-billing-vewa-abrechnung/09.png)
 
-### 5\. Charging meter rental fees
+### 5\. Charging meter rental costs
 
-Unlike in a ZEV (association for own consumption), under VEWA the costs for amortizing heat and water meters may be charged to consumers.
+Unlike in the ZEV, in VEWA costs for the amortization of heat and water meters may be charged to the consumers.
 
-However, this must be done through a rent increase, not through the ancillary costs.
+However, this must be done by increasing the rents, not via the ancillary costs.
 
-The hardware costs and installation of a meter may be passed on.
+The hardware costs and the installation of a meter may be passed on.
 
-An amortization period of 10 years applies.
+The amortization period is 10 years.
 
 The rules for passing on costs are described in Art. 269d OR and Art. 19 and 20 VMWG
 
 Details on the calculation can be found in the official VEWA document under 2.2 FORMELLE ÜBERWÄLZUNGSREGELN 
 
-### 6\. Recording a permanently valid tariff for each energy source
+### 6\. Recording an always valid tariff for each energy source
 
 - This tariff is entered without a price (0) and with unlimited validity (2099).
 
@@ -325,9 +325,9 @@ Details on the calculation can be found in the official VEWA document under 2.2 
 
 ### 7\. Entering apartment floor areas
 
-For the VEWA calculation and allocation of base costs, the apartment floor areas must be known. They can be defined in the respective billing unit. They are then added up to the relevant total floor area.
+The apartment floor areas must be known for the VEWA calculation and the allocation of the basic costs. These can be specified in the respective billing unit. They are then added up to give the relevant total area.
 
-Note: To report the relevant total floor area correctly, all premises must be recorded as billing units, even if they have no meters assigned themselves and are handled externally at a flat rate.
+Note: To report the relevant total area correctly, all premises must be recorded as a billing unit, even if they have no meters assigned to them and are handled externally at a flat rate.
 Only whole numbers are possible.
 
 ![VEWA - Billing – Figure 11](/img/konfiguration-billing-vewa-abrechnung/11.png)
@@ -336,15 +336,15 @@ Only whole numbers are possible.
 
 ### Overview
 
-The overview shows all costs at a glance, including any applied taxes and rounding differences.
+The overview contains all costs at a glance, including any applied taxes and rounding differences.
 
 ![VEWA - Billing – Figure 12](/img/konfiguration-billing-vewa-abrechnung/12.png)
 
 ### Heat
 
-The heat section shows the total costs for the heat cost center and the allocation keys and reference values applied.
+The heat section shows the total costs for the heat cost centre and the distribution keys and reference values applied.
 
-- Base cost share in % (here 30%)
+- Basic cost share in % (here 30%)
 
 - Consumption cost share in % (here 70%)
 
@@ -353,13 +353,13 @@ The heat section shows the total costs for the heat cost center and the allocati
 - Total living area of the property in m2 (here 300 m2)
 
 
-The calculated tariffs are then applied to the respective apartment (blue block) based on the apartment's measured meter values.
+The calculated tariffs are then applied to the respective apartment (blue block) based on the measured meter values of the apartment.
 
 - Living area of the apartment in m2 (here 100 m2)
 
 - Occupancy days (here 91 of 91, 100% occupancy)
 
-- Meter reading of the respective apartment (here 500kWh)
+- Measured meter value of the respective apartment (here 500kWh)
 
 
 
@@ -370,110 +370,110 @@ The calculated tariffs are then applied to the respective apartment (blue block)
 
 ### Domestic hot water
 
-The domestic hot water section shows the total costs for the domestic hot water cost center and the allocation keys and reference values applied.
+The domestic hot water section shows the total costs for the domestic hot water cost centre and the distribution keys and reference values applied.
 
-- Base cost share in % (here 30%)
+- Basic cost share in % (here 30%)
 
 - Consumption cost share in % (here 70%)
 
-- Total consumption of the property in m3 (here 5 m2)
+- Total consumption of the property in m3 (here 5 m3)
 
 - Total living area of the property in m2 (here 300 m2) 
 
 
-These costs consist exclusively of the costs required to produce domestic hot water, not the cold water used for it.
-More on the costs in the cost center overview section.
+These costs consist exclusively of the costs required to produce domestic hot water, but not the cold water used for this purpose.
+More on the costs in the cost centre overview section.
 
-The calculated tariffs are then applied to the respective apartment (blue block) based on the apartment's measured meter values.
+The calculated tariffs are then applied to the respective apartment (blue block) based on the measured meter values of the apartment.
 
 - Living area of the apartment in m2 (here 100 m2)
 
 - Occupancy days (here 91 of 91, 100% occupancy)
 
-- Meter reading of the respective apartment in m3 (here 3 m3)
+- Measured meter value of the respective apartment in m3 (here 3 m3)
 
 
 ![VEWA - Billing – Figure 14](/img/konfiguration-billing-vewa-abrechnung/14.png)
 
 ### Cold water
 
-The cold water section shows the total costs for the cold water cost center and the allocation keys and reference values applied.
+The cold water section shows the total costs for the cold water cost centre and the distribution keys and reference values applied.
 
-- Base cost share in % (here 20%)
+- Basic cost share in % (here 20%)
 
-- Consumption cost share in % (here 70%)
+- Consumption cost share in % (here 80%)
 
-- Total consumption of the property in m3 (here 13 m2)
+- Total consumption of the property in m3 (here 13 m3)
 
 - Total living area of the property in m2 (here 300 m2) 
 
 
-The calculated tariffs are then applied to the respective apartment (blue block) based on the apartment's measured meter values.
+The calculated tariffs are then applied to the respective apartment (blue block) based on the measured meter values of the apartment.
 
 - Living area of the apartment in m2 (here 100 m2)
 
 - Occupancy days (here 91 of 91, 100% occupancy)
 
-- Meter reading of the respective apartment in m3 domestic hot water
+- Measured meter value of the respective apartment in m3 of domestic hot water
     (here 3 m3)
 
-- Meter reading of the respective apartment in m3 cold water
+- Measured meter value of the respective apartment in m3 of cold water
     (here 5 m3)
 
 
 Note:
 
-Depending on the system, only cold water meters or a mix of cold and domestic hot water meters may appear here; these systems are detected automatically.
+Depending on the system, either only cold water meters or a mix of cold water and domestic hot water meters may be listed here; the detection of these systems is automated.
 
-- If there is one main cold water meter and none in the apartments, or only domestic hot water meters in the apartments, only a percentage share of the cold water meter would appear here.
+- If there is a main meter for cold water and none in the apartments, or only domestic hot water meters in the apartments, only a cold water meter with a % share would be listed here.
 
-- If there are apartment meters for domestic hot water and cold water, both meters always appear here for each apartment; their sum gives the total water consumption.
+- If there are apartment meters for domestic hot water and cold water, both meters are always listed here for each apartment; the sum gives the total water consumption.
 
 
 ![VEWA - Billing – Figure 15](/img/konfiguration-billing-vewa-abrechnung/15.png)
 
-### Cost center overview
+### Cost centre overview
 
-Separate cost centers
+Separate cost centres
 
-Every invoice includes the cost center overview. It contains all entered cost items for the individual cost centers.
+Every invoice includes the cost centre overview. It contains all cost items entered for the individual cost centres.
 
-- Under heat, all costs related to the heating system are listed.
+- Under heat, all costs relating to the heating system are listed.
 
-- Under domestic hot water, only the costs for heating the water are listed, not the quantity of cold water used.
+- Under domestic hot water, only the costs relating to heating the domestic hot water are listed, but not those for the amount of cold water used.
 
-- Under cold water, all costs for cold water and wastewater are entered.
+- Under cold water, all costs relating to cold water and waste water are entered.
 
 
-Combined cost centers
+Combined cost centres
 
-The cost center overview can look different when systems are combined.
+The appearance of the cost centre overview may change when systems are combined.
 
-A common example is combining heat and domestic hot water, since part of the energy for domestic hot water preparation comes from the heating system. (Heating-coupled hot water tank)
+It is common, for example, to combine heat and domestic hot water, since part of the energy for domestic hot water production comes from the heating system. (Domestic hot water tank coupled to the heating system)
 
 In this case, the costs are shown combined.
 
-A special feature is that the conversion formula used to split the total energy into heating energy and domestic hot water preparation energy is shown.
+A special feature here is that the conversion formula used to split the total energy into heating energy and domestic hot water production energy is shown.
 
-Separate cost centers cost overview
+Cost overview for separate cost centres
 
 ![VEWA - Billing – Figure 16](/img/konfiguration-billing-vewa-abrechnung/16.png)
 
-Combined cost center overview heat + domestic hot water
+Combined cost centre overview for heat + domestic hot water
 (conversion formula below the cost overview)
 
 ![VEWA - Billing – Figure 17](/img/konfiguration-billing-vewa-abrechnung/17.png)
 
-## Using VEWA with a property management software interface
+## Using VEWA with a real estate software interface
 
 [Data exchange with VEWA and DTA-VHKA files](/schnittstellen/dta-vhka-files)
 
 ## Troubleshooting VEWA and Billing
 
-[Issues related to VEWA](/stoerungsbehebung/billing-fehlermeldungen)
+[Problems in connection with VEWA](/stoerungsbehebung/billing-fehlermeldungen)
 
 ## Literature and further documents on VEWA (current legal situation)
 
-[VEWA billing model details and guideline](https://www.admin.ch/gov/de/start/dokumentation/medienmitteilungen.msg-id-67271.html)
+[VEWA billing model details and guidelines](https://www.admin.ch/gov/de/start/dokumentation/medienmitteilungen.msg-id-67271.html)
 
-[Continue to VHKA interface](/schnittstellen/dta-vhka-files)
+[Continue to the VHKA interface](/schnittstellen/dta-vhka-files)

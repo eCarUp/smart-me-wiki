@@ -1,10 +1,10 @@
 ---
 title: 'Prodotti fuori produzione'
 slug: '/produkte/eingestellte-produkte'
-description: 'La vendita di questi prodotti è stata sospesa.'
+description: 'La vendita di questi prodotti è stata interrotta.'
 sidebar_label: 'Prodotti fuori produzione'
 ---
-La vendita di questi prodotti è stata sospesa. Il supporto e l'assistenza cloud restano garantiti.
+La vendita di questi prodotti è stata interrotta. Per quanto tempo è garantita l'assistenza è indicato nella pagina del rispettivo prodotto.
 
 <Kacheln min="15rem">
 
@@ -12,7 +12,7 @@ La vendita di questi prodotti è stata sospesa. Il supporto e l'assistenza cloud
 
 Successore: [Contatore trifase Telstar 80A](/produkte/telstar-80a)
 
-N. di serie contatore trifase 80A: 60\*
+Serial No. contatore trifase 80A: 60\*
 
 </Kachel>
 
@@ -20,7 +20,7 @@ N. di serie contatore trifase 80A: 60\*
 
 Possibile dispositivo sostitutivo smart-me: [Contatore trifase Telstar 80A](/produkte/telstar-80a)
 
-N. di serie Plug: 01\*, 02\*, 03\*, 04\*
+Serial No. Plug: 01\*, 02\*, 03\*, 04\*
 
 </Kachel>
 
@@ -28,7 +28,7 @@ N. di serie Plug: 01\*, 02\*, 03\*, 04\*
 
 Possibile dispositivo sostitutivo smart-me: [Contatore trifase Telstar 80A](/produkte/telstar-80a) o [Contatore trifase Telstar CT](/produkte/telstar-ct)
 
-N. di serie modulo Landis+Gyr: 93\*
+Serial No. modulo Landis+Gyr: 93\*
 
 </Kachel>
 
@@ -36,7 +36,7 @@ N. di serie modulo Landis+Gyr: 93\*
 
 Possibile dispositivo sostitutivo smart-me: [Contatore trifase Telstar 80A](/produkte/telstar-80a) o [Contatore trifase Telstar CT](/produkte/telstar-ct)
 
-N. di serie smart-eye: 94\*
+Serial No. smart-eye: 94\*
 
 </Kachel>
 
@@ -50,7 +50,7 @@ Successore: [Stazione di ricarica Pico](/produkte/pico-ladestation)
 
 Possibile dispositivo sostitutivo: [Contatore monofase](/produkte/1-phasen-zaehler-80a)
 
-N. di serie contatore monofase 32A: 51\*
+Serial No. contatore monofase 32A: 51\*
 
 </Kachel>
 
@@ -58,7 +58,7 @@ N. di serie contatore monofase 32A: 51\*
 
 Possibile dispositivo sostitutivo smart-me: [Contatore trifase Telstar 80A](/produkte/telstar-80a) o [Contatore trifase Telstar CT](/produkte/telstar-ct)
 
-N. di serie modulo Kamstrup: 92\*
+Serial No. modulo Kamstrup: 92\*
 
 </Kachel>
 

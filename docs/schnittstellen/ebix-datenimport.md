@@ -46,7 +46,7 @@ Messwerte mit anderen Energieprodukten werden nicht importiert.
 
 ### Dateiformat
 
-Die Dateien können als XML, als ZIP-Archiv (`.xml.zip`) oder als gezippte GZIP-Datei (`.xml.gz.zip`) hochgeladen werden.
+Die Dateien können als XML, als ZIP-Archiv (`.xml.zip`) oder als gezippte GZIP-Datei (`.xml.gz.zip`) hochgeladen werden. CSV-Dateien können nicht importiert werden. Verlange beim Energieversorger Ebix-Dateien im XML-Format.
 
 ### Daten Upload
 

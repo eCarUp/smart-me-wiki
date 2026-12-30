@@ -8,6 +8,10 @@ sidebar_label: 'Mieter'
 
 smart-me ist nicht im Projektgeschäft tätig. Installationen werden von Installateuren, Vermietern oder ZEV-Betreiberinnen durchgeführt, die auch die erste Anlaufstelle bei Fragen sind.
 
+## Fragen zu deiner Rechnung
+
+Preise, Zählermiete und Grundgebühr legt der Betreiber der Anlage fest, meist deine Verwaltung oder der ZEV. Auch deine Adresse und E-Mail-Adresse für die Rechnung werden dort gepflegt. Wende dich bei Fragen oder Änderungen direkt an sie. smart-me stellt nur das System bereit.
+
 ## Navigation
 
 <div className="row">

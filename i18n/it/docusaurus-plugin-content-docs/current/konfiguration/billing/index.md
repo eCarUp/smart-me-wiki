@@ -16,9 +16,11 @@ Per poter creare conteggi dei costi energetici ti serve un abbonamento smart-me 
 
 ## Configurare il conteggio passo dopo passo
 
-Con queste istruzioni passo dopo passo vogliamo aiutarti a configurare il tuo Billing. Tieni presente che si tratta solo di un esempio a cui puoi fare riferimento. A seconda della struttura del tuo immobile ci saranno differenze rispetto al nostro esempio. 
+**Suggerimento:** l'Assistente di configurazione (Einrichtungsassistent) ti guida attraverso la configurazione. Lo trovi nell'[AppLAB](/konfiguration/applab) sotto «Configurazione Billing» (Billing-Konfiguration).
 
-Ogni passo ha una pagina dedicata. Puoi seguirle in ordine (in fondo a ogni pagina trovi come proseguire) oppure passare direttamente da qui al punto in cui ti trovi.
+Con questa guida passo dopo passo desideriamo aiutarti a configurare il tuo Billing. Tieni presente che si tratta solo di un esempio a cui puoi fare riferimento. A seconda della struttura del tuo immobile ci saranno differenze rispetto al nostro esempio. 
+
+Ogni passo ha la propria pagina. Puoi seguirle nell'ordine – in fondo a ogni pagina è indicato come proseguire – oppure passare da qui direttamente al punto in cui ti trovi.
 
 <Ablauf land="ch" bis="konfiguration/billing/rechnung-erstellen" />
 
@@ -38,7 +40,7 @@ Nel nostro webinar viene spiegato passo dopo passo come creare conteggi dei cost
 </div>
 <div className="col col--6">
 
-<Video src="mK1HYLRtBUI" title="Video YouTube, smart-me Billing - tariffe virtuali, potenza di punta, modificare il noleggio del contatore" />
+<Video src="mK1HYLRtBUI" title="Video YouTube, smart-me Billing - modificare tariffe virtuali, potenza di picco e noleggio del contatore" />
 
 Contenuto del video
 
@@ -46,7 +48,7 @@ Contenuto del video
 
 - Adeguamento dei prezzi delle tariffe virtuali
 
-- Potenza di punta
+- Potenza di picco
 
 - Noleggio del contatore
 
@@ -79,21 +81,23 @@ Contenuto del video
 <div className="row">
 <div className="col col--7">
 
-Nella vista standard della cartella dell'unità di conteggio (ad es. un appartamento) viene ora visualizzato un nuovo riquadro. Questo indica le letture del contatore per le tariffe virtuali. Facendo clic su questo riquadro viene visualizzato il profilo di carico per le tariffe virtuali. 
+Nella vista standard della cartella dell'unità di conteggio (ad es. un appartamento) viene ora visualizzato un nuovo riquadro. Questo indica le letture del contatore per le tariffe virtuali. Cliccando su questo riquadro viene visualizzato il profilo di carico per le tariffe virtuali. 
 
 </div>
 <div className="col col--5 bild--mitte">
 
-![Conteggio dell'energia – figura 12](/img/konfiguration-billing/12.jpg)
+![Billing: conteggio dell'energia – Figura 12](/img/konfiguration-billing/12.jpg)
 
 </div>
 </div>
 
 ### Come viene ripartita l'energia solare
 
-La piattaforma smart-me utilizza il contatore di produzione (contatore FV) per determinare la quantità di energia prodotta e il contatore virtuale del consumo totale per determinare la quantità di energia consumata. Da questi dati viene calcolata una quota percentuale di energia solare. 
+Per la tariffa solare vRCP (Solartarif vZEV) la piattaforma smart-me utilizza il contatore di produzione (contatore FV) e il contatore di bilancio sull'allacciamento domestico. Da questi calcola il consumo e la quota percentuale di energia solare.
 
-Ogni contatore elettrico (inquilino) ha quindi diritto alla stessa quota di energia solare ogni 15 minuti, ad es. il 40% del suo consumo in kWh.
+Un contatore virtuale del consumo totale ti serve ormai solo per la tariffa solare (legacy) (Solartarif (legacy)) e la tariffa batteria (legacy) (Batterietarif (legacy)).
+
+Ogni contatore elettrico (inquilino) ha quindi diritto alla stessa quota di energia solare ogni 15 minuti, ad es. il 40% del proprio consumo in kWh. Non è possibile dare la precedenza a singoli partecipanti, ad es. alla casa con l'impianto solare.
 
 Esempio di ripartizione dell'energia solare
 
@@ -101,14 +105,14 @@ Esempio di ripartizione dell'energia solare
 
 - Energia solare 6kWh (60% solare / 40% rete)
 
-- Consumo inquilino 1 6kWh (3,6kWh solare / 2,4kWh rete)
+- Inquilino 1 consumo 6kWh (3,6kWh solare / 2,4kWh rete)
 
-- Consumo inquilino 2 4kWh (2,4kWh solare / 1,6 kWh rete)
+- Inquilino 2 consumo 4kWh (2,4kWh solare / 1,6 kWh rete)
 
 La precisione può essere migliorata configurando il contatore di bilancio per la tariffa solare.
 
 <div className="bild--voll">
 
-![Conteggio dell'energia – figura 13](/img/konfiguration-billing/13.png)
+![Billing: conteggio dell'energia – Figura 13](/img/konfiguration-billing/13.png)
 
 </div>

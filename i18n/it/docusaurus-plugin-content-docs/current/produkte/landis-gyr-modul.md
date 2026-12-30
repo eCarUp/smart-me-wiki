@@ -1,20 +1,20 @@
 ---
 title: 'Modulo Landis+Gyr'
 slug: '/produkte/landis-gyr-modul'
-description: 'Vendita cessata il 30.04.2021, il supporto e l''assistenza cloud sono garantiti fino al 30.03.2025.'
+description: 'Vendita cessata il 30.04.2021, l''assistenza e il supporto cloud sono garantiti fino al 30.03.2025.'
 sidebar_label: 'Modulo Landis+Gyr'
 displayed_sidebar: wikiSidebar
 ---
 <div className="row">
 <div className="col col--7">
 
-Vendita cessata il 30.04.2021, il supporto e l'assistenza cloud sono garantiti fino al 30.03.2025.
+Vendita cessata il 30.04.2021, l'assistenza e il supporto cloud sono garantiti fino al 30.03.2025.
 
-Il modulo Landis+Gyr trasmette i dati di misura dei contatori di energia L+G E450 ed E350 al cloud smart-me.
+Il modulo Landis+Gyr trasferisce i dati di misura dei contatori di energia L+G E450 ed E350 nel cloud smart-me.
 
-Il modulo non richiede hardware aggiuntivo. Utilizza la rete WiFi esistente e si collega direttamente al cloud smart-me. È il modo più semplice per analizzare e ottimizzare il consumo di energia in tempo reale su smartphone, tablet o computer.
+Per il modulo non è necessario alcun hardware supplementare. Utilizza la rete WiFi esistente e si collega direttamente al cloud smart-me. È il modo più semplice per analizzare e ottimizzare il consumo di energia in tempo reale su smartphone, tablet o computer.
 
-Con un abbonamento Professional, i valori del contatore possono essere letti anche tramite l'interfaccia Modbus TCP.
+Con un abbonamento Professional i valori del contatore possono essere interrogati anche tramite l'interfaccia Modbus TCP.
 
 </div>
 <div className="col col--5 bild--mitte">
@@ -26,25 +26,25 @@ Con un abbonamento Professional, i valori del contatore possono essere letti anc
 
 ## Funzioni
 
-- Visualizzazione in tempo reale di potenza, lettura del contatore totale (prelievo e immissione), tariffa 1 e 2, potenza reattiva ed energia reattiva
+- Visualizzazione in tempo reale di potenza, lettura del contatore totale (prelievo e fornitura), tariffa 1 e 2, potenza reattiva ed energia reattiva
 
 - Salvataggio automatico delle letture del contatore nel cloud
 
-- Memorizzazione e sincronizzazione automatica dei valori di misura in caso di interruzione della connessione
+- Memorizzazione e sincronizzazione automatica dei valori misurati in caso di interruzione della connessione
 
-- Uscita a contatto per il comando di dispositivi esterni
+- Uscita a contatto per il comando di apparecchi esterni
 
 - Connessione WLAN crittografata direttamente al cloud smart-me
 
-- Ampia gestione dei dati energetici, fatturazione automatica nonché comando e allarmi tramite il cloud smart-me
+- Gestione completa dei dati energetici, fatturazione automatica nonché comando e allarmi tramite il cloud smart-me
 
-- Installazione semplice con l'app smart-me gratuita per Android e iOS
+- Installazione semplice con la smart-me Installer App gratuita
 
 
 ### Video: installazione
 
 Nota:
-dopo la messa in servizio la batteria può essere rimossa, poiché il modulo è alimentato dal contatore.
+La batteria può essere rimossa dopo la messa in servizio, poiché il modulo è alimentato dal contatore.
 
 <Video src="35_hjsvRtwM" title="Video YouTube, smart-me for Landis+Gyr" />
 
@@ -63,10 +63,10 @@ dopo la messa in servizio la batteria può essere rimossa, poiché il modulo è 
 | Standard di sicurezza WiFi | WEP, WPA, WPA2 (Personal) |
 | Dimensioni | 84 × 40 × 23 mm |
 | Peso | 37 g |
-| Intervallo di temperatura | −40°C fino a 70°C |
-| Montaggio | Accanto o sul contatore L+G |
+| Intervallo di temperatura | −40°C a 70°C |
+| Montaggio | Accanto al contatore L+G o su di esso |
 
-Nota: per l'installazione è necessaria per breve tempo una batteria da 9V (batteria a blocco da 9 volt).
+Nota: per l'installazione è necessaria per breve tempo una batteria da 9V (blocco da 9 volt).
 
 ## Configurazione dell'interfaccia CII
 
@@ -78,24 +78,24 @@ L'interfaccia CII (interfaccia cliente) del contatore Landis+Gyr (ad es. E450 o 
 
 ## Modificare l'intervallo di upload
 
-- accedi al portale smart-me
+- accedere al portale smart-me
 
-- seleziona il contatore
+- Selezionare il contatore
 
-- in alto a destra seleziona la rotella dentata
+- Selezionare l'ingranaggio in alto a destra
 
 - Impostazioni generali (Allgemeine Einstellungen)
 
 
 ![Modulo Landis+Gyr – Figura 2](/img/produkte-landis-gyr-modul/02.png)
 
-## Prodotto successore
+## Prodotto successivo
 
-smart-me non offre alcun prodotto successore per i contatori L&G. 
+smart-me non offre un prodotto successivo per i contatori L&G. 
 
-Se gestisci un RCP (raggruppamento ai fini del consumo proprio) smart-me e hai bisogno di una nuova soluzione per la tua misurazione (ad es. HAK), il modulo L&G deve essere sostituito da un [Telstar 80A](/produkte/telstar-80a) o da un [Telstar CT](/produkte/telstar-ct).
+Se gestisci un RCP smart-me e hai bisogno di una nuova soluzione per la tua misurazione (ad es. HAK), il modulo L&G deve essere sostituito con un [Telstar 80A](/produkte/telstar-80a) o un [Telstar CT](/produkte/telstar-ct).
 
-Se in ambito privato vengono effettuate misurazioni per monitoraggio, domotica ecc., è possibile installare in qualsiasi momento il [Telstar 80A](/produkte/telstar-80a) o il [Telstar CT](/produkte/telstar-ct). Se cerchi una soluzione con il tuo contatore L&G esistente, ti consigliamo di dare un'occhiata a questa pagina. [https://gplug.ch/](https://gplug.ch/)
+Se in ambito privato si eseguono misurazioni per il monitoraggio, la domotica ecc., è possibile installare in qualsiasi momento il [Telstar 80A](/produkte/telstar-80a) o il [Telstar CT](/produkte/telstar-ct). Se cerchi una soluzione con il tuo contatore L&G esistente, ti consigliamo di dare un'occhiata a questa pagina. [https://gplug.ch/](https://gplug.ch/)
 
 ## Download
 

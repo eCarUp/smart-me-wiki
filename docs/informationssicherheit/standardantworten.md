@@ -113,7 +113,7 @@ Passwörter werden mit RIPEMD-160 mit dynamischem Salt gehashed.
 <details id="unterstuetzen-wir-foederierte-identitaeten">
 <summary>Unterstützen wir föderierte Identitäten?</summary>
 
-Nein. Die Ausnahme bildet Zugriff über unsere API, welche neben Basic Auth auch oAuth 2.0 unterstützt.
+Nein. Die Ausnahme bildet Zugriff über unsere API, welche neben Basic Auth auch API Keys und OAuth 2.0 unterstützt.
 
 </details>
 

@@ -8,7 +8,7 @@ Das Sirius ist das grössere der beiden Geräte: integrierter Pegelwandler für 
 
 ## Funktionen
 
-- [Installation](/konfiguration/inbetriebnahme) mit der kostenlosen smart-me App.
+- [Installation](/konfiguration/inbetriebnahme) mit der kostenlosen smart-me Installer App.
 
 - Integrierter Pegelwandler für 250 M-Bus Standardlasten
 

@@ -22,7 +22,7 @@ Gehe wie folgt vor, um eine Visualisierung zu erstellen:
 
 1.  Logge dich auf der [smart-me Webseite](https://web.smart-me.com/) ein.
 
-2.  Klicke auf Zähler / Ordner Konfiguration.
+2.  Öffne **Konfiguration → Zähler und Ordner**.
 
 3.  Wähle den Ordner aus, auf dem die Visualisierung erstellt werden soll.
 
@@ -222,7 +222,7 @@ Bei den historischen Verbrauchswerten wird zudem ein Vergleich zu einer Referenz
 
 Abschliessen kannst du nun noch Schnittstellen aktivieren oder Steuerungen umsetzen.
 
-Navigiere dazu im Wikihauptmenu (Oben) unter:
+Du findest die Anleitungen in der Navigation links unter:
 
 Konfiguration oder Schnittstellen.
 

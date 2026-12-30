@@ -385,7 +385,7 @@ Autospezifische Probleme
 
 - Renault Kangoo Electric: Startet die Ladung nur ab 8A
 
-- Skoda Enyaq: Es kann teilweise bis zu 1min 30sec dauern, bis der Ladevorgang startet. Alternative Car-ID deaktivieren.
+- Skoda Enyaq: Es kann teilweise bis zu 1min 30sec dauern, bis der Ladevorgang startet. Alternative Car-ID deaktivieren: im smart-me Portal unter Pico → Zahnrad → Erweiterte Einstellungen → Automatische Auto Erkennung. In der App geht das nicht. Starte die Ladung danach mit der eCarUp App oder einer RFID-Karte.
 
 - Audi Q4: Ladung startet nicht. 
 

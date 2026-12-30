@@ -1,0 +1,14 @@
+id: pico-v0-0-28-r28
+product: pico
+component: controller
+versions:
+  - 0.0.28-r28
+codes:
+  - 28
+date: "2024-04-15"
+new:
+  - New Authorize Images Flow and Animation (RFID, CardId) (EM-264)
+  - PLC Timeout removed (changed from 25s to 3s)
+fixed:
+  - Improve Offline detection
+  - WiFi improvements

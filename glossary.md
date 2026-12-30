@@ -28,7 +28,7 @@ Sprachen unverändert — inklusive Gross-/Kleinschreibung.
 
 `M-Bus` · `LoRa` · `LoRaWAN` · `Modbus TCP` · `OCPP` · `MID` · `P1` · `OBIS` ·
 `REST` · `API` · `JSON` · `CSV` · `SDAT` · `Ebix` · `DTA` · `VHKA` ·
-`Swisseldex` · `RCD Typ A` · `RFID`
+`Swisseldex` · `RCD Typ A` · `RFID` · `Meter-SOM`
 
 ### Schweizer Normen, Programme und Regelwerke
 

@@ -1,0 +1,12 @@
+id: telstar-version-7-v14-and-v15
+versions:
+  - "7"
+date: "2023-01-16"
+label: Version 7 (V14 and V15)
+fixed:
+  - Modbus TCP Timeout (idle clients will be disconnected after 5min)
+  - Modbus TCP limit max number of clients to 4
+  - Disable mesh connect when Modbus TCP is enabled
+  - Connect to mesh network when connection to normal wifi AP fails for 16 times
+technical:
+  - Internal Updates for ESP

@@ -1,0 +1,2 @@
+changes:
+  - EM-320 Corretta la possibile perdita di transazioni di ricarica nella comunicazione (soprattutto mobile)

@@ -1,0 +1,10 @@
+new:
+  - "Firmware-Updates sind deutlich schneller: etwa 8 statt 23 Minuten über WiFi, 10 statt 58 über Mesh und 23 statt 79 über LTE. Das Update auf 0.0.60 selbst dauert noch so lange wie bisher."
+  - Das automatische 1-phasige Laden kann im Portal ein- und ausgeschaltet werden.
+  - Wenn die Ladestation heiss wird, wird der Strom jetzt schrittweise reduziert.
+fixed:
+  - "Lastmanagement: Nur eine Ladestation in einer Gruppe erhielt Strom."
+  - "Lastmanagement: Der Ladevorgang stoppte, nachdem die Mesh-Verbindung verloren ging."
+  - "Offline-Laden: Der Ladevorgang hat jetzt für die Abrechnung die korrekte Transaktions-ID der RFID-Karte oder Fahrzeug-ID."
+  - "Mesh: Das Mesh bleibt bestehen, wenn die Hauptstation die Verbindung zum Router verliert."
+  - "LTE: Der Verbindungstyp wird wieder angezeigt, und das Modem erholt sich selbstständig, nachdem es hängen geblieben ist."

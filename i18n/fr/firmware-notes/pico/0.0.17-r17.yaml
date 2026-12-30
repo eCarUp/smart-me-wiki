@@ -1,0 +1,3 @@
+changes:
+  - Modification de la temporisation de mise sous tension lorsque la voiture est prête (meilleure prise en charge des types de véhicules)
+  - Optimisations internes

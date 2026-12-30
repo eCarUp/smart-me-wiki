@@ -1,0 +1,10 @@
+id: pico-version-0-0-10-r10
+product: pico
+component: controller
+versions:
+  - 0.0.10-r10
+codes:
+  - 10
+date: "2022-09-23"
+changes:
+  - "Bugfix: CarID detection"

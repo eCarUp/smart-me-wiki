@@ -1,0 +1,3 @@
+changes:
+  - Possibilità di commutare tra 1 e 3 fasi tramite Modbus o API. (MLM non è ancora supportato)
+  - miglioramenti interni

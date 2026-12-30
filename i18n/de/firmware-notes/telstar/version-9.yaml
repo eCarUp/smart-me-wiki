@@ -1,0 +1,4 @@
+label: Version 9 (V18 und V19)
+remark: Betatest lief bis 08.2024
+fixed:
+  - Fehler bei Modbus TCP behoben (Problem mit nur 255 Verbindungen)

@@ -1,0 +1,10 @@
+id: pico-v0-0-19-r19
+product: pico
+component: controller
+versions:
+  - 0.0.19-r19
+codes:
+  - 19
+date: "2023-05-08"
+changes:
+  - Fix Bug in Charging Statemachine (Wait in State B1 until we have a PWM before switch on the relais)

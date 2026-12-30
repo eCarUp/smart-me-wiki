@@ -1,0 +1,29 @@
+new:
+  - Afficher l'écran « attente de courant » lorsque la gestion de la charge ne peut pas attribuer de courant à une borne
+  - Afficher un avertissement à l'écran et dans le cloud lorsque CP est à 0V
+  - Afficher une erreur à l'écran en cas d'échec de la communication Meter-SOM
+  - Modifier le courant minimal par défaut à 8A et désactiver le car id par défaut
+  - "EM-348: Mise en œuvre du processus d'installation des cartes RFID"
+  - "EM-319: Ne pas afficher l'avertissement de surchauffe à l'écran. L'afficher uniquement dans le cloud"
+  - Recharge monophasée
+fixed:
+  - "EM-380: Les nœuds mesh Pico ne rejoignent pas le groupe de gestion de la charge"
+  - "EM-396: Comportement hors ligne incorrect de la gestion de la charge"
+  - "EM-379: L'équilibrage du courant ne fonctionne pas dans un groupe comportant une borne monophasée"
+  - Erreur de communication SPI Meter-SOM (devrait rétablir la communication Meter-SOM après un redémarrage)
+  - Correction d'un bug dans la résolution DNS (WiFi)
+  - Correction du temps d'attente PLC (car id)
+  - Correction de la temporisation de la machine d'état de recharge
+  - Régler le courant à 0A avant de déverrouiller le câble ou de redémarrer
+  - Attendre que le module WiFi soit opérationnel avant toute action (p. ex. enclencher le relais). Cela devrait éviter des problèmes lors de la mise à jour ESP32.
+  - Le mode point d'accès (installation) ne démarre parfois pas
+  - Redémarrer le module WiFi après 5min d'inactivité du contrôleur
+  - Correction de la troncature à 1 octet des paquets UDP lors des mises à jour Arm parallèles transmises via le mesh
+  - Vérifier au démarrage que les fichiers firmware requis existent
+  - Améliorations de la mise à jour du firmware
+  - "EM-368: La Lexus arrête la recharge après 30min"
+  - "EM-367: Activation par RFID – le véhicule passe d'abord en état d'erreur"
+  - "EM-366: La borne arrête la recharge lorsque le module WiFi redémarre en raison d'un timeout hors ligne"
+  - Correction d'un panic par dépassement d'entier dans le calcul du temps de display_module.rs
+  - "EM-362: Impossible de se connecter au point d'accès d'installation"
+  - "WiFi : découplage du contexte d'exécution des timers"

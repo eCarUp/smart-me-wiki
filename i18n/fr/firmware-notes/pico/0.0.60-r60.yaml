@@ -1,0 +1,10 @@
+new:
+  - "Les mises à jour du firmware sont nettement plus rapides : environ 8 minutes au lieu de 23 par WiFi, 10 au lieu de 58 par mesh et 23 au lieu de 79 par LTE. La mise à jour vers la version 0.0.60 elle-même dure encore aussi longtemps qu'avant."
+  - La recharge monophasée automatique peut être activée et désactivée dans le portail.
+  - Lorsque la borne de recharge devient très chaude, le courant est désormais réduit progressivement.
+fixed:
+  - "Gestion de la charge : une seule borne de recharge d'un groupe recevait du courant."
+  - "Gestion de la charge : la recharge s'arrêtait après la perte de la connexion mesh."
+  - "Recharge hors ligne : la session de recharge comporte désormais l'ID de transaction correct de la carte RFID ou de l'ID du véhicule pour le décompte."
+  - "Mesh : le réseau mesh reste actif lorsque la borne principale perd la connexion à son routeur."
+  - "LTE : le type de connexion est de nouveau affiché et le modem se rétablit de lui-même après un blocage."

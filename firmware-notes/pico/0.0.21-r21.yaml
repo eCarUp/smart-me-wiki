@@ -1,0 +1,11 @@
+id: pico-v0-0-21-r21
+product: pico
+component: controller
+versions:
+  - 0.0.21-r21
+codes:
+  - 21
+date: "2023-08-27"
+new:
+  - Stop charging when disable calibration mode (for transaction validation in production)
+  - Increase routing lookup table for wifi module (support upto 200 stations per loadmanagement group instead of 20)

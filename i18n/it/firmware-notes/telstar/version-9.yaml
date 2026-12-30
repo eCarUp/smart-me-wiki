@@ -1,0 +1,4 @@
+label: Versione 9 (V18 e V19)
+remark: test beta fino al 08.2024
+fixed:
+  - Corretto Modbus TCP (problema del limite di sole 255 connessioni)

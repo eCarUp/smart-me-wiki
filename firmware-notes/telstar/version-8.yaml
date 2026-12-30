@@ -1,0 +1,7 @@
+id: telstar-version-8-v16-and-v17
+versions:
+  - "8"
+date: "2023-04-12"
+label: Version 8 (V16 and V17)
+fixed:
+  - Fix stop "start wifi" after disconnection from AP in special cases

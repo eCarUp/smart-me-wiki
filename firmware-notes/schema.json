@@ -1,0 +1,106 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/eCarUp/smart-me-wiki/blob/main/firmware-notes/schema.json",
+  "title": "Firmware Release Notes: one version",
+  "description": "firmware-notes/<group>/<version>.yaml, in English. The build (plugins/firmware-notes) validates every file against this schema and fails on a broken one. Translations are generated under i18n/<de|fr|it>/firmware-notes/.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "id",
+    "versions",
+    "date"
+  ],
+  "properties": {
+    "id": {
+      "description": "Anchor on the page and key for the portal. Never changed once published. Pico: pico-v<x>-<y>-<z>-r<n>.",
+      "type": "string",
+      "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+    },
+    "product": {
+      "description": "Product id from eCarUp/firmware-releases (products/*.yaml).",
+      "type": "string"
+    },
+    "component": {
+      "description": "Component id in that product profile.",
+      "type": "string"
+    },
+    "versions": {
+      "description": "Versions as the product writes them, e.g. 0.0.60-r60. More than one when a release covers two builds.",
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    },
+    "codes": {
+      "description": "Firmware codes as the smart-me Cloud sees them (Pico: x*100000 + y*1000 + z). The portal matches offered updates with these.",
+      "type": "array",
+      "items": {
+        "type": "integer",
+        "minimum": 0
+      }
+    },
+    "date": {
+      "description": "Release date, YYYY-MM-DD.",
+      "type": "string",
+      "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+    },
+    "label": {
+      "description": "Only when the default \"<Product> v<version>\" does not fit.",
+      "type": "string",
+      "minLength": 1
+    },
+    "remark": {
+      "description": "Short note after the date, shown in brackets.",
+      "type": "string",
+      "minLength": 1
+    },
+    "changes": {
+      "description": "Points without a heading.",
+      "$ref": "#/$defs/points"
+    },
+    "new": {
+      "$ref": "#/$defs/points"
+    },
+    "fixed": {
+      "$ref": "#/$defs/points"
+    },
+    "technical": {
+      "$ref": "#/$defs/points"
+    }
+  },
+  "anyOf": [
+    {
+      "required": [
+        "changes"
+      ]
+    },
+    {
+      "required": [
+        "new"
+      ]
+    },
+    {
+      "required": [
+        "fixed"
+      ]
+    },
+    {
+      "required": [
+        "technical"
+      ]
+    }
+  ],
+  "$defs": {
+    "points": {
+      "description": "Plain text, one sentence or two. No Markdown: a backslash, asterisk or link syntax shows up as typed.",
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    }
+  }
+}

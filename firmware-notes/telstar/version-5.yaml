@@ -1,0 +1,7 @@
+id: telstar-version-5-v10-and-v11
+versions:
+  - "5"
+date: "2022-02-21"
+label: Version 5 (V10 and V11)
+fixed:
+  - Power Event action was factor 10 wrong

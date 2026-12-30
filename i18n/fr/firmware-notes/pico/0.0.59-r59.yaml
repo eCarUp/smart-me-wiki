@@ -1,0 +1,2 @@
+fixed:
+  - Correction des bornes qui passaient hors ligne après la mise à jour vers 0.0.58 (surtout les bornes Dunfell). La liaison série vers le module WiFi cessait d'émettre, si bien qu'aucune donnée n'arrivait dans le cloud.

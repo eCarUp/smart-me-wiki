@@ -12,6 +12,8 @@ Wenn man einen virtuellen Zähler erstellen möchte und folgende Fehlermeldung b
 
 - Kontrolliere, ob der Zähler, den man hinzufügen möchte, offline ist.
 
+- Die Formel kann zu lang sein. Bei sehr vielen Zählern erreichst du die maximale Länge. Lies die Werte in diesem Fall über die [API](/schnittstellen/api) aus und summiere sie selbst.
+
 
 ![Virtueller Zähler Fehler – Abbildung 1](/img/stoerungsbehebung-virtueller-zaehler-fehler/01.png)
 
@@ -24,7 +26,7 @@ Falls dies der Fall ist, gehe auf folgende Seite:
 
 [Zähler Offline](/stoerungsbehebung/zaehler-offline)
 
-Wenn man den Zähler, welcher offline ist, nicht mehr brauchen sollte, muss man diesen rauslöschen und den virtuellen Zähler erneut erstellen.
+Brauchst du den Zähler nicht mehr, entferne ihn aus der Formel und speichere den virtuellen Zähler neu. Der Zähler selbst muss dafür nicht gelöscht werden.
 
 Das Problem sollte sich dann behoben haben.
 

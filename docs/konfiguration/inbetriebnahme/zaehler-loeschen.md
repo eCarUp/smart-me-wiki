@@ -19,6 +19,20 @@ Bei M-Bus-Zählern ist das Löschen nicht effektiv, da die Zähler bei der näch
 
 Wurde ein Gerät im falschen Konto installiert, musst du es nicht löschen. Installiere es im richtigen Konto neu: [Kann ich ein Gerät von einem smart-me Konto zu einem anderen schieben?](/konfiguration/inbetriebnahme/smart-me-geraete#kann-ich-ein-gerät-von-einem-smart-me-konto-zu-einem-anderen-schieben)
 
+## Zähler ersetzen
+
+Lösche den alten Zähler nicht, wenn du ihn durch einen neuen ersetzt. Seine Daten brauchst du für die laufende Abrechnung, und sie lassen sich nicht auf das neue Gerät übertragen.
+
+1.  Benenne den alten Zähler um, z.B. «Wohnung 1 (bis 15.12.2026)».
+
+2.  Installiere den neuen Zähler und ziehe ihn in den gleichen Ordner.
+
+3.  Weise den neuen Zähler überall zu, wo der alte verwendet wurde: Abrechnungseinheit, virtuelle Tarife (Solar- und Bilanzzähler), virtuelle Zähler und Visualisierung.
+
+4.  Rechne die virtuellen Tarife ab dem Wechseldatum neu.
+
+5.  Deaktiviere den alten Zähler erst, wenn die laufende Periode abgerechnet ist.
+
 ## Zähler deaktivieren
 
 - Anmeldung im Portal
@@ -44,7 +58,7 @@ Wurde ein Gerät im falschen Konto installiert, musst du es nicht löschen. Inst
 
 - Anmeldung im Portal
 
-- Zähler und Ordner Konfiguration wählen
+- **Konfiguration → Zähler und Ordner** öffnen
 
 - Im Baum Pico wählen
 

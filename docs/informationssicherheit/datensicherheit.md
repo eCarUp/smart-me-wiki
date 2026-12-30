@@ -39,7 +39,7 @@ Alle verwendeten smart-me Server haben mindestens ein paralleles Backup System. 
 
 ### Sicherheit vor Angriffen
 
-Alle smart-me Server sind hinter Firewalls vor Angriffen geschützt. Zusätzlich verwendet smart-me ein System zur Erkennung und Vorbeugung von Angriffen (DDOS, WAP).
+Alle smart-me Server sind hinter Firewalls vor Angriffen geschützt. Zusätzlich verwendet smart-me ein System zur Erkennung und Vorbeugung von Angriffen (DDoS, WAF).
 
 ### Updates
 

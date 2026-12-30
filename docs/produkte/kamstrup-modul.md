@@ -11,7 +11,7 @@ Das smart-me Kamstrup Modul bringt Stromzähler in die Cloud. Deine Kunden erhal
 
 Abkündigungsinformation in der Schweiz 08.08.2023 versendet (Partnernetzwerk).
 
-Verkauf in der Schweiz wird per 31.12.2023 eingestellt, Support und Cloud-Unterstützung weiter gewährleistet.
+Verkauf in der Schweiz wurde per 31.12.2023 eingestellt, Support und Cloud-Unterstützung weiter gewährleistet.
 
 Verkauf ausserhalb der Schweiz wurde am 1.1.2023 eingestellt, Support und Cloud-Support sind weiterhin gewährleistet.
 
@@ -33,6 +33,8 @@ Kapitel
 
 <Embed src="https://player.vimeo.com/video/688374505" aspect="1.601" title="smart-me Wiki DE - Kamstrup Modul" />
 
+Bleibt das Lauflicht nach einem Neustart und einem Reset bestehen, ist das Modul defekt. Alternativen findest du unter [Nachfolgerprodukt](#nachfolgerprodukt).
+
 ## Funktionen
 
 - Verschiedene Diagramme und Auswertungen
@@ -49,7 +51,7 @@ Kapitel
 
 - Umfassendes Energiemanagement: automatische Rechnungsstellung, Steuerung, Optimierung, und Alarme
 
-- Einfache [Installation](/konfiguration/inbetriebnahme) mit der smart-me App für [Android](https://play.google.com/store/apps/details?id=com.smart_me) und [iOS](https://apps.apple.com/ch/app/smart-me/id929146952?ign-mpt=uo%3D4)
+- Einfache [Installation](/konfiguration/inbetriebnahme) mit der smart-me Installer App
 
 - Modbus-TCP ab Firmware Version 8.0 (Info: Das Modul kann ohne durchgängige Internetverbindung auch keine stabile Modbus-Kommunikation anbieten) 
 
@@ -59,15 +61,13 @@ Um den Korrekturfaktor eines Moduls oder Zählers einzustellen, gehen Sie bitte 
 
 1.  Logge dich im smart-me Portal ein 
 
-2.  Klicke auf konfigurieren
+2.  Öffne **Konfiguration → Zähler und Ordner**
 
-3.  Klicke auf Zähler/Ordner-Konfiguration
+3.  Wähle den entsprechenden Zähler aus
 
-4.  Wähle den entsprechenden Zähler aus
+4.  Klicke auf Knoten editieren
 
-5.  Klicke auf Knoten editieren (oben auf grünen Knopf)
-
-6.  Gib den Korrekturwert bei Wert Korrektur ein. (Achtung: nur bei Wert Korrektur, nicht bei Überordner Wert Korrektur)
+5.  Gib den Korrekturwert bei Wert Korrektur ein. (Achtung: nur bei Wert Korrektur, nicht bei Überordner Wert Korrektur)
 
 7.  Drücke auf Speichern.
 
@@ -170,7 +170,7 @@ Folgende Punkte können bei der Ankunft geprüft werden. Sollte bereits etwas am
 
 smart-me bietet kein Nachfolgeprodukt für Kamstrup Zähler an. 
 
-Wenn du einen smart-me ZEV (nur Schweiz) betreibst und eine neue Lösung für deine Messung (z.B. HAK) benötigst, kannst du uns gerne kontaktieren, wir bieten unseren [Projektpartnern](https://web.smart-me.com/projektpartner/) vorteilhafte Konditionen für den Austausch an. (Sonderangebot gültig bis 30.06.2025)
+Wenn du einen smart-me ZEV (nur Schweiz) betreibst und eine neue Lösung für deine Messung (z.B. HAK) benötigst, kannst du uns gerne kontaktieren.
 
 Wenn im privaten Bereich Messungen für Monitoring, Hausautomation usw. durchgeführt werden, kann der [Telstar 80A](/produkte/telstar-80a) oder [Telstar CT](/produkte/telstar-ct) jederzeit installiert werden. Wenn du eine Lösung mit deinem vorhandenen Kamstrup Zähler suchst, empfehlen wir dir einen Blick auf diese Seite zu werfen. [https://whatwatt.ch/de](https://whatwatt.ch/de) oder [https://gplug.ch/](https://gplug.ch/) (gPlug Vorbehalt: Beim Kamstrup smart-me Modul ist zu beachten, dass eine undokumentierte Funktion der Kundenschnittstelle (CII) verwendet wird. Im Gegensatz dazu verwendet der gPlugK die öffentlich veröffentlichte CII. Daher kann es vorkommen, dass der gPlugK an einem Omnipower nicht funktioniert, obwohl das smart-me Produkt damit funktioniert. Dieses Problem kann teilweise durch eine Änderung der Fernkonfiguration durch den Verteilnetzbetreiber gelöst werden.
 

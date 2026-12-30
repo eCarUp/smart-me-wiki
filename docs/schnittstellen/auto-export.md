@@ -36,7 +36,7 @@ Für das "Export Format" kannst du gleich vorgehen.
 
 ## Massenmutation (Export nochmals anstossen)
 
-Über eine Massenmutation können fin smart-me für mehrere Geräte gleichzeitig neu angestossen werden.
+Über eine Massenmutation kannst du Exporte für mehrere Geräte gleichzeitig neu anstossen.
 
 So funktioniert die Datumseingabe:
 
@@ -88,7 +88,7 @@ FTP: FTP Upload (unverschlüsselt)
 
 FTPs: Verschlüsselter FTP Upload
 
-- Der Port kann explizit mit einem : angegeben werden. z. B. ftp.smart-com:990
+- Der Port kann explizit mit einem : angegeben werden. z. B. ftp.example.com:990
 
 sFTP (with username and password): Verschlüsselter FTP Upload.
 
@@ -203,6 +203,10 @@ Export Auslöser: Definiert den Auslöser des Exports.
 
 
 Start Datum nächster Export: Das Startdatum für den nächsten Export der Daten. Liegt das Datum in der Vergangenheit, werden bis zum aktuellen Datum alle Daten exportiert.
+
+Um einzelne Tage nochmals zu senden, setze dieses Datum in die Vergangenheit. Für viele Geräte gleichzeitig verwende die [Massenmutation](#massenmutation-export-nochmals-anstossen). Dort trägst du stattdessen das Datum des letzten erfolgreichen Exports ein.
+
+Ein Versand per E-Mail ist nicht möglich. Für einzelne Auswertungen erstellst du einen Report als CSV.
 
 Zu exportierende Messwerte: Falls du einen Ordner mit virtuellen Tarifen auswählst, kannst du auswählen, ob du die normalen Messwerte oder die virtuellen Tarife exportieren möchtest.
 

@@ -9,13 +9,17 @@ Auf dieser Seite werden die häufigsten Fehler rund um das M-Bus Gateway behande
 <details id="nicht-alle-zaehler-gefunden">
 <summary>Gateway findet nicht alle Zähler</summary>
 
-Viele M-Bus Zähler beziehen ihren Strom vom Gateway. Unser Gateway unterstützt 50 Standard Lasten. 
+Viele M-Bus Zähler beziehen ihren Strom vom Gateway. Das M-Bus Gateway unterstützt 50 Standardlasten, das Sirius 250.
+
+Das Gateway kann dabei auch diese Meldung zeigen: «Zu viele Auslesefehler. Möglicherweise zu viele Geräte oder M-BUS Lasten». 
 
 - Starte noch 1-2x einen Suchdurchlauf. Es kann sein, dass der Zähler sich nicht immer beim ersten Suchdurchlauf meldet.
 
-- Überprüfe, ob die Summe der Lasten 50 nicht überschreitet.
+- Überprüfe, ob die Summe der Lasten den Wert deines Gateways nicht überschreitet.
 
-- Zu lange Leitungen, bzw. zu dünne Zähler führen zu Verlusten auf den Leitungen.
+- Prüfe Verdrahtung und Anschlüsse. Zu lange oder zu dünne Leitungen führen zu Verlusten.
+
+- Am gleichen Bus darf nur ein Master angeschlossen sein. Trenne ein zweites Auslesegerät.
 
 - Nicht jeder M-Bus Zähler ist kompatibel mit unserem Gateway. Die Liste an kompatiblen Zählern findest du auf der [M-Bus Gateway Produktseite](/produkte/m-bus-gateway)
 

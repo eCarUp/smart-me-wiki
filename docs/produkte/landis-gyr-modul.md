@@ -38,7 +38,7 @@ Mit einem Professional Abo können die Zählerwerte auch über die Modbus TCP Sc
 
 - Umfangreiches Energiedatenmanagement, automatische Rechnungsstellung sowie Steuerung und Alarme über die smart-me Cloud
 
-- Einfache Installation mit der kostenlosen smart-me App für Android und iOS
+- Einfache Installation mit der kostenlosen smart-me Installer App
 
 
 ### Video: Installation

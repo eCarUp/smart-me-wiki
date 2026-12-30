@@ -207,8 +207,6 @@ Du kannst entsprechend unter Berücksichtigung des aktuellen Stromes an diesem R
 
 Hardware Lastabwurf (externe Eingänge der Pico)
 
-[](https://drive.google.com/open?id=1CnvydIjsXnRTXNFNnteObEg5VLJM9RqU5_PA78Gd_kY "Open Spreadsheet, Pico Lastabwurf in new window")
-
 <Embed src="https://docs.google.com/spreadsheets/d/1CnvydIjsXnRTXNFNnteObEg5VLJM9RqU5_PA78Gd_kY/htmlembed" height="245px" title="Spreadsheet, Pico Lastabwurf" />
 
 Pico Lastabwurf

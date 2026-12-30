@@ -4,7 +4,7 @@ slug: '/produkte/eingestellte-produkte'
 description: 'Für diese Produkte wurde der Verkauf eingestellt.'
 sidebar_label: 'Eingestellte Produkte'
 ---
-Für diese Produkte wurde der Verkauf eingestellt. Support und Cloud-Unterstützung sind weiter gewährleistet.
+Für diese Produkte wurde der Verkauf eingestellt. Wie lange der Support gewährleistet ist, steht auf der jeweiligen Produktseite.
 
 <Kacheln min="15rem">
 

@@ -6,13 +6,15 @@ sidebar_label: 'SolarManager'
 ---
 smart-me Geräte können im Solar Manager direkt über die Cloud eingebunden werden. Auch [virtuelle Zähler](/konfiguration/virtuelle-zaehler) können übernommen werden. 
 
-## Kleines Update zum SolarManager ab August 2026
+## Picos über die Lastmanagement-Gruppe steuern
 
-Mit dem neuen Update vom SolarManager werden Picos nicht mehr über die Seriennummer gesteuert, sondern über die ID der Lastmanagement Level 1 Gruppe.
+Seit August 2026 steuert der SolarManager Picos nicht mehr über die Seriennummer, sondern über die ID der Lastmanagement Level 1 Gruppe.
 
 In dem kurzen Video zeige ich dir Schritt für Schritt, wie das funktioniert, damit du die Einstellungen auf der smart-me Seite korrekt vornehmen kannst.
 
 Das ist super zu wissen: mit dem Update ist somit das einphasige Laden mit 6 A (ca. 1,4 kW) möglich, was ideal für geringere PV-Überschüsse ist. Wie dies konfiguriert werden kann, findest du in der Dokumentation vom Solarmanager.
+
+Steuert der SolarManager deine Picos, deaktiviere das [Multilevel Lastmanagement](/konfiguration/multilevel-lastmanagement) in smart-me. Sonst regeln zwei Systeme gleichzeitig.
 
 <Embed src="https://drive.google.com/file/d/1Oc3uuTCMusCJMHL7hjlJzFbkoFONHpm4/preview" aspect="1.350" title="Drive, solarmanager_update_2026.mp4" />
 
@@ -64,7 +66,7 @@ Zur Einrichtung fügt man ein Smart Meter hinzu und wählt dort smart-me Cloud. 
 
 ## smart-me Relais nutzen
 
-Der [3-Phasenzähler Telstar](/produkte/telstar-80a) hat zwei potentialfreie Kontaktausgänge zur Steuerung von externen Geräten, einer davon mit integriertem 8A-Relais. Im Solar Manager kann dieser geschalten werden. Pro Relais wird ein «Schalter» erfasst und parametrisiert. Die Schalter müssen vorgängig im smart-me Portal als digitale Ausgänge definiert werden (siehe [Ein- & Ausgänge](/)) 
+Der [3-Phasenzähler Telstar](/produkte/telstar-80a) hat zwei potentialfreie Kontaktausgänge zur Steuerung von externen Geräten, einer davon mit integriertem 8A-Relais. Im Solar Manager kann dieser geschalten werden. Pro Relais wird ein «Schalter» erfasst und parametrisiert. Die Schalter müssen vorgängig im smart-me Portal als digitale Ausgänge definiert werden (siehe [Ein- & Ausgänge](/schnittstellen/ein-und-ausgaenge)) 
 
 Zur Einrichtung fügt man unter Geräte einen neuen «Schalter» hinzu und wählt dort «Relais am smart-me 3-Phasen Zähler». Mit Zugangsdaten und der 8-stelligen Seriennummer wird der Zähler verbunden. 
 

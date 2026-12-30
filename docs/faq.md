@@ -13,6 +13,29 @@ Um dein Login Passwort zu ändern, gehe auf [smart-me.com](https://web.smart-me.
 
 Falls du dein Passwort nicht mehr weisst, kann dies über die Passwort-vergessen-Funktion zurückgesetzt werden. Dafür muss jedoch beim Erstellen des Accounts eine gültige Email Adresse verwendet worden sein.
 
+E-Mail-Adresse ändern: Klicke im Portal oben rechts auf die Rakete und dann auf **Kontoeinstellungen**. Die Schritte stehen in der [Anleitung für Verwalter](/nutzeranleitungen/verwalter#e-mail-adresse-ändern-konto). Hat dein Installateur das Konto erstellt, frage zuerst ihn.
+
+</details>
+
+<details id="konto-nach-dem-login-leer">
+<summary>Warum ist mein Konto nach dem Login leer?</summary>
+
+Wahrscheinlich bist du mit einer anderen E-Mail-Adresse angemeldet als früher. Prüfe, ob die Adresse des Kontos geändert oder das Konto übertragen wurde, und melde dich mit der richtigen Adresse an.
+
+</details>
+
+<details id="plus-zum-installieren-fehlt">
+<summary>Ich finde das Plus zum Hinzufügen von Geräten nicht</summary>
+
+Du verwendest vermutlich die normale smart-me App. Geräte installierst du mit der smart-me Installer App, siehe [Geräte in Betrieb nehmen](/konfiguration/inbetriebnahme/smart-me-geraete#installer-app).
+
+</details>
+
+<details id="wlan-oder-router-gewechselt">
+<summary>Ich habe das WLAN oder den Router gewechselt. Was muss ich tun?</summary>
+
+Installiere das Gerät mit der Installer App nochmals, im gleichen Konto wie bisher. Lösche es vorher nicht, sonst gehen die Messdaten verloren. Die Anleitung findest du unter [Wie kann ich ein neues WiFi hinterlegen, ohne die bestehenden Daten zu verlieren?](/konfiguration/inbetriebnahme/smart-me-geraete#wie-kann-ich-eine-neues-wifi-hinterlegen-ohne-die-bestehenden-daten-zu-verlieren)
+
 </details>
 
 <details id="portal-bleibt-auf-dem-ladebildschirm-stehen">
@@ -83,17 +106,15 @@ Wenn das Konto im Limited oder Professional Lizenz-Modell ist.
 
 1.  Logge dich im smart-me Portal ein 
 
-2.  Klicke auf konfigurieren
+2.  Öffne **Konfiguration → Zähler und Ordner**
 
-3.  Klicke auf Zähler/Ordner-Konfiguration
+3.  Wähle den zu deaktivierenden Zähler aus
 
-4.  Wähle den zu deaktivierenden Zähler aus
+4.  Klicke auf Knoten editieren
 
-5.  Klicke auf Knoten editieren (oben auf grüne Kachel)
+5.  Entferne das Häkchen bei Zähler aktiv
 
-6.  Entferne das Häkchen bei Zähler aktiv
-
-7.  Drücke auf Speichern.
+6.  Drücke auf Speichern.
 
 Alternativ kannst du die Zähler und alle in einen Ordner (z. B. "deaktivierte Zähler") ziehen und mit Rechtsklick auf den entsprechenden Ordner, Massenaktionen, Alle Zähler deaktivieren, alle Zähler gleichzeitig deaktivieren. 
 
@@ -106,9 +127,13 @@ Hinweis zu deaktivierten Zählern: Ein deaktivierter Zähler kostet keine Lizenz
 
 Fehlen zum Beispiel die Zähler- und Ordner-Konfiguration, die Wenn/Dann-Aktionen oder die Auswertungen, hat dein Konto meistens mehr Zähler als Lizenzen. Sobald ein einziger Zähler keine Lizenz hat, fällt das ganze Konto auf die tiefere Abo-Stufe zurück. Siehe [Cloud Lizenzen](/planung/cloud-lizenzen).
 
+So prüfst du es: Klicke oben rechts auf die Rakete und dann auf **Lizenzen**. Unter **Lizenzabdeckung** siehst du, ob und welche Lizenzen fehlen.
+
 So behebst du das:
 
 - Prüfe, ob ein neuer oder unbekannter Zähler im Konto aufgetaucht ist. Bei M-Bus Gateways kann das durch Störungen auf dem Bus passieren, siehe [M-Bus Gateway Störungen](/stoerungsbehebung/m-bus-gateway-stoerungen).
+
+- Zähle auch virtuelle Zähler mit. Jeder aktive virtuelle Zähler braucht eine eigene Lizenz.
 
 - Deaktiviere Zähler, die du nicht mehr brauchst. Deaktivierte Zähler benötigen keine Lizenz.
 

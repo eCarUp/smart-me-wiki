@@ -19,4 +19,4 @@ sidebar_label: 'Produkte'
 
 </Kacheln>
 
-Geräte, die nicht mehr verkauft werden, findest du unter [Eingestellte Produkte](/produkte/eingestellte-produkte). Support und Cloud-Unterstützung laufen dort weiter.
+Geräte, die nicht mehr verkauft werden, findest du unter [Eingestellte Produkte](/produkte/eingestellte-produkte). Dort steht auch, wie lange der Support gewährleistet ist.

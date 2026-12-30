@@ -290,7 +290,7 @@ Logik: Zuerst wird der verfügbare Solarstrom mit der gültigen Bedingung verwen
 <details id="sommer-winter-netzstrom-einheitstarif-solar">
 <summary>Sommer und Winter mit Hoch- und Niedertarif für Netzstrom und Einheitstarif bei Solarstrom</summary>
 
-- Solarstrom Hochtarif: Solartarif definieren ohne Wenn Aktion
+- Solarstrom Einheitstarif: Solartarif definieren ohne Wenn Aktion
 
 - Netzstrom Hochtarif Sommer: Normaler Tarif definieren mit Wenn Aktion
 
@@ -314,7 +314,7 @@ Logik: Zuerst wird der verfügbare Solarstrom verwendet. Wenn zu wenig oder kein
 </details>
 
 <details id="sommer-winter-mit-mittagsniedertarif-im-winter">
-<summary>Sommer und Winter mit Hoch- und Niedertarif für Netzstrom und Einheitstarif bei Solarstrom und Niedertarif über den Mittag nur im Winter (z.B. EWS/EBS)</summary>
+<summary>Sommer und Winter mit Hoch- und Niedertarif für Netzstrom und Einheitstarif bei Solarstrom und Niedertarif über den Mittag nur im Sommer (z.B. EWS/EBS)</summary>
 
 Beispiel
 

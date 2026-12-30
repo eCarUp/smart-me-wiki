@@ -38,15 +38,15 @@ Three videos show the commissioning step by step. They are spoken in German and 
 
 ## Preparation
 
-The following must be in place before commissioning
+The following items must be in place before commissioning
 
 ## WiFi requirements
 
 - WiFi 802.11 b/g/n 2.4GHz (no 5GHz or combined network with the same SSID)
 
-- Port 80 UDP and 53 UDP/TCP must be open to the outside. In firewalls, port 80 is often only open for TCP, but the devices need UDP.
+- Ports 80 UDP and 53 UDP/TCP must be open to the outside. In firewalls, port 80 is often only open for TCP, but the devices need UDP.
 
-- The network needs an internet connection.
+- The network requires an internet connection.
 
 - The SSID must not be hidden.
 
@@ -54,7 +54,7 @@ The following must be in place before commissioning
 
 - MAC address filters must be disabled during installation. (The MAC addresses of the devices can only be read out via ARP)
 
-- The network needs a DHCP server
+- The network requires a DHCP server
 
 - The network must not use the IP range 192.168.4.0/24 (router/gateway 192.168.4.1). The device uses this range internally for its own access point.
 
@@ -69,13 +69,13 @@ At every restart, the device starts an internal access point with the address 19
 
 Typical symptoms:
 
-- The device connects to the WiFi, transmits only a few KB and stays offline.
+- The device connects to the WiFi, transmits only a few KB and remains offline.
 
-- It comes online via a mobile phone hotspot and then continues to run in the customer's WiFi.
+- Via a mobile phone hotspot it comes online and then continues to run in the customer's WiFi as well.
 
 - After a restart or power interruption it is offline again.
 
-Solution: Assign a different IP range to the WiFi, for example 192.168.20.0/24. The easiest way to do this is with a separate network or VLAN just for the smart-me devices. The detour via the hotspot only helps until the next restart.
+Solution: Assign a different IP range to the WiFi, for example 192.168.20.0/24. The easiest way to do this is with a separate network or VLAN just for the smart-me devices. The workaround via the hotspot only helps until the next restart.
 
 </details>
 
@@ -93,11 +93,11 @@ Android: Location, Camera
 
 ## Special tools
 
-- Pico: An RFID card (supplied)
+- Pico: An RFID card (included)
 
 - Telstar 80A, CT and M-Bus Gateway: A small screwdriver for pressing the T1 button
 
-![Icon of the smart-me Installer App: a pair of crossed tools on a blue background](/img/konfiguration-inbetriebnahme/01.png)
+![Icon of the smart-me Installer App: a crossed pair of tools on a blue background](/img/konfiguration-inbetriebnahme/01.png)
 
 [App Store](https://apps.apple.com/ch/app/smart-me-installer/id6502614018)
 
@@ -111,7 +111,7 @@ Android: Location, Camera
 
 2.  Download the free app for [Android](https://play.google.com/store/apps/details?id=smartme.installer&hl=de_CH) or [iOS](https://apps.apple.com/ch/app/smart-me-installer/id6502614018).
 
-3.  Grant the app permissions
+3.  Grant the app's permissions
 
 4.  Connect your smartphone or tablet to the WiFi in which you want to install the smart-me device.
 
@@ -133,9 +133,9 @@ Android: Location, Camera
 
 13.  Press T1 or hold up the RFID card. Note: The Pico must be installed within 15 minutes of switching on the power.
 
-14.  Select "WiFi quick connect" (WLAN quick connect)
+14.  Select "WLAN quick connect"
 
-15.  Wait until the prompt appears asking you to connect to smart-me\_xxxxxx.
+15.  Wait until you are prompted to connect to smart-me\_xxxxxx.
 
 16.  Wait until the installation has been completed successfully.
 
@@ -149,16 +149,16 @@ Android: Location, Camera
 
      - Kamstrup:  Meter key (three gear icons / meter key / save)
 
-If the installation fails, please follow the detailed instructions including error description.
+If the installation fails, please follow the detailed instructions including error descriptions.
 
-## Detailed instructions including error description
+## Detailed instructions including error descriptions
 
 <div className="row">
 <div className="col col--4">
 
 **1. WiFi connection**
 
-Connect the smartphone to the same 2.4 GHz WiFi that the devices are to use later.
+Connect the smartphone to the same 2.4 GHz WiFi that the devices will later use.
 
 </div>
 <div className="col col--4">
@@ -167,14 +167,14 @@ Connect the smartphone to the same 2.4 GHz WiFi that the devices are to use late
 
 <div className="text--center">
 
-![Welcome screen of the Installer App with the buttons LOG IN and Register (Registrieren)](/img/konfiguration-inbetriebnahme/02.jpg)
+![Welcome screen of the Installer App with the LOG IN and Register (Registrieren) buttons](/img/konfiguration-inbetriebnahme/02.jpg)
 
 </div>
 
 </div>
 <div className="col col--4">
 
-**3. Creating an account**
+**3. Account creation**
 
 <div className="text--center">
 
@@ -190,7 +190,7 @@ Connect the smartphone to the same 2.4 GHz WiFi that the devices are to use late
 <div className="row">
 <div className="col col--4">
 
-**4. Logging in to the account**
+**4. Account login**
 
 <div className="text--center">
 
@@ -213,7 +213,7 @@ Connect the smartphone to the same 2.4 GHz WiFi that the devices are to use late
 
 This step is optional. What matters is that "Server reachable" (Server erreichbar) is set to *Yes*.
 
-If the warning about the 5 GHz network appears, a 2.4 GHz network must also be available. The smartphone cannot be forced to use it — which is why this is only a warning.
+If the warning about the 5 GHz network appears, a 2.4 GHz network must also be available. The smartphone cannot be forced to use it — hence only a warning.
 
 </div>
 <div className="col col--4">
@@ -253,7 +253,7 @@ If the warning about the 5 GHz network appears, a 2.4 GHz network must also be a
 
 </div>
 
-**Possible problems:** If the SSID shown is `<<unknown>>`, location must be enabled and the smartphone must be connected to a WiFi network.
+**Possible problems:** If the SSID is shown as `<<unknown>>`, location must be enabled and the smartphone must be connected to a WiFi.
 
 </div>
 <div className="col col--4">
@@ -280,7 +280,7 @@ If the warning about the 5 GHz network appears, a 2.4 GHz network must also be a
 
 </div>
 
-**Possible problems:** If the QR code is not recognised, the serial number can also be entered manually.
+**Possible problems:** If the QR code is not recognized, the serial number can also be entered manually.
 
 </div>
 <div className="col col--4">
@@ -300,7 +300,7 @@ If the warning about the 5 GHz network appears, a 2.4 GHz network must also be a
 
 <div className="text--center">
 
-![Connection type dialog with the buttons WiFi (WLAN) and MOBILE](/img/konfiguration-inbetriebnahme/13.jpg)
+![Connection type dialog with the WLAN and MOBILE buttons](/img/konfiguration-inbetriebnahme/13.jpg)
 
 </div>
 
@@ -310,7 +310,7 @@ If the warning about the 5 GHz network appears, a 2.4 GHz network must also be a
 <div className="row">
 <div className="col col--4">
 
-**13. Press the T1 button or scan the RFID card**
+**13. Press the T1 button or scan RFID**
 
 <div className="text--center">
 
@@ -347,7 +347,7 @@ If the warning about the 5 GHz network appears, a 2.4 GHz network must also be a
 
 - Enter the transformer ratio 
 
-- The transformer ratio can be locked. This serves as protection against unwanted changes by unauthorised persons. To unlock the transformer ratio, the device must be installed again with the smart-me app.
+- The transformer ratio can be locked. This serves as protection against unwanted changes by unauthorized persons. To unlock the transformer ratio,  the device must be installed again with the smart-me Installer App.
 
 </div>
 <div className="col col--4 bild--mitte">
@@ -363,34 +363,34 @@ The transformer ratio does not change any historical data. This step should ther
 
 ## M-Bus Gateway / Sirius
 
-### Instructions for both M-Bus gateways
+### Instructions for both M-Bus Gateways
 
 Hardware installation steps:
 
 1.  Install the device (wire the M-Bus, apply voltage)
 
-2.  Complete the installation with the help of the app according to the instructions.
-    (Link the hardware to the WiFi and the target account. WiFi 2.4GHz)
+2.  Use the app to complete the installation according to the instructions.
+    (Link the hardware to the WiFi and target account. WiFi 2.4GHz)
 
-3.  Under Configuration in the app or on the desktop, start the "automatic search" (automatischer Suchlauf) to find the devices.
+3.  Under Configuration (Konfiguration) in the app or on the desktop, start the "automatic search" (automatischen Suchlauf) to find the devices.
 
-The commissioning of the heat and water meters, on the other hand, is still carried out by the supplier (e.g. Neovac, Ista, GWF, Techem etc.). For this purpose, these companies usually connect their own M-Bus master in the technical room so that they can check whether the meters are actually arriving on the M-Bus.
+The commissioning of the heat and water meters, on the other hand, is still carried out by the supplier (e.g. Neovac, Ista, GWF, Techem etc.). In most cases, these companies connect their own M-Bus master in the technical room for this purpose so that they can check whether the meters are also reaching the M-Bus.
 
 A commissioning report is then drawn up, and only after that is our M-Bus Gateway connected again.
 
-With the associated documents, the respective meters can then be assigned to the correct apartments in the smart-me Cloud and the configuration can be completed.
+With the corresponding documents, the respective meters can then be assigned to the correct apartments in the smart-me Cloud and the configuration can be completed.
 
-The necessary information is as follows
+Below is the necessary information
 
 - List of all installed meters
 
 - M-Bus address (we only need the secondary address, the primary address is not relevant for us)
 
-- Assignment to the apartment (apartment designation)
+- Assignment to the apartment (apartment name)
 
 - Type of meter (heat, domestic hot water or cold water etc.)
 
-Important: The secondary address must be unique per smart-me account; in addition, for combined heating/cooling meters the number combination of the last 4 digits must be unique in the account. The easiest way is to use the device serial number.
+Important: The secondary address must be unique per smart-me account. In addition, for combined heating/cooling meters, the number combination of the last 4 digits must be unique in the account. The easiest option is to use the device serial number.
 
 Result of the automatic search
 
@@ -403,25 +403,25 @@ Automatic meter creation after the search
 
 ### Numbering of combined meters
 
-The M-Bus Gateway only ever recognises one meter based on the secondary address, which is usually also listed on the acceptance report.
+The M-Bus Gateway only ever recognizes one meter based on the secondary address, which is usually also listed on the acceptance report.
 
-The combined meters are then displayed separately on the portal. For this application, smart-me uses its own numbering logic.
+The combined meters are then displayed separately on the portal. smart-me uses its own numbering logic for this application.
 
-All meters that are not relevant for billing can be [deactivated](/konfiguration/inbetriebnahme/zaehler-loeschen) to save license costs. Deleting them does not achieve the goal, as the meter keeps reappearing.
+All meters that are not relevant for billing can be [deactivated](/konfiguration/inbetriebnahme/zaehler-loeschen) to save license costs. Deleting them does not serve the purpose, as the meter will keep reappearing.
 
 If a meter contains more than 1 meter, these are numbered as follows:
 
 - Main meter = secondary address from the list of the M-Bus Gateway (e.g. 71440145)
 
-- Further meters = secondary address of the main meter, the first 1 or 2 digits are deleted (e.g. 7) and a number is counted up at the end (e.g. 14401451,14401452).
+- Further meters = secondary address of the main meter, the first 1 or 2 digits are deleted (e.g. 7) and a number is incremented at the end (e.g. 14401451,14401452).
 
-- Submeters = These contain the last four digits of the main meter (e.g. 0145) and a four-digit sequence number at the end (e.g. 01450001)
+- Submeters = these contain the last four digits of the main meter (e.g. 0145) and a four-digit sequence number at the end (e.g. 01450001)
 
 Note on leading 0s: If a meter has the number 1000017, for example, the leading 0s are not taken into account after truncation, i.e. 000017, and are appended at the end, e.g. 1700001
 
 ![Single meter found "Heat 71440145" with its addressing](/img/konfiguration-inbetriebnahme/19.png)
 
-![Four meters of a combined meter: Cold twice, Heat once and Water once](/img/konfiguration-inbetriebnahme/20.png)
+![Four meters of a combined meter: twice Cold, once Heat and once Water](/img/konfiguration-inbetriebnahme/20.png)
 
 ### Searching for M-Bus Gateway devices
 
@@ -429,9 +429,9 @@ Further configurations must be made in the web portal
 
 Edit
 
-- Change the interval. The M-Bus needs 10 seconds per device for the readout.
+- Change the interval. The M-Bus needs 10 seconds per device for reading.
 
-Starting the device search on the M-Bus Gateway
+Start the device search on the M-Bus Gateway
 
 1.  Click the gear icon (settings) at the top right 
 
@@ -443,13 +443,13 @@ Note: The search can take several minutes.
 
 Gateway does not find all meters
 
-- Start the search again (1-2x). The meter may not always be found during the first search.
+- Start the search  again (1-2x). The meter may not always be found during the first search.
 
 - You can find further causes on the page [M-Bus gateway failures](/stoerungsbehebung/m-bus-gateway-stoerungen) 
 
 Gateway finds more meters than were installed
 
-- Usually during commissioning: Depending on the M-Bus meter, it can create several submeters. You can recognise these by the fact that the serial number is shifted one place to the left, followed by an ascending number. Starting with 1. E.g.: main meter 00200001, submeter 02000011
+- Mostly during commissioning: Depending on the M-Bus meter, it may create several submeters. You can recognize these by the fact that the serial number is shifted one place to the left, followed by an ascending number. Starting with 1. E.g.: main meter 00200001, submeter 02000011
 
 - You can find further causes on the page [M-Bus gateway failures](/stoerungsbehebung/m-bus-gateway-stoerungen) 
 
@@ -461,11 +461,11 @@ How is the option activated?
 
 - Select the M-Bus Gateway.
 
-- Select the M-Bus Gateway gear icon (top right). Note: Do not select the upper gear icon, which is used to configure the meters, but the lower one.
+- Select the M-Bus Gateway gear icon (top right). Note: Do not select the upper gear icon, which is used for configuring the meters, but the lower one.
 
 - Edit (Bearbeiten)
 
-- Tick the box "Don't allow to add additional meters".
+- Tick the checkbox "Don't allow to add additional meters".
 
 - Save (Speichern)
 
@@ -473,23 +473,23 @@ What does this option do?
 
 - Activating the option "Don't allow to add additional meters" prevents devices that do not yet exist in the cloud from being saved. 
 
-What should be noted?
+What needs to be considered?
 
 - If new devices are added, this option must be deactivated again before the search.
 
 When is this option recommended?
 
-- If M-Bus devices that do not actually exist keep appearing in the portal.
+- If M-Bus devices that do not exist at all keep appearing in the portal.
 
 - As a preventive measure :-)
 
 In which cases can this happen?
 
-- In the event of errors in data transmission. This occurs more frequently if the M-Bus cable is too long and the quality of the data transmission drops as a result, or if the cable is too poorly shielded or exposed to external interference.
+- In the event of errors in data transmission. This occurs more frequently if the M-Bus cable is too long and the quality of the data transmission decreases as a result, or if the cable is too poorly shielded or exposed to external interference.
 
 Technical explanation
 
-- The standardised M-Bus protocol has only 1 byte for the checksum. The checksum is intended to detect certain errors in data transmission. Unfortunately, 1 byte is not much and can repeatedly lead to a faulty data packet being regarded as correct and good. In some installations where M-Bus gateways are used, this repeatedly leads to corrupt packets being classified as correct and good, and these are then detected as a new M-Bus device in our cloud and added. The account then drops from Professional to Basic because the license coverage is no longer guaranteed.
+- The standardized M-Bus protocol has only 1 byte for the checksum. The checksum is intended to detect certain errors in data transmission. Unfortunately, 1 byte is not much and can repeatedly lead to a faulty data packet being regarded as correct and good. In some installations where M-Bus Gateways are used, this repeatedly leads to corrupt packets being classified as correct and good, and these are then detected as a new M-Bus device in our cloud and added. The account then drops from Professional to Basic, as license coverage is no longer guaranteed.
 
 ![Settings of the M-Bus Gateway with the checkbox "Don't allow to add additional meters" highlighted and the Save (Speichern) button](/img/konfiguration-inbetriebnahme/22.png)
 
@@ -497,7 +497,7 @@ Technical explanation
 
 ### Checking the WiFi connection
 
-After the Pico has been installed, a symbol appears in the top right corner that indicates the connection type.
+After installing the Pico, a symbol appears in the top right corner which indicates the type of connection.
 
 If the Pico is to be connected via WiFi, it is advisable to check briefly whether the icon is a WiFi symbol and not 4G. 
 
@@ -505,13 +505,13 @@ If 4G appears even though the Pico should be connected via WiFi, the Pico must b
 
 ![Status display of a Pico charging station in the portal with the WiFi symbol marked in red](/img/konfiguration-inbetriebnahme/23.png)
 
-### Pico configuration & load management
+### Pico Configuration & load management
 
 <Kacheln min="16rem">
 
 <Kachel titel="Pico Konfiguration" href="/konfiguration/inbetriebnahme/pico-konfiguration">
 
-Configure the individual design and behaviour of the Pico and its load group membership.
+Configure the individual design and behavior of the Pico and its load group membership.
 
 </Kachel>
 <Kachel titel="Multilevel Lastmanagement" href="/konfiguration/multilevel-lastmanagement/mlm-konfigurieren">
@@ -531,7 +531,7 @@ Configure the Pico in a higher-level load management system for the entire build
 <div className="row">
 <div className="col col--8">
 
-In this step you have the option of commissioning several meters at the same time in order to speed up commissioning when there are many meters.
+In this step, you have the option of commissioning several meters at the same time to speed up commissioning when there are many meters.
 
 </div>
 <div className="col col--4 bild--mitte">
@@ -546,7 +546,7 @@ In this step you have the option of commissioning several meters at the same tim
 <div className="row">
 <div className="col col--4">
 
-1.  Select the three lines at the top left and then Profile (Profil)
+1.  Click the three lines at the top left and select Profile (Profil)
 
 2.  Select Log out (Ausloggen) at the bottom
 
@@ -560,14 +560,14 @@ In this step you have the option of commissioning several meters at the same tim
 </div>
 <div className="col col--4 bild--mitte">
 
-![Profile page of the app with the Log out (Abmelden) button at the bottom](/img/konfiguration-inbetriebnahme/27_EN.jpg)
+![Profile page of the app with the Log out (Abmelden) button at the bottom edge](/img/konfiguration-inbetriebnahme/27_EN.jpg)
 
 </div>
 </div>
 
 ### Installation failed
 
-If the installation fails and you want to try again, please close the app completely and then open it again. This ensures that no cached information is used.
+If the installation fails and you want to try again, please close the app completely and then reopen it. This ensures that no cached information is used.
 
 
 ## FAQ
@@ -581,7 +581,7 @@ If the SSID and password of a private WiFi are used, there are two options:
 
 - Solution 1: Set up a guest WiFi on the new router that has the same SSID and password as the old one. The meters then automatically connect to this WiFi, which is identical to the old one.
 
-- Solution 2: Read in each meter individually again so that the new data is stored locally on each meter. The installation is carried out in exactly the same way as a new installation. The meter must not be deleted under any circumstances, as otherwise all historical data will be lost. When a meter is installed again, our cloud environment notices that the serial number already exists in the account and simply adds the new values.
+- Solution 2: Read in each meter individually again so that the new data is stored locally on each meter. The installation is carried out in exactly the same way as a new installation. The  meter must not be deleted under any circumstances, as otherwise all historical data will be lost. When a meter is installed again, our cloud environment recognizes that the serial number already exists in the account and simply adds the new values.
 
 </details>
 
@@ -590,20 +590,20 @@ If the SSID and password of a private WiFi are used, there are two options:
 
 All devices can be restarted by interrupting the power supply.
 
-3-phase meters: Press T1 and T2 simultaneously for 10 seconds.
+3-phase meter: Press T1 and T2 simultaneously for 10 seconds.
 
-Pico: In the portal, select the gear icon at the top right, advanced actions, restart. Only works if the Pico is online.
+Pico: In the portal, select the gear icon at the top right, advanced actions (erweiterte Aktionen), restart (Neustart). This only works if the Pico is online.
 
 Kamstrup modules: Remove the module from the meter, wait 10 seconds and plug it back in.
 
-M-Bus Gateway and single phase meters: These devices can only be restarted by interrupting the power supply.
+M-Bus Gateway and single phase meter: These devices can only be restarted by interrupting the power supply.
 
 </details>
 
 <details id="muessen-alle-geraete-im-selben-wlan-sein">
 <summary>Do all devices in a property have to be in the same WiFi?</summary>
 
-No. Each device connects to the smart-me Cloud itself via the internet. The devices in a property may therefore be in different WiFi networks with different SSIDs, for example in a housing development with a separate WiFi for each building.
+No. Each device connects itself to the smart-me Cloud via the internet. The devices in a property may therefore be in different WiFi networks with different SSIDs, for example in a housing development with a separate WiFi for each building.
 
 - Each WiFi must meet the [WiFi requirements](#wifi-requirements).
 
@@ -616,7 +616,7 @@ The Picos in a load group do not have to be in the same WiFi either. However, th
 <details id="kann-ich-mein-gerät-mit-mehreren-wifi-netzwerken-nutzen">
 <summary>Can I use my device with several WiFi networks?</summary>
 
-Yes, the smart-me device stores up to 3 different WiFi networks. Exception: The [Pico charging station](/produkte/pico-ladestation) only stores 1 network. You only have to install it once for each network, and after that the device always automatically selects the network with the best wireless connection.
+Yes, the smart-me device stores up to 3 different WiFi networks. Exception: The [Pico charging station](/produkte/pico-ladestation) stores only 1 network. You only have to install it once for each network, and after that the device always automatically selects the network with the best wireless connection.
 
 </details>
 
@@ -642,28 +642,28 @@ Yes, the device saves all settings and values in the event of a power failure. A
 </details>
 
 <details id="daten-vor-der-installation">
-<summary>Why does a new meter show data from the time before the installation?</summary>
+<summary>Why does a new meter show data from before the installation?</summary>
 
 This is not a defect. The values were only measured after mounting, but were saved with an incorrect date.
 
-The meter has no battery to keep the clock running without power. After production it is disconnected from the power, and its clock stops at that point. As soon as the meter has power again, the clock continues from there. It obtains the correct date via the internet. Without an internet connection, it therefore measures and saves with the old date. It delivers these values subsequently as soon as it is connected to the smart-me Cloud.
+The meter has no battery to keep the clock running without power. After production, it is disconnected from the power, and its clock stops at that point. As soon as the meter has power again, the clock continues from there. The meter obtains the correct date via the internet. Without an internet connection, it therefore measures and saves with the old date. It delivers these values later, as soon as it is connected to the smart-me Cloud.
 
 Example:
 
-1. August: The meter is produced and then disconnected from the power. The clock stops.
+- 1 August: The meter is produced and then disconnected from the power. The clock stops.
 
-1. September: The meter is mounted and has power, but no WiFi yet. It saves the values starting from 1 August.
+- 1 September: The meter is mounted and has power, but no WiFi yet. It saves the values starting from 1 August.
 
-1. September: The meter is connected to the WiFi. The clock is correct from now on, and the values of the first five days appear in the load profile at the beginning of August.
+- 6 September: The meter is connected to the WiFi. The clock is correct from now on, and the values of the first five days appear in the load profile at the beginning of August.
 
-How to avoid this: Connect the meter to the WiFi as soon as possible after mounting. Values with an incorrect date can neither be corrected nor deleted afterwards, not even by Support.
+How to avoid this: Connect the meter to the WiFi as soon as possible after mounting. Values with an incorrect date can be neither corrected nor deleted afterwards, not even by Support.
 
 </details>
 
 <details id="wie-kann-ich-eine-neues-wifi-hinterlegen-ohne-die-bestehenden-daten-zu-verlieren">
 <summary>How can I add a new WiFi without losing the existing data?</summary>
 
-To add another network, the device must be properly installed with the smart-me app. If it is not deleted from the cloud beforehand, energy data and configuration settings are retained.
+To add another network, the device must be properly installed with the smart-me Installer App. If it is not deleted from the cloud beforehand, energy data and configuration settings are retained.
 
 </details>
 
@@ -685,21 +685,21 @@ The WiFi information is only stored on the device. The data can be deleted as fo
 <details id="wie-finde-ich-die-mac-adresse-meines-smart-me-geräts-raus">
 <summary>How do I find out the MAC address of my smart-me device?</summary>
 
-There is no direct way to find out the MAC address. If you have a Professional license, you can activate DNS in the advanced settings of the smart-me device and select the option Internal IP (Interne IP). The IP can be determined by pinging the DNS name; it can then be compared with the IP / MAC table on the router.
+There is no direct way to find out the MAC address. If you have a Professional license, you can activate DNS in the advanced settings of the smart-me device and select the option Internal IP (Interne IP). The IP can be determined by pinging the DNS name, and it can then be compared with the IP / MAC table on the router.
 
 </details>
 
 <details id="kann-das-mesh-netzwerk-deaktiviert-werden">
 <summary>Can the mesh network be deactivated?</summary>
 
-The 3-phase meters Telstar and Telstar CT create a mesh network. This cannot be deactivated.
+The 3-Phase Meters Telstar and Telstar CT create a mesh network. This cannot be deactivated.
 
 </details>
 
 <details id="kann-ich-ein-gerät-von-einem-smart-me-konto-zu-einem-anderen-schieben">
 <summary>Can I move a device from one smart-me account to another?</summary>
 
-Yes, by reinstalling it. This also helps if a device was accidentally installed in the wrong account.
+Yes, with a new installation. This also helps if a device was accidentally installed in the wrong account.
 
 - Log in to the Installer App with the correct account and carry out a normal [installation](#quick-guide). This is only possible on site at the device, not in the portal on a PC.
 

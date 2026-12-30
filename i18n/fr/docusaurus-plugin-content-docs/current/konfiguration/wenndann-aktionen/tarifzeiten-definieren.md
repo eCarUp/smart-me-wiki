@@ -12,16 +12,16 @@ naechste_schritte: [konfiguration/billing/stromtarife-definieren/index]
 <div className="row">
 <div className="col col--6">
 
-Une condition supplémentaire vous permet de définir à partir de quand ce tarif doit s'appliquer. Il peut s'agir d'une période (p. ex. pour les heures pleines / heures creuses) ou de toute autre condition. La condition doit avoir été définie au préalable comme [action si/alors](/konfiguration/wenndann-aktionen). Les exemples les plus courants sont décrits ci-dessous.
+Une condition supplémentaire vous permet de définir à partir de quand ce tarif doit être valable. Il peut s'agir d'une plage horaire (p. ex. pour les heures pleines / heures creuses) ou de toute autre condition. La condition doit avoir été définie au préalable en tant qu'[action si/alors](/konfiguration/wenndann-aktionen). Les exemples les plus courants sont décrits ci-dessous.
 
 Remarques :
 
-- Une fois tous les tarifs définis, vous devez impérativement cliquer sur Recalculer (Neu rechnen). Tous les tarifs virtuels sont ainsi calculés correctement. Cette opération peut durer plusieurs heures.
+- Une fois tous les tarifs définis, vous devez impérativement cliquer sur Recalculer (Neu rechnen). Tous les tarifs virtuels sont ainsi calculés correctement. Cette opération peut durer quelques heures.
 
 </div>
 <div className="col col--6">
 
-<Video src="0LTDpKKA3-k" title="Vidéo YouTube, décompter l'énergie solaire en heures pleines et heures creuses" />
+<Video src="0LTDpKKA3-k" title="Vidéo YouTube, facturer le solaire en heures pleines et en heures creuses" />
 
 </div>
 </div>
@@ -32,12 +32,12 @@ Remarques :
 
 ## Créer un double tarif étape par étape
 
-Consultez sur la fiche tarifaire les horaires des heures pleines. Dans notre exemple, la situation est la suivante :
+Consultez sur la fiche tarifaire les horaires applicables aux heures pleines. Dans notre exemple, la situation est la suivante :
 
 <div className="row">
 <div className="col col--6">
 
-**Plage HP :**
+**Heures pleines (HP) :**
 
 Lu-Ve : 7:00 à 22:00
 
@@ -46,7 +46,7 @@ Sa : 7:00 à 13:00
 </div>
 <div className="col col--6">
 
-**Plage HC :**
+**Heures creuses (HC) :**
 
 Lu-Ve : 22:00 à 7:00
 
@@ -57,20 +57,20 @@ Di : toute la journée
 </div>
 </div>
 
-### Créer la plage HP
+### Créer les heures pleines (HP)
 
 <div className="row">
 <div className="col col--6">
 
-Cliquez sur le « + » pour créer un nouveau timing.
+Cliquez sur le "+" pour créer un nouveau timing.
 
-Choisissez la liaison OU (ODER)
+Sélectionnez la liaison Ou (Oder-Verknüpfung)
 
 Fonction OU (ODER) :
 
-Si l'une des conditions SI (WENN) est remplie, c'est la plage HP.
+Si l'une des conditions SI (WENN) est remplie, les heures pleines s'appliquent.
 
-Sous Événements SI (WENN Ereignisse), cliquez sur le « + » pour créer la plage HP Lu-Ve.
+Sous Événements SI (WENN Ereignisse), cliquez sur le "+" pour créer les heures pleines Lu-Ve.
 
 </div>
 <div className="col col--6 bild--mitte">
@@ -80,14 +80,14 @@ Sous Événements SI (WENN Ereignisse), cliquez sur le « + » pour créer la pl
 </div>
 </div>
 
-#### Plage HP Lu-Ve
+#### Heures pleines Lu-Ve
 
 ![Date et heure](/img/konfiguration-wenndann-aktionen-tarifzeiten-definieren/04.png)
 
 <div className="row">
 <div className="col col--6">
 
-Choisissez Date et heure (Datum & Uhrzeit)
+Sélectionnez Date et heure (Datum & Uhrzeit)
 
 Définissez les horaires pour Lu-Ve
 
@@ -103,16 +103,16 @@ et enregistrez le réglage.
 </div>
 </div>
 
-#### Plage HP samedi
+#### Heures pleines samedi
 
 ![Date et heure](/img/konfiguration-wenndann-aktionen-tarifzeiten-definieren/04.png)
 
 <div className="row">
 <div className="col col--6">
 
-Sous les Événements SI (WENN Ereignisse), cliquez à nouveau sur « + » pour définir le samedi.
+Sous les Événements SI (WENN Ereignisse), cliquez à nouveau sur "+" pour définir le samedi.
 
-Choisissez Date et heure (Datum & Uhrzeit)
+Sélectionnez Date et heure (Datum & Uhrzeit)
 
 Définissez les horaires pour le samedi
 
@@ -120,7 +120,7 @@ Définissez les horaires pour le samedi
 
 et enregistrez le réglage.
 
-La plage HP est maintenant définie.
+Les heures pleines sont maintenant définies.
 
 </div>
 <div className="col col--6 bild--mitte">
@@ -134,14 +134,14 @@ La plage HP est maintenant définie.
 </div>
 </div>
 
-### Créer la plage HC
+### Créer les heures creuses (HC)
 
 <div className="row">
 <div className="col col--6">
 
-Cliquez sur le « + » pour créer un nouveau timing.
+Cliquez sur le "+" pour créer un nouveau timing.
 
-Cliquez sur « + » pour saisir une autre action pour la plage HC
+Cliquez sur "+" pour saisir une action supplémentaire pour les heures creuses
 
 </div>
 <div className="col col--6 bild--mitte">
@@ -153,18 +153,18 @@ Cliquez sur « + » pour saisir une autre action pour la plage HC
 </div>
 </div>
 
-#### Plage HC Lu-Ve
+#### Heures creuses Lu-Ve
 
 ![Date et heure](/img/konfiguration-wenndann-aktionen-tarifzeiten-definieren/04.png)
 
 <div className="row">
 <div className="col col--6">
 
-Choisissez Date et heure (Datum & Uhrzeit)
+Sélectionnez Date et heure (Datum & Uhrzeit)
 
-Définissez la plage HC pour Lu-Ve
+Définissez les heures creuses pour Lu-Ve
 
-Elle correspond dans ce cas à la période de 22:00 à 7:00
+Dans ce cas, elles correspondent à la période de 22:00 à 7:00
 
 Enregistrez le réglage.
 
@@ -176,20 +176,20 @@ Enregistrez le réglage.
 </div>
 </div>
 
-#### Plage HC samedi
+#### Heures creuses samedi
 
 ![Date et heure](/img/konfiguration-wenndann-aktionen-tarifzeiten-definieren/04.png)
 
 <div className="row">
 <div className="col col--6">
 
-Cliquez sur « + » pour définir le samedi
+Cliquez sur "+" pour définir le samedi
 
-Choisissez Date et heure (Datum & Uhrzeit)
+Sélectionnez Date et heure (Datum & Uhrzeit)
 
 Le samedi se définit comme suit :
 
-13:00 à 00:00 du jour
+13:00 à 00:00 de la journée
 
 Enregistrez le réglage.
 
@@ -203,18 +203,18 @@ Enregistrez le réglage.
 </div>
 </div>
 
-#### Plage HC dimanche
+#### Heures creuses dimanche
 
 ![Date et heure](/img/konfiguration-wenndann-aktionen-tarifzeiten-definieren/04.png)
 
 <div className="row">
 <div className="col col--6">
 
-Cliquez sur « + » pour définir le dimanche, encore manquant
+Cliquez sur "+" pour définir le dimanche, qui manque encore
 
-Choisissez Date et heure (Datum & Uhrzeit)
+Sélectionnez Date et heure (Datum & Uhrzeit)
 
-Pour des heures creuses toute la journée le dimanche, saisissez 00:00 à 00:00 pour le dimanche.
+Pour appliquer les heures creuses toute la journée du dimanche, saisissez 00:00 à 00:00 pour le dimanche.
 
 Enregistrez le réglage
 
@@ -245,258 +245,258 @@ Maintenant que vous avez défini les plages tarifaires pertinentes, retournez à
 
 ## Autres exemples
 
-Selon le modèle tarifaire de votre fournisseur d'électricité, l'action Si se présente différemment. Dépliez la structure qui correspond à votre cas.
+L'action Si varie selon le modèle tarifaire de votre fournisseur d'énergie. Dépliez la structure qui correspond à votre cas.
 
 <details id="hoch-und-niedertarif-netzstrom-einheitstarif-solar">
-<summary>Heures pleines et heures creuses pour l'électricité du réseau et tarif unique pour l'électricité solaire</summary>
+<summary>Heures pleines et heures creuses pour le courant du réseau et tarif unique pour le courant solaire</summary>
 
-- Électricité solaire tarif unique : définir le tarif solaire sans action Si
+- Courant solaire, tarif unique : définir un tarif solaire sans action Si
 
-- Électricité du réseau heures pleines : définir le tarif normal avec action Si
+- Courant du réseau, heures pleines : définir un tarif normal avec action Si
 
-    - Exemple : Lu à Ve 7h00 à 22h00 ou Sa 7h00 à 13h00 
+    - Exemple : Lu à Ve 7h00 à 22h00 ou Sa 7h00 à 13h00
 
-- Électricité du réseau heures creuses : définir le tarif normal sans action Si
+- Courant du réseau, heures creuses : définir un tarif normal sans action Si
 
 
-Logique : l'électricité solaire disponible est d'abord répartie. S'il y en a trop peu ou pas du tout, c'est le tarif normal remplissant une condition qui est utilisé. Enfin, le tarif sans condition est appliqué au reste de l'électricité.
+Logique : le courant solaire disponible est d'abord réparti. S'il est insuffisant ou indisponible, le tarif normal qui remplit une condition est utilisé. Enfin, le tarif sans condition est utilisé pour le courant restant.
 
 </details>
 
 <details id="hoch-und-niedertarif-netz-und-solarstrom">
-<summary>Heures pleines et heures creuses pour l'électricité du réseau et l'électricité solaire</summary>
+<summary>Heures pleines et heures creuses pour le courant du réseau et le courant solaire</summary>
 
-- Électricité solaire heures pleines : définir le tarif solaire avec action Si
+- Courant solaire, heures pleines : définir un tarif solaire avec action Si
 
-    - Exemple : Lu à Ve 7h00 à 22h00 ou Sa 7h00 à 13h00 
+    - Exemple : Lu à Ve 7h00 à 22h00 ou Sa 7h00 à 13h00
 
-- Électricité solaire heures creuses : définir le tarif solaire avec action Si
+- Courant solaire, heures creuses : définir un tarif solaire avec action Si
 
     - Exemple : Lu à Ve 22h00 à 7h00 ou Sa 13h00 à 7h00 ou Di 0h00 à 0h00
 
-- Électricité du réseau heures pleines : définir le tarif normal avec action Si
+- Courant du réseau, heures pleines : définir un tarif normal avec action Si
 
-    - Utiliser la même action Si que pour les heures pleines de l'électricité solaire 
+    - Utiliser la même action Si que pour le courant solaire en heures pleines
 
-- Électricité du réseau heures creuses : définir le tarif normal avec action Si
+- Courant du réseau, heures creuses : définir un tarif normal avec action Si
 
-    - Utiliser la même action Si que pour les heures creuses de l'électricité solaire 
+    - Utiliser la même action Si que pour le courant solaire en heures creuses
 
 
-Logique : l'électricité solaire disponible est d'abord utilisée avec la condition valable. S'il y en a trop peu ou pas du tout, c'est le tarif normal avec la condition valable qui est utilisé. Dans ce cas d'application, il est important que les 24 h de la journée soient couvertes par une condition Si.
+Logique : le courant solaire disponible dont la condition est valable est d'abord utilisé. S'il est insuffisant ou indisponible, le tarif normal dont la condition est valable est utilisé. Dans ce cas d'application, il est important que 24h/jour soient couvertes par une condition Si.
 
 </details>
 
 <details id="sommer-winter-netzstrom-einheitstarif-solar">
-<summary>Été et hiver avec heures pleines et heures creuses pour l'électricité du réseau et tarif unique pour l'électricité solaire</summary>
+<summary>Été et hiver avec heures pleines et heures creuses pour le courant du réseau et tarif unique pour le courant solaire</summary>
 
-- Électricité solaire heures pleines : définir le tarif solaire sans action Si
+- Courant solaire, tarif unique : définir un tarif solaire sans action Si
 
-- Électricité du réseau heures pleines été : définir le tarif normal avec action Si
+- Courant du réseau, heures pleines été : définir un tarif normal avec action Si
 
-    - Exemple : Période chaque jour (Zeitspanne Jeden Tag) : Lu à Di 7h00 à 22h00 et Période chaque année (Zeitspanne Jedes Jahr) du 1 / 04 / 00:00 au 1 / 10 / 00:00.
+    - Exemple : plage horaire Chaque jour (Jeden Tag) : Lu à Di 7h00 à 22h00 et plage horaire Chaque année (Jedes Jahr) du 1 / 04 / 00:00 au 1 / 10 / 00:00.
 
-- Électricité du réseau heures creuses été : définir le tarif normal avec action Si
+- Courant du réseau, heures creuses été : définir un tarif normal avec action Si
 
-    - Exemple : Période chaque jour (Zeitspanne Jeden Tag) : Lu à Di 22h00 à 07h00 et Période chaque année (Zeitspanne Jedes Jahr) du 1 / 04 / 00:00 au 1 / 10 / 00:00.
+    - Exemple : plage horaire Chaque jour (Jeden Tag) : Lu à Di 22h00 à 07h00 et plage horaire Chaque année (Jedes Jahr) du 1 / 04 / 00:00 au 1 / 10 / 00:00.
 
-- Électricité du réseau heures pleines hiver : définir le tarif normal avec action Si
+- Courant du réseau, heures pleines hiver : définir un tarif normal avec action Si
 
-    - Exemple : Période chaque jour (Zeitspanne Jeden Tag) : Lu à Di 7h00 à 22h00 et Période chaque année (Zeitspanne Jedes Jahr) du 1 / 10 / 00:00 au 1 / 4 / 00:00.
+    - Exemple : plage horaire Chaque jour (Jeden Tag) : Lu à Di 7h00 à 22h00 et plage horaire Chaque année (Jedes Jahr) du 1 / 10 / 00:00 au 1 / 4 / 00:00.
 
-- Électricité du réseau heures creuses hiver : définir le tarif normal avec action Si
+- Courant du réseau, heures creuses hiver : définir un tarif normal avec action Si
 
-    - Exemple : Période chaque jour (Zeitspanne Jeden Tag) : Lu à Di 22h00 à 07h00 et Période chaque année (Zeitspanne Jedes Jahr) du 1 / 10 / 00:00 au 1 / 4 / 00:00.
+    - Exemple : plage horaire Chaque jour (Jeden Tag) : Lu à Di 22h00 à 07h00 et plage horaire Chaque année (Jedes Jahr) du 1 / 10 / 00:00 au 1 / 4 / 00:00.
 
 
-Logique : l'électricité solaire disponible est d'abord utilisée. S'il y en a trop peu ou pas du tout, c'est le tarif normal avec la condition valable qui est utilisé. Dans ce cas d'application, il est important que les 24 h de la journée soient couvertes par une condition Si.
+Logique : le courant solaire disponible est d'abord utilisé. S'il est insuffisant ou indisponible, le tarif normal dont la condition est valable est utilisé. Dans ce cas d'application, il est important que 24h/jour soient couvertes par une condition Si.
 
 </details>
 
 <details id="sommer-winter-mit-mittagsniedertarif-im-winter">
-<summary>Été et hiver avec heures pleines et heures creuses pour l'électricité du réseau, tarif unique pour l'électricité solaire et heures creuses à midi uniquement en hiver (p. ex. EWS/EBS)</summary>
+<summary>Été et hiver avec heures pleines et heures creuses pour le courant du réseau, tarif unique pour le courant solaire et heures creuses à midi uniquement en été (p. ex. EWS/EBS)</summary>
 
 Exemple
 
-- Électricité du réseau et solaire heures creuses hiver 
+- Courant du réseau et courant solaire, heures creuses hiver
 
     - Exemple : hiver HC 22h00 à 07h00 entre le 1.10 et le 1.4.
 
-    - Action si/alors avec liaison ET (UND)
+    - Action si/alors avec liaison ET (UND Verknüpfung)
 
-        - Période chaque jour (Zeitspanne Jeden Tag) : Lu à Di 22h00 à 07h00 
+        - Plage horaire Chaque jour (Jeden Tag) : Lu à Di 22h00 à 07h00
 
-        - Période chaque année (Zeitspanne Jedes Jahr) du 1 / 10 / 00:00 au 1 / 04 / 00:00.
+        - Plage horaire Chaque année (Jedes Jahr) du 1 / 10 / 00:00 au 1 / 04 / 00:00.
 
-- Électricité du réseau et solaire heures pleines hiver 
+- Courant du réseau et courant solaire, heures pleines hiver
 
     - Exemple : hiver HP 07h00 à 22h00 entre le 1.10 et le 1.4.
 
-    - Action si/alors avec liaison ET (UND)
+    - Action si/alors avec liaison ET (UND Verknüpfung)
 
-        - Période chaque jour (Zeitspanne Jeden Tag) : Lu à Di 7h00 à 22h00 
+        - Plage horaire Chaque jour (Jeden Tag) : Lu à Di 7h00 à 22h00
 
-        - Période chaque année (Zeitspanne Jedes Jahr) du 1 / 10 / 00:00 au 1 / 04 / 00:00.
+        - Plage horaire Chaque année (Jedes Jahr) du 1 / 10 / 00:00 au 1 / 04 / 00:00.
 
-- Électricité du réseau et solaire heures creuses été
+- Courant du réseau et courant solaire, heures creuses été
 
     - Exemple : été HC 00h00 à 06h00 et 12h00 à 15h00 entre le 1.4 et le 1.10
 
-    - Action si/alors avec liaison ET (UND)
+    - Action si/alors avec liaison ET (UND Verknüpfung)
 
-        - Période chaque jour (Zeitspanne Jeden Tag) : Lu à Di 12h00 à 06h00 
+        - Plage horaire Chaque jour (Jeden Tag) : Lu à Di 12h00 à 06h00
 
-        - Période chaque jour (Zeitspanne Jeden Tag) : Lu à Di 00h00 à 15h00 
+        - Plage horaire Chaque jour (Jeden Tag) : Lu à Di 00h00 à 15h00
 
-        - Période chaque année (Zeitspanne Jedes Jahr) du 1 / 4 / 00:00 au 1 / 10 / 00:00.
+        - Plage horaire Chaque année (Jedes Jahr) du 1 / 4 / 00:00 au 1 / 10 / 00:00.
 
-- Électricité du réseau et solaire heures pleines été 
+- Courant du réseau et courant solaire, heures pleines été
 
     - Exemple : été HP 06h00 à 12h00 et 15h00 à 00h00 entre le 1.4 et le 1.10
 
-    - Action si/alors avec liaison ET (UND)
+    - Action si/alors avec liaison ET (UND Verknüpfung)
 
-        - Période chaque jour (Zeitspanne Jeden Tag) : Lu à Di 06h00 à 00h00 
+        - Plage horaire Chaque jour (Jeden Tag) : Lu à Di 06h00 à 00h00
 
-        - Période chaque jour (Zeitspanne Jeden Tag) : Lu à Di 15h00 à 12h00 
+        - Plage horaire Chaque jour (Jeden Tag) : Lu à Di 15h00 à 12h00
 
-        - Période chaque année (Zeitspanne Jedes Jahr) du 1 / 4 / 00:00 au 1 / 10 / 00:00.
+        - Plage horaire Chaque année (Jedes Jahr) du 1 / 4 / 00:00 au 1 / 10 / 00:00.
 
 
-Logique : l'électricité solaire disponible est d'abord utilisée. S'il y en a trop peu ou pas du tout, c'est le tarif normal avec la condition valable qui est utilisé. Dans ce cas d'application, il est important que les 24 h de la journée soient couvertes par une condition Si.
+Logique : le courant solaire disponible est d'abord utilisé. S'il est insuffisant ou indisponible, le tarif normal dont la condition est valable est utilisé. Dans ce cas d'application, il est important que 24h/jour soient couvertes par une condition Si.
 
 </details>
 
 <details id="sommer-winter-tagsueber-wechselnd-energie-uri">
-<summary>Été et hiver avec heures pleines et heures creuses pour l'électricité du réseau et l'électricité solaire, heures creuses en journée en été et heures pleines en journée en hiver (p. ex. Energie Uri dès le 1.10.2025)</summary>
+<summary>Été et hiver avec heures pleines et heures creuses pour le courant du réseau et le courant solaire, en journée heures creuses en été et heures pleines en hiver (p. ex. Energie Uri à partir du 1.10.2025)</summary>
 
-Description : ici, il faut procéder en deux étapes. 1x avec les actions si/alors et 1x avec les périodes dans les tarifs virtuels
+Description : il faut ici procéder en deux étapes. 1x avec Si/Alors et 1x avec les périodes dans les tarifs virtuels
 
-Il faut d'abord définir les actions Si.
+Premièrement, les actions Si doivent être définies.
 
-- Électricité du réseau et solaire été HC
+- Courant du réseau et courant solaire été HC
 
-    - Exemple : été HC Lu à Ve 06h00 à 22h00 Lu à Ve et Sa et Di en permanence
+    - Exemple : été HC Lu à Ve 06h00 à 22h00 Lu à Ve et Sa et Di toujours
 
-    - Nom : Uri Sommer NT
+    - Nom : Uri été HC
 
-    - Action si/alors avec liaison OU (ODER)
+    - Action si/alors avec liaison OU (ODER Verknüpfung)
 
-        - Période Lu à Ve : 6h00 à 22h00 
+        - Plage horaire Lu à Ve : 6h00 à 22h00
 
-        - Période Sa et Di : 00h00 à 00h00
-
-
+        - Plage horaire Sa et Di : 00h00 à 00h00
 
 
-- Électricité du réseau et solaire été HP
+
+
+- Courant du réseau et courant solaire été HP
 
     - Exemple : été HP Lu à Ve 22h00 à 06h00
 
-    - Nom : Uri Sommer HT
+    - Nom : Uri été HP
 
     - Action si/alors
 
-        - Période Lu à Ve : 22h00 à 06h00 
+        - Plage horaire Lu à Ve : 22h00 à 06h00
 
 
 
 
-- Électricité du réseau et solaire hiver HC
+- Courant du réseau et courant solaire hiver HC
 
-    - Exemple : hiver HC Lu à Ve 22h00 à 06h00 Lu à Ve et Sa et Di en permanence
+    - Exemple : hiver HC Lu à Ve 22h00 à 06h00 Lu à Ve et Sa et Di toujours
 
-    - Nom : Uri Winter NT
+    - Nom : Uri hiver HC
 
-    - Action si/alors avec liaison OU (ODER)
+    - Action si/alors avec liaison OU (ODER Verknüpfung)
 
-        - Période Lu à Ve : 22h00 à 06h00 
+        - Plage horaire Lu à Ve : 22h00 à 06h00
 
-        - Période Sa et Di : 00h00 à 00h00
-
-
+        - Plage horaire Sa et Di : 00h00 à 00h00
 
 
-- Électricité du réseau et solaire hiver HP
+
+
+- Courant du réseau et courant solaire hiver HP
 
     - Exemple : hiver HP Lu à Ve 06h00 à 22h00
 
-    - Nom : Uri Winter HT
+    - Nom : Uri hiver HP
 
-    - Action si/alors avec liaison OU (ODER)
+    - Action si/alors avec liaison OU (ODER Verknüpfung)
 
-        - Période Lu à Ve : 06h00 à 22h00 
+        - Plage horaire Lu à Ve : 06h00 à 22h00
 
 
-Il faut ensuite définir les prix par période.
+Ensuite, les prix par période doivent être définis.
 
-Dans ce cas, les périodes ou durées doivent être enregistrées. Ce modèle tarifaire nécessite une combinaison d'actions si/alors et de périodes.
+Les périodes ou durées doivent être enregistrées dans ce cas. Ce modèle tarifaire nécessite une combinaison de Si/Alors et de période.
 
-- Nom : Uri Sommer HT Netz
+- Nom : Uri été HP réseau
 
     - Type : tarif réseau (Netztarif)
 
     - Durée (Dauer) : 1.4.2026 au 30.9.2026
 
-    - Condition supplémentaire (Zusätzliche Bedingung) : Uri Sommer HT
+    - Condition supplémentaire (Zusätzliche Bedingung) : Uri été HP
 
-- Nom : Uri Sommer HT Solar
+- Nom : Uri été HP solaire
 
 
-- Type : tarif solaire, y c. vRCP (Solartarif inkl. vZEV) 
+- Type : tarif solaire, vRCP inclus (Solartarif inkl. vZEV)
 
 - Durée (Dauer) : 1.4.2026 au 30.9.2026
 
-- Condition supplémentaire (Zusätzliche Bedingung) : Uri Sommer HT
+- Condition supplémentaire (Zusätzliche Bedingung) : Uri été HP
 
 
-- Nom : Uri Sommer NT Netz
+- Nom : Uri été HC réseau
 
     - Type : tarif réseau (Netztarif)
 
     - Durée (Dauer) : 1.4.2026 au 30.9.2026
 
-    - Condition supplémentaire (Zusätzliche Bedingung) : Uri Sommer NT
+    - Condition supplémentaire (Zusätzliche Bedingung) : Uri été HC
 
-- Nom : Uri Sommer NT Solar
+- Nom : Uri été HC solaire
 
-    - Type : tarif solaire, y c. vRCP (bilan/productions) (Solartarif inkl. vZEV (Bilanz/Produktionen))
+    - Type : tarif solaire, vRCP inclus (bilan/productions) (Solartarif inkl. vZEV (Bilanz/Produktionen))
 
     - Durée (Dauer) : 1.4.2026 au 30.9.2026
 
-    - Condition supplémentaire (Zusätzliche Bedingung) : Uri Sommer NT
+    - Condition supplémentaire (Zusätzliche Bedingung) : Uri été HC
 
-- Nom : Uri Winter HT Netz
-
-    - Type : tarif réseau (Netztarif)
-
-    - Durée (Dauer) : 1.10.2025 au 31.3.2026
-
-    - Condition supplémentaire (Zusätzliche Bedingung) : Uri Winter HT 
-
-- Nom : Uri Winter HT Solar
-
-    - Type : tarif solaire, y c. vRCP (bilan/productions) (Solartarif inkl. vZEV (Bilanz/Produktionen))
-
-    - Durée (Dauer) : 1.10.2025 au 31.3.2026
-
-    - Condition supplémentaire (Zusätzliche Bedingung) : Uri Winter HT
-
-- Nom : Uri Winter NT Netz
+- Nom : Uri hiver HP réseau
 
     - Type : tarif réseau (Netztarif)
 
     - Durée (Dauer) : 1.10.2025 au 31.3.2026
 
-    - Condition supplémentaire (Zusätzliche Bedingung) : Uri Winter NT
+    - Condition supplémentaire (Zusätzliche Bedingung) : Uri hiver HP
 
-- Nom : Uri Winter NT Solar
+- Nom : Uri hiver HP solaire
 
-    - Type : tarif solaire, y c. vRCP (bilan/productions) (Solartarif inkl. vZEV (Bilanz/Produktionen))
+    - Type : tarif solaire, vRCP inclus (bilan/productions) (Solartarif inkl. vZEV (Bilanz/Produktionen))
 
     - Durée (Dauer) : 1.10.2025 au 31.3.2026
 
-    - Condition supplémentaire (Zusätzliche Bedingung) : Uri Winter NT 
+    - Condition supplémentaire (Zusätzliche Bedingung) : Uri hiver HP
+
+- Nom : Uri hiver HC réseau
+
+    - Type : tarif réseau (Netztarif)
+
+    - Durée (Dauer) : 1.10.2025 au 31.3.2026
+
+    - Condition supplémentaire (Zusätzliche Bedingung) : Uri hiver HC
+
+- Nom : Uri hiver HC solaire
+
+    - Type : tarif solaire, vRCP inclus (bilan/productions) (Solartarif inkl. vZEV (Bilanz/Produktionen))
+
+    - Durée (Dauer) : 1.10.2025 au 31.3.2026
+
+    - Condition supplémentaire (Zusätzliche Bedingung) : Uri hiver HC
 
 
 <Embed src="https://drive.google.com/file/d/1qFuisQkiLisSbWTh8Avhrf7gIXOfxjjn/preview" aspect="1.350" title="Drive, Wiki Tarife Enerige Uri Tarife 2026.mp4" />

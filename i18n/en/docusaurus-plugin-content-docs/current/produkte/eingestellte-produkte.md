@@ -1,10 +1,10 @@
 ---
 title: 'Discontinued products'
 slug: '/produkte/eingestellte-produkte'
-description: 'Sales of these products have been discontinued.'
+description: 'These products are no longer sold.'
 sidebar_label: 'Discontinued products'
 ---
-Sales of these products have been discontinued. Support and cloud support remain guaranteed.
+These products are no longer sold. The respective product page states how long support is guaranteed.
 
 <Kacheln min="15rem">
 
@@ -42,7 +42,7 @@ Serial No. smart-eye: 94\*
 
 <Kachel bild="/img/produkte-eingestellte-produkte/05.jpg" bildtext="Pico Ladestation exA" titel="Pico Ladestation exA" href="/produkte/pico-ladestation-exa" bildhoehe="10rem" mittig>
 
-Successor: [Pico EV Charger](/produkte/pico-ladestation)
+Successor: [Pico charging station](/produkte/pico-ladestation)
 
 </Kachel>
 

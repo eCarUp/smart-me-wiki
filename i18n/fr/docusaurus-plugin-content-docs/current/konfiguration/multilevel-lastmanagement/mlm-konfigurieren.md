@@ -13,7 +13,7 @@ Ces instructions vous permettent de configurer une gestion de la charge multiniv
 Vérifiez ces points avant de commencer. Si l'un d'eux n'est pas rempli, le MLM ne peut pas être activé ou fonctionne de manière incorrecte.
 
 - Chaque Pico dispose du firmware 0.0.25 ou supérieur : [Mise à jour du firmware](/konfiguration/firmware-update)
-- Chaque Pico appartient à un groupe de charge : [Créer un groupe de charge](/konfiguration/inbetriebnahme/pico-konfiguration#gestion-de-la-charge-statique-groupe-de-bornes)
+- Chaque Pico appartient à un groupe de charge : [Créer un groupe de charge](/konfiguration/inbetriebnahme/pico-konfiguration)
 - Chaque groupe de charge est réglé sur « Courant max. (par groupe) » ("Max. Strom (pro Gruppe)") en cas de perte de connexion. Vous trouverez ce réglage dans la configuration de la Pico sous « Gestion de la charge (niveau 1) » ("Lastmanagement (Level 1)").
 - Toutes les régulations si/alors impliquant des Pico sont supprimées. Sinon, elles envoient des commandes qui contredisent le MLM.
 - Un [Telstar 80A](/produkte/telstar-80a), un [Telstar CT](/produkte/telstar-ct) ou un [Nimbus 100A](/produkte/nimbus-100a) est installé comme compteur de référence.

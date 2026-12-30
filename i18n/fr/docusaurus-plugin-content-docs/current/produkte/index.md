@@ -19,4 +19,4 @@ sidebar_label: 'Produits'
 
 </Kacheln>
 
-Les appareils qui ne sont plus vendus se trouvent sous [Produits abandonnés](/produkte/eingestellte-produkte). Le support et l'assistance cloud y sont maintenus.
+Vous trouverez les appareils qui ne sont plus vendus sous [Produits abandonnés](/produkte/eingestellte-produkte). Vous y trouverez également la durée pendant laquelle le support est garanti.

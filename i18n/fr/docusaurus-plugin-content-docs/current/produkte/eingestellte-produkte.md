@@ -4,7 +4,7 @@ slug: '/produkte/eingestellte-produkte'
 description: 'La vente de ces produits a été arrêtée.'
 sidebar_label: 'Produits abandonnés'
 ---
-La vente de ces produits a été arrêtée. Le support et l'assistance cloud restent assurés.
+La vente de ces produits a été arrêtée. La durée pendant laquelle le support est assuré est indiquée sur la page de chaque produit.
 
 <Kacheln min="15rem">
 

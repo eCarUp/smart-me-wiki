@@ -247,6 +247,6 @@ Case 2: `transactionDate` is recent
 
 - smart-me created the file again, for example because the date of the last export was reset.
 
-- Solution: Check the date of the last export in the assignment. More on this: [Triggering an export again](/schnittstellen/auto-export#bulk-change-triggering-the-export-again)
+- Solution: Check the date of the last export in the assignment. More on this: [Triggering an export again](/schnittstellen/auto-export)
 
 </details>

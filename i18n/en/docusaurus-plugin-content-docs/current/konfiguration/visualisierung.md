@@ -1,49 +1,49 @@
 ---
-title: 'Visualization and Public Links'
+title: 'Visualization and public links'
 slug: '/konfiguration/visualisierung'
 description: 'You need a smart-me Limited or Professional subscription to use this function.'
-sidebar_label: 'Visualization and Public Links'
+sidebar_label: 'Visualization and public links'
 naechste_schritte: [konfiguration/billing/index, konfiguration/billing-deutschland/index]
 ---
-<Menueweg>Setup → Meters and folders → Select node → Edit visualization</Menueweg>
+<Menueweg>Setup → Meters and folders → Select node → Edit visualization</Menueweg> (Konfiguration → Zähler und Ordner → Knoten wählen → Visualisierung editieren)
 
-### Prerequisite
+### Requirement
 
 You need a smart-me Limited or Professional subscription to use this function.
 
 ## Configuring visualizations
 
-A visualization is created on a folder. When you click the folder in the app or on the web, the corresponding visualization is displayed. 
+A visualization is created on a folder. When you click on the folder in the app or on the web, the corresponding visualization is displayed. 
 
 
 ### Creating visualizations
 
-To create a visualization, proceed as follows:
+Proceed as follows to create a visualization:
 
 1.  Log in to the [smart-me website](https://web.smart-me.com/).
 
-2.  Click Meter / Folder Configuration (Zähler / Ordner Konfiguration).
+2.  Open **Setup → Meters and folders** (Konfiguration → Zähler und Ordner).
 
 3.  Select the folder on which the visualization is to be created.
 
-4.  Next to Visualization (Visualisierung), click Edit (editieren). 
+4.  Click edit (editieren) next to Visualization (Visualisierung). 
 
-5.  Select the desired visualization and add the corresponding meters. 
+5.  Select the desired visualization and insert the corresponding meters. 
 
 
-![Visualization and Public Links – Figure 2](/img/konfiguration-visualisierung/02.png)
+![Visualization and public links – Figure 2](/img/konfiguration-visualisierung/02.png)
 
-![Visualization and Public Links – Figure 3](/img/konfiguration-visualisierung/03.png)
+![Visualization and public links – Figure 3](/img/konfiguration-visualisierung/03.png)
 
 ## View for tenants
 
-A special view for tenants is available for the virtual tariffs. It shows the current energy consumption (electricity) and its source (solar or grid). In addition, the bar shows the past electricity supply source.
+A special view for tenants is available for the virtual tariffs. It shows the current energy consumption (electricity) and its origin (solar or grid). In addition, the bar shows the current source of electricity in the past.
 
-This must also be configured for each apartment node.
+This must be configured additionally for each apartment node.
 
-The visualization is called: "Simple virtual tariffs apartment" ("Einfache virtuelle Tarife Wohnung")
+The visualization is called: "Simple virtual tariffs apartment" (Einfache virtuelle Tarife Wohnung)
 
-Attention: Here you must select the relevant folder of the apartment, not the meters it contains!
+Caution: The relevant folder of the apartment must be selected here, not the meters inside it!
 
 
 
@@ -54,10 +54,10 @@ The energy flow of the building can optionally be visualized.
 
 - To do this, the tenant must additionally be given access to the balance, production and battery metering points. The reference meters are selected automatically based on their names.
 
-    For example, add the user account to the technical meters folder that contains the metering points mentioned.
+    Add the user account, for example, to the technical meters folder that contains the metering points mentioned.
 
 
-![Visualization and Public Links – Figure 4](/img/konfiguration-visualisierung/04.png)
+![Visualization and public links – Figure 4](/img/konfiguration-visualisierung/04.png)
 
 Automatic name recognition details
 
@@ -108,27 +108,27 @@ Bateri… (Baterija) · Akumul… (Akumulator) · Skladište / Skladiste · Powe
 
 ## Various visualizations for the entire property
 
-This is a selection of various possible visualizations. The list is not exhaustive.
+This is a selection of the various visualizations available. The list is not exhaustive.
 
-Empty nodes can be created in order to set up as many visualizations as required.
+Empty nodes can be created in order to create as many visualizations as desired.
 
 ## Visualizations for ZEV
 
-![Visualization and Public Links – Figure 5](/img/konfiguration-visualisierung/05.png)
+![Visualization and public links – Figure 5](/img/konfiguration-visualisierung/05.png)
 
-![Visualization and Public Links – Figure 6](/img/konfiguration-visualisierung/06.png)
+![Visualization and public links – Figure 6](/img/konfiguration-visualisierung/06.png)
 
-![Visualization and Public Links – Figure 7](/img/konfiguration-visualisierung/07.png)
+![Visualization and public links – Figure 7](/img/konfiguration-visualisierung/07.png)
 
-![Visualization and Public Links – Figure 8](/img/konfiguration-visualisierung/08.png)
+![Visualization and public links – Figure 8](/img/konfiguration-visualisierung/08.png)
 
 ### ZEV performance overview
 
-All relevant data on your ZEV (association for own consumption) at a glance:
+All relevant data about your ZEV (association for own consumption) at a glance:
 
 - Production and yield overview
 
-- Peak power
+- Peak power values
 
 - Battery
 
@@ -137,67 +137,67 @@ All relevant data on your ZEV (association for own consumption) at a glance:
 - Solar heat map
 
 
-![Visualization and Public Links – Figure 9](/img/konfiguration-visualisierung/09.png)
+![Visualization and public links – Figure 9](/img/konfiguration-visualisierung/09.png)
 
 ### Simple energy flow
 
-Shows the energy flow for a solar system, grid consumption and household consumption.
+Shows the energy flow for a solar system, grid consumption and the house consumption.
 
-Two of these three meters must be specified; the third is calculated automatically. If all three meters are specified, incorrect values may be displayed. We always recommend specifying direct measurements wherever possible rather than virtual meters.
+Two of these three meters must be specified; the third is calculated automatically. If all three meters are specified, incorrect values may be displayed. We always recommend specifying direct measurements where possible, and not virtual meters.
 
-![Visualization and Public Links – Figure 10](/img/konfiguration-visualisierung/10.png)
+![Visualization and public links – Figure 10](/img/konfiguration-visualisierung/10.png)
 
 ### House with several consumers and producers
 
-Up to ten consumers or producers can be visualized for a house.
+Up to ten consumers or producers can be visualized for one house.
 
-You can choose to display either the power (now) or the consumption values for the last 30 or 365 days.
+You can choose to display either the power values (now) or the consumption values of the last 30 or 365 days.
 
 ## Visualizations for ZEV and vZEV
 
-![Visualization and Public Links – Figure 11](/img/konfiguration-visualisierung/11.png)
+![Visualization and public links – Figure 11](/img/konfiguration-visualisierung/11.png)
 
 ### Consumption and production monitoring
 
-Shows where the produced energy is consumed 
+Shows where the energy produced is consumed 
 
-ZEV (association for own consumption): 
+ZEV: 
 
 - Local consumption in the house 
 
 - Fed into the grid
 
 
-For this, the production system and the (physical) building connection meter must be defined.
+For this, the production system and the house connection meter (physical) must be defined.
 
-vZEV (virtual ZEV): 
+vZEV: 
 
 - Local consumption
 
-- Supplied to neighbors
+- delivered to neighbours
 
-- Fed into the grid
+- fed into the grid
 
 
-For this, the production systems of the vZEV and the (physical) building connection meters of the vZEV participants must be defined.
+For this, the production systems of the vZEV (virtual ZEV) and the house connection meters (physical) of the vZEV participants must be defined.
 
-![Visualization and Public Links – Figure 12](/img/konfiguration-visualisierung/12.png)
+![Visualization and public links – Figure 12](/img/konfiguration-visualisierung/12.png)
 
-### Self-consumption rate and self-sufficiency rate
+### Self-consumption rate and degree of self-sufficiency
 
-The self-consumption rate and self-sufficiency rate of a building are displayed. The values are calculated from the PV meters and the balance meter(s).
+The self-consumption rate and degree of self-sufficiency of a building are displayed. The values are calculated from the PV meters and the balance meter(s).
 
 Self-consumption rate: How much of the solar energy is consumed directly in the house.
 
-Self-sufficiency rate: How much of the total consumption is produced by the solar system.
+Degree of self-sufficiency: How much of the total consumption is produced by the solar system.
 
-Attention: The main meter must not be a virtual meter!
+Caution: The main meter must not be a virtual meter!
 
-![Visualization and Public Links – Figure 13](/img/konfiguration-visualisierung/13.png)
+![Visualization and public links – Figure 13](/img/konfiguration-visualisierung/13.png)
 
 ### Pico group monitoring
 
-All relevant data on your charging stations at a glance:
+All relevant data about your charging stations at a glance:
 
 - Occupied / Charging / Available
 
@@ -210,28 +210,28 @@ All relevant data on your charging stations at a glance:
 
 ## Special visualizations
 
-![Visualization and Public Links – Figure 14](/img/konfiguration-visualisierung/14.jpg)
+![Visualization and public links – Figure 14](/img/konfiguration-visualisierung/14.jpg)
 
-### Consumption of an apartment compared to a reference apartment
+### Consumption of an apartment compared with a reference apartment
 
 The current power values of an apartment (electricity, heat and water) are displayed.
 
-For the historical consumption values, a comparison with a reference apartment is also shown (e.g. "10% less electricity consumed than the average").
+For the historical consumption values, a comparison with a reference apartment is also displayed (e.g. "10% less electricity consumed than the average").
 
 ## Further options (optional)
 
-To finish, you can now activate interfaces or implement controls.
+To finish, you can now also activate interfaces or implement control functions.
 
-To do this, navigate in the main wiki menu (at the top) to:
+You will find the instructions in the navigation on the left under:
 
-Configuration or Interfaces.
+Setup (Konfiguration) or Integrations (Schnittstellen).
 
-## Public Links
+## Public links
 
-With the smart-me Limited or Professional subscription, you can use a Public Link to display the power and/or the meter reading of any metering point or folder from your smart-me metering infrastructure in real time on a website of your choice.
+With the Limited or Professional subscription from smart-me, you can use a public link to display the power and/or the meter reading of any metering point or folder from your smart-me metering infrastructure in real time on a homepage of your choice.
 
-To do this, click Setup (Konfiguration) at the top right of the smart-me portal and then select the Public Links tile.
+To do this, click Setup (Konfiguration) at the top right of the smart-me portal and then select the Public links (Public Links) tile.
 
-In the interface that now appears, use the Add (Hinzufügen) button to define the name of your Public Link and select the desired metering point and display format. The HTML code for embedding on the website of your choice is then generated for you. Insert it using copy and paste.
+In the interface that now appears, you can use the Add (Hinzufügen) button to define the name of your public link and select the desired metering point and the form of display. The HTML code for embedding on the homepage of your choice is then created for you. Insert it using copy and paste.
 
-![Visualization and Public Links – Figure 15](/img/konfiguration-visualisierung/15.png)
+![Visualization and public links – Figure 15](/img/konfiguration-visualisierung/15.png)

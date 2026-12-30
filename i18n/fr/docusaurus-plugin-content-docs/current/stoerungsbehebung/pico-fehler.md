@@ -30,9 +30,9 @@ Mesure :
 
 - Essayer avec une nouvelle carte RFID
 
-### Puissance de charge réduite
+### Puissance de recharge réduite
 
-Si la Pico fournit moins de puissance qu'elle ne le devrait, il se peut qu'une phase ne soit pas correctement raccordée ou qu'un fusible ait déclenché. En cliquant sur « Normal » ("Normal"), il est possible de consulter les tensions et les courants, comme pour les compteurs d'électricité.
+Si la Pico fournit moins de puissance qu'elle ne le devrait, il est possible qu'une phase ne soit pas correctement raccordée ou qu'un fusible ait déclenché. En cliquant sur « Normal » (Normal), vous pouvez consulter les tensions et les courants, comme pour les compteurs électriques.
 
 Vérifiez-y la tension des trois phases : environ 230 V sont normaux. Si une phase affiche 0 V, elle n'est pas alimentée. Dans ce cas, faites contrôler le fusible et le raccordement par un électricien qualifié.
 
@@ -59,13 +59,13 @@ Mesure :
 
     - Étape 1 : la mettre hors tension, puis la remettre sous tension.
 
-    - Étape 2 : vérifier s'il s'agit de l'Application Version 1.xx ([Vérifier la version du matériel](https://webforms.smart-me.com/connect/deviceoverview.aspx)) ; si oui, [remplir le formulaire RMA](/rma-antragsformular-schweiz) avec la description d'erreur : Écran noir avec Application Version 1.xx
+    - Étape 2 : vérifier s'il s'agit de l'Application Version 1.xx ([vérifier la version du matériel](https://webforms.smart-me.com/connect/deviceoverview.aspx)) ; si oui, [remplir le formulaire RMA](/rma-antragsformular-schweiz) avec la description d'erreur : écran noir avec Application Version 1.xx
 
     - Étape 3 : si cela n'aide pas, contacter le support.
 
 - Si la Pico est en ligne, elle peut être redémarrée via le portail smart-me. (Sélectionner la Pico / roue dentée en haut à droite / Actions avancées (Erweiterte Aktionen) / Redémarrage (Neustart))
 
-- Si le disjoncteur différentiel déclenche, il peut s'agir d'un cas isolé. Si cela se produit plus fréquemment, veuillez nous contacter. Exception : avec les modèles "IONIQ 5" et "Zoé", le disjoncteur différentiel déclenche dans certains cas isolés à la fin de la session de recharge ; en tant que fabricant de bornes de recharge, nous ne pouvons rien y changer.
+- Si le disjoncteur différentiel déclenche, il peut s'agir d'un cas isolé. Si cela se produit plus fréquemment, veuillez nous contacter. Exception : avec les modèles « IONIQ 5 » et « Zoé », le disjoncteur différentiel déclenche dans certains cas à la fin de la session de recharge ; en tant que fabricant de bornes de recharge, nous ne pouvons rien y changer.
 
 </div>
 <div className="col col--4 bild--voll">
@@ -81,23 +81,23 @@ Lorsqu'une voiture est branchée, voici ce qui devrait normalement se passer ave
 
 - Authentication None 
 
-    - L'image de veille disparaît et une séquence avec un démarrage de la charge apparaît
+    - L'image de veille disparaît et une séquence avec un démarrage de la recharge apparaît
 
 - Authentication eCarUp Backend 
 
-    - l'image avec "Auth RFID App" apparaît.
+    - l'image avec « Auth RFID App » apparaît.
 
 
 Si ce n'est pas le cas, veuillez procéder comme suit
 
-- Vérifier sur la voiture que le câble est correctement branché.
+- Sur la voiture, vérifier que le câble est correctement branché.
 
-- S'assurer sur la Pico que le câble est enfoncé jusqu'à la butée.
+- Sur la Pico, s'assurer que le câble est enfoncé jusqu'à la butée.
 
 
-Si elle ne réagit toujours pas, l'exploitant de la borne doit vérifier si un câble est installé à demeure sur la borne.
+S'il n'y a toujours aucune réaction, l'exploitant de la borne doit vérifier si un câble est raccordé de manière fixe à la borne.
 
-- Si c'est le cas, veuillez vous assurer que l'option « Câble toujours verrouillé » ("Kabel immer fest verriegelt") est activée dans le portail smart-me. 
+- Si c'est le cas, veuillez vous assurer que l'option « Câble toujours verrouillé » (Kabel immer fest verriegelt) est activée dans le portail smart-me. 
 
 - Si ce n'est pas le cas, veuillez le faire.
 
@@ -119,11 +119,11 @@ Signification :
 
 Sources d'erreur possibles :
 
-- Un câble de recharge humide raccordé à demeure.
+- Un câble de recharge humide, raccordé de manière fixe.
 
 - Un câble de recharge qui a gelé pendant la nuit, puis dégelé.
 
-- Défaut du câble ou de la voiture. Cela peut être testé en rechargeant une autre voiture sur la borne ou en rechargeant la voiture à l'origine de l'erreur sur une autre Pico.
+- Défaut du câble ou de la voiture. Cela peut être testé en rechargeant une autre voiture à la borne ou en rechargeant la voiture qui provoque l'erreur à une autre Pico.
 
 - Défaut de l'électronique de la Pico, p. ex. dégât d'eau.
 
@@ -149,14 +149,14 @@ Mesure :
 
 Signification : 
 
-- Cette erreur apparaît lorsque le câble ne peut pas être verrouillé (p. ex. si la fiche n'est pas correctement branchée).
+- Cette erreur apparaît lorsque le câble ne peut pas être verrouillé (p. ex. lorsque la fiche n'est pas correctement branchée).
 
 
 Mesure : 
 
-- Redémarrez une fois la Pico, soit via le cloud, soit localement. Le capteur de verrouillage du câble est ainsi recalibré.
+- Redémarrez une fois la Pico, soit via le cloud, soit localement. Le capteur du verrouillage du câble est ainsi recalibré.
 
-- Dans la plupart des cas, il suffit aussi de brancher correctement le câble (en forçant légèrement) et de réessayer.
+- Dans la plupart des cas, il suffit aussi de brancher correctement le câble (avec un peu de force) et de réessayer.
 
 
 Affichage dans le portail
@@ -228,7 +228,7 @@ Mesure :
 
 Signification :  
 
-- Une erreur liée à l'appareil de mesure du courant MID
+- Une erreur liée au compteur électrique MID
 
 
 
@@ -252,7 +252,7 @@ Mesure :
 
 Signification :  
 
-- Le test RCD sur la Pico a échoué.
+- Le test RCD de la Pico a échoué.
 
 
 
@@ -326,14 +326,14 @@ Affichage :
 
 Signification : 
 
-- La borne de recharge ne délivre pas de courant.
+- La borne de recharge ne libère pas de courant.
 
 
 Sources d'erreur possibles :
 
-- La gestion de la recharge ne peut pas attribuer de courant à la borne, car une Pico est surchargée.
+- La gestion de la recharge ne peut pas libérer de courant pour la borne, car une Pico est surchargée.
 
-- La Pico du groupe de recharge ne peut pas communiquer via le réseau Mesh avec d'autres Pico du même groupe de recharge.
+- La Pico du groupe de recharge ne peut pas communiquer via le réseau maillé (mesh) avec les autres Pico du même groupe de recharge.
 
 
 Mesures :
@@ -358,7 +358,7 @@ Température élevée
 
 Signification : 
 
-- La température interne élevée de la Pico entraîne une réduction de la puissance de charge maximale.
+- La température intérieure élevée de la Pico entraîne une réduction de la puissance de recharge maximale.
 
 
 
@@ -374,35 +374,35 @@ Mesure :
 
 - Effectuer une mise à jour du firmware si la version est inférieure à 0.0.29.
 
-- La luminosité de l'écran de la Pico devrait être réglée au minimum. C'est ce qui a le plus grand effet, car moins d'énergie est ainsi produite directement dans le boîtier.
+- La luminosité de l'écran de la Pico devrait être réglée au minimum. C'est ce qui a le plus d'effet, car moins d'énergie est ainsi produite directement dans le boîtier.
 
 
 Problèmes spécifiques à certaines voitures
 
-- Hyundai Ioniq 5 : dans certains cas isolés, cette voiture fait déclencher le disjoncteur différentiel à la fin de la session de recharge ; en tant que fabricant de bornes de recharge, nous ne pouvons rien y changer, car le disjoncteur différentiel déclenche indépendamment de la borne de recharge.
+- Hyundai Ioniq 5 : avec cette voiture, le disjoncteur différentiel déclenche dans certains cas à la fin de la session de recharge ; en tant que fabricant de bornes de recharge, nous ne pouvons rien y changer, car le disjoncteur différentiel déclenche indépendamment de la borne de recharge.
 
-- Zoé : les anciens modèles doivent être configurés avec un courant de démarrage de 10A, car ils ne démarrent pas la charge avec 6A. Un test a montré qu'avec un câble de recharge monophasé, la charge démarre même si seuls 6A de courant de démarrage sont disponibles. Dans certains cas isolés, cette voiture fait déclencher le disjoncteur différentiel à la fin de la session de recharge ; en tant que fabricant de bornes de recharge, nous ne pouvons rien y changer, car le disjoncteur différentiel déclenche indépendamment de la borne de recharge.
+- Zoé : les anciens modèles doivent être configurés avec un courant de démarrage de 10A, car ils ne démarrent pas la recharge avec 6A. Un test a montré qu'avec un câble de recharge monophasé, la recharge démarre même si seuls 6A de courant de démarrage sont disponibles. Avec cette voiture, le disjoncteur différentiel déclenche dans certains cas à la fin de la session de recharge ; en tant que fabricant de bornes de recharge, nous ne pouvons rien y changer, car le disjoncteur différentiel déclenche indépendamment de la borne de recharge.
 
-- Renault Kangoo Electric : ne démarre la charge qu'à partir de 8A
+- Renault Kangoo Electric : ne démarre la recharge qu'à partir de 8A
 
-- Skoda Enyaq : il peut parfois s'écouler jusqu'à 1min 30sec avant que la session de recharge ne démarre. Alternative : désactiver la Car-ID.
+- Skoda Enyaq : il peut parfois s'écouler jusqu'à 1min 30sec avant que la session de recharge ne démarre. Alternative, désactiver la Car-ID : dans le portail smart-me, sous Pico → roue dentée → Paramètres avancés (Erweiterte Einstellungen) → Reconnaissance automatique de la voiture (Automatische Auto Erkennung). Ce n'est pas possible dans l'app. Démarrez ensuite la recharge avec l'app eCarUp ou une carte RFID.
 
-- Audi Q4 : la charge ne démarre pas. 
+- Audi Q4 : la recharge ne démarre pas. 
 
     - Solution 1 : selon les premières expériences du 23.01.2026, le problème pourrait aussi être résolu avec le dernier logiciel Audi. 
 
-    - Solution 2 : installer au minimum la version 0.0.33 sur la Pico et désactiver la car-id.
+    - Solution 2 : installer au moins la version 0.0.33 sur la Pico et désactiver la car-id.
 
-- Dacia Spring : la charge ne démarre pas. Solution : installer la version 0.0.33 et désactiver la car-id sur la Pico.
+- Dacia Spring : la recharge ne démarre pas. Solution : installer la version 0.0.33 et désactiver la car-id sur la Pico.
 
-- Hyundai Ioniq : la voiture ne démarre que si la carte RFID est d'abord présentée et que la charge est ensuite lancée. Sinon, la Car-ID doit être désactivée.
+- Hyundai Ioniq : la voiture ne démarre que si la carte RFID est d'abord présentée et que la recharge est ensuite lancée. Sinon, la Car-ID doit être désactivée.
 
-- Leapmotor / T03 : ne supporte pas la commutation de phases. Si la charge est interrompue par la voiture après une minute, il faut ouvrir et refermer plusieurs fois la portière de la voiture.
+- Leapmotor / T03 : ne gère pas correctement la commutation de phases. Si la recharge est interrompue par la voiture après une minute, il faut ouvrir et refermer plusieurs fois la portière de la voiture.
 
-- Subaru Solterra : ne démarre la charge qu'à partir de 8A et avec la Car-ID désactivée
+- Subaru Solterra : ne démarre la recharge qu'à partir de 8A et avec la Car-ID désactivée
 
-- Mazda MX-30 : ne démarre la charge que si la Car-ID est désactivée.
+- Mazda MX-30 : ne démarre la recharge que si la Car-ID est désactivée.
 
-- Honda E:ny1 : ne démarre la charge qu'à partir de 8A.
+- Honda E:ny1 : ne démarre la recharge qu'à partir de 8A.
 
-- dongfeng box : ne supporte pas la commutation de phases. Si la charge est interrompue par la voiture après une minute, il faut déverrouiller la portière de la voiture après 7 minutes ; la recharge reprend alors.
+- dongfeng box : ne gère pas correctement la commutation de phases. Si la recharge est interrompue par la voiture après une minute, il faut déverrouiller la portière de la voiture après 7 minutes, puis la recharge reprend.

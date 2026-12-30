@@ -47,8 +47,6 @@ ATTENZIONE: ricordati di inserire i valori corretti per il periodo di conteggio 
 </div>
 </div>
 
-[](https://drive.google.com/open?id=1mWbJe2QTUs5BnZdcZ7tJ1EwmQpi65nG0xFCrMNafJ4I "Apri il foglio di calcolo, % consumo di elettricità Germania in una nuova finestra")
-
 <Embed src="https://docs.google.com/spreadsheets/d/1mWbJe2QTUs5BnZdcZ7tJ1EwmQpi65nG0xFCrMNafJ4I/htmlembed?gid=0" height="314px" title="Foglio di calcolo, % consumo di elettricità Germania" />
 
 % consumo di elettricità Germania

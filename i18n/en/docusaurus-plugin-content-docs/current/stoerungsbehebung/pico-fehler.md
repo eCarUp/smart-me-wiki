@@ -6,7 +6,7 @@ sidebar_label: 'Pico errors'
 ---
 This page explains the known Pico errors.
 
-### RFID is not recognised.
+### RFID is not recognized.
 
 Meaning: 
 
@@ -32,7 +32,7 @@ Action:
 
 ### Reduced charging power
 
-If the Pico delivers less power than it should, one phase may not be connected correctly or a fuse may have tripped. By clicking on "Normal", you can view the voltages and currents, similar to the electricity meters.
+If the Pico delivers less power than it should, a phase may not be connected correctly or a fuse may have tripped. By clicking on "Normal", you can view the voltages and currents, similar to the electricity meters.
 
 Check the voltage of the three phases there: around 230 V is normal. If a phase shows 0 V, it has no power. In this case, have the fuse and the connection checked by a qualified electrician.
 
@@ -43,13 +43,13 @@ Check the voltage of the three phases there: around 230 V is normal. If a phase 
 
 Meaning: 
 
-- Pico screen shows nothing. 
+- The Pico screen does not show anything. 
 
 Possible causes:
 
 - Pico has no power
 
-- The RCD has tripped
+- RCD has tripped
 
 - Pico has an error in the local software
 
@@ -59,13 +59,13 @@ Action:
 
     - Step 1: Disconnect it from the power supply and switch it on again.
 
-    - Step 2: Check whether it has Application Version 1.xx ([check hardware version](https://webforms.smart-me.com/connect/deviceoverview.aspx)); if so, [fill in the RMA](/rma-antragsformular-schweiz) with the error description: Black screen with Application Version 1.xx
+    - Step 2: Check whether it has Application Version 1.xx ([Check hardware version](https://webforms.smart-me.com/connect/deviceoverview.aspx)),  if so, [fill in the RMA](/rma-antragsformular-schweiz) with the error description: Black screen with Application Version 1.xx
 
-    - Step 3: If this does not help, contact Support.
+    - Step 3: If this does not help, contact support.
 
 - If the Pico is online, it can be restarted via the smart-me portal. (Select Pico / gear icon at the top right / Advanced actions (Erweiterte Aktionen) / Restart (Neustart))
 
-- If the RCD trips, it may be an isolated case. If it occurs more frequently, please contact us. The exceptions are the "IONIQ 5" and "Zoé": with these cars, the RCD trips in isolated cases at the end of the charging session, and as a manufacturer of charging stations we cannot change this.
+- If the RCD trips, it may be an isolated case. If it occurs more frequently, please contact us. The exceptions are the "IONIQ 5" and "Zoé": with these cars, the RCD trips in isolated cases at the end of the charging session, and as a manufacturer of charging stations we cannot do anything about this.
 
 </div>
 <div className="col col--4 bild--voll">
@@ -92,12 +92,12 @@ If this is not the case, please proceed as follows
 
 - Check on the car whether the cable is plugged in correctly.
 
-- Make sure on the Pico that the cable is inserted as far as it will go.
+- On the Pico, make sure that the cable is inserted as far as it will go.
 
 
 If it still does not respond, the station operator must check whether a cable is permanently attached to the station.
 
-- If this is the case, please make sure that the option "Cable always permanently locked" ("Kabel immer fest verriegelt") is activated in the smart-me portal. 
+- If this is the case, please make sure that the option "Cable always firmly locked" ("Kabel immer fest verriegelt") is activated in the smart-me portal. 
 
 - If this is not the case, please do so.
 
@@ -121,7 +121,7 @@ Possible causes:
 
 - A damp charging cable that is permanently connected.
 
-- A charging cable that froze overnight and has thawed again.
+- A charging cable that froze overnight and thawed again.
 
 - Defect in the cable or car. This can be tested by charging another car at the station or by charging the car that causes the error at another Pico.
 
@@ -154,14 +154,14 @@ Meaning:
 
 Action: 
 
-- Restart the Pico once, either via the cloud or locally. This recalibrates the sensor for the cable lock.
+- Restart the  Pico once, either via the cloud or locally. This recalibrates the sensor for the cable lock.
 
 - In most cases, it is also sufficient to plug the cable in properly (with a little force) and try again.
 
 
 Display in the portal
 
-- Cable locking failed (Kabelverriegelung fehlgeschlagen)
+- Cable lock failed (Kabelverriegelung fehlgeschlagen)
 
 </div>
 <div className="col col--4 bild--voll">
@@ -228,7 +228,7 @@ Action:
 
 Meaning:  
 
-- An error with the MID electricity meter
+- An error with the MID electricity measuring device
 
 
 
@@ -252,7 +252,7 @@ Action:
 
 Meaning:  
 
-- RCD test on the Pico has failed.
+- The RCD test on the Pico has failed.
 
 
 
@@ -302,7 +302,7 @@ Action:
 
 - Replace / check the charging cable
 
-- No action is required on the Pico. It can be used again as normal after 30 seconds.
+- No action is required on the Pico. It can be used normally again after 30 seconds.
 
 - Check whether at least version 0.0.42 is installed on the Pico. [Firmware update](/konfiguration/firmware-update) 
 
@@ -331,7 +331,7 @@ Meaning:
 
 Possible causes:
 
-- The load management cannot release any current to the station because a Pico is overloaded.
+- The charging management cannot release any current to the station because a Pico is overloaded.
 
 - The Pico in the charging group cannot communicate via the mesh with other Picos in the same charging group.
 
@@ -340,7 +340,7 @@ Actions:
 
 - Check whether the nodes have sufficient current.
 
-- For a more detailed analysis, please call Support.
+- For a more detailed analysis, please call support.
 
 </div>
 <div className="col col--4 bild--voll">
@@ -350,9 +350,9 @@ Actions:
 </div>
 </div>
 
-### Temperature high
+### High temperature
 
-Temperature high
+High temperature
 
 
 
@@ -372,20 +372,20 @@ Possible causes:
 
 Action:
 
-- Carry out a firmware update if the version is lower than 0.0.29.
+- Perform a firmware update if the version is lower than 0.0.29.
 
 - The display brightness of the Pico should be set to the minimum. This has the greatest effect, as less energy is then generated directly in the housing.
 
 
 Car-specific problems
 
-- Hyundai Ioniq 5: In isolated cases, this car trips the RCD at the end of the charging session, and as a manufacturer of charging stations we cannot change this, because the RCD is tripped regardless of the charging station.
+- Hyundai Ioniq 5: In isolated cases, this car trips the RCD at the end of the charging session, and as a manufacturer of charging stations we cannot do anything about this, since the RCD is tripped independently of the charging station.
 
-- Zoé: The older models must be configured with a starting current of 10A, as they do not start charging at 6A. A test has shown that with a single-phase charging cable, charging starts even if only 6A starting current is available. In isolated cases, this car trips the RCD at the end of the charging session, and as a manufacturer of charging stations we cannot change this, because the RCD is tripped regardless of the charging station.
+- Zoé: The older models must be configured with a starting current of 10A, as they do not start charging at 6A. A test has shown that with a single-phase charging cable, charging starts even if only 6A starting current is available. In isolated cases, this car trips the RCD at the end of the charging session, and as a manufacturer of charging stations we cannot do anything about this, since the RCD is tripped independently of the charging station.
 
 - Renault Kangoo Electric: Only starts charging from 8A
 
-- Skoda Enyaq: It can sometimes take up to 1min 30sec for the charging session to start. Alternatively, deactivate the Car-ID.
+- Skoda Enyaq: It can sometimes take up to 1min 30sec for the charging session to start. Alternatively, deactivate the Car-ID: in the smart-me portal under Pico → gear icon → Advanced settings (Erweiterte Einstellungen) → Automatic car detection (Automatische Auto Erkennung). This is not possible in the app. Then start charging with the eCarUp app or an RFID card.
 
 - Audi Q4: Charging does not start. 
 
@@ -397,7 +397,7 @@ Car-specific problems
 
 - Hyundai Ioniq: The car only starts if the RFID card is held up first and charging is then started. Alternatively, the Car-ID must be deactivated.
 
-- Leapmotor / T03: Cannot cope with phase switching. If charging is interrupted by the car after one minute, the car door must be opened and closed again several times.
+- Leapmotor / T03: Cannot cope with phase switching. If charging is interrupted by the car after one  minute, the car door must be opened and closed again several times.
 
 - Subaru Solterra: Only starts charging from 8A and with Car-ID deactivated
 
@@ -405,4 +405,4 @@ Car-specific problems
 
 - Honda E:ny1: Only starts charging from 8A.
 
-- dongfeng box: Cannot cope with phase switching. If charging is interrupted by the car after one minute, the car door must be unlocked after 7 minutes, and it then starts charging again.
+- dongfeng box: Cannot cope with phase switching. If charging is interrupted by the car after one minute, the car door must be unlocked after 7 minutes, and the car then starts charging again.

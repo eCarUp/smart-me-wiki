@@ -247,6 +247,6 @@ Cas 2 : `transactionDate` est actuelle
 
 - smart-me a recréé le fichier, par exemple parce que la date de la dernière exportation a été réinitialisée.
 
-- Solution : vérifiez dans l'attribution (Zuordnung) la date de la dernière exportation. Pour en savoir plus : [Relancer l'exportation](/schnittstellen/auto-export#modification-en-masse-relancer-lexport)
+- Solution : vérifiez dans l'attribution (Zuordnung) la date de la dernière exportation. Pour en savoir plus : [Relancer l'exportation](/schnittstellen/auto-export)
 
 </details>

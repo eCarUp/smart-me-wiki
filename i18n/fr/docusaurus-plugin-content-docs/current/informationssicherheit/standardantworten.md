@@ -1,7 +1,7 @@
 ---
 title: 'Réponses standard'
 slug: '/informationssicherheit/standardantworten'
-description: 'Cette page répond aux questions générales sur la sécurité de l''information et des données chez smart-me AG et vise à permettre aux partenaires de remplir de manière autonome les questionnaires de sécurité standard…'
+description: 'Cette page répond aux questions générales sur la sécurité de l''information et des données chez smart-me AG et vise à permettre aux partenaires de remplir de manière auto…'
 sidebar_label: 'Réponses standard'
 ---
 Cette page répond aux questions générales sur la sécurité de l'information et des données chez smart-me AG et vise à permettre aux partenaires de remplir de manière autonome les questionnaires de sécurité standard.
@@ -15,18 +15,18 @@ Dernière mise à jour : 16.01.2025
 <details id="unternehmens-informationen">
 <summary>Informations sur l'entreprise</summary>
 
-- Entreprise active à l'international, comptant environ 50 collaborateurs.
+- Entreprise active à l'international, comptant env. 50 employés.
 
-- Développement et production d'une solution de décompte pour les RCP (regroupements dans le cadre de la consommation propre) / l'électricité pour les locataires, l'électromobilité et le multi-énergie.
+- Développement et production d'une solution de décompte pour les RCP (regroupements dans le cadre de la consommation propre) / l'électricité pour les locataires, l'e-mobilité et le multi-énergie.
 
 </details>
 
 <details id="zusaetzliche-dokumente">
 <summary>Documents complémentaires</summary>
 
-- Conditions générales de vente (CGV)
+- Conditions générales (CG)
 
-- Contrat de traitement des données de commande (ADV) : annexe des CGV
+- Accord sur le traitement des données en sous-traitance (ADV) : annexe des CG
 
 - Déclaration de protection des données
 
@@ -40,9 +40,9 @@ Dernière mise à jour : 16.01.2025
 <details id="werden-personenbezogene-daten-gemaess-dsg-dsgvo-verarbeitet">
 <summary>Des données personnelles sont-elles traitées au sens de la LPD/du RGPD ?</summary>
 
-- Pour l'achat de licences par carte de crédit, les informations de carte de crédit sont traitées via Stripe.
+- Pour l'achat de licences par carte de crédit, les informations de la carte de crédit sont traitées via Stripe.
 
-- Pour les commandes et les offres, les informations clients sont traitées via Bexio.
+- Pour les commandes et les offres, les informations des clients sont traitées via Bexio.
 
 - Les cas de support et les informations correspondantes sont traités via Freshdesk.
 
@@ -72,7 +72,7 @@ L'accès à nos serveurs est limité aux adresses IP internes du cluster. Smart-
 <details id="wo-wird-die-anwendung-gehostet">
 <summary>Où l'application est-elle hébergée ?</summary>
 
-Tous les services smart-me sont hébergés sur des serveurs Microsoft Azure Suisse. Nous n'exploitons nous-mêmes aucun serveur.
+Tous les services smart-me sont hébergés sur des serveurs de Microsoft Azure Suisse. Nous n'exploitons nous-mêmes aucun serveur.
 
 </details>
 
@@ -97,9 +97,9 @@ La disponibilité des systèmes est garantie par l'infrastructure de Microsoft A
 <details id="wie-werden-daten-verschluesselt">
 <summary>Comment les données sont-elles chiffrées ?</summary>
 
-Les données d'application ne sont pas chiffrées en elles-mêmes, mais la base de données qui les contient l'est dans son ensemble. 
+Les données d'application ne sont pas chiffrées elles-mêmes, mais la base de données qui les contient l'est dans son ensemble. 
 
-La communication entre les compteurs et le cloud est chiffrée en AES-256.
+La communication entre les compteurs et le cloud est chiffrée au moyen d'AES-256.
 
 </details>
 
@@ -113,7 +113,7 @@ Les mots de passe sont hachés avec RIPEMD-160 et un sel dynamique.
 <details id="unterstuetzen-wir-foederierte-identitaeten">
 <summary>Prenons-nous en charge les identités fédérées ?</summary>
 
-Non. L'exception est l'accès via notre API, qui prend en charge oAuth 2.0 en plus de Basic Auth.
+Non. L'accès via notre API constitue l'exception : outre Basic Auth, elle prend également en charge les API Keys et OAuth 2.0.
 
 </details>
 
@@ -122,7 +122,7 @@ Non. L'exception est l'accès via notre API, qui prend en charge oAuth 2.0 en pl
 
 Les données des compteurs font l'objet de sauvegardes quotidiennes par Instaclustr. [Informations à ce sujet](https://www.instaclustr.com/support/documentation/cassandra/cassandra-cluster-operations/cluster-data-backups/)
 
-Les données clients traitées via Freshdesk, Bexio ou Stripe sont soumises à la sécurité des données des fournisseurs respectifs et donc également à leurs processus de sauvegarde.
+Les données des clients traitées via Freshdesk, Bexio ou Stripe sont soumises à la sécurité des données des fournisseurs respectifs et donc également à leurs processus de sauvegarde.
 
 </details>
 
@@ -136,7 +136,7 @@ Non
 </details>
 
 <details id="haben-wir-dokumentiere-sichere-entwicklungsrichtlinien">
-<summary>Disposons-nous de directives documentées de développement sécurisé ?</summary>
+<summary>Avons-nous des directives documentées de développement sécurisé ?</summary>
 
 Non
 
@@ -150,21 +150,21 @@ Oui, mais les détails spécifiques sont confidentiels.
 </details>
 
 <details id="verfuegen-wir-ueber-ein-informationssicherheitszertifikat">
-<summary>Disposons-nous d'une certification en sécurité de l'information ?</summary>
+<summary>Disposons-nous d'un certificat de sécurité de l'information ?</summary>
 
-Non, mais notre fournisseur d'infrastructure cloud, Microsoft Azure, est certifié ISO27001.
+Non, mais le fournisseur de notre infrastructure cloud, Microsoft Azure, est certifié ISO27001.
 
 </details>
 
 <details id="fuehren-wir-it-sicherheitsaudits-bei-unseren-anbietern-durch">
-<summary>Effectuons-nous des audits de sécurité informatique auprès de nos fournisseurs ?</summary>
+<summary>Réalisons-nous des audits de sécurité informatique auprès de nos fournisseurs ?</summary>
 
 Non
 
 </details>
 
 <details id="haben-wir-einen-dokumentierten-business-continuity-plan">
-<summary>Disposons-nous d'un plan de continuité des activités (Business Continuity Plan) documenté ?</summary>
+<summary>Avons-nous un plan de continuité des activités (Business Continuity Plan) documenté ?</summary>
 
 Non
 
@@ -173,31 +173,31 @@ Non
 <details id="erlauben-wir-it-audits">
 <summary>Autorisons-nous les audits informatiques ?</summary>
 
-Oui, mais uniquement sur la base d'informations publiquement disponibles
+Oui, mais uniquement sur la base d'informations accessibles au public
 
 </details>
 
 ## Sécurité des terminaux et du réseau
 
 <details id="haben-wir-ein-konzept-zur-netzwerksegmentierung-implementiert">
-<summary>Avons-nous mis en place un concept de segmentation du réseau ?</summary>
+<summary>Avons-nous mis en œuvre un concept de segmentation du réseau ?</summary>
 
 Comme notre application n'est pas hébergée localement, notre architecture réseau est indépendante de l'architecture des serveurs. La segmentation locale se présente comme suit :
 
 - Réseau de production 
 
-- Wi-Fi invités
+- WLAN invités
 
 - Réseau de bureau
 
 </details>
 
 <details id="sensibilisieren-wir-mitarbeitende-fuer-cybersicherheit">
-<summary>Sensibilisons-nous nos collaborateurs à la cybersécurité ?</summary>
+<summary>Sensibilisons-nous les collaborateurs à la cybersécurité ?</summary>
 
-Oui, des formations en cybersécurité sont organisées :
+Oui, des formations à la cybersécurité sont organisées :
 
-- Fréquence : tous les six mois ainsi que lors de l'onboarding.
+- Fréquence : tous les six mois ainsi que pendant l'intégration des nouveaux collaborateurs.
 
 - Formations supplémentaires : en fonction de l'actualité ou des menaces émergentes.
 
@@ -218,14 +218,14 @@ Oui, nous disposons de ressources internes en cybersécurité.
 </details>
 
 <details id="halten-wir-ihre-software-und-systeme-auf-dem-neuesten-stand">
-<summary>Maintenons-nous vos logiciels et systèmes à jour ?</summary>
+<summary>Maintenons-nous les logiciels et les systèmes à jour ?</summary>
 
 Oui, tous les systèmes et appareils sont régulièrement mis à jour vers les dernières versions stables.
 
 </details>
 
 <details id="haben-wir-eine-av-schutzloesung-installiert">
-<summary>Avons-nous installé une solution de protection antivirus ?</summary>
+<summary>Avons-nous installé une solution de protection AV ?</summary>
 
 Oui, tous les appareils sont équipés de :
 

@@ -1,7 +1,7 @@
 ---
 title: 'Energy Billing (Switzerland)'
 slug: '/konfiguration/billing'
-description: 'You need a smart-me Professional subscription to create energy cost billings.'
+description: 'You need a smart-me Professional subscription to create energy cost bills.'
 sidebar_label: 'Billing'
 naechste_schritte: [konfiguration/billing/einstellungen]
 vorheriger_schritt: konfiguration/wenndann-aktionen/alarme
@@ -10,15 +10,17 @@ vorheriger_schritt: konfiguration/wenndann-aktionen/alarme
 
 <Knopf href="/konfiguration/billing-deutschland">Go to billing for Germany</Knopf>
 
-### Prerequisite
+### Requirement
 
-You need a smart-me Professional subscription to create energy cost billings. 
+You need a smart-me Professional subscription to create energy cost bills. 
 
 ## Configuring billing step by step
 
-This step-by-step guide is intended to help you configure your billing. Please note that this is only an example for you to follow. Depending on the layout of your property, there will be differences from our example. 
+**Tip:** The Setup Assistant guides you through the configuration. You can find it in the [AppLAB](/konfiguration/applab) under “Billing configuration” (Billing-Konfiguration).
 
-Each step has its own page. You can go through them in order — the bottom of each page tells you how to continue — or jump directly from here to where you currently are.
+These step-by-step instructions are intended to help you configure your billing. Please note that this is only an example that you can use as a guide. Depending on how your property is set up, there will be differences from our example. 
+
+Each step has its own page. You can work through them in order — at the bottom of each page you will see what comes next — or jump directly from here to the step you are currently at.
 
 <Ablauf land="ch" bis="konfiguration/billing/rechnung-erstellen" />
 
@@ -26,9 +28,9 @@ Each step has its own page. You can go through them in order — the bottom of e
 
 [smart-me electricity tariff calculator](/konfiguration/billing/stromtarife-definieren/stromtarif-rechner)
 
-## Webinar smart-me Billing from A to Z
+## Webinar smart-me Billing from A-Z
 
-Our webinar explains step by step how to create energy cost billings with the Billing tool:
+Our webinar explains step by step how to create energy cost bills with the billing tool:
 
 <div className="row">
 <div className="col col--6">
@@ -38,11 +40,11 @@ Our webinar explains step by step how to create energy cost billings with the Bi
 </div>
 <div className="col col--6">
 
-<Video src="mK1HYLRtBUI" title="YouTube video, smart-me Billing - virtual tariffs, peak power, changing meter rental" />
+<Video src="mK1HYLRtBUI" title="YouTube video, smart-me Billing - changing virtual tariffs, peak power, meter rental" />
 
 Video content
 
-- Configuration from peak and off-peak tariff to single tariff
+- Configuration from peak and off-peak tariff to a single tariff
 
 - Price adjustment of the virtual tariffs
 
@@ -53,19 +55,19 @@ Video content
 </div>
 </div>
 
-## smart-me Billing invoice examples
+## smart-me Billing sample invoices
 
 <div className="row">
 <div className="col col--6 bild--mitte">
 
-<Embed src="https://drive.google.com/file/d/1vVJ5y0_sV8l2NgH8Pf-gJCn36MmDXWfe/preview" height="340px" title="Drive, example energy cost billing.pdf" />
+<Embed src="https://drive.google.com/file/d/1vVJ5y0_sV8l2NgH8Pf-gJCn36MmDXWfe/preview" height="340px" title="Drive, sample energy cost bill.pdf" />
 
 [Example: electricity billing (.pdf)](https://drive.google.com/file/d/1vVJ5y0_sV8l2NgH8Pf-gJCn36MmDXWfe/view?usp=sharing)
 
 </div>
 <div className="col col--6 bild--mitte">
 
-<Embed src="https://drive.google.com/file/d/1-YR543M1bawFrKgrj-MsQR5Es_wKFzRu/preview" height="340px" title="Drive, example invoice VEWA heating costs.pdf" />
+<Embed src="https://drive.google.com/file/d/1-YR543M1bawFrKgrj-MsQR5Es_wKFzRu/preview" height="340px" title="Drive, sample invoice VEWA heating costs.pdf" />
 
 [Example: VEWA billing (.pdf)](https://drive.google.com/file/d/1-YR543M1bawFrKgrj-MsQR5Es_wKFzRu/view?usp=sharing)
 
@@ -79,7 +81,7 @@ Video content
 <div className="row">
 <div className="col col--7">
 
-A new tile is now displayed in the standard view of the folder of the billing unit (e.g. an apartment). It shows the meter readings for the virtual tariffs. Clicking this tile displays the load profile for the virtual tariffs. 
+A new tile is now displayed in the standard view of the billing unit's folder (e.g. an apartment). It shows the meter readings for the virtual tariffs. Clicking on this tile displays the load profile for the virtual tariffs. 
 
 </div>
 <div className="col col--5 bild--mitte">
@@ -91,11 +93,13 @@ A new tile is now displayed in the standard view of the folder of the billing un
 
 ### How is the solar power distributed
 
-The smart-me platform uses the production meter (PV meter) to determine the amount of electricity generated and the virtual total consumption meter to determine the amount of electricity consumed. From this, a percentage share of solar power is calculated. 
+For the vZEV solar tariff, the smart-me platform uses the production meter (PV meter) and the balance meter at the building connection. From these it calculates the consumption and the percentage share of solar power.
 
-Each electricity meter (tenant) is therefore entitled to the same share of solar power per 15 minutes, e.g. 40% of its consumption in kWh.
+You only need a virtual total consumption meter for the solar tariff (legacy) and the battery tariff (legacy).
 
-Example of solar power allocation
+Each electricity meter (tenant) is therefore entitled to the same share of solar power per 15 minutes, e.g. 40% of its consumption in kWh. It is not possible to give priority to individual participants, e.g. to the house with the solar system.
+
+Example of the allocation of solar power
 
 - Total consumption 10kWh
 
@@ -105,7 +109,7 @@ Example of solar power allocation
 
 - Tenant 2 consumption 4kWh (2.4kWh solar / 1.6 kWh grid)
 
-Accuracy can be improved by configuring the balancing meter for the solar tariff.
+Accuracy can be improved by configuring the balance meter for the solar tariff.
 
 <div className="bild--voll">
 

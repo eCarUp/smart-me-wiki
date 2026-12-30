@@ -6,9 +6,9 @@ sidebar_label: 'M-Bus Gateway Sirius'
 ---
 The Sirius is the larger of the two devices: integrated level converter for 250 M-Bus standard loads, designed for large building infrastructures. The compatibility list, commissioning and installation instructions apply to both devices and can be found on the [overview page](/produkte/m-bus-gateway).
 
-## Features
+## Functions
 
-- [Installation](/konfiguration/inbetriebnahme) with the free smart-me app.
+- [Installation](/konfiguration/inbetriebnahme) with the free smart-me Installer App.
 
 - Integrated level converter for 250 M-Bus standard loads
 
@@ -35,24 +35,24 @@ The Sirius is the larger of the two devices: integrated level converter for 250 
 | Product certification | CE |
 | Mains voltage | 230 VAC 50/60 Hz |
 | Temperature range | -20°C to +50°C |
-| Rel. humidity | Annual average 75%, non-condensing<br />short-term 95%, non-condensing |
+| Rel. humidity | Annual average 75%, non-condensing<br />briefly 95%, non-condensing |
 | Interfaces | WLAN, M-BUS |
 | Communication | WLAN IEEE 802.11 b/g/n (2.4 GHz) |
 | WLAN security standard | WEP, WPA-PSK/WPA2-PSK |
 | Number of M-BUS slaves | 250 standard loads |
 | M-BUS baud rate | 300, 2400, 9600 (automatic search and detection) |
-| Galvanic isolation | Yes |
-| Data storage | 131'056 readings<br />15min interval:<br />10 devices: ~136 days<br />50 devices: ~27 days<br />250 devices: ~5 days |
+| Galvanic isolation | Available |
+| Data storage | 131'056 readouts<br />15min interval:<br />10 devices: ~136 days<br />50 devices: ~27 days<br />250 devices: ~5 days |
 | Firmware update | Possible online |
-| EMC immunity | EN 61000-6-2 (industrial environment) |
-| EMC emission | EN 61000-6-3 (residential environment) |
-| Degree of protection housing/terminals, use | IP20 / IP51 (installed in control cabinet), indoor |
+| EMC immunity | EN 61000-6-2 (industrial environments) |
+| EMC emissions | EN 61000-6-3 (residential environments) |
+| Protection class housing/connections, use | IP20 / IP51 (installed in control cabinet), indoor |
 | Mounting | DIN rail |
 | Dimensions | 6 modules, W:105mm H:90mm D:65.7mm |
 | Server location | Switzerland |
 | Protection class | II |
-| Data volume | ≤ 1KB per device per reading |
-| Last modified | 26.03.2026 |
+| Data volume | ≤ 1KB per device per readout |
+| Last change | 26.03.2026 |
 
 ## Shipping information
 
@@ -71,11 +71,11 @@ Weight including packaging: 260g
 
 Installation button (T1)
 
-Press briefly once = Toggles installation mode
+Press once briefly = Toggles the installation mode
 
 Reset button (T2)
 
-Press briefly once = Reads out the MBUS slaves
+Press once briefly = Reads out the MBUS slaves
 
 Press and hold = Scans the M-BUS
 

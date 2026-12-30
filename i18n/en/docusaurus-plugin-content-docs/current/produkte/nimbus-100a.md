@@ -1,7 +1,7 @@
 ---
 title: '3-Phase Meter Nimbus 100A'
 slug: '/produkte/nimbus-100a'
-description: 'Mounting on meter mounting plate in accordance with DIN43857-1'
+description: 'Mounting on meter mounting plate according to DIN43857-1'
 sidebar_label: '3-Phase Meter Nimbus 100A'
 ---
 ![smart-me Nimbus 100A – Figure 1](/img/produkte-nimbus-100a/01.png)
@@ -12,7 +12,7 @@ sidebar_label: '3-Phase Meter Nimbus 100A'
 
 ## Functions
 
-- Mounting on meter mounting plate in accordance with DIN43857-1
+- Mounting on meter mounting plate according to DIN43857-1
 
 - Communication with the smart-me Cloud: WLAN 2.4 GHz
 
@@ -20,21 +20,21 @@ sidebar_label: '3-Phase Meter Nimbus 100A'
 
 - Customer interface DSMR P1 V5.0.2
 
-- [Installation](/konfiguration/inbetriebnahme) with the free smart-me app.
+- [Installation](/konfiguration/inbetriebnahme) with the free smart-me App.
 
 - Billing with the [smart-me Billing Tool](/konfiguration/billing)
 
 - Control with [if/then actions](/konfiguration/wenndann-aktionen) or [event actions](/konfiguration/wenndann-aktionen/ereignisaktionen)
 
-- Reference meter for current measurement in [multilevel load management](/konfiguration/multilevel-lastmanagement) (load shedding only with Telstar 80A or Telstar CT)
+- Reference meter for electricity measurement in [multilevel load management](/konfiguration/multilevel-lastmanagement) (load shedding only with Telstar 80A or Telstar CT)
 
 - [Visualizations](/konfiguration/visualisierung)
 
-- [Interfaces](/) from the system via API, CSV, MSCONS and IS-E
+- [Interfaces](/schnittstellen/api) from the system via API, CSV, MSCONS and IS-E
 
 - Encrypted real-time data connection to the smart-me Cloud 
 
-- Signed meter reading profile (15min values) in accordance with OCMF
+- Signed load profile of meter readings (15min values) according to OCMF
 
 ### A secure anchor for your blockchain solution
 
@@ -48,7 +48,7 @@ The ECDSA signature process:
 
 3.  Verifiable origin: The result is a data packet with a digital signature. Using the meter's public key, any application can verify beyond doubt that the data is authentic and unaltered.
 
-The Nimbus thus offers a hardware-based security guarantee that is superior to pure software solutions and provides the perfect foundation for robust P2P trading platforms, local electricity communities (LEC) and other decentralized energy services.
+The Nimbus thus offers a hardware-based security guarantee that is superior to purely software-based solutions and provides the perfect foundation for robust P2P trading platforms, local electricity communities (LEC) and other decentralized energy services.
 
 ## Technical data
 
@@ -61,28 +61,28 @@ The Nimbus thus offers a hardware-based security guarantee that is superior to p
 | Quadrants | Q1, Q2, Q3, Q4 |
 | Mains voltage | 3x230/400VAC 50Hz |
 | Current measuring range Imin-Iref(Imax) | 0.25-5(100)A |
-| Cable cross-sections terminals | 2.5-35 mm2 |
+| Cable cross-sections of terminals | 2.5-35 mm2 |
 | Measuring device category | CAT III |
 | Customer interface | DSMR P1 V5.0.2 , RJ12 socket |
 | Temperature range (operation, storage and transport) | -25°C to +70°C |
-| Rel. humidity | Annual average 75%, non-condensing<br />briefly 95%, non-condensing |
+| Rel. humidity | Annual average 75%, non-condensing<br />short-term 95%, non-condensing |
 | Altitude | up to 2000m |
 | Measured values | Active energy (kWh), active power (kW)<br />Reactive energy (kvarh), reactive power (kvar)<br />Current (A), voltage (V), power factor (cosφ) |
 | Own consumption per phase | < 0.8W |
 | Tariffs | unlimited virtual tariffs in the smart-me Cloud |
 | Optical test output | 10'000 Imp/kWh |
-| Communication | WLAN IEEE 802.11 b/g/n (2.4 GHz)<br />LTE CAT-M1 (plug-in module, optional) |
+| Communication | WLAN IEEE 802.11 b/g/n (2.4 GHz)<br />LTE CAT-M1 (pluggable module, optional) |
 | WLAN security standard | WEP, WPA-PSK/WPA2-PSK |
-| Data storage (logbook & meter reading profile) | 9 months |
-| Data security | AES-128 CBC, signed 15min meter reading profile, OCMF format |
-| Housing | Protection rating: IP51 (installed on mounting plate)<br />Housing material: glass-fibre reinforced polycarbonate<br />Dimensions: W:171mm H:236mm D:59mm |
+| Data storage (logbook & load profile of meter readings) | 9 months |
+| Data security | AES-128 CBC, signed 15min load profile of meter readings, OCMF format |
+| Housing | Degree of protection: IP51 (installed on mounting plate)<br />Housing material: glass-fibre reinforced polycarbonate<br />Dimensions: W:171mm H:236mm D:59mm |
 | Ambient conditions | M1, E2, indoor |
-| Mounting | Meter plate in accordance with DIN 43857-1 |
+| Mounting | Meter plate according to DIN 43857-1 |
 | Server location | Switzerland |
 | Protection class | II |
 | Rated impulse voltage (Uimp, Safety) | 6 kV |
 | Utilization category | UC 2 |
-| Last modified | 24.09.2025 |
+| Last change | 24.09.2025 |
 
 ## Display
 
@@ -126,7 +126,7 @@ The Nimbus thus offers a hardware-based security guarantee that is superior to p
 **Meter reading (OBIS code followed by meter reading)**
 
 - 1.8.0 (A+) Active energy consumption total
-- 2.8.0 (A+) Active energy feed-in total
+- 2.8.0 (A-) Active energy feed-in total
 - 5.8.0 (Q1) Inductive reactive energy consumption total
 - 6.8.0 (Q2) Capacitive reactive energy consumption total
 - 7.8.0 (Q3) Inductive reactive energy feed-in total
@@ -177,9 +177,9 @@ C.60.9 Error messages (page is only displayed if errors are present)
 
     0x1X: Logbook full
 
-- Meter manipulation symbol (magnet):  OBIS Code C.51.6  Meter has been negatively affected.
+- Meter manipulation symbol (magnet):  OBIS code C.51.6  Meter has been negatively influenced.
 
-- Terminal cover open symbol ( "G"):  OBIS Code C.51.2  Terminal cover is open.
+- Terminal cover opened symbol ( "G"):  OBIS code C.51.2  Terminal cover is open.
 
 **Firmware (OBIS code followed by information)**
 
@@ -190,17 +190,17 @@ C.60.9 Error messages (page is only displayed if errors are present)
 
 ![smart-me Nimbus 100A – Figure 5](/img/produkte-nimbus-100a/05.jpg)
 
-**Meter reading profile (15min values)**
+**Load profile of meter readings (15min values)**
 
 Opening and exiting the memory:
 
-- To access the memory, press the display button T1 for 3-4 seconds.
+- To enter the memory, press the display button T1 for 3-4 seconds.
 
 - To exit the memory, press the display button T1 again for 3-4 seconds or wait for 60 seconds.
 
-- To move from one value to the next, briefly press the display button each time.
+- To move from one value to the next, press the display button briefly each time.
 
-**Meter reading profile:**
+**Load profile of meter readings:**
 
 - 1.8.0 and 2.8.0: OBIS codes shown in the memory
 
@@ -230,13 +230,13 @@ The user of the NIMBUS meter receives the password from the provider.
 
     If the digit is at 9, it changes back to 0 the next time the button is pressed.
 
-- If the button is not pressed for 2 - 3 seconds, the display automatically moves to the next digit. This digit flashes and any number can be set again.
+- If the button is not pressed for 2 - 3 seconds, the display automatically switches to the next digit. This digit flashes and any number can be set again.
 
-- Once the 4th digit has been set, password entry ends after 2 - 3 seconds and the password is checked.
+- Once the 4th digit has been set, the password entry ends after 2 - 3 seconds and the password is checked.
 
-- If the password is correct, the SMART-ME LOGBOOK screen is displayed.
+- If the password is correct, the screen SMART-ME LOGBOOK is displayed.
 
-- If the password is incorrect, the password “FALSE” is displayed for a few seconds and the display switches back to normal mode on 
+- If the password is not correct, the password “FALSE” is displayed for a few seconds and the display switches back to normal mode on 
 
 - If there is no message in the logbook yet (Total : NO ENTRY), the display switches back to normal mode on display screen 2 or 3.
 
@@ -246,15 +246,15 @@ The user of the NIMBUS meter receives the password from the provider.
 
 - If the display button is not pressed within 60 seconds, the display also switches back to normal mode on display screen 2 or 3.
 
-C.60.9 :  OBIS code of the message currently displayed 
+C.60.9 :  OBIS code of the currently displayed message 
 
-- 0001  :  Number of the stored message, 0001 is the most recent message.
+- 0001  :  Number of the stored message. 0001 is the most recent message.
 
 - 8192  :  Maximum possible number of messages in the logbook.
 
     Once the maximum possible number of messages has been stored in the logbook, no further messages are stored ⇨ LOGBOOK FULL.
 
-    When LOGBOOK FULL is reached, further changes to the parameters relevant to legal metrology are no longer possible without breaking the metrological seal.
+    In the event of LOGBOOK FULL, further changes to the parameters relevant to legal metrology are no longer possible without breaking the metrological seal.
 
 - Second and third line:
 
@@ -278,7 +278,7 @@ C.60.9 :  OBIS code of the message currently displayed
 
 - Meter restart (Meter OFF--> ON)
 
-- Meter has received new calibration (New Meter Calibartion)
+- Meter has received a new calibration (New Meter Calibartion)
 
 - Event logbook full (Last Stored Data, Logbook full)
 
@@ -290,7 +290,7 @@ C.60.9 :  OBIS code of the message currently displayed
 
 **Wiring**
 
-Stranded cables, solid conductors and fine-stranded wires between 4-35 mm2 are permitted as supply lines. Fine-stranded wires may only be installed with suitable ferrules. Further information on the connection cables can be found in the Quick Starter Guide.
+Stranded cables, solid conductors and flexible stranded wires between 4-35 mm2 are permitted as supply lines. Flexible stranded wires may only be installed with suitable ferrules. Further information on the connection cables can be found in the Quickstarter Guide.
 
 Screw drive: Torx 25
 
@@ -309,17 +309,17 @@ Connection diagram with excitation neutral conductor
 
 Button 1 (T1)
 
-To connect the meter to a smart-me account, button 1 is pressed for 10 seconds during commissioning with the smart-me app. A device-specific Wi-Fi network is then created, to which the mobile phone can connect in order to store the Wi-Fi access data on the device.
+To connect the meter to a smart-me account, button 1 is pressed for 10 seconds during commissioning with the smart-me Installer App. A device-specific Wi-Fi network is then created, to which the mobile phone can connect in order to store the Wi-Fi access data on the meter.
 
 Button 2 (T2)
 
-Button 2 can be used to open the logbook and the meter reading profile. To display the meter reading profile, button 2 must be pressed for 4 seconds. The password can then be entered. The currently selected digit is indicated by flashing. To change this digit, button 2 can be pressed briefly. After 10 seconds, the display moves on by one digit.
+Button 2 can be used to open the logbook and the load profile of meter readings. To display the load profile of meter readings, button 2 must be pressed for 4 seconds. The password can then be entered. The currently selected digit is indicated by flashing. To change this digit, button 2 can be pressed briefly. After 10 seconds, the display moves on by one digit.
 
 Access passwords have 4 numeric digits.
 
-If the password is correct, the last entry of the meter reading profile is displayed. To display the next entry, button 2 must be pressed briefly. If button 2 is not pressed for 60 seconds, the display switches back to showing the meter reading.
+If the password is correct, the last entry of the load profile of meter readings is displayed. To display the next entry, button 2 must be pressed briefly. If button 2 is not pressed for 60 seconds, the display switches back to showing the meter reading.
 
-- **P1 Interface**
+- **P1 interface**
 
 - **RJ-12 socket for P1 modules**
 
@@ -329,13 +329,13 @@ If the password is correct, the last entry of the meter reading profile is displ
 
 - **L1** - Status LED - lit continuously when connected to the smart-me Cloud
 
-- **L2** - Pulse LED - shows currently measured power in 10'000 Imp / kWh
+- **L2** - Pulse LED - shows the currently measured power in 10'000 Imp / kWh
 
-The pulse LED can display active and reactive energy. To switch from active to reactive power or vice versa, button T2 must be pressed 10 times at intervals of 1 sec. Whether active or reactive power is currently indicated on the LED can be seen on the bottom line of the display.
+The pulse LED can indicate active and reactive energy. To switch from active to reactive power or vice versa, button T2 must be pressed 10 times at intervals of 1 sec. Whether active or reactive power is currently being indicated on the LED can be seen on the bottom line of the display.
 
 ![smart-me Nimbus 100A – Figure 11](/img/produkte-nimbus-100a/11.png)
 
-## P1 Interface (customer interface)
+## P1 interface (customer interface)
 
 The P1 interface of the Nimbus enables third-party providers or end customers to reuse the measured data in their own control or analysis systems.
 
